@@ -1,0 +1,4 @@
+[
+  { "name": "01_bush_hawthorn_trio", "js": "window.__sheet.show('bush_hawthorn', 'trio')",      "wait": 250 },
+  { "name": "02_bush_hawthorn_low",  "js": "window.__sheet.show('bush_hawthorn', 'close_low')", "wait": 250 }
+]

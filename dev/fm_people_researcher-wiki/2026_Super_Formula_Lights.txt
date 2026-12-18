@@ -1,0 +1,1255 @@
+{{Short description|Formula racing championship}}
+{{Motorsport season|link=Super Formula Lights Championship|title=[[Super Formula Lights]] Championship|year=2026|previouslink=2025 Super Formula Lights|nextlink=2027 Super Formula Lights|footer=<small>Parent series:</small><br>[[2026 Super Formula Championship|Super Formula]]
+|subheader=<small>Drivers' Champion: </small>[[Evan Giltaire]]<br><small>Masters' Winner: </small>"{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"<br><small>Teams' Champion: </small>[[TOM'S]]}}
+
+The '''2026 Super Formula Lights Championship''' was the seventh [[Super Formula Lights|Super Formula Lights Championship]] season, after the [[Japanese Formula 3 Championship]] was rebranded following the end of the 2019 season. It started on 28 March at [[Fuji Speedway]] and was run over 18 races across six race weekends.
+
+[[Evan Giltaire]] won the Drivers' Championship title with a race to spare, becoming the first non-Japanese champion under the series' current guise. [[TOM'S]] meanwhile defended their Teams' Championship title, claiming their fourth overall, and Buzz's Racing's "Ken Alex" took the Masters' title in his first full season of competition.
+
+[[File:Giltaire Macau GP 2026.jpg|thumb|301x301px|[[Evan Giltaire]], driving for [[B-Max Racing Team]], won the Super Formula Lights title.]]
+
+== Teams and drivers ==
+As the championship was a spec series, all teams competed with an identical [[Dallara 324]] chassis with a [[Toyota GR Yaris]] three-cylinder 1.6-litre turbo engine. All teams competed with tyres supplied by [[Kumho Tire]].<ref>{{cite news |date=27 June 2023 |title=Super Formula Lights to become a spec-engine series in 2024 |url=https://formulascout.com/super-formula-lights-to-become-a-spec-engine-series-in-2024/108550 |accessdate=27 June 2023 |work=formulascout.com}}</ref><ref>{{Cite web |last=Muschlien |first=Finjo |date=16 May 2024 |title=Super Formula Lights: 2024 season guide |url=https://feederseries.net/2024/05/16/super-formula-lights-2024-season-guide/ |access-date=16 May 2024 |website=Feeder Series}}</ref>
+
+{|
+|
+{| class="wikitable" style="font-size:85%;"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Status
+! Rounds
+! {{Abbr|Ref|References}}
+|-
+| rowspan=2 | {{flagicon|JPN}} [[B-Max Racing Team]]
+| align="center" | 1
+| {{flagicon|FRA}} [[Evan Giltaire]]
+|
+| All
+|align=center| <ref name="BMax">{{Cite web|url=http://www.b-maxracing.co.jp/superformulalights/20260227sfl_team_structure/|title=2026 SFライツ参戦体制|date=27 February 2026|access-date=27 February 2026|website=[[B-Max Racing Team]]|language=ja}}</ref>
+|-
+| align="center" | 50
+| {{flagicon|JPN}} [[Kotaro Shimbara]]
+|
+| All
+| align="center" | <ref name="HFDP">{{Cite web|url=https://global.honda/en/newsroom/news/2026/c260109beng.html|title=Honda 2026 Motorsports Program Overview|date=9 January 2026|access-date=9 January 2026|work=Honda}}</ref>
+|-
+| rowspan=2 nowrap| {{flagicon|JPN}} [[Delightworks Racing]]
+| align="center" | 2
+| {{flagicon|JPN}} [[Kazuhisa Urabe]]
+|
+| All
+| align="center" | <ref name="Delightworks">{{Cite web |title=DELiGHTWORKS RACING 全日本スーパーフォーミュラ・ライツ選手権 2026 参戦体制のお知らせ|url=https://motorsports.delightworks.co.jp/news/pressrelease/20260323-1/|work=DELiGHTWORKS Motorsports|date=23 March 2026|access-date=23 March 2026}}</ref>
+|-
+| align="center" | 3
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+|
+| All
+| align="center" | <ref name="Delightworks" />
+|-
+| {{flagicon|JPN}} [[B-Max Racing|JMS Racing Team]]
+| align="center" | 4
+| {{flagicon|JPN}} Nobuhiro Imada
+| align="center" | {{motorsport class|Master}}
+| 1, 5
+| align="center" | <ref name="BMax" />
+|-
+| rowspan=2 | {{flagicon|JPN}} [[B-Max Racing Team|Buzz Racing]]
+| align="center" | 6
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+| align="center" | {{motorsport class|Master}}
+| All
+| align="center" | <ref name="BMax" />
+|-
+| align="center" | 51
+| {{flagicon|JPN}} Daichi Okamoto
+|
+| 6
+| align="center" | <ref name="Round6">{{Cite web |title=2026年 全日本スーパーフォーミュラ・ライツ選手権 エントリーリスト|url=https://apps.mobilityland.co.jp/info/download/rnR3oQ/188433|work=[[Mobility Resort Motegi]]|date=28 August 2026|access-date=28 August 2026}}</ref>
+|-
+| {{flagicon|JPN}} [[B-Max Racing Team|Art Taste Racing]]
+| align="center" | 8
+| nowrap| {{flagicon|JPN}} Yasuhiro Shimizu
+| align="center" | {{motorsport class|Master}}
+| nowrap| 1–3, 5–6
+| align="center" | <ref name="BMax" />
+|-
+| rowspan=2 | {{flagicon|JPN}} [[B-Max Engineering]]
+| align="center" | 26
+| {{flagicon|JPN}} [[Rintaro Sato]]
+|
+| 1–3, 5–6
+| align="center" | <ref name="BMax" />
+|-
+| align="center" | 30
+| {{flagicon|JPN}} "[[Ryuji Kumita|Dragon]]"
+| align="center" | {{motorsport class|Master}}
+| All
+| align="center" | <ref name="BMax" />
+|-
+| rowspan=5 | {{flagicon|JPN}} [[TOM'S]]
+| align="center" | 35
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+|
+| All
+| align="center" | <ref name="TGR2026">{{cite web|title=TOYOTA GAZOO Racing Presents its 2026 motorsport team setups in Japan|url=https://toyotagazooracing.com/pressrelease/2025/1219-01/|date=19 December 2025|access-date=19 December 2025|work=[[Toyota Gazoo Racing]]}}</ref>
+|-
+| align="center" | 36
+| {{flagicon|AUT}} [[Oscar Wurz]]
+|
+| All
+| align="center" | <ref name="TGR2026"/>
+|-
+| align="center" | 37
+| {{flagicon|IND}} [[Akshay Bohra]]
+|
+| All
+| align="center" | <ref name="Bohra">{{Cite news|title=Bohra and Giltaire’s Super Formula Lights moves made official|url=https://formulascout.com/bohra-and-giltaires-super-formula-lights-moves-made-official/138534|date=9 March 2026|access-date=9 March 2026|last=Wood|first=Ida|work=Formula Scout}}</ref>
+|-
+| rowspan=2 align="center" | 38
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+|
+| 1, 3–6
+| rowspan=2 align="center" | <ref name="TGR2026"/><ref name="Miura">{{Cite web|title=ROUND 4/5/6 AUTOPOLIS|url=https://superformula-lights.com/race2026/round4_5_6/#p03|work=[[Super Formula Lights]]|date=24 April 2026|access-date=24 April 2026}}</ref>
+|-
+| {{flagicon|JPN}} Yuzuki Miura
+|
+| 2
+|-
+| {{flagicon|JPN}} [[LM corsa]]
+| align="center" | 60
+| {{flagicon|JPN}} [[Kenta Kumagai]]
+|
+| 1–3, 5–6
+| align="center" | <ref name="LMcorsa">{{cite news|title=OTG Motor SportsとLM corsaが2026年体制を発表。脇阪薫一がレースアドバイザーに就任|url=https://www.as-web.jp/supergt/1290323|date=13 February 2026|access-date=13 February 2026|work=Auto Sport Web}}</ref>
+|-
+|}
+| valign="top" |
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! Class
+|-
+| align="center" | {{motorsport class|Master}}
+| Masters' Cup 
+|}
+|}
+
+=== Team changes ===
+Buzz Racing made their full-season debut in the series after entering the last round in 2025, with [[B-Max Racing Team]] operating the team.<ref name="BMax"/>
+
+[[B-Max Racing Team]] revived the ''B-Max Engineering'' entry after a four-year absence, and rebranded its one-car GNSY Racing offshoot to ''Art Taste Racing''.<ref name="BMax"/><ref name="Round1">{{Cite web |date=2026-03-19 |title=富士チャンピオンレースシリーズ第1戦 Entry List |trans-title=Fuji Champion Race Series Round 1 Entry List |url=https://www.fsw.tv/freeinfo/pdf-cms/38c431e5400327baeea58a4746a60904656d6017.pdf |access-date=2026-03-20 |website=[[Fuji Speedway]]}}</ref>
+
+=== Driver changes ===
+Teams' Champion [[B-Max Racing Team]] only entered two cars under its main guise, three less than in 2025. The team had an all-new lineup as [[Kazuhisa Urabe]] moved to [[Delightworks Racing]], team owner "[[Ryuji Kumita|Dragon]]" entered the 2026 season under the returning B-Max Engineering banner, reigning Drivers' Champion [[Yuto Nomura]] graduated to the team's Super Formula outfit, [[Kaylen Frederick]] moved to [[2026 IMSA SportsCar Championship|IMSA SportsCar GTP]] with [[JDC–Miller MotorSports]] and [[Zachary David]] left the championship.<ref name="Delightworks" /><ref name="BMax" /><ref>{{cite web|url=https://sportscar365.com/imsa/iwsc/pino-joins-jdc-miller-for-full-season-effort-frederick-for-enduros/|title=Pino Joins JDC-Miller for Full Season; Frederick for Enduros|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=January 8, 2026|access-date=January 8, 2026}}</ref><ref>{{cite news|title=Honda reveals 2026 Super Formula roster as Iwasa returns |url=https://www.autosport.com/super-formula/news/honda-reveals-2026-super-formula-roster-as-ayumu-iwasa-returns/10786284/|date=23 December 2025|access-date=23 December 2025|work=[[Autosport]]|last=Klein |first=Jamie }}</ref> B-Max promoted [[Kotaro Shimbara]] from their [[2025 F4 Japanese Championship|Japanese F4]] outfit, where he finished fourth in 2025, and signed [[2025 Formula Regional Middle East Championship|2025 Formula Regional Middle East]] champion [[Evan Giltaire]], who finished fifth in [[2025 Formula Regional European Championship|2025 Formula Regional Europe]] with [[ART Grand Prix]].<ref name="HFDP" /><ref name="BMax" />
+
+[[TOM'S]] also fully renewed their four-car lineup after [[Rikuto Kobayashi]] stepped up to [[2026 Super Formula Championship|Super Formula]] with [[TGM Grand Prix|TGMGP]], [[Esteban Masson]] returned to [[2026 FIA World Endurance Championship|FIA WEC LMGT3]] with [[Auto Sport Promotion|Akkodis ASP Team]], [[Yuki Sano]] moved to [[2026 Formula Regional European Championship|Formula Regional Europe]] with [[R-ace GP]] and [[Yuga Furutani]] joined Maple Hiroshima Racing Team in [[2026 Super Taikyu Series|Super Taikyu's]] ST-5R class.<ref name="TGR2026" /><ref>{{Cite web|url=https://sportscar365.com/lemans/wec/akkodis-asp-announces-first-drivers-sticks-to-rc-f-gt3/|title=Akkodis ASP Announces First Drivers, Sticks to RC F GT3|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=8 December 2025|access-date=8 December 2025}}</ref><ref>{{Cite web|url=https://supertaikyu.com/race/round_01.html|title=第1戦 もてぎスーパー耐久|date=7 March 2026|access-date=7 March 2026|website=[[Super Taikyu Series]]|language=ja}}</ref> The team signed reigning [[2025 Formula Regional Japanese Championship|Formula Regional Japan]] champion [[Kiyoshi Umegaki]], reigning F4 Japan champion [[Tokiya Suzuki]], [[2024 Euro 4 Championship|2024 Euro 4]] champion [[Akshay Bohra]], who finished sixth in the 2025 Formula Regional European Championship with [[R-ace GP]], and [[2024 Formula 4 CEZ Championship|2024 Formula 4 CEZ]] champion [[Oscar Wurz]], who finished 18th in the [[2025 Eurocup-3 season|2025 Eurocup-3]] with [[Drivex]].<ref name="TGR2026"/><ref name="Bohra"/>
+
+[[Delightworks Racing]] saw none of the three part-time drivers of their No. 2 car return for 2026. The team hired [[Kazuhisa Urabe]], who moved over from B-Max Racing after finishing his debut Super Formula Lights season in tenth.<ref name="Delightworks" />
+
+[[Reimei Ito]] left the series to move back to [[2026 Porsche Carrera Cup Japan|Porsche Carrera Cup Japan]] with [[LM corsa|Bingo Racing]]. To replace him, [[LM corsa]] promoted [[Kenta Kumagai]] from its outfit in F4 Japan, where he finished ninth in 2025.<ref name="LMcorsa"/>
+
+Nobuhiro Imada continued to race for [[B-Max Racing|JMS Racing Team]], but reduced his efforts to a part-time schedule alongside his [[Ferrari Challenge Europe]] campaign.<ref name="BMax"/>
+
+Ken Watanabe, who races under the pseudonym "Ken Alex", rejoined new entrant [[B-Max Racing Team|Buzz Racing]] for his and the team's full-season debut after finishing fifth in F4 Japan's Independent Class in 2025 and already driving for the team in the final round of 2025.<ref name="BMax" />
+
+The returning [[B-Max Engineering]] outfit entered one full-season car for team owner "[[Ryuji Kumita|Dragon]]" and one car for the first half of the season, piloted by [[Rintaro Sato]] after he came ninth in the [[2025 French F4 Championship]].<ref name="BMax"/>
+
+====Mid-season====
+[[Tokiya Suzuki]] missed the second round at Autopolis after his car license was suspended.<ref>{{cite news|title=Toyota protege Tokiya Suzuki benched after licence suspension|url=https://japanracinginsider.substack.com/p/toyota-protege-tokiya-suzuki-benched|date=25 April 2026|access-date=25 April 2026|work=Japan Racing Insider|last=Klein|first=Jamie}}</ref> He was replaced by series debutant Yuzuki Miura at [[TOM'S]].<ref name="Miura"/>
+
+[[LM corsa]] did not attend the fourth round at Okayama as their driver [[Kenta Kumagai]] elected to prioritise his clashing [[2026 F4 Japanese Championship|F4 Japan]] campaign. Art Taste Racing's Yasuhiro Shimizu was also absent. [[B-Max Engineering]] opted not to field a replacement driver in the No. 28 car vacated by [[Rintaro Sato]].<ref name="Round4">{{Cite web|title=ROUND 10/11/12 OKAYAMA|url=https://superformula-lights.com/en/2026cl/round10_11_12|work=[[Super Formula Lights]]|date=8 June 2026|access-date=8 June 2026}}</ref>
+
+[[Rintaro Sato]] returned to [[B-Max Engineering]] for the final two rounds of the season after missing the Okayama round, despite originally being contracted for only the first half of the season.<ref name="Round5">{{Cite web|title=ROUND 13/14/15 SUGO|url=https://superformula-lights.com/race2026/round13_14_15/#p03|work=[[Super Formula Lights]]|date=8 June 2026|access-date=8 June 2026}}</ref>
+
+Buzz Racing fielded a second car for the season finale at Motegi, with Toyota Gazoo Racing GR86/BRZ Cup driver Daichi Okamoto making his series debut alongside “Ken Alex.” Nobuhiro Imada, meanwhile, missed the final round after being sidelined by injuries sustained in a crash during the final race at Sugo.<ref name="Round6"/><ref>{{Cite web |title=2026 SFL第13-15戦スポーツランドSUGO(8/29-30)レポート|url=http://www.b-maxracing.co.jp/superformulalights/20260830-sfl-rd13-rd14-rd15-sugo-report/|website=[[B-Max Racing Team]]|date=2 September 2026|access-date=2 September 2026}}</ref>
+
+== Calendar ==
+The calendar for the 2026 season was announced on 13 November 2025. It once again consisted of eighteen races held over six weekends at six circuits. Two of the events supported the parent [[Super Formula Championship]].<ref>{{Cite web |title=2026 年全日本レース選手権カレンダー一覧|url=https://motorsports.jaf.or.jp/-/media/1/3375/3379/3402/3404/4350/20251110_03.pdf|website=[[Japan Automobile Federation]]}}</ref>
+
+{| class="wikitable" style="font-size:85%;"
+! colspan=2 | Round
+! Circuit
+! Date
+! Support bill
+! Map of circuit locations
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | [[Fuji Speedway]], [[Oyama, Shizuoka|Oyama]]
+| 28 March
+| rowspan=3 | ''Fuji Champion Race Series<br>Honda N-One Owner's Cup<br>BMW Mini Challenge Japan<br>Toyota Gazoo Racing GR86/BRZ Cup''
+| rowspan=18 |
+{{location map+|Japan|float=right|width=270|caption=|places={{location map~ |Japan |lat=35.37 |long=138.92 |label='''[[Fuji Speedway|Fuji]]''' |position=right }}
+{{location map~ |Japan |lat=34.84 |long=136.54 |label='''[[Suzuka Circuit|Suzuka]]''' |position=bottom }}
+{{location map~ |Japan |lat=38.13 |long=140.77 |label='''[[Sportsland Sugo|Sugo]]''' |position=right }}
+{{location map~ |Japan |lat=33.03 |long=130.97 |label='''[[Autopolis]]''' |position=bottom }}
+{{location map~ |Japan |lat=36.53 |long=140.22 |label='''[[Mobility Resort Motegi|Motegi]]''' |position=right }}
+{{location map~ |Japan |lat=34.915 |long=134.221111 |label='''[[Okayama International Circuit|Okayama]]''' |position=left }}}}
+|-
+! R2
+| rowspan=2 | 29 March
+|-
+! R3
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | [[Autopolis]], [[Hita, Ōita|Hita]]
+| 25 April
+| rowspan=3 | ''[[2026 Super Formula Championship|Super Formula Championship]]''<br>''Honda N-One Owner's Cup''
+|-
+! R5
+| rowspan=2 | 26 April
+|-
+! R6
+|-
+! rowspan=3 | 3
+! R7
+| rowspan=3 nowrap| [[Suzuka International Racing Course]], [[Suzuka, Mie|Suzuka]]
+| 23 May
+| rowspan=3 nowrap| ''[[2026 Super Formula Championship|Super Formula Championship]]''<br>''[[2026 Formula Regional Japanese Championship|Formula Regional Japanese Championship]]''
+|-
+! R8
+| rowspan=2 |24 May
+|-
+! R9
+|-
+! rowspan=3 | 4
+! R10
+| rowspan=3 | [[Okayama International Circuit]], [[Mimasaka, Okayama|Mimasaka]]
+| 13 June
+| rowspan=3 | ''[[2026 F4 Japanese Championship|F4 Japanese Championship]]<br>Okayama Challenge Cup''
+|-
+! R11
+| rowspan=2 | 14 June
+|-
+! R12
+|-
+! rowspan=3 | 5
+! R13
+| rowspan=3 | [[Sportsland Sugo]], [[Murata, Miyagi|Murata]]
+| 29 August
+| rowspan=3 | ''[[2026 Formula Regional Japanese Championship|Formula Regional Japanese Championship]]''<br>''SUGO Champion Cup Race''
+|-
+! R14
+| rowspan=2 | 30 August
+|-
+! R15
+|-
+! rowspan=3 | 6
+! R16
+| rowspan=3 | [[Mobility Resort Motegi]], [[Motegi, Tochigi|Motegi]]
+| nowrap| 12 September
+| rowspan=3 | ''Toyota Gazoo Racing Yaris Cup - Tohoku''
+|-
+! R17
+| rowspan=2 nowrap| 13 September
+|-
+! R18
+|}
+
+== Season report ==
+The first round of the 2026 Super Formula Lights season was held at [[Fuji Speedway]], and [[Delightworks Racing]]'s [[Yusuke Mitsui]] and [[TOM'S]] driver [[Kiyoshi Umegaki]] shared pole positions in qualifying. Mitsui led Umegaki throughout the opening race, with [[B-Max Racing Team|B-Max Racing]]'s [[Evan Giltaire]] dropping down to seventh from third. The Frenchman spent the race working his way back up to third as Mitsui claimed victory. The second race saw Giltaire take the lead into the first corner despite initially dropping to third after a slow getaway. He converted his lead into victory, with TOM'S driver [[Tokiya Suzuki]] finishing second before dropping to fourth after a penalty that promoted Mitsui and Umegaki onto the podium. Mitsui had pole position again for race three and converted it into another lights-to-flag win to lead the championship, with Umegaki and Giltaire coming behind once again.<ref>{{Cite web |last= |first= |date=2026-03-29 |title=Feeder Series weekend review, results and standings: 26–29 March 2026 |url=https://feederseries.net/2026/03/29/feeder-series-weekend-review-results-and-standings-26-29-march-2026/ |access-date=2026-04-06 |website=Feeder Series |language=en}}</ref>
+
+Round two at [[Autopolis]] saw B-Max driver [[Kotaro Shimbara]] claim double pole positions in qualifying. He maintained his lead from pole position as Mitsui climbed to second past Giltaire. Shimbara held on to take his maiden series victory. The second race was held in wet conditions, and Giltaire was the fastest driver on track, overtaking Mitsui for second at the start before taking the lead off Shimbara on lap 4. Giltaire managed the rest of the race to take victory as Shimbara dropped off the podium behind Umegaki. Race three saw the drivers start on slick tires. A collision between Giltaire and B-Max driver [[Rintaro Sato]] turned into a red flag as the rain then intensified. Drivers restarted on wet tyres and Giltaire was once again the fastest driver from then on. He moved past Mitsui and Shimbara to take another victory and close up to two points behind Mitsui in the standings.<ref>{{Cite web |last= |first= |date=2026-04-27 |title=Feeder Series weekend review, results and standings: 24–26 April 2026 |url=https://feederseries.net/2026/04/27/feeder-series-weekend-review-results-and-standings-24-26-april-2026/ |access-date=2026-05-01 |website=Feeder Series |language=en}}</ref>
+
+Umegaki took both pole positions for round three at [[Suzuka International Racing Course|Suzuka]]. The first race began with him losing out to Mitsui at the start, but he regained the lead on lap seven, before Giltaire also got past. Mitsui was then hit by TOM'S driver [[Oscar Wurz]] and retired, handing third to Shimbara. Race two saw Umegaki hold his lead as Shimbara and Mitsui fought for second behind him. Suzuki also entered the battle and got past both of them, before Mitsui got spun by TOM'S driver [[Akshay Bohra]] and Umegaki dropped down the order. Wurz took the final podium spot after passing Sato. Umegaki also had pole position for race three, and he was able to drive away as Shimbara and Giltaire contested second. The pair eventually collided, taking both out and handing podium spots to Bohra and Suzuki. Umegaki's perfect weekend saw him take an eight-point lead over Giltaire in the standings.<ref>{{Cite web |last= |first= |date=2026-05-25 |title=Feeder Series weekend review, results and standings: 21–25 May 2026 |url=https://feederseries.net/2026/05/25/feeder-series-weekend-review-results-and-standings-21-25-may-2026/ |access-date=2026-06-12 |website=Feeder Series |language=en}}</ref>
+
+The second half of the season began with two pole positions for Mitsui at [[Okayama International Circuit|Okayama]], narrowly ahead of Umegaki both times. Giltaire qualified third for race one, and the top trio remained static throughout that largely uneventful opening encounter. The second race saw Mitsui hold his advantage again, aided by a good start for his teammate [[Kazuhisa Urabe]], who jumped from fourth to second. Umegaki pressured Urabe all race, including after a mid-race safety car when Wurz beached his car, but was unable to get past, allowing Delightworks to secure their maiden 1-2 finish. His performance in the first two races handed Mitsui pole position for the third race, with Umegaki and Giltaire starting second and third once again. Another unchallenged victory for Mitsui with no positional changes in the top group followed, handing the winner a one-point lead over Umegaki.<ref>{{Cite web |last= |first= |date=2026-06-15 |title=Feeder Series weekend review, results and standings: 12–14 June 2026 |url=https://feederseries.net/2026/06/15/feeder-series-weekend-review-results-and-standings-12-14-june-2026/ |access-date=2026-07-20 |website=Feeder Series |language=en}}</ref>
+
+Suzuki claimed both pole positions in qualifying for the penultimate round at [[Sportsland Sugo]]. In race one, he led Giltaire as Umegaki lost third to Shimbara on the opening lap. No further changes among the top group followed, handing Suzuki his maiden victory. Race two brought more of the same, with Suzuki controlling the race once more as Bohra overtook Umegaki for second at the start and held on to the position throughout the race. A time penalty for Umegaki then saw him lose the final podium spot to Giltaire. Race three began with a stall for Shimbara, who was then collected by [[B-Max Racing|JMS Racing Team]]'s Nobuhiro Imada in a huge crash that brought out the red flag. The resumption was then called off after four laps behind the safety car, meaning half points were awarded as Suzuki swept the weekend ahead of Giltaire and Mitsui, who led Umegaki by 3.5 points.<ref>{{Cite web |last= |first= |date=2026-08-31 |title=Feeder Series weekend review, results and standings: 28–30 August 2026 |url=https://feederseries.net/2026/08/31/feeder-series-weekend-review-results-and-standings-28-30-august-2026/ |access-date=2026-09-11 |website=Feeder Series |language=en}}</ref>
+
+[[Mobility Resort Motegi]] hosted the season finale, and Giltaire took both pole positions in qualifying. He turned his first pole position into an unchallenged victory after defending from Bohra at the start. Shimbara took third, while Mitsui and Umegaki finished off the podium, which saw Giltaire take a three-point lead in the championship standings. Race two began in similar fashion, with Giltaire driving away as Shimbara took second place off Umegaki. A safety car interruption brought no trouble for Giltaire, and the top three remained static afterwards as Giltaire took the win. With that, he also claimed the championship title, becoming the series' first international champion. Giltaire capped off his title-winning weekend with another untroubled victory in race three, sweeping the weekend ahead of Mitsui and Bohra to end the season with a 15-point gap over Mitsui in the championship, with Umegaki 23.5 points behind in third.<ref>{{Cite web |last= |first= |date=2026-09-14 |title=Feeder Series weekend review, results and standings: 11–13 September 2026 |url=https://feederseries.net/2026/09/14/feeder-series-weekend-review-results-and-standings-11-13-september-2026/ |access-date=2026-10-19 |website=Feeder Series |language=en}}</ref>
+
+== Race results ==
+{| class="wikitable" style="font-size:85%;"
+! colspan=2 | Round
+! Circuit
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+! Masters winner
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | [[Fuji Speedway]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| nowrap| {{flagicon|JPN}} [[Delightworks Racing]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! R2
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|JPN}} [[B-Max Racing Team]]
+| nowrap| {{flagicon|JPN}} Yasuhiro Shimizu
+|-
+! R3
+|
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Delightworks Racing]]
+| {{flagicon|JPN}} Nobuhiro Imada
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | [[Autopolis]]
+| nowrap| {{flagicon|JPN}} [[Kotaro Shimbara]]
+| nowrap| {{flagicon|JPN}} [[Kotaro Shimbara]]
+| nowrap| {{flagicon|JPN}} [[Kotaro Shimbara]]
+| {{flagicon|JPN}} [[B-Max Racing Team]]
+| {{flagicon|JPN}} Yasuhiro Shimizu
+|-
+! R5
+| {{flagicon|JPN}} [[Kotaro Shimbara]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|JPN}} [[B-Max Racing Team]]
+| {{flagicon|JPN}} "[[Ryuji Kumita|Dragon]]"
+|-
+! R6
+|
+| {{flagicon|JPN}} [[Kotaro Shimbara]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|JPN}} [[B-Max Racing Team]]
+| {{flagicon|JPN}} Yasuhiro Shimizu
+|-
+! rowspan=3 | 3
+! R7
+| rowspan=3 nowrap| [[Suzuka International Racing Course]]
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[TOM'S]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! R8
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[TOM'S]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! R9
+|
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| {{flagicon|JPN}} [[TOM'S]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! rowspan=3 | 4
+! R10
+| rowspan=3 | [[Okayama International Circuit]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Delightworks Racing]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! R11
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Delightworks Racing]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! R12
+|
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Yusuke Mitsui]]
+| {{flagicon|JPN}} [[Delightworks Racing]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! rowspan=3 | 5
+! R13
+| rowspan=3 | [[Sportsland Sugo]]
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|JPN}} [[TOM'S]]
+| {{flagicon|JPN}} Nobuhiro Imada
+|-
+! R14
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|JPN}} [[TOM'S]]
+| {{flagicon|JPN}} Nobuhiro Imada
+|-
+! R15
+|
+| {{flagicon|JPN}} [[Kenta Kumagai]]
+| {{flagicon|JPN}} [[Tokiya Suzuki]]
+| {{flagicon|JPN}} [[TOM'S]]
+| {{flagicon|JPN}} "[[Ryuji Kumita|Dragon]]"
+|-
+! rowspan=3 | 6
+! R16
+| rowspan=3 | [[Mobility Resort Motegi]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|JPN}} [[B-Max Racing Team]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|-
+! R17
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|JPN}} [[B-Max Racing Team]]
+| {{flagicon|JPN}} Yasuhiro Shimizu
+|-
+! R18
+|
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|FRA}} [[Evan Giltaire]]
+| {{flagicon|JPN}} [[B-Max Racing Team]]
+| {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+|}
+
+== Championship standings ==
+Points were awarded to the top six classified finishers as follows:
+{| class="wikitable" style="font-size:85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | '''1st''' 
+| style="background:#DFDFDF" | '''2nd''' 
+| style="background:#FFDF9F" | '''3rd''' 
+| style="background:#DFFFDF" | '''4th''' 
+| style="background:#DFFFDF" | '''5th''' 
+| style="background:#DFFFDF" | '''6th'''
+| [[Pole position|Pole]]
+|-
+! Points
+| style="background:#FFFFBF" | 10
+| style="background:#DFDFDF" | 7
+| style="background:#FFDF9F" | 5
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| '''1'''
+|}
+
+=== Drivers' Championship ===
+{|
+| valign="top" |
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Driver
+! colspan=3 | [[Fuji Speedway|FUJ]]
+! colspan=3 | [[Autopolis|AUT]]
+! colspan=3 | [[Suzuka International Racing Course|SUZ]]
+! colspan=3 | [[Okayama International Circuit|OKA]]
+! colspan=3 | [[Sportsland SUGO|SUG]]
+! colspan=3 | [[Mobility Resort Motegi|MOT]]
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15{{efn|Half points were awarded in the third race of round five at Sugo as adverse weather conditions saw the race stopped after just four laps.|name=SugoR3}}
+! R16
+! R17
+! R18
+|-
+! 1
+| align="left" | {{flagicon|FRA}} [[Evan Giltaire]]
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+! 110.5
+|-
+! 2
+| align="left" | {{flagicon|JPN}} [[Yusuke Mitsui]]
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | ''Ret''
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+! 95.5
+|-
+! 3
+| align="left" | {{flagicon|JPN}} [[Kiyoshi Umegaki]]
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | '''3'''
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 7
+! 87
+|-
+! 4
+| align="left" | {{flagicon|JPN}} [[Tokiya Suzuki]]
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | ''4''
+| style="background:#DFFFDF" | 6
+|
+|
+|
+| style="background:#CFCFFF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+! 53
+|-
+! 5
+| align="left" | {{flagicon|JPN}} [[Kotaro Shimbara]]
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 7
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | '''5'''
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+! 51
+|-
+! 6
+| align="left" | {{flagicon|IND}} [[Akshay Bohra]]
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 10
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+! 33.5
+|-
+! 7
+| align="left" | {{flagicon|JPN}} [[Kazuhisa Urabe]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+! 30
+|-
+! 8
+| align="left" | {{flagicon|AUT}} [[Oscar Wurz]]
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 9
+! 19.5
+|-
+! 9
+| align="left" | {{flagicon|JPN}} [[Rintaro Sato]]
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+|
+|
+|
+| style="background:#CFCFFF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 7
+| style="background:#EFCFFF" | Ret 
+| style="background:#CFCFFF" | 8
+! 17
+|-
+! 10
+| align="left" | {{flagicon|JPN}} Yuzuki Miura
+|
+|
+|
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 4
+|-
+! 11
+| align="left" | {{flagicon|JPN}} [[Kenta Kumagai]]
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 7
+|
+|
+|
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | ''9''
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 10
+! 1
+|-
+! 12
+| align="left" | {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+! 0
+|-
+! 13
+| align="left" | {{flagicon|JPN}} "[[Ryuji Kumita|Dragon]]"
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 14
+! 0
+|-
+! 14
+| align="left" nowrap| {{flagicon|JPN}} Yasuhiro Shimizu
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 13
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 13
+! 0
+|-
+! 15
+| align="left" | {{flagicon|JPN}} Daichi Okamoto
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+! 0
+|-
+! 16
+| align="left" | {{flagicon|JPN}} Nobuhiro Imada
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+! 0
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15{{efn|name=SugoR3}}
+! R16
+! R17
+! R18
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Fuji Speedway|FUJ]]
+! colspan=3 | [[Autopolis|AUT]]
+! colspan=3 | [[Suzuka International Racing Course|SUZ]]
+! colspan=3 | [[Okayama International Circuit|OKA]]
+! colspan=3 | [[Sportsland SUGO|SUG]]
+! colspan=3 | [[Mobility Resort Motegi|MOT]]
+|}
+| valign="top" | {{F1 driver results legend 4}}
+<span style="font-size: 85%">† — Did not finish but classified</span>
+|}
+
+==== Masters' Class ====
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Driver
+! colspan=3 | [[Fuji Speedway|FUJ]]
+! colspan=3 | [[Autopolis|AUT]]
+! colspan=3 | [[Suzuka International Racing Course|SUZ]]
+! colspan=3 | [[Okayama International Circuit|OKA]]
+! colspan=3 | [[Sportsland SUGO|SUG]]
+! colspan=3 | [[Mobility Resort Motegi|MOT]]
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15{{efn|name=SugoR3}}
+! R16
+! R17
+! R18
+|-
+! 1
+| align="left" | {{flagicon|JPN}} "{{Tooltip|Ken Alex|Full name: Ken Watanabe}}"
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFDF9F" | '''3'''
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | '''1'''
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#FFFFBF" | 1
+! 131.5
+|-
+! 2
+| align="left" | {{flagicon|JPN}} "[[Ryuji Kumita|Dragon]]"
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFDF9F" | '''''3'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | ''3''
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+! 116
+|-
+! 3
+| align="left" nowrap| {{flagicon|JPN}} Yasuhiro Shimizu
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | '''2'''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | '''2'''
+| style="background:#FFDF9F" | '''3'''
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | ''2''
+! 91.5
+|-
+! 4
+| align="left" | {{flagicon|JPN}} Nobuhiro Imada
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+! 42
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15{{efn|name=SugoR3}}
+! R16
+! R17
+! R18
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Fuji Speedway|FUJ]]
+! colspan=3 | [[Autopolis|AUT]]
+! colspan=3 | [[Suzuka International Racing Course|SUZ]]
+! colspan=3 | [[Okayama International Circuit|OKA]]
+! colspan=3 | [[Sportsland SUGO|SUG]]
+! colspan=3 | [[Mobility Resort Motegi|MOT]]
+|}
+
+
+=== Teams' Championship ===
+Each team acquired the points earned by their highest finishing driver in each race.
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Team
+! colspan=3 | [[Fuji Speedway|FUJ]]
+! colspan=3 | [[Autopolis|AUT]]
+! colspan=3 | [[Suzuka International Racing Course|SUZ]]
+! colspan=3 | [[Okayama International Circuit|OKA]]
+! colspan=3 | [[Sportsland SUGO|SUG]]
+! colspan=3 | [[Mobility Resort Motegi|MOT]]
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15{{efn|name=SugoR3}}
+! R16
+! R17
+! R18
+|-
+! 1
+| align="left" | {{flagicon|JPN}} [[TOM'S]]
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+! 120
+|-
+! 2
+| align="left" | {{flagicon|JPN}} [[B-Max Racing Team]]
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+! 115.5
+|-
+! 3
+| align="left" nowrap| {{flagicon|JPN}} [[Delightworks Racing]]
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+! 97.5
+|-
+! 4
+| align="left" | {{flagicon|JPN}} [[B-Max Engineering]]
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 8
+! 17
+|-
+! 5
+| align="left" | {{flagicon|JPN}} [[LM corsa]]
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 7
+|
+|
+|
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 10
+! 1
+|-
+! 6
+| align="left" | {{flagicon|JPN}} [[B-Max Racing Team|Buzz Racing]]
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+! 0
+|-
+! 7
+| align="left" | {{flagicon|JPN}} [[B-Max Racing Team|Art Taste Racing]]
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 13
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 13
+! 0
+|-
+! 8
+| align="left" | {{flagicon|JPN}} [[B-Max Racing Team|JMS Racing Team]]
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+! 0
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15{{efn|name=SugoR3}}
+! R16
+! R17
+! R18
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Fuji Speedway|FUJ]]
+! colspan=3 | [[Autopolis|AUT]]
+! colspan=3 | [[Suzuka International Racing Course|SUZ]]
+! colspan=3 | [[Okayama International Circuit|OKA]]
+! colspan=3 | [[Sportsland SUGO|SUG]]
+! colspan=3 | [[Mobility Resort Motegi|MOT]]
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://superformula-lights.com/ Super Formula Lights official website] – Japanese / English
+
+{{Super Formula Lights}}
+{{Japanese racing ladder}}
+
+[[Category:Japanese Formula 3 Championship]]
+[[Category:2026 in Japanese motorsport|Super Formula Lights]]
+[[Category:2026 in formula racing|Super Formula Lights]]

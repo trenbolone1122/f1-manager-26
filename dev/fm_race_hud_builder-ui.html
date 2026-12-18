@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0f">
+<title>F1 Manager 26: race HUD harness</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/app.css">
+<link rel="stylesheet" href="../css/race.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0b0f; overflow: hidden; }
+  #session { position: fixed; inset: 0; overflow: hidden; }
+  /* Stand-in for the 3D picture: no WebGL in this harness. */
+  .rc-stage { background:
+    radial-gradient(120% 70% at 50% 108%, #2c3a2a 0%, #1c2620 38%, transparent 70%),
+    linear-gradient(180deg, #223248 0%, #3a4a5c 46%, #2a3028 54%, #15181a 100%); }
+  .rc-stage::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 46%; height: 48%; transform: translateX(-50%) perspective(300px) rotateX(58deg); transform-origin: 50% 100%;
+    background: repeating-linear-gradient(180deg, #2b2c31 0 46px, #303138 46px 92px); border-left: 5px solid #d8d8d8; border-right: 5px solid #d8d8d8; opacity: 0.9; }
+</style>
+</head>
+<body>
+<div id="session"></div>
+<script type="module" src="./fm_race_hud_builder-ui.js"></script>
+</body>
+</html>

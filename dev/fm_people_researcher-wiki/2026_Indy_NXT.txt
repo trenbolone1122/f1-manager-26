@@ -1,0 +1,1825 @@
+{{Short description|American motor racing season}}
+{{Use mdy dates|date=September 2026}}
+{{Use American English|date=September 2026}}
+{{American Championship Car season
+| series         = Indy NXT
+| series_name    = [[Indy NXT|Indy NXT by Firestone]]
+| year           = 2026
+| series_logo    =
+| races          = 17
+| start_date     = March 1
+| end_date       = September 6
+| season_champ   = {{flagicon|USA}} [[Nikita Johnson]]
+| champ_team     = 
+| rookie_of_year = {{flagicon|USA}} [[Nikita Johnson]]
+| most_popular   =
+| previous       = [[2025 Indy NXT|2025]]
+| next           = [[2027 Indy NXT|2027]]
+}}
+The '''2026 Indy NXT by Firestone''' was the 40th season of [[Indy NXT|Indy NXT by Firestone]], the second-highest class of [[American open-wheel car racing]], and the 24th season sanctioned by [[IndyCar]]. This was the fourth year of the championship running under the Indy NXT moniker following its acquisition by Penske Entertainment, the owner of the IndyCar Series, in 2022.<ref>{{Cite web |title=Indy Lights rebranded for 2023 as "INDY NXT by Firestone" |url=https://www.msn.com/en-in/money/topstories/indy-lights-rebranded-for-2023-as-indy-nxt-by-firestone/ar-AA13Hqjv |access-date=November 3, 2022 |website=MSN |language=en-IN}}</ref> 
+
+The championship was contested over 17 races, beginning in St. Petersburg on March 1 and ending in Laguna Seca on September 6. It was won by [[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]] driver [[Nikita Johnson]], who in doing so also became Rookie of the Year.
+
+== Teams and drivers ==
+The following teams and drivers competed in the 2026 [[Indy NXT|Indy NXT by Firestone]]. All teams competed with [[Dallara IL-15]] chassis, [[Straight-four engine|inline four-cylinder engines]] developed by [[Advanced Engine Research]], and tires supplied by [[Firestone (company)|Firestone]].<ref>{{Cite web |last=van der Hook |first=Vincent |date=February 24, 2026 |title=Indy NXT: 2026 season guide |url=https://feederseries.net/2026/02/24/indy-nxt-2026-season-guide/ |url-status=live |archive-url=https://web.archive.org/web/20260916214706/https://feederseries.net/2026/02/24/indy-nxt-2026-season-guide/ |archive-date=September 16, 2026 |access-date=September 16, 2026 |website=Feeder Series}}</ref><ref>{{Cite web |title=INDY NXT by Firestone: What is INDYCAR’s Development Series? |url=https://www.indynxt.com/Fan-Info/INDY-NXT-101/What-to-Know |url-status=live |archive-url=https://web.archive.org/web/20260608051014/https://www.indynxt.com/Fan-Info/INDY-NXT-101/What-to-Know |archive-date=June 8, 2026 |access-date=September 16, 2026 |website=Indy NXT |publisher=IndyCar}}</ref>
+{|
+|- valign="top"
+|
+{| class="wikitable sortable" style="font-size: 85%;"
+|-
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! {{Tooltip|Rounds|Rounds entered}}
+|-
+| rowspan="4" | [[Abel Motorsports]]
+| 12
+| {{flagicon|USA}} [[Max Garcia (racing driver)|Max Garcia]]<ref name="GarciaAbel">{{cite web|last1=Donahue|first1=Jacob |title=Max Garcia and ABEL Motorsports to Contest Rookie Season in INDY NXT by Firestone|url=https://abelmotorsports.com/max-garcia-and-abel-motorsports-to-contest-rookie-season-in-indy-nxt-by-firestone/|publisher=[[Abel Motorsports]]|access-date=15 September 2025|date=15 September 2025}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| All
+|-
+| rowspan="2" | 48
+| {{flagicon|USA}} [[Jordan Missig]]<ref name="MissigAbel">{{Cite web|title=Jordan Missig Returning to ABEL Motorsports in 2026|url=https://www.foxsports.com/articles/motor/jordan-missig-returning-to-abel-motorsports-in-2026|access-date=2025-10-08|website=[[FOX Sports]]|language=en-US|date=2025-10-08}}</ref>
+| 1–13
+|-
+|{{Flag icon|USA}} [[Jacob Abel (racing driver)|Jacob Abel]]<ref name=":3">{{Cite web |date=2026-08-05 |title=Jacob Abel returns to Indy NXT grid with Abel Motorsports for Portland Grand Prix |url=https://www.motorsport.com/indylights/news/jacob-abel-returns-to-indy-nxt-grid-with-abel-motorsports-for-portland-grand-prix/10844375/ |access-date=2026-08-05 |website=[[motorsport.com]] |language=en|last=Barnes|first=Joey}}</ref>
+|14–17
+|-
+| 57
+| {{flagicon|USA}} [[Colin Kaminsky]]<ref name="KaminskyAbel">{{Cite web|date=2025-10-21|title=Colin Kaminsky To Return to INDY NXT with ABEL in 2026|url=https://www.indynxt.com/news/2025/10/10-21-kaminsky-abel-nxt|access-date=2025-10-21|website=[[Indy NXT]]|language=en}}</ref>
+| All
+|-
+| {{nowrap|[[Abel Motorsports]] with Force Indy}}
+| 99
+| {{flagicon|USA}} [[Myles Rowe]]<ref name="RoweAbelFI">{{Cite web|last=Wood|first=Ida|date=September 5, 2025|title=Myles Rowe commits to third Indy Nxt season and second with Abel|url=https://formulascout.com/myles-rowe-commits-to-third-indy-nxt-season-and-second-with-abel/134345|access-date=September 8, 2025|website=Formula Scout|language=en}}</ref>
+| All
+|-
+| rowspan="4" | [[Andretti Global]]
+| 26
+| {{flagicon|AUS}} [[Lochie Hughes]]<ref name="HughesAndretti">{{Cite web|date=2025-10-07|title=Lochie Hughes Staying With Andretti Global in 2026|url=https://www.indynxt.com/news/2025/10/10-07-hughes-andretti-nxt|access-date=2025-10-07|website=[[Indy NXT]]|language=en}}</ref>
+| All
+|-
+| 27
+| {{flagicon|GBR}} [[Sebastian Murray]]<ref name="MurrayAndretti">{{Cite web|date=September 30, 2025|title=Seb Murray To Join Andretti Global for 2026 Season|url=https://www.indynxt.com/news/2025/09/09-30-murray-2026-andretti-nxt|access-date=September 30, 2025|website=[[Indy NXT]]|language=en}}</ref>
+| All
+|-
+| 28
+| {{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]<ref name="TaylorAndretti">{{Cite web|last=gabbyhamill|date=2025-10-14|title=Andretti INDY NXT Welcomes Max Taylor to 2026 Driver Lineup|url=https://andrettiglobal.com/news/2025/10/andretti-indy-nxt-welcomes-max-taylor-to-2026-driver-lineup/|access-date=2025-10-14|website=Andretti Globa |language=en-US}}</ref>
+| All
+|-
+| 29
+| {{flagicon|USA}} [[Josh Pierson]]<ref name="PiersonAndretti">{{Cite web |date=2025-10-21 |title=Josh Pierson Completes Andretti INDY NXT Lineup for 2026 |url=https://www.indynxt.com/news/2025/10/10-21-pierson-andretti-nxt |access-date=2025-10-21 |website=[[Indy NXT]]|language=en}}</ref>
+| All
+|-
+| rowspan="2" | [[A. J. Foyt Racing]]<ref name="AJFoytNXT">{{Cite web|last=Pruett|first=Marshall|date=October 21, 2025|title=AJ Foyt Racing partners with HMD for Indy NXT return|url=https://racer.com/2025/10/21/aj-foyt-racing-partners-with-hmd-for-indy-nxt-return|access-date=October 21, 2025|website=Racer|language=en|archive-url=https://web.archive.org/web/20251028054521/https://racer.com/2025/10/21/aj-foyt-racing-partners-with-hmd-for-indy-nxt-return|archive-date=October 28, 2025|url-status=live}}</ref>{{refn|group=N|name=HMD partnership|Technical partnership with [[HMD Motorsports]].}}
+| 4
+| {{flagicon|BRA}} [[Nicholas Monteiro]]<ref name="AJFoytMonteiro">{{Cite web|last=Pruett|first=Marshall|date=2025-11-14|title=Monteiro joins Foyt Indy NXT team {{!}} RACER|url=https://racer.com/2025/11/14/monteiro-joins-foyt-indy-nxt-team|access-date=2025-11-14|website=racer.com|language=en|archive-url=https://web.archive.org/web/20251114170844/https://racer.com/2025/11/14/monteiro-joins-foyt-indy-nxt-team|archive-date=November 14, 2025|url-status=dead}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| All
+|-
+| 14
+| {{nowrap|{{flagicon|ARG}} [[Alessandro de Tullio]]<ref name="AJFoytdeTullio">{{Cite web|last=|first=|date=2025-11-05|title=Alessandro De Tullio To Compete In 2026 INDY NXT by Firestone Season with AJ Foyt Racing|url=https://www.foytracing.com/single-post/alessandro-de-tullio-to-compete-in-2026-indy-nxt-by-firestone-season-with-aj-foyt-racing|access-date=2025-11-05 |website=ajfoytracing|language=en}}</ref>{{refn|group=N|De Tullio is an Argentinian-American driver who competed under an American licence at rounds 1–2 and an Argentinian licence at rounds 3–17.}} {{Color box|orange|'''R'''|border=orange}}}}
+| All
+|-
+| rowspan="2" | [[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]]<ref name="CapeECR">{{Cite web|title=ECR Partners With Cape To Join INDY NXT by Firestone in 2026|url=https://www.indynxt.com/news/2025/10/10-24-ecr-cape-nxt-2026|access-date=2025-10-24|website=IndyCar.com|language=en}}</ref>
+| 20
+| {{flagicon|ITA}} [[Matteo Nannini]]<ref name="CapeNannini">{{Cite web|date=2026-01-30|title=Matteo Nannini Joins Cape Motorsports Powered by ECR for 2026|url=https://www.indynxt.com/news/2026/01/01-30-nannini-cape-nxt|access-date=2026-01-30|website=[[Indy NXT]]|language=en}}</ref>
+| All
+|-
+| 21
+| {{flagicon|USA}} [[Nikita Johnson]]<ref name="CapeJohnson">{{Cite web|title=Nikita Johnson To Drive for Cape Motorsports in 2026 Season|url=https://www.indynxt.com/news/2025/09/09-23-johnson-cape-nxt|access-date=2025-10-24|website=IndyCar.com|language=en}}</ref> {{Color box|yellow|'''RY'''|border=yellow}}
+| All
+|-
+| rowspan="4" | [[Chip Ganassi Racing]]<ref name="CGRNXT4Car">{{Cite web|date=October 7, 2025|title=Ganassi expanding Indy NXT program to four cars|url=https://racer.com/2025/10/07/ganassi-expanding-indy-nxt-program-to-four-cars|access-date=October 7, 2025|website=RACER|language=en-US}}</ref>
+| 8
+| {{flagicon|IRL}} [[James Roe (racing driver)|James Roe]]<ref name="CGRNXTLineups">{{Cite web |title=Chip Ganassi Racing Signs James Roe, Carson Etter to Join Bryce Aron, Niels Koolen in INDY NXT |url=https://chipganassiracing.com/news/chip-ganassi-racing-signs-james-roe-carson-etter-to-join-bryce-aron-niels-koolen-in-indy-nxt |access-date=2025-12-17 |website=chipganassiracing.com |language=en}}</ref>
+| All
+|-
+| 9
+| {{flagicon|USA}} [[Bryce Aron]]<ref name="CGRNXTLineups" />
+| All
+|-
+| 10
+| {{flagicon|NLD}} [[Niels Koolen]]<ref name="CGRNXTLineups" />
+| All
+|-
+| 11
+| {{flagicon|USA}} [[Carson Etter]]<ref name="CGRNXTLineups" /> {{Color box|orange|'''R'''|border=orange}}
+| All
+|-
+| rowspan="3" | [[Cusick Morgan Motorsports]]<ref name="CusickHMDNXT">{{Cite web|date=August 27, 2025|title=Cusick Team Joins Series in 2026 in Technical Alliance with HMD|url=https://www.indynxt.com/news/2025/08/08-27-cusick-hmd|access-date=September 8, 2025|website=[[Indy NXT]]|language=en}}</ref><ref name="CusickMorganNXT">{{Cite web|date=September 4, 2025|title=Cusick Team Rebrands to Cusick Morgan Motorsports|url=https://www.indynxt.com/news/2025/09/09-04-cusick-rebrand|access-date=September 9, 2025|website=Indy NXT|language=|archive-url=https://web.archive.org/web/20260428041031/https://www.indynxt.com/news/2025/09/09-04-cusick-rebrand|archive-date=April 28, 2026|url-status=live|publisher=IndyCar}}</ref>{{refn|group=N|name=HMD partnership}}
+| rowspan="2" | 15
+| {{flagicon|AUS}} [[Nicolas Stati]]<ref name="CusickMorganStati">{{Cite web|last=Pruett|first=Marshall|date=2025-10-15|title=Stati joins Cusick Morgan HMD {{!}} RACER|url=https://racer.com/2025/10/15/stati-joins-cusick-morgan-hmd|access-date=2025-10-15|website=racer.com|language=en|archive-url=https://web.archive.org/web/20251015154122/https://racer.com/2025/10/15/stati-joins-cusick-morgan-hmd|archive-date=October 15, 2025|url-status=dead}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| 1–7, 9–17
+|-
+| {{flagicon|USA}} [[Yuven Sundaramoorthy]]<ref name=":0">{{Cite web |title=Yuven Sundaramoorthy Stepping In for Cusick Morgan at WWTR |url=https://www.indynxt.com/news/2026/06/06-01-sundararmoothy-cusickmorgan |access-date=2026-06-02 |website=[[Indy NXT]] |language=en}}</ref>
+| 8
+|-
+| 68
+| {{flagicon|USA}} [[Juan Manuel Correa]]<ref name="CusickMorganManuelCorrea">{{Cite web|title=Juan Manuel Correa Signs With Cusick Morgan for 2026|url=https://www.indynxt.com/news/2025/10/10-24-correa-cusickmorgan|access-date=2025-10-24|website=IndyCar.com|language=en}}</ref>
+| All
+|-
+| rowspan="5" | [[HMD Motorsports]]<ref name="CusickHMDNXT" />
+| rowspan="2" | 17
+| {{flagicon|MEX}} [[Salvador de Alba]]<ref name="DeAlbaHMD">{{Cite web|date=2026-01-15|title=Salvador de Alba Moves to HMD Motorsports for 2026 INDY NXT Season|url=https://www.hmdmotorsports.com/salvador-de-alba-moves-to-hmd-motorsports-for-2026-indy-nxt-season/|access-date=2026-01-15|website=[[HMD Motorsports]] |language=en}}</ref>
+| 1–13, 15
+|-
+|{{Flag icon|GBR}} [[Bart Harrison]]<ref name=":2">{{Cite web |title=Bart Harrison Joins HMD for Three-Race Opportunity |url=https://www.indynxt.com/news/2026/08/08-04-hmd-announcement |access-date=2026-08-04 |website=[[Indy NXT]] |language=en|date=2026-08-04|last=Smith|first=Eric}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| 14, 16–17
+|-
+| 45
+| {{flagicon|AUS}} [[Jack Beeton]]<ref name="BeetonHMD">{{Cite web|date=2025-10-29|title=Jack Beeton To Drive for HMD Motorsports in 2026 Rookie Season|url=https://www.indynxt.com/news/2025/10/10-29-beeton-hmd|access-date=2025-10-29|website=[[Indy NXT]]|language=en}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| All
+|-
+| 67
+| {{flagicon|BRA}} [[Enzo Fittipaldi]]<ref name="FittipaldiHMD">{{Cite web|date=2025-10-30|title=HMD Motorsports Signs Enzo Fittipaldi for 2026 Season|url=https://www.indynxt.com/news/2025/10/10-30-fittipaldi-hmd-2026|access-date=2025-10-30|website=[[Indy NXT]]|language=en}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| All
+|-
+| 71
+| {{flagicon|POL}} [[Tymek Kucharczyk]]<ref name="KucharczykHMD">{{Cite web |date=2026-01-14 |title=Tymek Kucharczyk Set to Make Indy NXT Debut With HMD Motorsports in 2026|url=https://www.hmdmotorsports.com/tymek-kucharczyk-set-to-make-indy-nxt-debut-with-hmd-motorsports-in-2026/|access-date=2026-01-14|website=[[HMD Motorsports]]|language=en}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| All
+|-
+| rowspan="3" | [[Juncos Hollinger Racing]]<ref name="JuncosHollingerNXT">{{Cite web|date=September 8, 2025|title=Juncos Hollinger Racing Returning to INDY NXT in 2026|url=https://www.indynxt.com/news/2025/09/09-08-jhr-nxt-2026|access-date=September 8, 2025|website=[[Indy NXT]]|language=en}}</ref>
+| 75
+| {{flagicon|USA}} [[Alexander Koreiba]]<ref name="JHRKoreiba">{{cite web |title=Juncos Hollinger Racing Signs Alexander Koreiba |url=https://www.indynxt.com/news/2026/02/02-19-nxt-koreiba |access-date=19 February 2026 |date=19 February 2026|website=[[Indy NXT]]|language=en}}</ref> {{Color box|orange|'''R'''|border=orange}}
+| All
+|-
+| rowspan="2" | 76
+| {{flagicon|MEX}} [[Ricardo Escotto]]<ref name="JHREscotto">{{Cite web|title=Juncos Hollinger Racing Kicks Off 2026 INDY NXT Lineup with Ricardo Escotto|url=https://www.juncoshollinger.com/news/juncos-hollinger-racing-kicks-off-2026-indy-nxt-lineup-with-ricardo-escotto|access-date=2026-01-13|website=Juncos Hollinger Racing|language=en-US}}</ref>
+| 1–10
+|-
+|{{Flag icon|USA}} [[Nolan Allaer]]<ref name=":1">{{Cite news |title=Juncos Hollinger Racing (@juncoshollinger) on X |url=https://x.com/juncoshollinger/status/2073059216735002645 |access-date=2026-07-03 |work=X (formerly Twitter) |language=en-US}}</ref>
+| {{nowrap|11–12, 14, 16–17}}
+|-
+! colspan=4 | Source:<ref>{{Cite web |title=Indy NXT - Season 2026: Results |url=https://www.speedsport-magazine.com/motorsport/formula-level2/indylights-irl-pro-series/2026-results.html |url-status=live |archive-url=https://web.archive.org/web/20260916222426/https://www.speedsport-magazine.com/motorsport/formula-level2/indylights-irl-pro-series/2026-results.html |archive-date=September 16, 2026 |access-date=September 16, 2026 |website=Speedsport Magazine}}</ref>
+|}
+|
+{| style="margin-right:0; font-size:80%" class="wikitable"
+! scope="col" colspan=2 | Key
+|-
+! scope="col"| Symbol !! scope="col" | Meaning
+|-
+| align="center" style="text-align:center" | {{Color box|orange|'''R'''|border=orange}}
+| Eligible for Rookie of the Year
+|-
+| align="center" style="text-align: center;" |{{Color box|yellow|'''RY'''|border=yellow}}
+|Rookie of the Year
+|}
+|}
+
+=== Team changes ===
+
+* [[IndyCar Series|NTT IndyCar Series]] team [[Cusick Motorsports]] entered two cars in Indy NXT in a technical partnership with [[HMD Motorsports]], which had downsized to four cars.<ref>{{Cite web |last=O'Reilly |first=Archie |date=August 27, 2025 |title=Cusick Motorsports to join Indy NXT allied with downsizing HMD |url=https://www.dive-bomb.com/article/cusick-motorsports-to-join-indy-nxt-allied-with-downsizing-hmd |url-status=live |archive-url=https://web.archive.org/web/20260415033450/https://www.dive-bomb.com/article/cusick-motorsports-to-join-indy-nxt-allied-with-downsizing-hmd |archive-date=April 15, 2026 |access-date=September 16, 2026 |website=Dive Bomb}}</ref> In recognition of the changes made to Cusick Motorsports by team director Billy Morgan, the team was renamed to Cusick Morgan Motorsports.<ref name="CusickMorganNXT" /> 
+* [[Cape Motorsports]] ended their multi-year collaboration with [[Andretti Global]] in favor of an alliance with [[Ed Carpenter Racing]] (ECR) and became known as Cape Motorsports Powered by ECR.<ref>{{Cite web |last=Pruett |first=Marshall |date=October 24, 2025 |title=Carpenter aligns with Cape, Howard |url=https://racer.com/2025/10/24/carpenter-aligns-with-cape-howard |url-status=live |archive-url=https://web.archive.org/web/20251024182239/https://racer.com/2025/10/24/carpenter-aligns-with-cape-howard |archive-date=October 24, 2025 |access-date=September 17, 2026 |website=[[Racer (magazine)|Racer]]}}</ref> 
+* Following a sabbatical year to focus on their IndyCar Series program, [[Juncos Hollinger Racing]] returned to Indy NXT.<ref>{{Cite web |date=September 8, 2025 |title=Juncos Hollinger Racing Proudly Announces Return to INDY NXT in 2026 |url=https://www.juncoshollinger.com/news/september8 |url-status=live |archive-url=https://web.archive.org/web/20260917002656/https://www.juncoshollinger.com/news/september8 |archive-date=September 17, 2026 |access-date=September 17, 2026 |publisher=Juncos Hollinger Racing}}</ref> 
+* [[A. J. Foyt Racing]] reentered the series for the first time since [[2004 Infiniti Pro Series|2004]] in a strategic alliance with HMD Motorsports.<ref name="AJFoytNXT" />
+=== Driver changes ===
+* On September 15, 2025, [[Abel Motorsports]] announced that [[2025 USF Pro 2000 Championship|2025 USF Pro 2000]] champion [[Max Garcia (racing driver)|Max Garcia]] would graduate to Indy NXT with the team, driving the No. 12 entry for the 2026 season.<ref name="GarciaAbel" />
+* On September 22, 2025, [[Cape Motorsports]] announced [[Nikita Johnson]] would join the team for his full-time debut in the 2026 season after previously competing in two rounds with [[HMD Motorsports]] in [[2025 Indy NXT|2025]].<ref name="CapeJohnson" />
+* On September 23, 2025, [[Andretti Global]] confirmed that reigning champion [[Dennis Hauger]] would move up to the IndyCar series with [[Dale Coyne Racing]].<ref name="HaugerIndyCar">{{Cite web|date=September 23, 2025|title=Coyne Hires Dennis Hauger for 2026, Enters Partnership with Andretti|url=http://www.indycar.com/news/2025/09/09-23-hauger-dcr|access-date=September 23, 2025|website=IndyCar.com|language=en}}</ref>
+* On September 30, 2025, Andretti Global announced that [[Sebastian Murray]] would move over from Andretti Cape Indy NXT to the main Andretti team for his second Indy NXT season.<ref name="MurrayAndretti" />
+* On October 14, 2025, Andretti Global announced their third driver in [[Max Taylor (racing driver)|Max Taylor]], who joined the team for his full-season debut after entering six events in 2025 driving for HMD Motorsports.<ref name="TaylorAndretti" />
+* On October 15, 2025, [[Cusick Motorsports|Cusick Morgan Motorsports]] announced that their first Indy NXT driver would be [[Nicolas Stati]], who graduated from the Formula Regional Americas Championship.<ref name="CusickMorganStati" />
+* On October 21, 2025, Abel Motorsports announced that [[Colin Kaminsky]] would drive for the team in 2026 on his Indy NXT return after last competing in the series in 2023.<ref name="KaminskyAbel" />
+* On October 21, 2025, Andretti Global announced [[Josh Pierson]] as the final driver in its lineup, who moved over from HMD Motorsports for his fourth Indy NXT season.<ref name="PiersonAndretti" />
+* On October 24, 2025, Cusick Morgan Motorsports announced that [[Juan Manuel Correa]] would drive for the team in his full-time series debut.<ref name="CusickMorganManuelCorrea" />
+* On October 29, 2025, HMD Motorsports announced the first driver of their four-car lineup: [[Jack Beeton]] made his Indy NXT debut after previously competing in the [[2025 Formula Regional European Championship|Formula Regional European Championship]].<ref name="BeetonHMD" />
+* On October 30, 2025, HMD Motorsport announced that former Formula 2 driver [[Enzo Fittipaldi]] would join the team on his Indy NXT debut in 2026.<ref name="FittipaldiHMD" />
+* On November 5, 2025, [[A. J. Foyt Racing]] announced the first driver of the team's Indy NXT lineup in [[USF Pro 2000 Championship|USF Pro 2000]] graduate [[Alessandro de Tullio]].<ref name="AJFoytdeTullio" />
+* On November 6, 2025, A. J. Foyt Racing confirmed reports that it had signed 2025 Indy NXT runner-up [[Caio Collet]] to drive the team's No. 4 IndyCar entry.<ref name="ColletIndyCar">{{Cite web|last=Horner|first=Scott|title=Rookie joins A.J. Foyt Racing's 2026 IndyCar Series lineup to replace David Malukas|url=https://www.indystar.com/story/sports/motor/2025/11/06/indycar-news-caio-collet-signs-with-a-j-foyt-racing-silly-season-rumors/87123308007/|access-date=2025-11-06|website=The Indianapolis Star|language=en-US}}</ref>
+* On November 14, 2025, A. J. Foyt Racing announced the second driver of their Indy NXT lineup would be [[Nicholas Monteiro]], stepping up from USF Pro 2000, where he came tenth in 2025.<ref name="AJFoytMonteiro" />
+* On December 17, 2025, [[Chip Ganassi Racing]] announced their expanded four-car lineup: returnees [[Bryce Aron]] and [[Niels Koolen]] were joined by [[James Roe (racing driver)|James Roe]], who moved over from Andretti Global for his fifth Indy NXT campaign, and [[Carson Etter]], who stepped up from USF Pro 2000 after finishing the 2025 season in 17th with Exclusive Autosport.<ref name="CGRNXTLineups" />
+* On January 13, 2026, [[Juncos Hollinger Racing]] announced the first driver of the team's Indy NXT lineup in [[Ricardo Escotto]], who returned to the series after being released by [[Cape Motorsports|Andretti Cape]] halfway through 2025. Escotto had previously made his Indy NXT debut with Juncos for a part-time program in 2024.<ref name="JHREscotto" />
+* On January 14, 2026, [[HMD Motorsports]] announced that reigning [[2025 Euroformula Open Championship|Euroformula Open]] Champion [[Tymek Kucharczyk]] would join them for the 2026 season.<ref name="KucharczykHMD" />
+* On January 15, 2026, HMD Motorsports announced that [[Salvador de Alba]] would move over from Andretti Global for his third year in the series, taking the final spot in their lineup.<ref name="DeAlbaHMD" />
+* On January 31, 2026, Cape Motorsports announced their second driver in [[Matteo Nannini]], who rejoined Indy NXT after last competing there in 2023 driving for [[Juncos Hollinger Racing]].<ref name="CapeNannini" />
+* On February 19, 2026, Juncos Hollinger Racing announced the final driver of the 2026 grid in LMP3 driver and Indy NXT debutant [[Alexander Koreiba]].<ref name="JHRKoreiba" />
+
+==== Mid-season changes ====
+
+* One June 1, 2026, Cusick Morgan Motorsports announced that [[Yuven Sundaramoorthy]] would replace Nicolas Stati, who was unavailable due to prior commitments, at the [[WWT Raceway|WWTR]] round.<ref name=":0" />
+* On June 29, 2026, [[Ricardo Escotto]] announced he would race in [[FIA Formula 3 Championship|FIA Formula 3]], ending his Indy NXT campaign after the first ten rounds. [[Juncos Hollinger Racing]] announced his replacement for Mid-Ohio, [[Portland International Raceway|Portland]] and [[Laguna Seca]] would be [[Nolan Allaer]], who came 16th in 2025 driving for HMD Motorsports.<ref>{{Cite web |title=Ricardo Escotto returns with AIX Racing for Silverstone |url=https://www.fiaformula3.com/ |access-date=2026-06-29 |website=FIAFormula3® - The Official F3® Website |language=en}}</ref><ref name=":1" /> This meant that for the rounds at [[Nashville Superspeedway|Nashville]] and [[Milwaukee Mile|Milwaukee]], the No. 76 car would remain vacant.
+* On August 4, 2026, [[HMD Motorsports]] confirmed [[Eurocup-3]] driver [[Bart Harrison]] would pilot the No. 17 car for [[Portland International Raceway|Portland]] and the [[Laguna Seca]] double-header, replacing [[Salvador de Alba]].<ref name=":2" />
+* On August 5, 2026, [[Jordan Missig]] and [[Abel Motorsports]] announced that Missig would end his season early after costs of damage sustained at [[Nashville Superspeedway|Nashville]] were too high. For the remainder of the season, 2024 Indy NXT runner-up and [[IndyCar Series|IndyCar]] driver [[Jacob Abel (racing driver)|Jacob Abel]] would return to pilot the No. 48 car.<ref name=":3" />
+
+== Schedule ==
+The 2026 Indy NXT by Firestone schedule was unveiled by IndyCar on September 25, 2025. A total of 17 races were included, the most for the series since [[2021 Indy Lights|2021]].<ref name=":4">{{Cite web |title=INDYCAR Announces 17-Race 2026 INDY NXT by Firestone Schedule |url=https://www.indynxt.com/news/2025/09/09-25-2026-nxt-schedule |access-date=September 25, 2025 |website=Indy NXT |language=en|archive-url=https://web.archive.org/web/20250926014322/https://www.indynxt.com/news/2025/09/09-25-2026-nxt-schedule|archive-date=September 26, 2025|url-status=live|publisher=IndyCar}}</ref>
+{| class="wikitable" style="font-size: 85%;"
+!Icon
+!Legend
+|-
+| style="text-align:center" |{{Color box|white|O|border=silver}}
+|Oval/Speedway
+|-
+| style="text-align:center" |{{Color box|lightblue|R|border=silver}}
+|Road course
+|-
+| style="text-align:center" |{{Color box|peachpuff|S|border=silver}}
+|Street circuit
+|}
+{| class="wikitable" style="font-size: 85%"
+!Round
+!Date
+!Race
+!Track
+!Location
+|-
+!1
+|March 1
+|Indy NXT by Firestone [[Grand Prix of St. Petersburg#Support series past winners|Grand Prix of St. Petersburg]]
+|{{color box|peachpuff|S|border=silver}} [[St. Petersburg Street Circuit]]
+|[[St. Petersburg, Florida]]
+|-
+!2
+|March 15
+|Indy NXT by Firestone [[Grand Prix of Arlington]]
+|{{color box|peachpuff|S|border=silver}} [[Arlington Street Circuit]]
+|[[Arlington, Texas]]
+|-
+!3
+|March 28
+| rowspan="2" |Indy NXT by Firestone [[Indy Grand Prix of Alabama#Indy Lights/Indy NXT winners|Grand Prix of Alabama]]
+| rowspan="2" |{{Color box|lightblue|R|border=silver}} [[Barber Motorsports Park]]
+| rowspan="2" |[[Birmingham, Alabama]]
+|-
+!4
+|March 29
+|-
+!5
+|May 8
+| rowspan="2" |Indy NXT by Firestone [[Grand Prix of Indianapolis#Support races|Grand Prix of Indianapolis]]
+| rowspan="2" |{{Color box|lightblue|R|border=silver}} [[Indianapolis Motor Speedway|Indianapolis Motor Speedway Road Course]]
+| rowspan="2" |[[Speedway, Indiana]]
+|-
+!6
+|May 9
+|-
+!7
+|May 31
+|Indy NXT by Firestone [[Detroit Grand Prix (IndyCar)#Support races|Detroit Grand Prix]]
+|{{color box|peachpuff|S|border=silver}} [[Detroit Street Circuit]]
+|[[Detroit|Detroit, Michigan]]
+|-
+!8
+|June 7
+|Indy NXT by Firestone at [[Bommarito Automotive Group 500#Support race winners|World Wide Technology Raceway]]
+|{{color box|white|O|border=silver}} [[Gateway Motorsports Park|World Wide Technology Raceway]]
+|[[Madison, Illinois]]
+|-
+!9
+|June 20
+| rowspan="2" |Indy NXT by Firestone [[Grand Prix of Road America#Support race winners|Grand Prix at Road America]]
+| rowspan="2" |{{color box|lightblue|R|border=silver}} [[Road America]]
+| rowspan="2" |[[Elkhart Lake, Wisconsin]]
+|-
+!10
+|June 21
+|-
+!11
+|July 4
+| rowspan="2" |Indy NXT by Firestone [[Indy 200 at Mid-Ohio#Support race winners|Grand Prix at Mid-Ohio]]
+| rowspan="2" |{{color box|lightblue|R|border=silver}} [[Mid-Ohio Sports Car Course]]
+| rowspan="2" |[[Lexington, Ohio]]
+|-
+!12
+|July 5
+|-
+!13
+|July 19
+|Indy NXT by Firestone [[IndyCar Series at Nashville Superspeedway#Support winners|Music City Grand Prix]]
+|{{color box|white|O|border=silver}} [[Nashville Superspeedway]]
+|[[Lebanon, Tennessee]]
+|-
+!14
+|August 9
+|Indy NXT by Firestone [[Grand Prix of Portland#Support race winners|Grand Prix of Portland]]
+|{{color box|lightblue|R|border=silver}} [[Portland International Raceway]]
+|[[Portland, Oregon]]
+|-
+!15
+|August 30
+|Indy NXT by Firestone at the [[IndyCar Series at the Milwaukee Mile#Support race history|Milwaukee Mile]]
+|{{color box|white|O|border=silver}} [[Milwaukee Mile]]
+|[[West Allis, Wisconsin]]
+|-
+!16
+|September 5
+| rowspan="2" |Indy NXT by Firestone [[IndyCar Monterey Grand Prix#Support races|Grand Prix of Monterey]]
+| rowspan="2" |{{color box|lightblue|R|border=silver}} [[Laguna Seca|WeatherTech Raceway Laguna Seca]]
+| rowspan="2" |[[Monterey, California]]
+|-
+!17
+|September 6
+|-
+! colspan="5" |Source:<ref>{{Cite web |title=Indy NXT by Firestone 2026 Schedule |url=https://www.indycar.com/-/media/Files/2025/News/09242025_2026_INXTSCHEDULE.pdf |url-status=live |archive-url=https://web.archive.org/web/20251005214038/https://www.indycar.com/-/media/Files/2025/News/09242025_2026_INXTSCHEDULE.pdf |archive-date=October 5, 2025 |access-date=September 17, 2026 |publisher=IndyCar}}</ref>
+|}
+
+=== Schedule changes ===
+The only new track added to the schedule was the [[Arlington Street Circuit]],<ref name=":4" /> which was the first track in [[Texas]] to host an Indy NXT race since the [[Circuit of the Americas]] in [[2019 Indy Lights|2019]].<ref>{{Cite web |title=Indy Lights/Central |url=https://thethirdturn.com/wiki/Indy_Lights_Central/Tracks |url-status=live |archive-url=https://web.archive.org/web/20260917102640/https://thethirdturn.com/wiki/Indy_Lights_Central/Tracks |archive-date=September 17, 2026 |access-date=September 17, 2026 |website=The Third Turn}}</ref> The weekends at [[Barber Motorsports Park]], [[Road America]], and the [[Mid-Ohio Sports Car Course]] became [[Glossary of motorsport terms#D|double-headers]], while the [[Laguna Seca]] double-header returned to its traditional role as the season finale. [[Iowa Speedway]] was not part of the schedule.<ref name=":4" />
+
+== Background and series news ==
+
+* On September 12, 2024, IndyCar announced that the [[Firestone Tire and Rubber Company]] had signed an extension to remain as the series' sole tire supplier until at least the 2030 season.<ref>{{cite web |date=September 12, 2024 |title=Firestone extends long Term as exclusive tire supplier |url=https://www.indycar.com/news/2024/09/09-12-firestone-nics |access-date=September 12, 2024 |website=IndyCar}}</ref>
+* On July 31, 2025, Fox Sports parent company [[Fox Corporation]] announced that it had acquired a one-third stake in IndyCar parent company Penske Entertainment. As part of the acquisition, Fox Sports' TV contract was extended to 2030.<ref>{{Cite web |last=Goldsmith |first=Jill |date=July 31, 2025 |title=Fox Acquires One-Third Stake In Penske Entertainment, Owner Of Indycar Series |url=https://deadline.com/2025/07/fox-penske-entertainment-indycar-indianapolis-motor-speedway-1236475246/ |access-date=August 11, 2025 |website=Deadline |language=en-US}}</ref><ref>{{Cite web |last=Brittle |first=Cian |date=August 5, 2025 |title=Why did Fox invest in IndyCar and what happens next? |url=https://www.blackbookmotorsport.com/features/fox-indycar-penske-investment-marketing-analysis/ |url-status=live |archive-url=https://web.archive.org/web/20250805163812/https://www.blackbookmotorsport.com/features/fox-indycar-penske-investment-marketing-analysis/ |archive-date=August 5, 2025 |access-date=August 11, 2025 |website=BlackBook Motorsport |language=en-GB}}</ref>
+
+* On December 11, 2025, IndyCar announced a new three-person independent officiating board for Indycar and Indy NXT, named IndyCar Officiating Inc. Two members – [[Ray Evernham]] and Raj Nair – were voted on to the panel by IndyCar team owners, while the third member – Ronan Morgan – was appointed by the [[Fédération Internationale de l'Automobile|FIA]].<ref>{{cite web |last=Barnes |first=Joey |date=December 11, 2025 |title=IndyCar to introduce independent officiating system |url=https://www.motorsport.com/indycar/news/indycar-to-introduce-independent-officiating-system/10784178/ |accessdate=December 11, 2025 |website=Motorsport |publisher=Motorsport Network, LLC}}</ref> [[Scot Elkins]] was later announced as the managing director of officiating.<ref>{{Cite web |last=Brown |first=Zion |date=April 21, 2026 |title=IndyCar names Scot Elkins to lead officiating as May approaches |url=https://www.indystar.com/story/sports/motor/2026/04/21/scot-elkins-to-lead-indycar-officiating-as-may-approaches/89714701007/ |url-status=live |archive-url=https://web.archive.org/web/20260422112530/https://www.indystar.com/story/sports/motor/2026/04/21/scot-elkins-to-lead-indycar-officiating-as-may-approaches/89714701007/ |archive-date=April 22, 2026 |access-date=May 9, 2026 |website=[[The Indianapolis Star]]}}</ref>
+
+== Race results ==
+{| class="wikitable" style="font-size: 85%"
+! rowspan="2" |Rd.
+! rowspan="2" |Track
+! rowspan="2" |Pole position
+! rowspan="2" |Fastest lap
+! rowspan="2" |Most laps led
+! colspan="2" |Race winner
+|-
+!Driver
+!Team
+|-
+!1
+|[[St. Petersburg Street Circuit|Streets of St. Petersburg]]
+|{{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]
+|{{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]
+| align="left" |{{flagicon|USA}} [[Nikita Johnson]]
+| align="left" |{{flagicon|USA}} [[Nikita Johnson]]
+|[[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]]
+|-
+!2
+|[[Streets of Arlington]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]
+|[[Andretti Global]]
+|-
+!3
+| rowspan="2" |[[Barber Motorsports Park]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+| align="left" |{{flagicon|USA}} [[Nikita Johnson]]
+|[[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]]
+|-
+!4
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|[[A. J. Foyt Racing]]
+|-
+!5
+| rowspan="2" |[[Indianapolis Motor Speedway|Indianapolis Motor Speedway Road Course]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|AUS}} [[Lochie Hughes]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|[[HMD Motorsports]]
+|-
+!6
+|{{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]
+|{{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]
+|{{flagicon|POL}} [[Tymek Kucharczyk]]
+|{{flagicon|POL}} [[Tymek Kucharczyk]]
+|[[HMD Motorsports]]
+|-
+!7
+|[[Detroit Street Circuit|Streets of Detroit]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|POL}} [[Tymek Kucharczyk]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|[[HMD Motorsports]]
+|-
+!8
+|[[Gateway Motorsports Park|World Wide Technology Raceway]]
+|{{flagicon|AUS}} [[Lochie Hughes]]
+|{{flagicon|USA}} [[Myles Rowe]]
+|{{flagicon|USA}} [[Myles Rowe]]
+|{{flagicon|USA}} [[Myles Rowe]]
+|nowrap|[[Abel Motorsports]] with Force Indy
+|-
+!9
+| rowspan="2" |[[Road America]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|USA}} [[Bryce Aron]]
+|{{flagicon|AUS}} [[Lochie Hughes]]
+|{{flagicon|AUS}} [[Lochie Hughes]]
+|[[Andretti Global]]
+|-
+!10
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|POL}} [[Tymek Kucharczyk]]{{refn|group=N|[[Alessandro de Tullio]] originally claimed the fastest lap, but was disqualified for a tire violation. [[Tymek Kucharczyk]] inherited the fastest lap.<ref name="DeTullioDQ"/>}}
+|{{N/A}}{{refn|group=N|[[Alessandro de Tullio]] led all 18 laps, but was disqualified from the race. No points were awarded for leading the most laps.<ref name="DeTullioDQ"/><ref>{{cite web|url=http://www.imscdn.com/INDYCAR/Documents/5537/6754/indynxt-race-results-r2.pdf|title=Race - Results (11inch) - Final|website=imscdn.com|publisher=INDYCAR|date=June 21, 2026|access-date=June 25, 2026}}</ref>}}
+|{{flagicon|ITA}} [[Matteo Nannini]]{{refn|group=N|[[Alessandro de Tullio]] finished first on track, but was disqualified for a tire violation. [[Matteo Nannini]] inherited the win.<ref name="DeTullioDQ">{{cite web|url=https://www.motorsport.com/indylights/news/indy-nxt-race-winner-foyt-racing-teammate-disqualified-for-tire-violation/10832257/|title=Indy NXT race winner, Foyt Racing teammate disqualified for tire violation|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=DeGroot|first=Nick|date=June 21, 2026|access-date=June 25, 2026}}</ref>}}
+|[[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]]
+|-
+!11
+| rowspan="2" |[[Mid-Ohio Sports Car Course]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|[[HMD Motorsports]]
+|-
+!12
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|{{flagicon|BRA}} [[Enzo Fittipaldi]]
+|[[HMD Motorsports]]
+|-
+!13
+|[[Nashville Superspeedway]]
+|{{flagicon|ITA}} [[Matteo Nannini]]
+|{{flagicon|AUS}} [[Lochie Hughes]]
+|{{flagicon|ITA}} [[Matteo Nannini]]
+|{{flagicon|ITA}} [[Matteo Nannini]]
+|[[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]]
+|-
+!14
+|[[Portland International Raceway]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|USA}} [[Jacob Abel (racing driver)|Jacob Abel]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|{{flagicon|ARG}} [[Alessandro de Tullio]]
+|[[A. J. Foyt Racing]]
+|-
+!15
+|[[Milwaukee Mile]]
+|{{flagicon|USA}} [[Josh Pierson]]
+|{{flagicon|AUS}} [[Jack Beeton]]
+|{{flagicon|USA}} [[Josh Pierson]]
+|{{flagicon|USA}} [[Max Garcia (racing driver)|Max Garcia]]
+|[[Abel Motorsports]]
+|-
+!16
+| rowspan="2" |[[Laguna Seca|WeatherTech Raceway Laguna Seca]]
+|{{flagicon|USA}} [[Josh Pierson]]
+|{{flagicon|USA}} [[Josh Pierson]]
+|{{flagicon|USA}} [[Josh Pierson]]
+|{{flagicon|USA}} [[Josh Pierson]]
+|[[Andretti Global]]
+|-
+!17
+|{{flagicon|POL}} [[Tymek Kucharczyk]]
+|{{flagicon|POL}} [[Tymek Kucharczyk]]
+|{{flagicon|POL}} [[Tymek Kucharczyk]]
+|{{flagicon|POL}} [[Tymek Kucharczyk]]
+|[[HMD Motorsports]]
+|}
+
+== Season report ==
+
+=== Opening rounds ===
+The 2026 Indy NXT season began with 24 cars at the [[Grand Prix of St. Petersburg#Support series past winners|Grand Prix of St. Petersburg]], the series' biggest grid since 2009.<ref>{{Cite web |last=van der Hoek |first=Vincent |date=2026-02-24 |title=Indy NXT: 2026 season guide |url=https://feederseries.net/2026/02/24/indy-nxt-2026-season-guide/ |access-date=2026-03-05 |website=Feeder Series |language=en}}</ref> [[Cape Motorsports|Cape]]/[[Ed Carpenter Racing|ECR]]'s [[Nikita Johnson]] topped the first qualifying group, before [[Andretti Global|Andretti]]'s [[Max Taylor (racing driver)|Max Taylor]] bettered his time in the second group to take pole position.<ref>{{Cite web |last=Wood |first=Ida |date=2026-02-28 |title=Taylor untouchable in Indy Nxt's St. Petersburg qualifying |url=https://formulascout.com/taylor-untouchable-in-indy-nxts-st-petersburg-qualifying/138284 |access-date=2026-03-05 |website=Formula Scout |language=en-US}}</ref> Taylor covered the inside entering turn one at the start of the race, but a move around the outside saw Johnson claim the lead. [[HMD Motorsports|HMD]]'s [[Tymek Kucharczyk]] slotted into third, before a caution was called at the end of the lap. Two more interruptions followed, but the top group remained static throughout. Taylor shadowed Johnson but was unable to deter him from winning as Kucharczyk held off Andretti's [[Sebastian Murray]] for third.<ref>{{Cite web |last=Wood |first=Ida |date=2026-03-01 |title=Johnson holds off Taylor to win caution-filled Indy Nxt opener |url=https://formulascout.com/johnson-holds-off-taylor-to-win-caution-filled-indy-nxt-opener/138304 |access-date=2026-03-05 |website=Formula Scout |language=en-US}}</ref>
+
+Round two of the season saw a new venue for Indy NXT as [[A. J. Foyt Racing|A. J. Foyt]]'s [[Alessandro de Tullio]] took pole position in qualifying around the [[Streets of Arlington]].<ref>{{Cite web |last=Waring |first=Bethonie |date=2026-03-15 |title=Rookie de Tullio pips Fittipaldi to maiden Indy Nxt pole in Arlington |url=https://formulascout.com/rookie-de-tullio-pips-fittipaldi-to-maiden-indy-nxt-pole-in-arlington/138788 |access-date=2026-03-26 |website=Formula Scout |language=en-US}}</ref> The race, shortened to 30 minutes after a schedule change, began under yellow after HMD's [[Jack Beeton]] made a huge jump start, [[Abel Motorsports|Abel]]'s [[Colin Kaminsky]] heavily collided with the wall and Kucharczyk pushed poleman De Tullio into an escape road. The race restarted with HMD's [[Enzo Fittipaldi]] leading Kucharczyk and Taylor. The trio battled for the lead throughout the rest of the race, with Taylor sliding past Kucharczyk before eventually taking the lead after a second caution period. His maiden win saw him take the championship lead by ten points.<ref>{{Cite web |last=Clarke |first=Andrew |date=2026-03-16 |title=Taylor breaks through for first Indy NXT win in chaotic Arlington race |url=https://autoaction.com.au/2026/03/16/taylor-breaks-through-for-first-indy-nxt-win-at-arlington |access-date=2026-03-26 |website=AutoAction}}</ref>
+
+The double-header at [[Barber Motorsports Park]] saw De Tullio notch up two more pole positions in qualifying.<ref>{{Cite web |last=Waring |first=Bethonie |date=2026-03-28 |title=De Tullio claims poles for Indy Nxt's Barber double |url=https://formulascout.com/de-tullio-claims-poles-for-indy-nxts-barber-double/138956 |access-date=2026-04-03 |website=Formula Scout |language=en-US}}</ref> The first race began with a caution before De Tullio and Taylor began gapping the field after it was withdrawn. Taylor closely shadowed the leader until the pair encountered two [[Chip Ganassi Racing|CGR]] backmarkers. Taylor made a move for the lead, De Tullio retook the place one corner later, and the pair collided. Both dropped down the order, with Johnson slipping through to take the lead. The collision saw a second caution, and no changes in the order occurred afterwards. Johnson took the victory, reclaiming the championship lead by 28 points, with Fittipaldi and Kucharczyk completing the podium.<ref>{{Cite web |last=Waring |first=Bethonie |date=2026-03-28 |title=Johnson wins after Indy Nxt rivals de Tullio and Taylor collide |url=https://formulascout.com/johnson-wins-as-rivals-de-tullio-and-taylor-collide/138961 |access-date=2026-04-03 |website=Formula Scout |language=en-US}}</ref>
+
+A day later, De Tullio and Taylor once again led the field to green. Taylor initially dropped behind Johnson at the start of the race, before passing him on lap two. The top three then began to pull away from the field, with Taylor remaining less than a second behind the leader throughout the race. On the final lap, Taylor shortened the gap to the leader to 0.3 seconds, but did not risk a move for the lead. De Tullio remained mistake-free to finally convert pole position to victory - his maiden Indy NXT win and A. J. Foyt Racing's first junior series victory since 2003. Johnson took third to remain championship leader as Taylor climbed to second place in the standings, 23 points behind him.<ref>{{Cite web |last=Kelly |first=Paul |date=2026-03-29 |title=Alessandro de Tullio Grabs First Win With Foyt at Barber |url=http://www.indycar.com/news/2026/03/03-29-nxt-barber-race2 |access-date=2026-04-08 |website=[[IndyCar Series]] |language=en}}</ref><ref>{{Cite web |last=Waring |first=Bethonie |date=2026-03-29 |title=De Tullio resists Taylor to claim maiden Indy Nxt victory at Barber |url=https://formulascout.com/de-tullio-resists-taylor-to-claim-maiden-indy-nxt-victory-at-barber/138968 |access-date=2026-04-08 |website=Formula Scout |language=en-US}}</ref>
+
+[[File:2026 Indy NXT Indianapolis Grand Prix Race 2 08 (start).jpg|thumb|The start of the second race of the 2026 [[Indy NXT]] Indianapolis Grand Prix|241x241px]]
+
+Another double-header at [[Indianapolis Motor Speedway]] followed, where De Tullio claimed pole position for the first race.<ref>{{Cite web |last=Waring |first=Bethonie |date=2026-05-08 |title=De Tullio fastest in Indy Nxt Indianapolis qualifying |url=https://formulascout.com/de-tullio-fastest-in-indy-nxt-indianapolis-qualifying/139226 |access-date=2026-05-19 |website=Formula Scout |language=en-US}}</ref> He ran wide at the opening corner, ceding the lead to Andretti's [[Lochie Hughes]] as Fittipaldi rose from tenth to fourth amid multiple first-lap incidents. The race was then halted when it started to rain, with all drivers switching to wet tires. Fittipaldi claimed second place off Taylor at the restart before a multi-lap battle with the leader saw him take the lead late on in the race. The race ended under caution, handing Fittipaldi his maiden series win and second place in the standings. Johnson claimed third after rising up the order in the wet and kept his 23-point standings lead.<ref>{{Cite web |last=Waring |first=Bethonie |date=2026-05-08 |title=Enzo Fittipaldi wins wet Indianapolis Indy Nxt race |url=https://formulascout.com/enzo-fittipaldi-wins-wet-indianapolis-indy-nxt-race/139236 |access-date=2026-05-19 |website=Formula Scout |language=en-US}}</ref>
+
+The second race at IMS saw Taylor start from pole position after setting the fastest second-best lap.<ref>{{Cite web |date=2026-05-08 |title=Alessandro de Tullio, Max Taylor Capture Indy Doubleheader Poles |url=https://www.indynxt.com/news/2026/05/05-08-nxt-indy-quals |access-date=2026-05-25 |website=[[Indy NXT]] |language=en}}</ref> The race began with chaos as the top three all ran off in the opening corner. This allowed Kucharczyk, who had started fifth, to seize the lead. Taylor recovered to second and began chasing the leader. He attempted an overtake on lap 4, with Kucharczyk prevailing after slight contact. Taylor kept pressuring him, with Kucharczyk eventually suffering multiple lockups. Still, he held him off and was able to claim the first win for a Pole in Indy NXT history. Fittipaldi completed the podium in third as Johnson took sixth, his advantage over newly second-placed man Kucharczyk reduced to eleven points.<ref>{{Cite web |date=2026-05-09 |title=Kucharczyk breaks through for first Indy NXT win at IMS |url=https://racer.com/2026/05/09/kucharczyk-breaks-through-for-first-indy-nxt-win-at-ims |access-date=2026-05-25 |website=RACER}}</ref><ref>{{Cite web |last=Barnes |first=Joey |date=2026-05-09 |title=Tymek Kucharczyk takes first Indy NXT win in Race 2 on Indy road course |url=https://www.motorsport.com/indylights/news/tymek-kucharczyk-takes-first-indy-nxt-win-in-race-2-on-indy-road-course/10819551/ |access-date=2026-05-25 |website=[[motorsport.com]]}}</ref>
+
+=== Mid-season rounds ===
+De Tullio earned his fifth pole position of the season in [[Detroit street circuit|Detroit]] ahead of Taylor and Kucharczyk.<ref>{{Cite web |last= |first= |date=2026-05-30 |title=De Tullio Continues To Rule Qualifying With Detroit Pole |url=https://speedwaymedia.com/2026/05/30/de-tullio-continues-to-rule-qualifying-with-detroit-pole/ |access-date=2026-06-05 |website=SpeedwayMedia.com |language=en-US}}</ref>  On the opening lap, Hughes collided with De Tullio at turn 3, dropping the polesitter several laps behind the field. Fittipaldi sustained front wing and nose damage in the ensuing chain reaction, while Kucharczyk took the lead. He held it until a restart on lap 27, when [[Abel Motorsports|Abel]]/Force Indy's [[Myles Rowe]] attempted a diving pass for the lead at turn 3. Both drivers ran wide, allowing Fittipaldi to thread his car through to take the lead. He maintained the top spot through multiple restarts, ultimately winning under yellow ahead of Rowe and Kucharczyk to take a seven-point championship lead over Johnson.<ref>{{Cite web |last=Barnes |first=Joey |date=2025-05-31 |title=Enzo Fittipaldi wins chaotic Indy NXT race on the streets of Detroit |url=https://www.motorsport.com/indylights/news/enzo-fittipaldi-wins-chaotic-indy-nxt-race-on-the-streets-of-detroit/10825810/ |access-date=2026-06-05 |website=[[motorsport.com]]}}</ref><ref>{{Cite web |last=Clarke |first=Andrew |date=2026-06-01 |title=Fittipaldi wins Detroit thriller to take INDY NXT championship lead |url=https://autoaction.com.au/2026/06/01/fittipaldi-wins-indy-nxt-detroit-grand-prix |access-date=2026-06-05 |website=AutoAction}}</ref>
+
+The season's first oval round at [[World Wide Technology Raceway|WWTR]] saw Hughes claim pole position as Rowe and Fittipaldi were both excluded from qualifying.<ref>{{Cite web |last=Waring |first=Bethonie |date=2026-06-07 |title=Hughes takes pole Gateway Indy Nxt pole, Rowe and Fittipaldi excluded |url=https://formulascout.com/hughes-takes-pole-gateway-indy-nxt-pole-rowe-and-fittipaldi-excluded/139559 |access-date=2026-06-18 |website=Formula Scout |language=en-US}}</ref> Hughes held the lead early on, while Rowe climbed up the order to 15th by the time an early caution came out. Pierson passed Hughes shortly after the restart as Rowe continued his climb, taking fifth on lap 28 before picking off the top four shortly thereafter and claiming the lead on lap 48. He managed the rest of the race afterwards to take a historic victory after starting last, as Hughes sank to sixth and de Tullio claimed second over Pierson. Fittipaldi had a technical issue at the start and ultimately came 13th, dropping two points behind Johnson in the standings.<ref>{{Cite web |last=Waring |first=Bethonie |date=2026-06-08 |title=Rowe wins from back of grid in Gateway Indy Nxt race |url=https://formulascout.com/rowe-wins-from-back-of-grid-in-gateway-indy-nxt-race/139579 |access-date=2026-06-18 |website=Formula Scout |language=en-US}}</ref><ref>{{Cite web |last=Barnes |first=Joey |date=2026-06-07 |title=Myles Rowe charges from last to first for historic Indy NXT win at WWTR |url=https://www.motorsport.com/indylights/news/myles-rowe-charges-from-last-to-first-for-historic-indy-nxt-win-at-wwtr/10828197/ |access-date=2026-06-18 |website=[[motorsport.com]] |language=en}}</ref>
+
+De Tullio took two more pole positions in qualifying for the [[Road America]] double-header.<ref>{{Cite web |last=Kelly |first=Paul |date=2026-06-20 |title=Alessandro De Tullio’s Pole Haul Jumps to Seven at Road America |url=http://www.indycar.com/news/2026/06/06-20-nxt-quals-ra |access-date=2026-07-01 |website=[[IndyCar Series]] |language=en}}</ref> The opening race began with multiple caution periods that disrupted the first half of the race. De Tullio managed that opening part from the lead as Hughes rose from fourth on the grid to second. A restart on lap nine then saw Hughes able to take the lead. He then built a 0.7-second lead over the field and controlled the rest of the race to claim Andretti's 100th win in series history. Teammate Pierson passed De Tullio on the final lap to make it an Andretti 1-2. Series leader Johnson finished sixth and championship chaser Fittipaldi suffered bad luck again, finished 22nd and dropped to third in the standings.<ref>{{Cite web |last=Barnes |first=Joey |date=2026-06-20 |title=Lochie Hughes gives Andretti milestone win in Road America Indy NXT race |url=https://www.motorsport.com/indylights/news/lochie-hughes-wins-after-worst-season-of-my-life-admission/10831970/ |access-date=2026-07-01 |website=[[motorsport.com]] |language=en}}</ref><ref>{{Cite web |last=Clarke |first=Andrew |date=2026-06-21 |title=Hughes wins Indy NXT Race 1 at Road America to revive title hopes |url=https://autoaction.com.au/2026/06/21/hughes-wins-indy-nxt-race-1-road-america |access-date=2026-07-01 |website=AutoAction}}</ref>
+
+The second race of the weekend began with contact between Hughes, Pierson and Beeton off the start that put all three drivers out of contention. De Tullio built a lead at the front as [[Juncos Hollinger Racing|JHR]]'s [[Matteo Nannini]] passed Johnson for second place. Kucharczyk meanwhile climbed up the order after starting 16th, reaching fourth by lap six before dropping back down to eighth after a restart. He spent the final ten laps fighting back to third place, but Nannini and De Tullio were too far for him to reach. De Tullio took victory, before a tire rule infraction saw him disqualified post-race. Nannini therefore claimed his second series victory, with Johnson taking the final podium spot to now lead Kucharczyk by six points.<ref>{{Cite web |last= |first= |date=2026-06-23 |title=Indy NXT Road America review: Hughes and Nannini take wins after De Tullio disqualified |url=https://feederseries.net/2026/06/23/indy-nxt-road-america-review-hughes-and-nannini-take-wins-after-de-tullio-disqualified/ |access-date=2026-07-02 |website=Feeder Series |language=en}}</ref>
+
+Pole position for both races at [[Mid-Ohio Sports Car Course|Mid-Ohio]] went to Fittipaldi, who broke the lap record on his fastest lap as he took his maiden P1 start.<ref>{{Cite web |date=2026-07-05 |title=Enzo Fittipaldi Wins First, Second Career Poles in Same Day |url=https://www.foxsports.com/articles/motor/enzo-fittipaldi-wins-first-second-career-poles-in-same-day |access-date=2026-07-16 |website=[[FOX Sports]] |language=en-US}}</ref> De Alba and Beeton started behind him, before both got overtaken by Kucharczyk after an early caution period. Two more safety car interruptions followed, but Fittipaldi remained faultless on both restarts, leaving no opening for Kucharczyk to attack. His continuous pace advantage over the field saw him set the fastest lap on the final lap before he won the race. Kucharczyk, Beeton and De Alba completed a historic HMD Motorsports 1-2-3-4. Pre-race points leader Johnson equaled his worst finish of the season in seventh, handing a seven-point lead to Kucharczyk.<ref>{{Cite web |last=Barnes |first=Joey |date=2026-07-04 |title=Enzo Fittipaldi leads every lap in Mid-Ohio Indy NXT win |url=https://www.motorsport.com/indylights/news/enzo-fittipaldi-leads-every-lap-in-mid-ohio-indy-nxt-win/10836356/ |access-date=2026-07-16 |website=[[motorsport.com]] |language=en}}</ref>
+
+Fittipaldi continued where he left off in race two, this time with De Tullio starting alongside him. The Argentine tried taking the lead on lap two, but ran off track and fell down the order. That handed second to Beeton, with Johnson following in third after overtaking Kucharczyk on the opening lap. [[Cusick Motorsports|Cusick Morgan]]'s [[Juan Manuel Correa]] then also moved past Kucharczyk into fourth on lap eight as Fittipaldi began building a gap to the field. The race went ahead without interruption, allowing Fittipaldi to extend his lead to more than twelve seconds. The Brazilian took took victory again to sweep the weekend and claim a 17-point lead over Kucharczyk, with Johnson a further three points behind in third.<ref>{{Cite web |last=van der Hoek |first=Vincent |date=2026-07-08 |title=Indy NXT Mid-Ohio review: Enzo Fittipaldi dominates at Mid-Ohio, takes championship lead |url=https://feederseries.net/2026/07/08/indy-nxt-mid-ohio-review-enzo-fittipaldi-dominates-at-mid-ohio-takes-championship-lead/ |access-date=2026-07-17 |website=Feeder Series |language=en}}</ref><ref>{{Cite web |last=Barnes |first=Joey |date=2026-07-05 |title=Indy NXT has a new points leader after Mid-Ohio sweep |url=https://www.motorsport.com/indylights/news/indy-nxt-has-a-new-points-leader-after-mid-ohio-sweep/10836594/ |access-date=2026-07-17 |website=[[motorsport.com]] |language=en}}</ref>
+
+=== Closing rounds ===
+[[Nashville Superspeedway]] hosted the second oval round of the year, and Nannini claimed pole position in qualifying.<ref>{{Cite web |last=Kelly |first=Paul |date=2026-07-18 |title=Waiting Game Ends With Pole for Matteo Nannini in Nashville |url=https://www.indynxt.com/news/2026/07/07-18-nxt-quals-nashville |access-date=2026-08-03 |website=[[Indy NXT]] |language=en}}</ref> He held his lead as Johnson took second, before a caution came out when Correa collected a spinning car. Rowe challenged Nannini for the lead when the race resumed and overtook him on lap 18, before Nannini moved back in front. Another caution followed, before Hughes also entered the lead battle. Slight contact between Rowe and Hughes then allowed Nannini to build a gap, before Johnson was able to return to second. Nannini was unchallenged for the rest of the race and won, with Johnson retaking a single-point championship lead over Fittipaldi, who came eleventh.<ref>{{Cite web |last=van der Hoek |first=Vincent |date=2026-07-22 |title=Indy NXT Nashville review: Nannini wins, Cape teammate Johnson retakes points lead |url=https://feederseries.net/2026/07/22/indy-nxt-nashville-review-nannini-wins-cape-teammate-johnson-retakes-points-lead/ |access-date=2026-08-03 |website=Feeder Series |language=en}}</ref><ref>{{Cite web |date=2026-07-19 |title=Nannini leads 1-2 finish for Cape in Indy NXT at Nashville |url=https://racer.com/2026/07/19/nannini-leads-cape-1-2-indy-nxt-finish-at-nashville |access-date=2026-08-03 |website=Racer}}</ref>
+
+Qualifying in [[Portland International Raceway|Portland]] saw De Tullio beat Hughes to take the eighth pole position of his campaign as championship leaders Fittipaldi and Johnson qualified ninth and twelfth.<ref>{{Cite web |date=2026-08-08 |title=Alessandro De Tullio Drives Closer to Record With Portland Pole |url=https://www.indynxt.com/news/2026/08/08-08-nxt-portland-quals |access-date=2026-08-26 |website=[[Indy NXT]] |language=en}}</ref> Johnson dropped to 17th at the start as the top group held their positions. The top three of De Tullio, Hughes and Taylor remained unchanged throughout the race, with Kucharczyk spending the race in fourth to close up to the points leaders. Fittipaldi and Johnson worked their way up the order to minimize the damage to their lead, with the former finishing seventh to retake the championship lead by a single point over the latter in eighth. Kucharczyk's fourth place meant he was now 18 points off the lead.<ref>{{Cite web |last=Van der Hoek |first=Vincent |date=2026-08-10 |title=Indy NXT Portland review: De Tullio converts pole to victory as Fittipaldi retakes points lead |url=https://feederseries.net/2026/08/10/indy-nxt-portland-review-de-tullio-converts-pole-to-victory-as-fittipaldi-retakes-points-lead/ |access-date=2026-08-26 |website=Feeder Series |language=en}}</ref><ref>{{Cite web |last=Barnes |first=Joey |date=2026-08-09 |title=Alessandro de Tullio dominates Portland for second Indy NXT win |url=https://www.motorsport.com/indylights/news/alessandro-de-tullio-dominates-portland-for-second-indy-nxt-win/10845350/ |access-date=2026-08-26 |website=[[motorsport.com]] |language=en}}</ref>
+
+Pierson took his maiden pole position in qualifying for the penultimate weekend at the [[Milwaukee Mile]].<ref>{{Cite web |date=2026-08-29 |title=Pierson takes first career Indy NXT pole in Milwaukee |url=https://racer.com/2026/08/29/pierson-takes-first-career-indy-nxt-pole-in-milwaukee |access-date=2026-09-04 |website=Racer}}</ref> He led Beeton and Kucharczyk from the start, controlling the opening stint as Kucharczyk first battled Beeton, but then ran high on lap 30, allowing Abel's [[Max Garcia (racing driver)|Max Garcia]] through. A move on Beeton followed on lap 35, before Pierson spun out of an unthreatened lead on lap 54 and crashed. Garcia took the lead and easily held on to claim his maiden victory. Kucharczyk slipped down the order in the final stages, handing the podium places to Correa and Beeton and ultimately finishing twelfth. Johnson was able to move past Fittipaldi, take fifth place and claim a three-point championship lead.<ref>{{Cite web |last=McClure |first=Michael |last2=van der Hoek |first2=Vincent |date=2026-08-31 |title=Indy NXT Milwaukee review: Garcia takes first win as Johnson leads Fittipaldi by three points |url=https://feederseries.net/2026/08/31/indy-nxt-milwaukee-review-garcia-takes-first-win-as-johnson-leads-fittipaldi-by-three-points/ |access-date=2026-09-04 |website=Feeder Series |language=en}}</ref>
+
+The first leg of the season-ending double-header at [[Laguna Seca]] began with another pole position for Pierson.<ref>{{Cite web |last=Kelly |first=Paul |date=2026-09-05 |title=Josh Pierson, Tymek Kucharczyk Power to Poles at Laguna Seca |url=http://www.indycar.com/news/2026/09/09-05-nxt-laguna-qualifying |access-date=2026-10-06 |website=[[IndyCar Series]] |language=en}}</ref> Kucharczyk started second, but contact with Rowe on the first lap saw him spin around and drop to 24th. Johnson avoided the incident and slotted into second place, with Garcia taking third. From that point on, Pierson controlled the race in front as Kucharczyk worked his way back up the order. Aided by a series of late cautions, he was able to recover to tenth place as the order at the front remained static. Pierson took his maiden victory as Johnson in second grew his championship lead over Fittipaldi, who finished eighth, with Kucharczyk now virtually out of championship contention.<ref>{{Cite web |last=Pruett |first=Marshall |date=2026-09-05 |title=Pierson scores breakthrough win in first leg of Indy NXT doubleheader at Laguna Seca |url=https://racer.com/2026/09/05/pierson-scores-breakthrough-win-in-first-leg-of-indy-nxt-doubleheader-at-laguna-seca |access-date=2026-10-06 |website=Racer}}</ref><ref name=":5">{{Cite web |last=McClure |first=Michael |last2=Van der Hoek |first2=Vincent |date=2026-09-09 |title=Indy NXT Laguna Seca review: Johnson seals title as Pierson, Kucharczyk take wins |url=https://feederseries.net/2026/09/09/indy-nxt-laguna-seca-review-johnson-seals-title-as-pierson-kucharczyk-take-wins/ |access-date=2026-10-06 |website=Feeder Series |language=en}}</ref>
+
+Kucharczyk started the final race of the season from pole position. Pierson in second was hit by Garcia and spun into Koolen, with Johnson narrowly missing the crash to slot into third. That became second when Garcia was handed a drive-through penalty for the incident. Kucharczyk led the field on the restart and pulled away. He dominated the remainder of the race and won by 6.5 seconds to collect maximum points in the championship fight. Still, with  Johnson resisting pressure from Hughes to finish second and Fittipaldi recovering from twelfth on the grid to fifth at the finish, Kucharczyk ended the season third in the standings, with Johnson taking the championship title with a 29-point margin.<ref name=":5" />
+
+== Championship standings ==
+;Scoring system
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#FFFFBF;" |&nbsp;'''1st'''&nbsp;
+| style="background:#DFDFDF;" |&nbsp;'''2nd'''&nbsp;
+| style="background:#FFDF9F;" |&nbsp;'''3rd'''&nbsp;
+| style="background:#DFFFDF;" |&nbsp;'''4th'''&nbsp;
+| style="background:#DFFFDF;" |&nbsp;'''5th'''&nbsp;
+| style="background:#CFEAFF;" |&nbsp;'''6th'''&nbsp;
+| style="background:#CFEAFF;" |&nbsp;'''7th'''&nbsp;
+| style="background:#CFEAFF;" |&nbsp;'''8th'''&nbsp;
+| style="background:#CFEAFF;" |&nbsp;'''9th'''&nbsp;
+| style="background:#CFEAFF;" |&nbsp;'''10th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''11th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''12th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''13th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''14th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''15th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''16th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''17th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''18th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''19th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''20th'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''21st'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''22nd'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''23rd'''&nbsp;
+| style="background:#CFCFFF;" |&nbsp;'''24th'''&nbsp;
+|-
+!Points
+| style="background:#FFFFBF;" |50
+| style="background:#DFDFDF;" |40
+| style="background:#FFDF9F;" |35
+| style="background:#DFFFDF;" |32
+| style="background:#DFFFDF;" |30
+| style="background:#CFEAFF;" |28
+| style="background:#CFEAFF;" |26
+| style="background:#CFEAFF;" |24
+| style="background:#CFEAFF;" |22
+| style="background:#CFEAFF;" |20
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |10
+| style="background:#CFCFFF;" |9
+| style="background:#CFCFFF;" |8
+| style="background:#CFCFFF;" |7
+| style="background:#CFCFFF;" |6
+|}
+
+* The fastest driver in each qualifying session was awarded one additional point.
+* Every driver who led at least one lap was awarded a bonus point, the driver who led the most laps received two points.
+
+=== Drivers' championship ===
+{|
+| valign="top" |
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Pos
+!Driver
+![[St. Petersburg Street Circuit|STP]]
+![[Streets of Arlington|ARL]]
+! colspan="2" |[[Barber Motorsports Park|BAR]]
+! colspan="2" |[[Indianapolis Motor Speedway|IMS]]
+![[Detroit Street Circuit|DET]]
+![[Gateway Motorsports Park|GAT]]
+! colspan="2" |[[Road America|ROA]]
+! colspan="2" |[[Mid-Ohio Sports Car Course|MOH]]
+![[Nashville Superspeedway|NSS]]
+![[Portland International Raceway|POR]]
+![[Milwaukee Mile|MIL]]
+! colspan="2" |[[Laguna Seca|LAG]]
+!Points
+|-
+!1
+| align="left" style="background:#FFD700;" |{{flagicon|USA}} [[Nikita Johnson]]
+| style="background:#FFFFBF;" |1<sup>L</sup>*
+| style="background:#CFEAFF;" |6
+| style="background:#FFFFBF;" |1<sup>L</sup>
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |6
+| style="background:#FFDF9F;" |3
+| style="background:#CFEAFF;" |7
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#CFEAFF;" |8
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |2
+!585
+|-
+!2
+| align="left" style="background:#CEF0FF;" |{{flagicon|BRA}} [[Enzo Fittipaldi]]
+| style="background:#CFCFFF;" |17
+| style="background:#DFDFDF;" |2<sup>L</sup>*
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |''4''
+| style="background:#FFFFBF;" |1<sup>L</sup>
+| style="background:#FFDF9F;" |3
+| style="background:#FFFFBF;" |''1''<sup>L</sup>
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |22
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |'''''1'''''<sup>L</sup>*
+| style="background:#FFFFBF;" |'''''1'''''<sup>L</sup>*
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |8
+| style="background:#DFFFDF;" |5
+!556
+|-
+!3
+| align="left" style="background:#CEF0FF;" |{{flagicon|POL}} [[Tymek Kucharczyk]]
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |1<sup>L</sup>*
+| style="background:#FFDF9F;" |3<sup>L</sup>*
+| style="background:#CFEAFF;" |9
+| style="background:#CFEAFF;" |8
+| style="background:#DFDFDF;" |''2''
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |18
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |10
+| style="background:#FFFFBF;" |'''''1'''''<sup>L</sup>*
+!551
+|-
+!4
+| align="left" |{{flagicon|USA}} [[Max Taylor (racing driver)|Max Taylor]]
+| style="background:#DFDFDF;" |'''''2'''''
+| style="background:#FFFFBF;" |''1''<sup>L</sup>
+| style="background:#CFCFFF;" |19
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |'''''2'''''
+| style="background:#EFCFFF;" |20
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |17
+| style="background:#CFEAFF;" |10
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |14
+!470
+|-
+!5
+| align="left" |{{flagicon|AUS}} [[Lochie Hughes]]
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |16
+| style="background:#DFDFDF;" |2<sup>L*</sup>
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |21
+| style="background:#CFEAFF;" |'''6'''<sup>L</sup>
+| style="background:#FFFFBF;" |1<sup>L</sup>*
+| style="background:#CFCFFF;" |20
+| style="background:#DFFFDF;" |5
+| style="background:#CFEAFF;" |10
+| style="background:#CFEAFF;" |''7''
+| style="background:#DFDFDF;" |2<sup>L</sup>
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |14
+| style="background:#FFDF9F;" |3
+!453
+|-
+!6
+| align="left" style="background:#CEF0FF;" nowrap|{{flagicon|ARG}} [[Alessandro de Tullio]]
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |'''11'''
+| style="background:#CFCFFF;" |'''''20'''''<sup>L</sup>*
+| style="background:#FFFFBF;" |'''1'''<sup>L</sup>*
+| style="background:#CFEAFF;" |'''''9'''''
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |'''22'''
+| style="background:#DFDFDF;" |2
+| style="background:#FFDF9F;" |'''3'''<sup>L</sup>
+| style="background:#000000; color:white;" |'''23'''
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |9
+| style="background:#FFFFBF;" |'''1'''<sup>L</sup>*
+| style="background:#CFEAFF;" |6
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+!442
+|-
+!7
+| align="left" nowrap|{{flagicon|USA}} [[Juan Manuel Correa]]
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |22
+| style="background:#DFFFDF;" |4
+| style="background:#EFCFFF;" |23
+| style="background:#CFEAFF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |12
+!389
+|-
+!8
+| align="left" |{{flagicon|USA}} [[Myles Rowe]]
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#EFCFFF;" |23
+| style="background:#CFEAFF;" |7
+| style="background:#EFCFFF;" |24
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |''1''<sup>L</sup>*
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |16
+| style="background:#FFDF9F;" |3<sup>L</sup>
+| style="background:#CFCFFF;" |22
+| style="background:#EFCFFF;" |21
+| style="background:#EFCFFF;" |23
+| style="background:#CFEAFF;" |6
+!388
+|-
+!9
+| align="left" style="background:#CEF0FF;" |{{flagicon|AUS}} [[Jack Beeton]]
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |15
+| style="background:#CFEAFF;" |9
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |6
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |13
+| style="background:#FFDF9F;" |''3''
+| style="background:#CFCFFF;" |19
+| style="background:#CFEAFF;" |10
+!382
+|-
+!10
+| align="left" style="background:#CEF0FF;" |{{flagicon|USA}} [[Max Garcia (racing driver)|Max Garcia]]
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |14
+| style="background:#DFFFDF;" |4
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |23
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |7
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |9
+| style="background:#FFFFBF;" |1<sup>L</sup>
+| style="background:#FFDF9F;" |3
+| style="background:#CFCFFF;" |21
+!381
+|-
+!11
+| align="left" |{{flagicon|USA}} [[Josh Pierson]]
+| style="background:#CFEAFF;" |7
+| style="background:#EFCFFF;" |23
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |14
+| style="background:#FFDF9F;" |3<sup>L</sup>
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |6
+| style="background:#CFCFFF;" |21
+| style="background:#EFCFFF;" |'''22'''<sup>L</sup>*
+| style="background:#FFFFBF;" |'''''1''<sup>L</sup>*'''
+| style="background:#EFCFFF;" |24
+!364
+|-
+!12
+| align="left" |{{flagicon|ITA}} [[Matteo Nannini]]
+| style="background:#CFCFFF;" |19
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |23
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |20
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |12
+| style="background:#FFFFBF;" |'''1'''<sup>L</sup>*
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |7
+!362
+|-
+!13
+| align="left" |{{flagicon|GBR}} [[Sebastian Murray]]
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |22
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |20
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |11
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |11
+!306
+|-
+!14
+| align="left" |{{flagicon|USA}} [[Bryce Aron]]
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |22
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |8
+| style="background:#EFCFFF;" |23
+| style="background:#CFCFFF;" |''21''
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |16
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |9
+!298
+|-
+!15
+| align="left" |{{flagicon|NLD}} [[Niels Koolen]]
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |20
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |14
+| style="background:#EFCFFF;" |23
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#EFCFFF;" |23
+| style="background:#DFFFDF;" |5
+| style="background:#EFCFFF;" |23
+!268
+|-
+!16
+| align="left" |{{flagicon|MEX}} [[Salvador de Alba]]
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |13
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |12
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |12
+|
+| style="background:#CFCFFF;" |19
+|
+|
+!245
+|-
+!17
+| align="left" style="background:#CEF0FF;" |{{flagicon|AUS}} [[Nicolas Stati]]
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |21
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |21
+| style="background:#CFEAFF;" |7
+|
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |15
+!227
+|-
+!18
+| align="left" |{{flagicon|USA}} [[Colin Kaminsky]]
+| style="background:#CFCFFF;" |15
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |15
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |20
+| style="background:#EFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |22
+| style="background:#EFCFFF;" |19
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |13
+!222
+|-
+!19
+| align="left" |{{flagicon|USA}} [[Jordan Missig]]
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |10
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |6
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |15
+| style="background:#CFEAFF;" |10
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |20
+| style="background:#EFCFFF;" |22
+|
+|
+|
+|
+!216
+|-
+!20
+| align="left" |{{flagicon|IRL}} [[James Roe (racing driver)|James Roe]]
+| style="background:#EFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |10
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |16
+!214
+|-
+!21
+| align="left" style="background:#CEF0FF;" |{{flagicon|USA}} [[Alexander Koreiba]]
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |22
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |16
+| style="background:#EFCFFF;" |24
+| style="background:#EFCFFF;" |23
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |19
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |18
+!207
+|-
+!22
+| align="left" style="background:#CEF0FF;" |{{flagicon|USA}} [[Carson Etter]]
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |24
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |19
+!182
+|-
+!23
+| align="left" style="background:#CEF0FF;" |{{flagicon|BRA}} [[Nicholas Monteiro]]
+| style="background:#EFCFFF;" |23
+| style="background:#CFCFFF;" |22
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |19
+| style="background:#000000; color:white;" |24
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |17
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |20
+!179
+|-
+!24
+| align="left" |{{flagicon|MEX}} [[Ricardo Escotto]]
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |17
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |20
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |11
+|
+|
+|
+|
+|
+|
+|
+!142
+|-
+!25
+| align="left" |{{Flag icon|USA}} [[Jacob Abel (racing driver)|Jacob Abel]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |''5''
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |13
+| style="background:#DFFFDF;" |4
+!101
+|-
+!26
+| align="left" |{{Flag icon|USA}} [[Nolan Allaer]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |18
+|
+| style="background:#CFCFFF;" |11
+|
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |22
+!67
+|-
+!27
+| align="left" style="background:#CEF0FF;" |{{Flag icon|GBR}} [[Bart Harrison]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFEAFF;" |10
+|
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |17
+!51
+|-
+!28
+| align="left" nowrap|{{flagicon|USA}} [[Yuven Sundaramoorthy]]
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| style="background:#EFCFFF;" |21
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!9
+|-
+!Pos
+!Driver
+![[St. Petersburg Street Circuit|STP]]
+![[Streets of Arlington|ARL]]
+! colspan="2" |[[Barber Motorsports Park|BAR]]
+! colspan="2" |[[Indianapolis Motor Speedway|IMS]]
+![[Detroit Street Circuit|DET]]
+![[Gateway Motorsports Park|GAT]]
+! colspan="2" |[[Road America|ROA]]
+! colspan="2" |[[Mid-Ohio Sports Car Course|MOH]]
+![[Nashville Superspeedway|NSS]]
+![[Portland International Raceway|POR]]
+![[Milwaukee Mile|MIL]]
+! colspan="2" |[[Laguna Seca|LAG]]
+!Points
+|}
+| valign="top" |
+{| class="wikitable" style="margin-right:0; font-size:85%; text-align:center;"
+!Color
+!Result
+|- style="background:#FFFFBF;"
+|Gold
+|Winner
+|- style="background:#DFDFDF;"
+|Silver
+|2nd place
+|- style="background:#FFDF9F;"
+|Bronze
+|3rd place
+|- style="background:#DFFFDF;"
+|Green
+|4th & 5th place
+|- style="background:#CFEAFF;"
+|Light Blue
+|6th–10th place
+|- style="background:#CFCFFF;"
+|Dark Blue
+|Finished (Outside Top 10)
+|- style="background:#EFCFFF;"
+|Purple
+|Did not finish
+|- style="background:#FFCFCF;"
+|Red
+|Did not qualify (DNQ)
+|- style="background:#DFC484;"
+|Brown
+|Withdrawn (Wth)
+|- style="background:#000000; color:white;"
+|Black
+|Disqualified (DSQ)
+|- style="background:#FFFFFF;"
+|White
+|Did not start (DNS)
+|-
+| rowspan="2" |Blank
+|Did not
+participate (DNP)
+|-
+|Not competing
+|}
+{| class="wikitable" style="margin-right:0; font-size:85%; text-align:center;"
+| colspan="2" align="center" style="background:#F2F2F2;" |'''In-line notation'''
+|-
+| align="center" style="background:#F2F2F2;" |'''Bold'''
+| align="center" style="background:#F2F2F2;" |[[Pole position]] (1 point)
+|-
+| align="center" style="background:#F2F2F2;" |''Italics''
+| align="center" style="background:#F2F2F2;" |Ran fastest race lap
+|-
+| align="center" style="background:#F2F2F2;" |<sup>L</sup>
+| align="center" style="background:#F2F2F2;" |Led a race lap (1 point)
+|-
+| align="center" style="background:#F2F2F2;" |*
+| align="center" style="background:#F2F2F2;" |Led most race laps (2 points)
+|-
+| align="center" style="background:#F2F2F2;" |<sup>1</sup>
+| align="center" style="background:#F2F2F2;" |Qualifying cancelled<br>no bonus point awarded
+|-
+| colspan="2" align="center" style="background:#CEF0FF;" |Rookie
+|-
+| colspan="2" align="center" style="background:#FFD700;" |Rookie of the Year
+|}
+
+* Ties in points broken by number of wins, or best finishes.
+|}
+
+=== Entrants' championship ===
+Entrants scored points in the same way drivers scored points, including bonus points for pole position and laps led.
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Pos
+!Entry
+![[St. Petersburg Street Circuit|STP]]
+![[Streets of Arlington|ARL]]
+! colspan="2" |[[Barber Motorsports Park|BAR]]
+! colspan="2" |[[Indianapolis Motor Speedway|IMS]]
+![[Detroit Street Circuit|DET]]
+![[Gateway Motorsports Park|GAT]]
+! colspan="2" |[[Road America|ROA]]
+! colspan="2" |[[Mid-Ohio Sports Car Course|MOH]]
+![[Nashville Superspeedway|NSS]]
+![[Portland International Raceway|POR]]
+![[Milwaukee Mile|MIL]]
+! colspan="2" |[[Laguna Seca|LAG]]
+!Points
+|-
+!1
+| align="left" |#21 [[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]]
+| style="background:#FFFFBF;" |1<sup>L</sup>*
+| style="background:#CFEAFF;" |6
+| style="background:#FFFFBF;" |1<sup>L</sup>
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |6
+| style="background:#FFDF9F;" |3
+| style="background:#CFEAFF;" |7
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#CFEAFF;" |8
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |2
+!585
+|-
+!2
+| align="left" |#67 [[HMD Motorsports]]
+| style="background:#CFCFFF;" |17
+| style="background:#DFDFDF;" |2<sup>L</sup>*
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |''4''
+| style="background:#FFFFBF;" |1<sup>L</sup>
+| style="background:#FFDF9F;" |3
+| style="background:#FFFFBF;" |''1''<sup>L</sup>
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |22
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |'''''1'''''<sup>L</sup>*
+| style="background:#FFFFBF;" |'''''1'''''<sup>L</sup>*
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |8
+| style="background:#DFFFDF;" |5
+!556
+|-
+!3
+| align="left" |#71 [[HMD Motorsports]]
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |1<sup>L</sup>*
+| style="background:#FFDF9F;" |3<sup>L</sup>*
+| style="background:#CFEAFF;" |9
+| style="background:#CFEAFF;" |8
+| style="background:#DFDFDF;" |''2''
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |18
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |10
+| style="background:#FFFFBF;" |'''''1'''''<sup>L</sup>*
+!551
+|-
+!4
+| align="left" |#28 [[Andretti Global]]
+| style="background:#DFDFDF;" |'''''2'''''
+| style="background:#FFFFBF;" |''1''<sup>L</sup>
+| style="background:#CFCFFF;" |19
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |'''''2'''''
+| style="background:#EFCFFF;" |20
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |17
+| style="background:#CFEAFF;" |10
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |14
+!470
+|-
+!5
+| align="left" |#26 [[Andretti Global]]
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |16
+| style="background:#DFDFDF;" |2<sup>L*</sup>
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |21
+| style="background:#CFEAFF;" |'''6'''<sup>L</sup>
+| style="background:#FFFFBF;" |1<sup>L</sup>*
+| style="background:#CFCFFF;" |20
+| style="background:#DFFFDF;" |5
+| style="background:#CFEAFF;" |10
+| style="background:#CFEAFF;" |''7''
+| style="background:#DFDFDF;" |2<sup>L</sup>
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |14
+| style="background:#FFDF9F;" |3
+!453
+|-
+!6
+| align="left" |#14 [[A. J. Foyt Racing]]
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |'''11'''
+| style="background:#CFCFFF;" |'''''20'''''<sup>L</sup>*
+| style="background:#FFFFBF;" |'''1'''<sup>L</sup>*
+| style="background:#CFEAFF;" |'''''9'''''
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |'''22'''
+| style="background:#DFDFDF;" |2
+| style="background:#FFDF9F;" |'''3'''<sup>L</sup>
+| style="background:#000000; color:white;" |'''23'''
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |9
+| style="background:#FFFFBF;" |'''1'''<sup>L</sup>*
+| style="background:#CFEAFF;" |6
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+!442
+|-
+!7
+| align="left" |#68 [[Cusick Motorsports|Cusick Morgan Motorsports]]
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |7
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |22
+| style="background:#DFFFDF;" |4
+| style="background:#EFCFFF;" |23
+| style="background:#CFEAFF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |12
+!389
+|-
+!8
+| align="left" |#99 [[Abel Motorsports]] with Force Indy
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#EFCFFF;" |23
+| style="background:#CFEAFF;" |7
+| style="background:#EFCFFF;" |24
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |''1''<sup>L</sup>*
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |16
+| style="background:#FFDF9F;" |3<sup>L</sup>
+| style="background:#CFCFFF;" |22
+| style="background:#EFCFFF;" |21
+| style="background:#EFCFFF;" |23
+| style="background:#CFEAFF;" |6
+!388
+|-
+!9
+| align="left" |#45 [[HMD Motorsports]]
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |15
+| style="background:#CFEAFF;" |9
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |6
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |13
+| style="background:#FFDF9F;" |''3''
+| style="background:#CFCFFF;" |19
+| style="background:#CFEAFF;" |10
+!382
+|-
+!10
+| align="left" |#12 [[Abel Motorsports]]
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |14
+| style="background:#DFFFDF;" |4
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |23
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |7
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |9
+| style="background:#FFFFBF;" |1<sup>L</sup>
+| style="background:#FFDF9F;" |3
+| style="background:#CFCFFF;" |21
+!381
+|-
+!11
+| align="left" |#29 [[Andretti Global]]
+| style="background:#CFEAFF;" |7
+| style="background:#EFCFFF;" |23
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |14
+| style="background:#FFDF9F;" |3<sup>L</sup>
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |6
+| style="background:#CFCFFF;" |21
+| style="background:#EFCFFF;" |'''22'''<sup>L</sup>*
+| style="background:#FFFFBF;" |'''''1''<sup>L</sup>*'''
+| style="background:#EFCFFF;" |24
+!364
+|-
+!12
+| align="left" |#20 [[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]]
+| style="background:#CFCFFF;" |19
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |23
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |20
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |12
+| style="background:#FFFFBF;" |'''1'''<sup>L</sup>*
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |7
+!362
+|-
+!13
+| align="left" |#48 [[Abel Motorsports]]
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |10
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |6
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |15
+| style="background:#CFEAFF;" |10
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |20
+| style="background:#EFCFFF;" |22
+| style="background:#DFFFDF;" |''5''
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |13
+| style="background:#DFFFDF;" |4
+!317
+|-
+!14
+| align="left" |#27 [[Andretti Global]]
+| style="background:#DFFFDF;" |4
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |22
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |20
+| style="background:#CFEAFF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |11
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |11
+!306
+|-
+!15
+| align="left" |#9 [[Chip Ganassi Racing]]
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |22
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |8
+| style="background:#EFCFFF;" |23
+| style="background:#CFCFFF;" |''21''
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |14
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |16
+| style="background:#CFEAFF;" |8
+| style="background:#CFEAFF;" |6
+| style="background:#CFEAFF;" |9
+!298
+|-
+!16
+| align="left" |#17 [[HMD Motorsports]]
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |13
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |12
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |8
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |17
+!296
+|-
+!17
+| align="left" |#10 [[Chip Ganassi Racing]]
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |20
+| style="background:#CFEAFF;" |8
+| style="background:#CFCFFF;" |14
+| style="background:#EFCFFF;" |23
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |11
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#EFCFFF;" |23
+| style="background:#DFFFDF;" |5
+| style="background:#EFCFFF;" |23
+!268
+|-
+!18
+| align="left" |#15 [[Cusick Motorsports|Cusick Morgan Motorsports]]
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |21
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |21
+| style="background:#CFEAFF;" |7
+| style="background:#EFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |15
+!236
+|-
+!19
+| align="left" |#57 [[Abel Motorsports]]
+| style="background:#CFCFFF;" |15
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |15
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |20
+| style="background:#EFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |22
+| style="background:#EFCFFF;" |19
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |13
+!222
+|-
+!20
+| align="left" |#8 [[Chip Ganassi Racing]]
+| style="background:#EFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |10
+| style="background:#EFCFFF;" |22
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |16
+!214
+|-
+!21
+| align="left" |#76 [[Juncos Hollinger Racing]]
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |12
+| style="background:#CFEAFF;" |7
+| style="background:#CFCFFF;" |17
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |20
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |11
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |18
+|
+| style="background:#CFCFFF;" |11
+|
+| style="background:#CFEAFF;" |9
+| style="background:#CFCFFF;" |22
+!209
+|-
+!22
+| align="left" |#75 [[Juncos Hollinger Racing]]
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |22
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |16
+| style="background:#EFCFFF;" |24
+| style="background:#EFCFFF;" |23
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |19
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |18
+| style="background:#CFEAFF;" |10
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |18
+!207
+|-
+!23
+| align="left" |#11 [[Chip Ganassi Racing]]
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |13
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |23
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |24
+| style="background:#CFCFFF;" |16
+| style="background:#CFCFFF;" |20
+| style="background:#CFCFFF;" |19
+!182
+|-
+!24
+| align="left" |#4 [[A. J. Foyt Racing]]
+| style="background:#EFCFFF;" |23
+| style="background:#CFCFFF;" |22
+| style="background:#CFCFFF;" |14
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |15
+| style="background:#CFCFFF;" |19
+| style="background:#000000; color:white;" |24
+| style="background:#CFCFFF;" |18
+| style="background:#CFCFFF;" |21
+| style="background:#CFCFFF;" |17
+| style="background:#CFCFFF;" |19
+| style="background:#CFCFFF;" |17
+| style="background:#EFCFFF;" |24
+| style="background:#CFCFFF;" |20
+!179
+|-
+!Pos
+!Entry
+![[St. Petersburg Street Circuit|STP]]
+![[Streets of Arlington|ARL]]
+! colspan="2" |[[Barber Motorsports Park|BAR]]
+! colspan="2" |[[Indianapolis Motor Speedway|IMS]]
+![[Detroit Street Circuit|DET]]
+![[Gateway Motorsports Park|GAT]]
+! colspan="2" |[[Road America|ROA]]
+! colspan="2" |[[Mid-Ohio Sports Car Course|MOH]]
+![[Nashville Superspeedway|NSS]]
+![[Portland International Raceway|POR]]
+![[Milwaukee Mile|MIL]]
+! colspan="2" |[[Laguna Seca|LAG]]
+!Points
+|}
+
+== See also ==
+* [[2026 IndyCar Series]]
+* [[2026 USF Pro 2000 Championship]]
+* [[2026 USF2000 Championship]]
+* [[2026 USF Juniors]]
+
+== Notes ==
+{{reflist|group=N}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|http://indynxt.com/|Indy NXT website}}
+
+{{Indy NXT Series teams}}
+{{Indy NXT Series}}
+{{Road to Indy}}
+
+[[Category:Indy NXT seasons]]
+[[Category:2026 in American motorsport|Indy NXT]]
+[[Category:2026 in formula racing|Indy NXT]]

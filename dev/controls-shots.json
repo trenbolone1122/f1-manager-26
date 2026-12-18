@@ -1,0 +1,47 @@
+[
+  {
+    "name": "cockpit-eye",
+    "js": "window.__dev.steer(0); window.__dev.shift(0); window.__dev.press('OT', false); window.__dev.leds(0.90, { flag: 'green', status: 'blue' }); window.__dev.cam([0.0, 0.722, 0.205], [0.0, 0.598, 0.632], 74)",
+    "wait": 250
+  },
+  {
+    "name": "straight-on",
+    "js": "window.__dev.steer(0); window.__dev.leds(0.92, { flag: 'yellow', status: 'blue' }); window.__dev.cam([0.0, 0.680, 0.281], [0.0, 0.602, 0.632], 44)",
+    "wait": 250
+  },
+  {
+    "name": "beauty-34",
+    "js": "window.__dev.steer(0); window.__dev.leds(0.88, { flag: 'green', status: 'blue' }); window.__dev.cam([-0.20, 0.720, 0.340], [0.0, 0.600, 0.632], 42)",
+    "wait": 250
+  },
+  {
+    "name": "macro-rotaries",
+    "js": "window.__dev.steer(0); window.__dev.leds(0.88, { flag: 'green', status: 'blue' }); window.__dev.cam([0.045, 0.578, 0.455], [0.0, 0.568, 0.638], 44)",
+    "wait": 250
+  },
+  {
+    "name": "back-paddles",
+    "js": "window.__dev.showControls(false); window.__dev.steer(0); window.__dev.shift(0); window.__dev.cam([0.21, 0.66, 0.96], [0.0, 0.60, 0.66], 44)",
+    "wait": 250
+  },
+  {
+    "name": "action-steer-shift",
+    "js": "window.__dev.showWheel(true); window.__dev.showControls(true); window.__dev.steer(-0.42); window.__dev.shift(1); window.__dev.press('OT', true); window.__dev.rotary(0, 3); window.__dev.display({ speed: 92.8, gear: 8, gearText: '8', ot: true, limiter: true, rpm: 0.99 }); window.__dev.leds(0.99, { time: 0.01, flag: 'yellow', status: 'yellow' }); window.__dev.cam([-0.15, 0.715, 0.310], [0.0, 0.600, 0.632], 44)",
+    "wait": 250
+  },
+  {
+    "name": "cockpit-left-panel",
+    "js": "window.__dev.showWheel(false); window.__dev.showControls(true); window.__dev.steer(0); window.__dev.pedals(0, 0, 58.5); window.__dev.cam([-0.03, 0.64, 0.42], [0.16, 0.555, 0.675], 50)",
+    "wait": 250
+  },
+  {
+    "name": "cockpit-right-marshal",
+    "js": "window.__dev.showWheel(false); window.__dev.showControls(true); window.__dev.leds(0.90, { flag: 'yellow', status: 'blue' }); window.__dev.cam([0.04, 0.64, 0.42], [-0.14, 0.575, 0.745], 48)",
+    "wait": 250
+  },
+  {
+    "name": "cockpit-column-pedals",
+    "js": "window.__dev.showWheel(true); window.__dev.showControls(true); window.__dev.steer(-0.35); window.__dev.pedals(0.75, 0.0, 56.5); window.__dev.cam([-0.24, 0.74, 0.54], [0.0, 0.54, 0.86], 52)",
+    "wait": 250
+  }
+]

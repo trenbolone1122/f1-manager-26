@@ -1,0 +1,11368 @@
+{
+ "1password": {
+  "id": "1password",
+  "files": {
+   "color": "1password.svg",
+   "white": "1password-white.svg",
+   "black": "1password-black.svg"
+  },
+  "aspect": 5.2052,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1a285f",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "3m": {
+  "id": "3m",
+  "files": {
+   "color": "3m.svg",
+   "white": "3m-white.svg",
+   "black": "3m-black.svg"
+  },
+  "aspect": 1.9134,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff0000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "abb": {
+  "id": "abb",
+  "files": {
+   "color": "abb.svg",
+   "white": "abb-white.svg",
+   "black": "abb-black.svg"
+  },
+  "aspect": 2.611,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff000f",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "adidas": {
+  "id": "adidas",
+  "files": {
+   "color": "adidas.svg",
+   "white": "adidas-white.svg",
+   "black": "adidas-black.svg"
+  },
+  "aspect": 1.4845,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "adnoc": {
+  "id": "adnoc",
+  "files": {
+   "color": "adnoc.svg",
+   "white": "adnoc-white.svg",
+   "black": "adnoc-black.svg"
+  },
+  "aspect": 0.6137,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1a4f92",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "adobe": {
+  "id": "adobe",
+  "files": {
+   "color": "adobe.svg",
+   "white": "adobe-white.svg",
+   "black": "adobe-black.svg"
+  },
+  "aspect": 3.7915,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#fa0c00",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "adyen": {
+  "id": "adyen",
+  "files": {
+   "color": "adyen.svg",
+   "white": "adyen-white.svg",
+   "black": "adyen-black.svg"
+  },
+  "aspect": 3.0855,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00d16a",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "aig": {
+  "id": "aig",
+  "files": {
+   "color": "aig.svg",
+   "white": "aig-white.svg",
+   "black": "aig-black.svg"
+  },
+  "aspect": 1.9777,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#233776",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "airbnb": {
+  "id": "airbnb",
+  "files": {
+   "color": "airbnb.svg",
+   "white": "airbnb-white.svg",
+   "black": "airbnb-black.svg"
+  },
+  "aspect": 3.2064,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff5a5f",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "airia": {
+  "id": "airia",
+  "files": {
+   "color": "airia.svg",
+   "white": "airia-white.svg",
+   "black": "airia-black.svg",
+   "mark": "airia-mark.svg",
+   "markWhite": "airia-mark-white.svg",
+   "markBlack": "airia-mark-black.svg"
+  },
+  "aspect": 2.8784,
+  "markAspect": 1,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "airtasker": {
+  "id": "airtasker",
+  "files": {
+   "color": "airtasker.svg",
+   "white": "airtasker-white.svg",
+   "black": "airtasker-black.svg"
+  },
+  "aspect": 4.1728,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0a65fc",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "airwallex": {
+  "id": "airwallex",
+  "files": {
+   "color": "airwallex.svg",
+   "white": "airwallex-white.svg",
+   "black": "airwallex-black.svg",
+   "reversed": "airwallex-reversed.svg"
+  },
+  "aspect": 7.3059,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.78
+   ],
+   [
+    "#ff6e3f",
+    0.22
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "akkodis": {
+  "id": "akkodis",
+  "files": {
+   "color": "akkodis.svg",
+   "white": "akkodis-white.svg",
+   "black": "akkodis-black.svg",
+   "reversed": "akkodis-reversed.svg"
+  },
+  "aspect": 7.9799,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#002a41",
+    0.71
+   ],
+   [
+    "#ffb81c",
+    0.29
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "aleph": {
+  "id": "aleph",
+  "files": {
+   "color": "aleph.svg",
+   "white": "aleph-white.svg",
+   "black": "aleph-black.svg"
+  },
+  "aspect": 2.8933,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "alfaromeo": {
+  "id": "alfaromeo",
+  "files": {
+   "color": "alfaromeo.svg",
+   "white": "alfaromeo-white.svg",
+   "black": "alfaromeo-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0f1635",
+    0.43
+   ],
+   [
+    "#005635",
+    0.13
+   ],
+   [
+    "#00487a",
+    0.11
+   ],
+   [
+    "#989898",
+    0.09
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#b2b2b2",
+   "#cccccc",
+   "#e4e5e6"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge"
+  ],
+  "keepColor": true
+ },
+ "allianz": {
+  "id": "allianz",
+  "files": {
+   "color": "allianz.svg",
+   "white": "allianz-white.svg",
+   "black": "allianz-black.svg"
+  },
+  "aspect": 4.0302,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#003781",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "allwyn": {
+  "id": "allwyn",
+  "files": {
+   "color": "allwyn.svg",
+   "white": "allwyn-white.svg",
+   "black": "allwyn-black.svg",
+   "reversed": "allwyn-reversed.svg"
+  },
+  "aspect": 3.9024,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1d4757",
+    0.7
+   ],
+   [
+    "#27e2cc",
+    0.3
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge",
+   "mono-source"
+  ]
+ },
+ "alpinecars": {
+  "id": "alpinecars",
+  "files": {
+   "color": "alpinecars.svg",
+   "white": "alpinecars-white.svg",
+   "black": "alpinecars-black.svg",
+   "mark": "alpinecars-mark.svg",
+   "markWhite": "alpinecars-mark-white.svg",
+   "markBlack": "alpinecars-mark-black.svg"
+  },
+  "aspect": 1.4681,
+  "markAspect": 1.9862,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#02192b",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "alpinestars": {
+  "id": "alpinestars",
+  "files": {
+   "color": "alpinestars.svg",
+   "white": "alpinestars-white.svg",
+   "black": "alpinestars-black.svg"
+  },
+  "aspect": 4.7446,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "amazon": {
+  "id": "amazon",
+  "files": {
+   "color": "amazon.svg",
+   "white": "amazon-white.svg",
+   "black": "amazon-black.svg",
+   "reversed": "amazon-reversed.svg"
+  },
+  "aspect": 2.9851,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#171d27",
+    0.79
+   ],
+   [
+    "#ff6201",
+    0.21
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "ambipar": {
+  "id": "ambipar",
+  "files": {
+   "color": "ambipar.ui.png",
+   "white": "ambipar-white.ui.png",
+   "black": "ambipar-black.ui.png"
+  },
+  "aspect": 4.3255,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0c0c0c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "amd": {
+  "id": "amd",
+  "files": {
+   "color": "amd.svg",
+   "white": "amd-white.svg",
+   "black": "amd-black.svg"
+  },
+  "aspect": 4.1885,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "americanairlines": {
+  "id": "americanairlines",
+  "files": {
+   "color": "americanairlines.svg",
+   "white": "americanairlines-white.svg",
+   "black": "americanairlines-black.svg",
+   "reversed": "americanairlines-reversed.svg"
+  },
+  "aspect": 6.5432,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#36495a",
+    0.76
+   ],
+   [
+    "#e91b23",
+    0.07
+   ],
+   [
+    "#af1419",
+    0.05
+   ],
+   [
+    "#1064a2",
+    0.04
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge",
+   "auto-reversed"
+  ]
+ },
+ "americanexpress": {
+  "id": "americanexpress",
+  "files": {
+   "color": "americanexpress.svg",
+   "white": "americanexpress-white.svg",
+   "black": "americanexpress-black.svg"
+  },
+  "aspect": 1.0025,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#016fd0",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#bfdbf3"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "amg": {
+  "id": "amg",
+  "files": {
+   "color": "amg.svg",
+   "white": "amg-white.svg",
+   "black": "amg-black.svg"
+  },
+  "aspect": 10.0795,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#080804",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "anduril": {
+  "id": "anduril",
+  "files": {
+   "color": "anduril.svg",
+   "white": "anduril-white.svg",
+   "black": "anduril-black.svg",
+   "mark": "anduril-mark.svg",
+   "markWhite": "anduril-mark-white.svg",
+   "markBlack": "anduril-mark-black.svg"
+  },
+  "aspect": 5.4608,
+  "markAspect": 1.071,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "anthropic": {
+  "id": "anthropic",
+  "files": {
+   "color": "anthropic.svg",
+   "white": "anthropic-white.svg",
+   "black": "anthropic-black.svg"
+  },
+  "aspect": 8.8889,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1f1f1e",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "aon": {
+  "id": "aon",
+  "files": {
+   "color": "aon.svg",
+   "white": "aon-white.svg",
+   "black": "aon-black.svg"
+  },
+  "aspect": 2.6446,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#eb0017",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "aperol": {
+  "id": "aperol",
+  "files": {
+   "color": "aperol.svg",
+   "white": "aperol-white.svg",
+   "black": "aperol-black.svg"
+  },
+  "aspect": 1.9858,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#fe5000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "apple": {
+  "id": "apple",
+  "files": {
+   "color": "apple.svg",
+   "white": "apple-white.svg",
+   "black": "apple-black.svg"
+  },
+  "aspect": 0.8138,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "aramco": {
+  "id": "aramco",
+  "files": {
+   "color": "aramco.svg",
+   "white": "aramco-white.svg",
+   "black": "aramco-black.svg"
+  },
+  "aspect": 6.1538,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#59595e",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "aramcolockup": {
+  "id": "aramcolockup",
+  "files": {
+   "color": "aramcolockup.svg",
+   "white": "aramcolockup-white.svg",
+   "black": "aramcolockup-black.svg",
+   "reversed": "aramcolockup-reversed.svg"
+  },
+  "aspect": 3.6182,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#59595e",
+    0.36
+   ],
+   [
+    "#0f9a42",
+    0.19
+   ],
+   [
+    "#5bbe32",
+    0.15
+   ],
+   [
+    "#1970c1",
+    0.15
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#c7d7ec"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "arcticwolf": {
+  "id": "arcticwolf",
+  "files": {
+   "color": "arcticwolf.svg",
+   "white": "arcticwolf-white.svg",
+   "black": "arcticwolf-black.svg"
+  },
+  "aspect": 2.8219,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#121c42",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "arm": {
+  "id": "arm",
+  "files": {
+   "color": "arm.svg",
+   "white": "arm-white.svg",
+   "black": "arm-black.svg"
+  },
+  "aspect": 3.2813,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0091bd",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "asics": {
+  "id": "asics",
+  "files": {
+   "color": "asics.svg",
+   "white": "asics-white.svg",
+   "black": "asics-black.svg"
+  },
+  "aspect": 3.004,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000066",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "asml": {
+  "id": "asml",
+  "files": {
+   "color": "asml.svg",
+   "white": "asml-white.svg",
+   "black": "asml-black.svg"
+  },
+  "aspect": 3.559,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0f238c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "atkinsrealis": {
+  "id": "atkinsrealis",
+  "files": {
+   "color": "atkinsrealis.svg",
+   "white": "atkinsrealis-white.svg",
+   "black": "atkinsrealis-black.svg"
+  },
+  "aspect": 7.4074,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#192d38",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "atlasair": {
+  "id": "atlasair",
+  "files": {
+   "color": "atlasair.svg",
+   "white": "atlasair-white.svg",
+   "black": "atlasair-black.svg"
+  },
+  "aspect": 5.8608,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "black",
+  "inks": [
+   [
+    "#002663",
+    0.51
+   ],
+   [
+    "#ffb608",
+    0.24
+   ],
+   [
+    "#29497c",
+    0.11
+   ],
+   [
+    "#526c95",
+    0.1
+   ]
+  ],
+  "knocks": [
+   "#ffc230",
+   "#ffd164"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "atlassian": {
+  "id": "atlassian",
+  "files": {
+   "color": "atlassian.svg",
+   "white": "atlassian-white.svg",
+   "black": "atlassian-black.svg"
+  },
+  "aspect": 8.4894,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1868db",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "att": {
+  "id": "att",
+  "files": {
+   "color": "att.svg",
+   "white": "att-white.svg",
+   "black": "att-black.svg",
+   "reversed": "att-reversed.svg"
+  },
+  "aspect": 2.4316,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00a8e0",
+    0.65
+   ],
+   [
+    "#000000",
+    0.35
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "audemarspiguet": {
+  "id": "audemarspiguet",
+  "files": {
+   "color": "audemarspiguet.svg",
+   "white": "audemarspiguet-white.svg",
+   "black": "audemarspiguet-black.svg",
+   "mark": "audemarspiguet-mark.svg",
+   "markWhite": "audemarspiguet-mark-white.svg",
+   "markBlack": "audemarspiguet-mark-black.svg"
+  },
+  "aspect": 4.6765,
+  "markAspect": 1.2289,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "audi": {
+  "id": "audi",
+  "files": {
+   "color": "audi.svg",
+   "white": "audi-white.svg",
+   "black": "audi-black.svg"
+  },
+  "aspect": 2.8319,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "avatrade": {
+  "id": "avatrade",
+  "files": {
+   "color": "avatrade.svg",
+   "white": "avatrade-white.svg",
+   "black": "avatrade-black.svg"
+  },
+  "aspect": 2.6273,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "avature": {
+  "id": "avature",
+  "files": {
+   "color": "avature.svg",
+   "white": "avature-white.svg",
+   "black": "avature-black.svg",
+   "reversed": "avature-reversed.svg"
+  },
+  "aspect": 5.1948,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#111111",
+    0.71
+   ],
+   [
+    "#007fff",
+    0.15
+   ],
+   [
+    "#0053bc",
+    0.14
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "aws": {
+  "id": "aws",
+  "files": {
+   "color": "aws.svg",
+   "white": "aws-white.svg",
+   "black": "aws-black.svg",
+   "reversed": "aws-reversed.svg"
+  },
+  "aspect": 1.6709,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#252f3e",
+    0.66
+   ],
+   [
+    "#ff9900",
+    0.34
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "axa": {
+  "id": "axa",
+  "files": {
+   "color": "axa.svg",
+   "white": "axa-white.svg",
+   "black": "axa-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00008f",
+    0.97
+   ],
+   [
+    "#ff1721",
+    0.03
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge",
+   "box"
+  ]
+ },
+ "baesystems": {
+  "id": "baesystems",
+  "files": {
+   "color": "baesystems.svg",
+   "white": "baesystems-white.svg",
+   "black": "baesystems-black.svg"
+  },
+  "aspect": 6.4516,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff0033",
+    0.99
+   ],
+   [
+    "#ff8099",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#ffc0cc"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "bankofamerica": {
+  "id": "bankofamerica",
+  "files": {
+   "color": "bankofamerica.svg",
+   "white": "bankofamerica-white.svg",
+   "black": "bankofamerica-black.svg",
+   "reversed": "bankofamerica-reversed.svg"
+  },
+  "aspect": 10,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1e2c69",
+    0.82
+   ],
+   [
+    "#e31d34",
+    0.18
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "barclays": {
+  "id": "barclays",
+  "files": {
+   "color": "barclays.svg",
+   "white": "barclays-white.svg",
+   "black": "barclays-black.svg"
+  },
+  "aspect": 5.9154,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00aeef",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "barilla": {
+  "id": "barilla",
+  "files": {
+   "color": "barilla.svg",
+   "white": "barilla-white.svg",
+   "black": "barilla-black.svg"
+  },
+  "aspect": 2.5,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ba1f31",
+    0.99
+   ],
+   [
+    "#dc8f98",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "bell": {
+  "id": "bell",
+  "files": {
+   "color": "bell.svg",
+   "white": "bell-white.svg",
+   "black": "bell-black.svg"
+  },
+  "aspect": 2,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d52f33",
+    0.62
+   ],
+   [
+    "#000000",
+    0.38
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "bentley": {
+  "id": "bentley",
+  "files": {
+   "color": "bentley.svg",
+   "white": "bentley-white.svg",
+   "black": "bentley-black.svg"
+  },
+  "aspect": 3.7471,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "betway": {
+  "id": "betway",
+  "files": {
+   "color": "betway.svg",
+   "white": "betway-white.svg",
+   "black": "betway-black.svg"
+  },
+  "aspect": 3.5455,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "binance": {
+  "id": "binance",
+  "files": {
+   "color": "binance.svg",
+   "white": "binance-white.svg",
+   "black": "binance-black.svg",
+   "mark": "binance-mark.svg",
+   "markWhite": "binance-mark-white.svg",
+   "markBlack": "binance-mark-black.svg"
+  },
+  "aspect": 4.9844,
+  "markAspect": 0.9956,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#f3ba2f",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "color",
+  "markOnLight": "black"
+ },
+ "birraperoni": {
+  "id": "birraperoni",
+  "files": {
+   "color": "birraperoni.ui.png",
+   "white": "birraperoni-white.ui.png",
+   "black": "birraperoni-black.ui.png"
+  },
+  "aspect": 2.6392,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#b40c3c",
+    0.74
+   ],
+   [
+    "#9c843c",
+    0.06
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "bitdefender": {
+  "id": "bitdefender",
+  "files": {
+   "color": "bitdefender.svg",
+   "white": "bitdefender-white.svg",
+   "black": "bitdefender-black.svg"
+  },
+  "aspect": 6.8085,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "blackrock": {
+  "id": "blackrock",
+  "files": {
+   "color": "blackrock.svg",
+   "white": "blackrock-white.svg",
+   "black": "blackrock-black.svg"
+  },
+  "aspect": 7.0175,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "bmw": {
+  "id": "bmw",
+  "files": {
+   "color": "bmw.svg",
+   "white": "bmw-white.svg",
+   "black": "bmw-black.svg"
+  },
+  "aspect": 0.9994,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#707070",
+    0.23
+   ],
+   [
+    "#3f9fcf",
+    0.21
+   ],
+   [
+    "#333333",
+    0.19
+   ],
+   [
+    "#929292",
+    0.1
+   ]
+  ],
+  "knocks": [
+   "#000000",
+   "#fdfdfd",
+   "#e3e3e3",
+   "#1a1a1a",
+   "#c7c7c7"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge",
+   "mono-source"
+  ],
+  "keepColor": true
+ },
+ "bnpparibas": {
+  "id": "bnpparibas",
+  "files": {
+   "color": "bnpparibas.svg",
+   "white": "bnpparibas-white.svg",
+   "black": "bnpparibas-black.svg",
+   "reversed": "bnpparibas-reversed.svg"
+  },
+  "aspect": 4.8632,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#008053",
+    0.63
+   ],
+   [
+    "#000000",
+    0.37
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "bny": {
+  "id": "bny",
+  "files": {
+   "color": "bny.svg",
+   "white": "bny-white.svg",
+   "black": "bny-black.svg",
+   "reversed": "bny-reversed.svg"
+  },
+  "aspect": 4.6243,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#04243c",
+    0.89
+   ],
+   [
+    "#2b9cae",
+    0.11
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "boeing": {
+  "id": "boeing",
+  "files": {
+   "color": "boeing.svg",
+   "white": "boeing-white.svg",
+   "black": "boeing-black.svg"
+  },
+  "aspect": 4.3712,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0033a1",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "booking": {
+  "id": "booking",
+  "files": {
+   "color": "booking.svg",
+   "white": "booking-white.svg",
+   "black": "booking-black.svg",
+   "reversed": "booking-reversed.svg"
+  },
+  "aspect": 6.015,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#273b7d",
+    0.69
+   ],
+   [
+    "#499fdd",
+    0.31
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "bosch": {
+  "id": "bosch",
+  "files": {
+   "color": "bosch.svg",
+   "white": "bosch-white.svg",
+   "black": "bosch-black.svg"
+  },
+  "aspect": 4.4818,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ed0007",
+    0.82
+   ],
+   [
+    "#000000",
+    0.18
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "boss": {
+  "id": "boss",
+  "files": {
+   "color": "boss.svg",
+   "white": "boss-white.svg",
+   "black": "boss-black.svg"
+  },
+  "aspect": 3.5714,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "bp": {
+  "id": "bp",
+  "files": {
+   "color": "bp.svg",
+   "white": "bp-white.svg",
+   "black": "bp-black.svg"
+  },
+  "aspect": 0.7525,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#009900",
+    0.64
+   ],
+   [
+    "#99cc00",
+    0.36
+   ]
+  ],
+  "knocks": [
+   "#ffe600",
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [],
+  "keepColor": true
+ },
+ "breitling": {
+  "id": "breitling",
+  "files": {
+   "color": "breitling.svg",
+   "white": "breitling-white.svg",
+   "black": "breitling-black.svg"
+  },
+  "aspect": 2.1553,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "brembo": {
+  "id": "brembo",
+  "files": {
+   "color": "brembo.svg",
+   "white": "brembo-white.svg",
+   "black": "brembo-black.svg"
+  },
+  "aspect": 4.3011,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e53138",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "brex": {
+  "id": "brex",
+  "files": {
+   "color": "brex.svg",
+   "white": "brex-white.svg",
+   "black": "brex-black.svg"
+  },
+  "aspect": 3.7976,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "bridgestone": {
+  "id": "bridgestone",
+  "files": {
+   "color": "bridgestone.svg",
+   "white": "bridgestone-white.svg",
+   "black": "bridgestone-black.svg"
+  },
+  "aspect": 7.9158,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.97
+   ],
+   [
+    "#ed1c24",
+    0.03
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "brillio": {
+  "id": "brillio",
+  "files": {
+   "color": "brillio.svg",
+   "white": "brillio-white.svg",
+   "black": "brillio-black.svg",
+   "reversed": "brillio-reversed.svg"
+  },
+  "aspect": 2.3739,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.95
+   ],
+   [
+    "#2cc84d",
+    0.05
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "britishairways": {
+  "id": "britishairways",
+  "files": {
+   "color": "britishairways.svg",
+   "white": "britishairways-white.svg",
+   "black": "britishairways-black.svg"
+  },
+  "aspect": 11.3262,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#2e5c99",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "broadcom": {
+  "id": "broadcom",
+  "files": {
+   "color": "broadcom.svg",
+   "white": "broadcom-white.svg",
+   "black": "broadcom-black.svg",
+   "reversed": "broadcom-reversed.svg"
+  },
+  "aspect": 7.3211,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.75
+   ],
+   [
+    "#cc092f",
+    0.25
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "bt": {
+  "id": "bt",
+  "files": {
+   "color": "bt.svg",
+   "white": "bt-white.svg",
+   "black": "bt-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#5514b4",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "budweiser": {
+  "id": "budweiser",
+  "files": {
+   "color": "budweiser.svg",
+   "white": "budweiser-white.svg",
+   "black": "budweiser-black.svg"
+  },
+  "aspect": 3.1496,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#dc0019",
+    0.98
+   ],
+   [
+    "#e23045",
+    0.01
+   ],
+   [
+    "#e96070",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#f6c0c6"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "bugatti": {
+  "id": "bugatti",
+  "files": {
+   "color": "bugatti.svg",
+   "white": "bugatti-white.svg",
+   "black": "bugatti-black.svg"
+  },
+  "aspect": 4.3597,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "burberry": {
+  "id": "burberry",
+  "files": {
+   "color": "burberry.svg",
+   "white": "burberry-white.svg",
+   "black": "burberry-black.svg"
+  },
+  "aspect": 6.1673,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "bwt": {
+  "id": "bwt",
+  "files": {
+   "color": "bwt.svg",
+   "white": "bwt-white.svg",
+   "black": "bwt-black.svg",
+   "reversed": "bwt-reversed.svg"
+  },
+  "aspect": 2.9304,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00174b",
+    0.73
+   ],
+   [
+    "#ff88bd",
+    0.27
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "byd": {
+  "id": "byd",
+  "files": {
+   "color": "byd.svg",
+   "white": "byd-white.svg",
+   "black": "byd-black.svg"
+  },
+  "aspect": 5.1724,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d70c19",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "cadillac": {
+  "id": "cadillac",
+  "files": {
+   "color": "cadillac.svg",
+   "white": "cadillac-white.svg",
+   "black": "cadillac-black.svg",
+   "mark": "cadillac-mark.svg",
+   "markWhite": "cadillac-mark-white.svg",
+   "markBlack": "cadillac-mark-black.svg"
+  },
+  "aspect": 2.4427,
+  "markAspect": 2.6178,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.95
+   ],
+   [
+    "#3f3f3f",
+    0.04
+   ],
+   [
+    "#7f7f7f",
+    0.02
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#c0c0c0"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge"
+  ],
+  "markOnDark": "color",
+  "markOnLight": "black"
+ },
+ "cadillacscript": {
+  "id": "cadillacscript",
+  "files": {
+   "color": "cadillacscript.svg",
+   "white": "cadillacscript-white.svg",
+   "black": "cadillacscript-black.svg"
+  },
+  "aspect": 3.7915,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "canva": {
+  "id": "canva",
+  "files": {
+   "color": "canva.svg",
+   "white": "canva-white.svg",
+   "black": "canva-black.svg"
+  },
+  "aspect": 3.1128,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#02c2cd",
+    0.32
+   ],
+   [
+    "#1c9ad8",
+    0.22
+   ],
+   [
+    "#7d2ae7",
+    0.2
+   ],
+   [
+    "#634be2",
+    0.16
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "capitalone": {
+  "id": "capitalone",
+  "files": {
+   "color": "capitalone.svg",
+   "white": "capitalone-white.svg",
+   "black": "capitalone-black.svg",
+   "reversed": "capitalone-reversed.svg"
+  },
+  "aspect": 2.7875,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#013d5b",
+    0.64
+   ],
+   [
+    "#cc2427",
+    0.36
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "carlyle": {
+  "id": "carlyle",
+  "files": {
+   "color": "carlyle.svg",
+   "white": "carlyle-white.svg",
+   "black": "carlyle-black.svg"
+  },
+  "aspect": 4.7748,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00538e",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "soft"
+  ]
+ },
+ "cartier": {
+  "id": "cartier",
+  "files": {
+   "color": "cartier.svg",
+   "white": "cartier-white.svg",
+   "black": "cartier-black.svg"
+  },
+  "aspect": 3.5936,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "cashapp": {
+  "id": "cashapp",
+  "files": {
+   "color": "cashapp.svg",
+   "white": "cashapp-white.svg",
+   "black": "cashapp-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#00d632",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "castore": {
+  "id": "castore",
+  "files": {
+   "color": "castore.svg",
+   "white": "castore-white.svg",
+   "black": "castore-black.svg"
+  },
+  "aspect": 1.2112,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "castrol": {
+  "id": "castrol",
+  "files": {
+   "color": "castrol.svg",
+   "white": "castrol-white.svg",
+   "black": "castrol-black.svg"
+  },
+  "aspect": 4.2527,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#f00023",
+    0.7
+   ],
+   [
+    "#009343",
+    0.3
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "catonetworks": {
+  "id": "catonetworks",
+  "files": {
+   "color": "catonetworks.svg",
+   "white": "catonetworks-white.svg",
+   "black": "catonetworks-black.svg",
+   "reversed": "catonetworks-reversed.svg"
+  },
+  "aspect": 2.4118,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#158864",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "celsius": {
+  "id": "celsius",
+  "files": {
+   "color": "celsius.svg",
+   "white": "celsius-white.svg",
+   "black": "celsius-black.svg"
+  },
+  "aspect": 2.9288,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "cevalogistics": {
+  "id": "cevalogistics",
+  "files": {
+   "color": "cevalogistics.svg",
+   "white": "cevalogistics-white.svg",
+   "black": "cevalogistics-black.svg",
+   "reversed": "cevalogistics-reversed.svg"
+  },
+  "aspect": 3.3264,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1d2546",
+    0.72
+   ],
+   [
+    "#ff0000",
+    0.28
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "chase": {
+  "id": "chase",
+  "files": {
+   "color": "chase.svg",
+   "white": "chase-white.svg",
+   "black": "chase-black.svg",
+   "reversed": "chase-reversed.svg"
+  },
+  "aspect": 5.2033,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#141414",
+    0.71
+   ],
+   [
+    "#005eb8",
+    0.29
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "chevrolet": {
+  "id": "chevrolet",
+  "files": {
+   "color": "chevrolet.svg",
+   "white": "chevrolet-white.svg",
+   "black": "chevrolet-black.svg",
+   "mark": "chevrolet-mark.svg",
+   "markWhite": "chevrolet-mark-white.svg",
+   "markBlack": "chevrolet-mark-black.svg"
+  },
+  "aspect": 2.1419,
+  "markAspect": 3.1311,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#141414",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "chevron": {
+  "id": "chevron",
+  "files": {
+   "color": "chevron.svg",
+   "white": "chevron-white.svg",
+   "black": "chevron-black.svg"
+  },
+  "aspect": 0.8962,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#2fa1d3",
+    0.34
+   ],
+   [
+    "#e6192f",
+    0.33
+   ],
+   [
+    "#0056a2",
+    0.17
+   ],
+   [
+    "#9d1a36",
+    0.11
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "chopard": {
+  "id": "chopard",
+  "files": {
+   "color": "chopard.svg",
+   "white": "chopard-white.svg",
+   "black": "chopard-black.svg"
+  },
+  "aspect": 3.1524,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#010307",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "chrome": {
+  "id": "chrome",
+  "files": {
+   "color": "chrome.svg",
+   "white": "chrome-white.svg",
+   "black": "chrome-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#dc3328",
+    0.28
+   ],
+   [
+    "#fbbe0c",
+    0.28
+   ],
+   [
+    "#229342",
+    0.28
+   ],
+   [
+    "#1a73e8",
+    0.17
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ],
+  "keepColor": true
+ },
+ "cisco": {
+  "id": "cisco",
+  "files": {
+   "color": "cisco.svg",
+   "white": "cisco-white.svg",
+   "black": "cisco-black.svg"
+  },
+  "aspect": 1.8957,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#049fd9",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "citi": {
+  "id": "citi",
+  "files": {
+   "color": "citi.svg",
+   "white": "citi-white.svg",
+   "black": "citi-black.svg"
+  },
+  "aspect": 1.7426,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#255be3",
+    0.8
+   ],
+   [
+    "#ff3c28",
+    0.2
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "claro": {
+  "id": "claro",
+  "files": {
+   "color": "claro.svg",
+   "white": "claro-white.svg",
+   "black": "claro-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e4242d",
+    0.36
+   ],
+   [
+    "#861a1d",
+    0.19
+   ],
+   [
+    "#dc7b7c",
+    0.19
+   ],
+   [
+    "#e94947",
+    0.16
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#f2a684"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "filter"
+  ],
+  "keepColor": true
+ },
+ "claude": {
+  "id": "claude",
+  "files": {
+   "color": "claude.svg",
+   "white": "claude-white.svg",
+   "black": "claude-black.svg",
+   "reversed": "claude-reversed.svg"
+  },
+  "aspect": 4.6512,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0f0f0d",
+    0.7
+   ],
+   [
+    "#d97757",
+    0.3
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "cloudflare": {
+  "id": "cloudflare",
+  "files": {
+   "color": "cloudflare.svg",
+   "white": "cloudflare-white.svg",
+   "black": "cloudflare-black.svg",
+   "mark": "cloudflare-mark.svg",
+   "markWhite": "cloudflare-mark-white.svg",
+   "markBlack": "cloudflare-mark-black.svg"
+  },
+  "aspect": 11.8769,
+  "markAspect": 2.1858,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "color",
+  "markOnLight": "color"
+ },
+ "cocacola": {
+  "id": "cocacola",
+  "files": {
+   "color": "cocacola.svg",
+   "white": "cocacola-white.svg",
+   "black": "cocacola-black.svg"
+  },
+  "aspect": 3.1873,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e61d2b",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "cognition": {
+  "id": "cognition",
+  "files": {
+   "color": "cognition.svg",
+   "white": "cognition-white.svg",
+   "black": "cognition-black.svg"
+  },
+  "aspect": 4.6243,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "cognizant": {
+  "id": "cognizant",
+  "files": {
+   "color": "cognizant.svg",
+   "white": "cognizant-white.svg",
+   "black": "cognizant-black.svg",
+   "reversed": "cognizant-reversed.svg"
+  },
+  "aspect": 5.5944,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000048",
+    0.6
+   ],
+   [
+    "#1f768d",
+    0.14
+   ],
+   [
+    "#398ece",
+    0.14
+   ],
+   [
+    "#1c4a97",
+    0.05
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "cohere": {
+  "id": "cohere",
+  "files": {
+   "color": "cohere.svg",
+   "white": "cohere-white.svg",
+   "black": "cohere-black.svg",
+   "reversed": "cohere-reversed.svg"
+  },
+  "aspect": 5.9664,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#39594d",
+    0.86
+   ],
+   [
+    "#d18ee2",
+    0.1
+   ],
+   [
+    "#ff7759",
+    0.04
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "coinbase": {
+  "id": "coinbase",
+  "files": {
+   "color": "coinbase.svg",
+   "white": "coinbase-white.svg",
+   "black": "coinbase-black.svg"
+  },
+  "aspect": 5.5944,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0052ff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "confluent": {
+  "id": "confluent",
+  "files": {
+   "color": "confluent.svg",
+   "white": "confluent-white.svg",
+   "black": "confluent-black.svg"
+  },
+  "aspect": 6.1089,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#173361",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "corescientific": {
+  "id": "corescientific",
+  "files": {
+   "color": "corescientific.svg",
+   "white": "corescientific-white.svg",
+   "black": "corescientific-black.svg",
+   "reversed": "corescientific-reversed.svg"
+  },
+  "aspect": 5.9925,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#003970",
+    0.94
+   ],
+   [
+    "#3498db",
+    0.03
+   ],
+   [
+    "#0075a8",
+    0.03
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "coreweave": {
+  "id": "coreweave",
+  "files": {
+   "color": "coreweave.svg",
+   "white": "coreweave-white.svg",
+   "black": "coreweave-black.svg",
+   "reversed": "coreweave-reversed.svg"
+  },
+  "aspect": 7.2398,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.83
+   ],
+   [
+    "#2741e7",
+    0.17
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "corona": {
+  "id": "corona",
+  "files": {
+   "color": "corona.svg",
+   "white": "corona-white.svg",
+   "black": "corona-black.svg"
+  },
+  "aspect": 2.4768,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#005a9c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "crowdstrike": {
+  "id": "crowdstrike",
+  "files": {
+   "color": "crowdstrike.svg",
+   "white": "crowdstrike-white.svg",
+   "black": "crowdstrike-black.svg"
+  },
+  "aspect": 5.6489,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#fc0000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "cryptocom": {
+  "id": "cryptocom",
+  "files": {
+   "color": "cryptocom.svg",
+   "white": "cryptocom-white.svg",
+   "black": "cryptocom-black.svg"
+  },
+  "aspect": 5.2117,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#002e73",
+    0.99
+   ],
+   [
+    "#426591",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "damac": {
+  "id": "damac",
+  "files": {
+   "color": "damac.svg",
+   "white": "damac-white.svg",
+   "black": "damac-black.svg"
+  },
+  "aspect": 8.1026,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1d1d1b",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "darktrace": {
+  "id": "darktrace",
+  "files": {
+   "color": "darktrace.svg",
+   "white": "darktrace-white.svg",
+   "black": "darktrace-black.svg"
+  },
+  "aspect": 8.4656,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    0.96
+   ],
+   [
+    "#f1562c",
+    0.03
+   ],
+   [
+    "#f68b27",
+    0.01
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "databricks": {
+  "id": "databricks",
+  "files": {
+   "color": "databricks.svg",
+   "white": "databricks-white.svg",
+   "black": "databricks-black.svg",
+   "reversed": "databricks-reversed.svg"
+  },
+  "aspect": 6.2992,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.88
+   ],
+   [
+    "#ee3d2c",
+    0.12
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "dazn": {
+  "id": "dazn",
+  "files": {
+   "color": "dazn.svg",
+   "white": "dazn-white.svg",
+   "black": "dazn-black.svg"
+  },
+  "aspect": 0.9931,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "dell": {
+  "id": "dell",
+  "files": {
+   "color": "dell.svg",
+   "white": "dell-white.svg",
+   "black": "dell-black.svg"
+  },
+  "aspect": 7.8431,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#040404",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "deloitte": {
+  "id": "deloitte",
+  "files": {
+   "color": "deloitte.svg",
+   "white": "deloitte-white.svg",
+   "black": "deloitte-black.svg"
+  },
+  "aspect": 5.3289,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0f0b0b",
+    0.98
+   ],
+   [
+    "#86bc24",
+    0.02
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "delphi": {
+  "id": "delphi",
+  "files": {
+   "color": "delphi.svg",
+   "white": "delphi-white.svg",
+   "black": "delphi-black.svg"
+  },
+  "aspect": 2.918,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "delta": {
+  "id": "delta",
+  "files": {
+   "color": "delta.svg",
+   "white": "delta-white.svg",
+   "black": "delta-black.svg",
+   "mark": "delta-mark.svg",
+   "markWhite": "delta-mark-white.svg",
+   "markBlack": "delta-mark-black.svg",
+   "reversed": "delta-reversed.svg"
+  },
+  "aspect": 6.5041,
+  "markAspect": 1.252,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#003d79",
+    0.72
+   ],
+   [
+    "#e31837",
+    0.14
+   ],
+   [
+    "#98002e",
+    0.14
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "deutschebank": {
+  "id": "deutschebank",
+  "files": {
+   "color": "deutschebank.svg",
+   "white": "deutschebank-white.svg",
+   "black": "deutschebank-black.svg",
+   "mark": "deutschebank-mark.svg",
+   "markWhite": "deutschebank-mark-white.svg",
+   "markBlack": "deutschebank-mark-black.svg"
+  },
+  "aspect": 5.0767,
+  "markAspect": 1,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000088",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "deutschetelekom": {
+  "id": "deutschetelekom",
+  "files": {
+   "color": "deutschetelekom.svg",
+   "white": "deutschetelekom-white.svg",
+   "black": "deutschetelekom-black.svg"
+  },
+  "aspect": 0.8387,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e20074",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "dhl": {
+  "id": "dhl",
+  "files": {
+   "color": "dhl.svg",
+   "white": "dhl-white.svg",
+   "black": "dhl-black.svg"
+  },
+  "aspect": 4.5326,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d50029",
+    0.98
+   ],
+   [
+    "#df331f",
+    0.02
+   ]
+  ],
+  "knocks": [
+   "#fecc00",
+   "#e96615",
+   "#f3990b"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "box"
+  ],
+  "keepColor": true
+ },
+ "disney": {
+  "id": "disney",
+  "files": {
+   "color": "disney.svg",
+   "white": "disney-white.svg",
+   "black": "disney-black.svg"
+  },
+  "aspect": 2.4168,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "dmgmori": {
+  "id": "dmgmori",
+  "files": {
+   "color": "dmgmori.svg",
+   "white": "dmgmori-white.svg",
+   "black": "dmgmori-black.svg"
+  },
+  "aspect": 9.3529,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "box"
+  ]
+ },
+ "dpworld": {
+  "id": "dpworld",
+  "files": {
+   "color": "dpworld.svg",
+   "white": "dpworld-white.svg",
+   "black": "dpworld-black.svg",
+   "reversed": "dpworld-reversed.svg"
+  },
+  "aspect": 1.6067,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0f0f18",
+    0.98
+   ],
+   [
+    "#5db57c",
+    0.02
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "soft"
+  ]
+ },
+ "dropbox": {
+  "id": "dropbox",
+  "files": {
+   "color": "dropbox.svg",
+   "white": "dropbox-white.svg",
+   "black": "dropbox-black.svg",
+   "reversed": "dropbox-reversed.svg"
+  },
+  "aspect": 5.0794,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.67
+   ],
+   [
+    "#0061ff",
+    0.33
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "duracell": {
+  "id": "duracell",
+  "files": {
+   "color": "duracell.svg",
+   "white": "duracell-white.svg",
+   "black": "duracell-black.svg"
+  },
+  "aspect": 6.8085,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#110f0f",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "image"
+  ]
+ },
+ "dxc": {
+  "id": "dxc",
+  "files": {
+   "color": "dxc.svg",
+   "white": "dxc-white.svg",
+   "black": "dxc-black.svg"
+  },
+  "aspect": 6.2016,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#fea360",
+    0.59
+   ],
+   [
+    "#b98a98",
+    0.18
+   ],
+   [
+    "#6399f0",
+    0.11
+   ],
+   [
+    "#e88268",
+    0.07
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "dynatrace": {
+  "id": "dynatrace",
+  "files": {
+   "color": "dynatrace.svg",
+   "white": "dynatrace-white.svg",
+   "black": "dynatrace-black.svg",
+   "reversed": "dynatrace-reversed.svg"
+  },
+  "aspect": 5.6918,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.61
+   ],
+   [
+    "#73be28",
+    0.11
+   ],
+   [
+    "#b4dc00",
+    0.11
+   ],
+   [
+    "#6f2da8",
+    0.08
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "merge",
+   "auto-reversed"
+  ]
+ },
+ "ea": {
+  "id": "ea",
+  "files": {
+   "color": "ea.svg",
+   "white": "ea-white.svg",
+   "black": "ea-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff4747",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "eand": {
+  "id": "eand",
+  "files": {
+   "color": "eand.svg",
+   "white": "eand-white.svg",
+   "black": "eand-black.svg"
+  },
+  "aspect": 1.0745,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#f20519",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ee": {
+  "id": "ee",
+  "files": {
+   "color": "ee.svg",
+   "white": "ee-white.svg",
+   "black": "ee-black.svg"
+  },
+  "aspect": 0.5694,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1d9f9e",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "einhell": {
+  "id": "einhell",
+  "files": {
+   "color": "einhell.svg",
+   "white": "einhell-white.svg",
+   "black": "einhell-black.svg",
+   "reversed": "einhell-reversed.svg"
+  },
+  "aspect": 4.7417,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.54
+   ],
+   [
+    "#d90000",
+    0.46
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "elevenlabs": {
+  "id": "elevenlabs",
+  "files": {
+   "color": "elevenlabs.svg",
+   "white": "elevenlabs-white.svg",
+   "black": "elevenlabs-black.svg"
+  },
+  "aspect": 7.7295,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "emburse": {
+  "id": "emburse",
+  "files": {
+   "color": "emburse.svg",
+   "white": "emburse-white.svg",
+   "black": "emburse-black.svg",
+   "reversed": "emburse-reversed.svg"
+  },
+  "aspect": 5.9041,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0c2340",
+    0.58
+   ],
+   [
+    "#0097dc",
+    0.42
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "emirates": {
+  "id": "emirates",
+  "files": {
+   "color": "emirates.svg",
+   "white": "emirates-white.svg",
+   "black": "emirates-black.svg"
+  },
+  "aspect": 1.4493,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d71a21",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "eni": {
+  "id": "eni",
+  "files": {
+   "color": "eni.svg",
+   "white": "eni-white.svg",
+   "black": "eni-black.svg"
+  },
+  "aspect": 2.5848,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#fab600",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "estrellagalicia": {
+  "id": "estrellagalicia",
+  "files": {
+   "color": "estrellagalicia.svg",
+   "white": "estrellagalicia-white.svg",
+   "black": "estrellagalicia-black.svg"
+  },
+  "aspect": 1.4283,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.83
+   ],
+   [
+    "#ff0000",
+    0.17
+   ]
+  ],
+  "knocks": [
+   "#fdfffc",
+   "#b77e25",
+   "#ffd700"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "was-padded",
+   "merge"
+  ],
+  "keepColor": true
+ },
+ "etihad": {
+  "id": "etihad",
+  "files": {
+   "color": "etihad.svg",
+   "white": "etihad-white.svg",
+   "black": "etihad-black.svg"
+  },
+  "aspect": 2.8336,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#bd8b13",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "etoro": {
+  "id": "etoro",
+  "files": {
+   "color": "etoro.svg",
+   "white": "etoro-white.svg",
+   "black": "etoro-black.svg"
+  },
+  "aspect": 5.3512,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#13c636",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "evian": {
+  "id": "evian",
+  "files": {
+   "color": "evian.svg",
+   "white": "evian-white.svg",
+   "black": "evian-black.svg"
+  },
+  "aspect": 1.7448,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ed174f",
+    0.69
+   ],
+   [
+    "#007dc3",
+    0.31
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "expedia": {
+  "id": "expedia",
+  "files": {
+   "color": "expedia.svg",
+   "white": "expedia-white.svg",
+   "black": "expedia-black.svg"
+  },
+  "aspect": 4.9689,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "black",
+  "inks": [
+   [
+    "#191e3b",
+    0.67
+   ],
+   [
+    "#fddb32",
+    0.33
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge",
+   "mono-source"
+  ]
+ },
+ "extremenetworks": {
+  "id": "extremenetworks",
+  "files": {
+   "color": "extremenetworks.svg",
+   "white": "extremenetworks-white.svg",
+   "black": "extremenetworks-black.svg"
+  },
+  "aspect": 4.0358,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#440099",
+    0.88
+   ],
+   [
+    "#2c0076",
+    0.12
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "f1": {
+  "id": "f1",
+  "files": {
+   "color": "f1.svg",
+   "white": "f1-white.svg",
+   "black": "f1-black.svg"
+  },
+  "aspect": 4,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ee0000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "fanduel": {
+  "id": "fanduel",
+  "files": {
+   "color": "fanduel.svg",
+   "white": "fanduel-white.svg",
+   "black": "fanduel-black.svg"
+  },
+  "aspect": 4.6512,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "fedex": {
+  "id": "fedex",
+  "files": {
+   "color": "fedex.svg",
+   "white": "fedex-white.svg",
+   "black": "fedex-black.svg",
+   "reversed": "fedex-reversed.svg"
+  },
+  "aspect": 3.6117,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#472f92",
+    0.61
+   ],
+   [
+    "#f47920",
+    0.39
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "ferrari": {
+  "id": "ferrari",
+  "files": {
+   "color": "ferrari.svg",
+   "white": "ferrari-white.svg",
+   "black": "ferrari-black.svg"
+  },
+  "aspect": 4.7555,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "fia": {
+  "id": "fia",
+  "files": {
+   "color": "fia.svg",
+   "white": "fia-white.svg",
+   "black": "fia-black.svg"
+  },
+  "aspect": 1.4706,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#003063",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#bfcbd8"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "figma": {
+  "id": "figma",
+  "files": {
+   "color": "figma.svg",
+   "white": "figma-white.svg",
+   "black": "figma-black.svg"
+  },
+  "aspect": 0.6669,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#f24e1e",
+    0.21
+   ],
+   [
+    "#ff7262",
+    0.21
+   ],
+   [
+    "#a259ff",
+    0.21
+   ],
+   [
+    "#0acf83",
+    0.2
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "flexjet": {
+  "id": "flexjet",
+  "files": {
+   "color": "flexjet.svg",
+   "white": "flexjet-white.svg",
+   "black": "flexjet-black.svg"
+  },
+  "aspect": 6.1226,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#9d958c",
+    0.65
+   ],
+   [
+    "#96262c",
+    0.35
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "ford": {
+  "id": "ford",
+  "files": {
+   "color": "ford.svg",
+   "white": "ford-white.svg",
+   "black": "ford-black.svg"
+  },
+  "aspect": 2.7778,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00095b",
+    0.98
+   ],
+   [
+    "#404784",
+    0.01
+   ],
+   [
+    "#8084ad",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#c0c2d6"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge"
+  ]
+ },
+ "fortinet": {
+  "id": "fortinet",
+  "files": {
+   "color": "fortinet.svg",
+   "white": "fortinet-white.svg",
+   "black": "fortinet-black.svg",
+   "reversed": "fortinet-reversed.svg"
+  },
+  "aspect": 8.694,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    0.82
+   ],
+   [
+    "#ee2e24",
+    0.18
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "fxpro": {
+  "id": "fxpro",
+  "files": {
+   "color": "fxpro.svg",
+   "white": "fxpro-white.svg",
+   "black": "fxpro-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#f41112",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "gate": {
+  "id": "gate",
+  "files": {
+   "color": "gate.svg",
+   "white": "gate-white.svg",
+   "black": "gate-black.svg"
+  },
+  "aspect": 3.8462,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ge": {
+  "id": "ge",
+  "files": {
+   "color": "ge.svg",
+   "white": "ge-white.svg",
+   "black": "ge-black.svg"
+  },
+  "aspect": 4.244,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00003d",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "genesis": {
+  "id": "genesis",
+  "files": {
+   "color": "genesis.svg",
+   "white": "genesis-white.svg",
+   "black": "genesis-black.svg"
+  },
+  "aspect": 2.8571,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "gillette": {
+  "id": "gillette",
+  "files": {
+   "color": "gillette.svg",
+   "white": "gillette-white.svg",
+   "black": "gillette-black.svg"
+  },
+  "aspect": 4.1131,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "girardperregaux": {
+  "id": "girardperregaux",
+  "files": {
+   "color": "girardperregaux.svg",
+   "white": "girardperregaux-white.svg",
+   "black": "girardperregaux-black.svg"
+  },
+  "aspect": 5.9775,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "github": {
+  "id": "github",
+  "files": {
+   "color": "github.svg",
+   "white": "github-white.svg",
+   "black": "github-black.svg",
+   "mark": "github-mark.svg",
+   "markWhite": "github-mark-white.svg",
+   "markBlack": "github-mark-black.svg"
+  },
+  "aspect": 3.6721,
+  "markAspect": 1.0268,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#111111",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "glenfiddich": {
+  "id": "glenfiddich",
+  "files": {
+   "color": "glenfiddich.svg",
+   "white": "glenfiddich-white.svg",
+   "black": "glenfiddich-black.svg"
+  },
+  "aspect": 4.7059,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "globant": {
+  "id": "globant",
+  "files": {
+   "color": "globant.svg",
+   "white": "globant-white.svg",
+   "black": "globant-black.svg",
+   "reversed": "globant-reversed.svg"
+  },
+  "aspect": 5.0955,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.86
+   ],
+   [
+    "#bfd732",
+    0.14
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "gm": {
+  "id": "gm",
+  "files": {
+   "color": "gm.svg",
+   "white": "gm-white.svg",
+   "black": "gm-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0671d8",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "goldmansachs": {
+  "id": "goldmansachs",
+  "files": {
+   "color": "goldmansachs.svg",
+   "white": "goldmansachs-white.svg",
+   "black": "goldmansachs-black.svg"
+  },
+  "aspect": 2.3294,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "goodyear": {
+  "id": "goodyear",
+  "files": {
+   "color": "goodyear.svg",
+   "white": "goodyear-white.svg",
+   "black": "goodyear-black.svg"
+  },
+  "aspect": 5.8182,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#fbbd00",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "google": {
+  "id": "google",
+  "files": {
+   "color": "google.svg",
+   "white": "google-white.svg",
+   "black": "google-black.svg"
+  },
+  "aspect": 3.0344,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#4285f4",
+    0.47
+   ],
+   [
+    "#ea4335",
+    0.29
+   ],
+   [
+    "#fbbc05",
+    0.15
+   ],
+   [
+    "#34a853",
+    0.09
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "googlegemini": {
+  "id": "googlegemini",
+  "files": {
+   "color": "googlegemini.svg",
+   "white": "googlegemini-white.svg",
+   "black": "googlegemini-black.svg"
+  },
+  "aspect": 2.7397,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#4c8de9",
+    0.56
+   ],
+   [
+    "#8879cc",
+    0.28
+   ],
+   [
+    "#b76a95",
+    0.15
+   ],
+   [
+    "#cb6672",
+    0.01
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "grandseiko": {
+  "id": "grandseiko",
+  "files": {
+   "color": "grandseiko.svg",
+   "white": "grandseiko-white.svg",
+   "black": "grandseiko-black.svg",
+   "mark": "grandseiko-mark.svg",
+   "markWhite": "grandseiko-mark-white.svg",
+   "markBlack": "grandseiko-mark-black.svg"
+  },
+  "aspect": 2.4133,
+  "markAspect": 1.2529,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "groq": {
+  "id": "groq",
+  "files": {
+   "color": "groq.svg",
+   "white": "groq-white.svg",
+   "black": "groq-black.svg"
+  },
+  "aspect": 2.9304,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "gucci": {
+  "id": "gucci",
+  "files": {
+   "color": "gucci.svg",
+   "white": "gucci-white.svg",
+   "black": "gucci-black.svg"
+  },
+  "aspect": 6.25,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "guinness": {
+  "id": "guinness",
+  "files": {
+   "color": "guinness.svg",
+   "white": "guinness-white.svg",
+   "black": "guinness-black.svg"
+  },
+  "aspect": 1.1843,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "black",
+  "inks": [
+   [
+    "#fcc978",
+    0.62
+   ],
+   [
+    "#0a0406",
+    0.3
+   ],
+   [
+    "#97774a",
+    0.04
+   ],
+   [
+    "#d7aa67",
+    0.02
+   ]
+  ],
+  "knocks": [
+   "#31251c"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "gulf": {
+  "id": "gulf",
+  "files": {
+   "color": "gulf.svg",
+   "white": "gulf-white.svg",
+   "black": "gulf-black.svg"
+  },
+  "aspect": 1.0834,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    0.56
+   ],
+   [
+    "#ff6319",
+    0.44
+   ]
+  ],
+  "knocks": [
+   "#002876",
+   "#2e3192"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ],
+  "keepColor": true
+ },
+ "gulfair": {
+  "id": "gulfair",
+  "files": {
+   "color": "gulfair.svg",
+   "white": "gulfair-white.svg",
+   "black": "gulfair-black.svg"
+  },
+  "aspect": 7.0796,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1e2947",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "haasautomation": {
+  "id": "haasautomation",
+  "files": {
+   "color": "haasautomation.svg",
+   "white": "haasautomation-white.svg",
+   "black": "haasautomation-black.svg",
+   "mark": "haasautomation-mark.svg",
+   "markWhite": "haasautomation-mark-white.svg",
+   "markBlack": "haasautomation-mark-black.svg"
+  },
+  "aspect": 3.6515,
+  "markAspect": 1.1202,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e6002d",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "color",
+  "markOnLight": "color"
+ },
+ "hardrock": {
+  "id": "hardrock",
+  "files": {
+   "color": "hardrock.svg",
+   "white": "hardrock-white.svg",
+   "black": "hardrock-black.svg"
+  },
+  "aspect": 1.692,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "heineken": {
+  "id": "heineken",
+  "files": {
+   "color": "heineken.svg",
+   "white": "heineken-white.svg",
+   "black": "heineken-black.svg"
+  },
+  "aspect": 5.7609,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00a650",
+    0.83
+   ],
+   [
+    "#ff0000",
+    0.17
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "helsing": {
+  "id": "helsing",
+  "files": {
+   "color": "helsing.ui.png",
+   "white": "helsing-white.ui.png",
+   "black": "helsing-black.ui.png"
+  },
+  "aspect": 0.5623,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0c0c0c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "hermes": {
+  "id": "hermes",
+  "files": {
+   "color": "hermes.svg",
+   "white": "hermes-white.svg",
+   "black": "hermes-black.svg",
+   "mark": "hermes-mark.svg",
+   "markWhite": "hermes-mark-white.svg",
+   "markBlack": "hermes-mark-black.svg"
+  },
+  "aspect": 1.7265,
+  "markAspect": 2.3061,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "hexagon": {
+  "id": "hexagon",
+  "files": {
+   "color": "hexagon.svg",
+   "white": "hexagon-white.svg",
+   "black": "hexagon-black.svg",
+   "reversed": "hexagon-reversed.svg"
+  },
+  "aspect": 3.2454,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#100f0d",
+    0.42
+   ],
+   [
+    "#3c98be",
+    0.22
+   ],
+   [
+    "#8cd4db",
+    0.18
+   ],
+   [
+    "#9cd750",
+    0.18
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "hilton": {
+  "id": "hilton",
+  "files": {
+   "color": "hilton.svg",
+   "white": "hilton-white.svg",
+   "black": "hilton-black.svg"
+  },
+  "aspect": 2.6936,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "hmoser": {
+  "id": "hmoser",
+  "files": {
+   "color": "hmoser.svg",
+   "white": "hmoser-white.svg",
+   "black": "hmoser-black.svg"
+  },
+  "aspect": 1.9512,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "soft"
+  ]
+ },
+ "hoka": {
+  "id": "hoka",
+  "files": {
+   "color": "hoka.svg",
+   "white": "hoka-white.svg",
+   "black": "hoka-black.svg"
+  },
+  "aspect": 3.6782,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0077b8",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "honda": {
+  "id": "honda",
+  "files": {
+   "color": "honda.svg",
+   "white": "honda-white.svg",
+   "black": "honda-black.svg",
+   "mark": "honda-mark.svg",
+   "markWhite": "honda-mark-white.svg",
+   "markBlack": "honda-mark-black.svg"
+  },
+  "aspect": 8.1959,
+  "markAspect": 1.4122,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#cc0000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "honeywell": {
+  "id": "honeywell",
+  "files": {
+   "color": "honeywell.svg",
+   "white": "honeywell-white.svg",
+   "black": "honeywell-black.svg"
+  },
+  "aspect": 5.6537,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#de1e34",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "hp": {
+  "id": "hp",
+  "files": {
+   "color": "hp.svg",
+   "white": "hp-white.svg",
+   "black": "hp-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0096d6",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "hpe": {
+  "id": "hpe",
+  "files": {
+   "color": "hpe.svg",
+   "white": "hpe-white.svg",
+   "black": "hpe-black.svg",
+   "reversed": "hpe-reversed.svg"
+  },
+  "aspect": 3.5011,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.75
+   ],
+   [
+    "#03a883",
+    0.25
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "box",
+   "auto-reversed"
+  ]
+ },
+ "hrc": {
+  "id": "hrc",
+  "files": {
+   "color": "hrc.svg",
+   "white": "hrc-white.svg",
+   "black": "hrc-black.svg",
+   "reversed": "hrc-reversed.svg"
+  },
+  "aspect": 2.807,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "black",
+  "inks": [
+   [
+    "#212c56",
+    0.37
+   ],
+   [
+    "#cc1517",
+    0.36
+   ],
+   [
+    "#ffffff",
+    0.2
+   ],
+   [
+    "#000000",
+    0.07
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "hsbc": {
+  "id": "hsbc",
+  "files": {
+   "color": "hsbc.svg",
+   "white": "hsbc-white.svg",
+   "black": "hsbc-black.svg",
+   "reversed": "hsbc-reversed.svg"
+  },
+  "aspect": 3.7123,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#db0011",
+    0.76
+   ],
+   [
+    "#000000",
+    0.24
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "huawei": {
+  "id": "huawei",
+  "files": {
+   "color": "huawei.svg",
+   "white": "huawei-white.svg",
+   "black": "huawei-black.svg"
+  },
+  "aspect": 0.9831,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#cf0a2c",
+    0.85
+   ],
+   [
+    "#232527",
+    0.15
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "text",
+   "filter"
+  ]
+ },
+ "hublot": {
+  "id": "hublot",
+  "files": {
+   "color": "hublot.svg",
+   "white": "hublot-white.svg",
+   "black": "hublot-black.svg"
+  },
+  "aspect": 1.8753,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#211e1e",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "hugo": {
+  "id": "hugo",
+  "files": {
+   "color": "hugo.svg",
+   "white": "hugo-white.svg",
+   "black": "hugo-black.svg"
+  },
+  "aspect": 4.1667,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#b51f29",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "hyatt": {
+  "id": "hyatt",
+  "files": {
+   "color": "hyatt.svg",
+   "white": "hyatt-white.svg",
+   "black": "hyatt-black.svg"
+  },
+  "aspect": 4.1237,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#4b77a9",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "hyundai": {
+  "id": "hyundai",
+  "files": {
+   "color": "hyundai.svg",
+   "white": "hyundai-white.svg",
+   "black": "hyundai-black.svg",
+   "mark": "hyundai-mark.svg",
+   "markWhite": "hyundai-mark-white.svg",
+   "markBlack": "hyundai-mark-black.svg"
+  },
+  "aspect": 7.767,
+  "markAspect": 1.9612,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#003984",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "ibm": {
+  "id": "ibm",
+  "files": {
+   "color": "ibm.svg",
+   "white": "ibm-white.svg",
+   "black": "ibm-black.svg"
+  },
+  "aspect": 2.6784,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1f70c1",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ifs": {
+  "id": "ifs",
+  "files": {
+   "color": "ifs.ui.png",
+   "white": "ifs-white.ui.png",
+   "black": "ifs-black.ui.png"
+  },
+  "aspect": 2.1513,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#8424e4",
+    0.65
+   ],
+   [
+    "#843ce4",
+    0.08
+   ],
+   [
+    "#8454e4",
+    0.07
+   ],
+   [
+    "#846ce4",
+    0.06
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "indeed": {
+  "id": "indeed",
+  "files": {
+   "color": "indeed.svg",
+   "white": "indeed-white.svg",
+   "black": "indeed-black.svg"
+  },
+  "aspect": 3.7365,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#003a9b",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ineos": {
+  "id": "ineos",
+  "files": {
+   "color": "ineos.svg",
+   "white": "ineos-white.svg",
+   "black": "ineos-black.svg"
+  },
+  "aspect": 3.8191,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00083b",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "infobip": {
+  "id": "infobip",
+  "files": {
+   "color": "infobip.svg",
+   "white": "infobip-white.svg",
+   "black": "infobip-black.svg",
+   "reversed": "infobip-reversed.svg"
+  },
+  "aspect": 1.1042,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff5a00",
+    0.53
+   ],
+   [
+    "#36393b",
+    0.47
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "intel": {
+  "id": "intel",
+  "files": {
+   "color": "intel.svg",
+   "white": "intel-white.svg",
+   "black": "intel-black.svg"
+  },
+  "aspect": 2.5765,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0068b5",
+    0.97
+   ],
+   [
+    "#04c7fd",
+    0.03
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "iwc": {
+  "id": "iwc",
+  "files": {
+   "color": "iwc.svg",
+   "white": "iwc-white.svg",
+   "black": "iwc-black.svg"
+  },
+  "aspect": 2.6248,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#191817",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "jackdaniels": {
+  "id": "jackdaniels",
+  "files": {
+   "color": "jackdaniels.svg",
+   "white": "jackdaniels-white.svg",
+   "black": "jackdaniels-black.svg"
+  },
+  "aspect": 1.4401,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.98
+   ],
+   [
+    "#404040",
+    0.01
+   ],
+   [
+    "#808080",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#c0c0c0"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge",
+   "box"
+  ],
+  "keepColor": true
+ },
+ "jackpotcity": {
+  "id": "jackpotcity",
+  "files": {
+   "color": "jackpotcity.svg",
+   "white": "jackpotcity-white.svg",
+   "black": "jackpotcity-black.svg"
+  },
+  "aspect": 3.719,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    0.77
+   ],
+   [
+    "#bd0aff",
+    0.23
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "jaegerlecoultre": {
+  "id": "jaegerlecoultre",
+  "files": {
+   "color": "jaegerlecoultre.svg",
+   "white": "jaegerlecoultre-white.svg",
+   "black": "jaegerlecoultre-black.svg",
+   "mark": "jaegerlecoultre-mark.svg",
+   "markWhite": "jaegerlecoultre-mark-white.svg",
+   "markBlack": "jaegerlecoultre-mark-black.svg"
+  },
+  "aspect": 4.1,
+  "markAspect": 1.8349,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "jaguar": {
+  "id": "jaguar",
+  "files": {
+   "color": "jaguar.svg",
+   "white": "jaguar-white.svg",
+   "black": "jaguar-black.svg"
+  },
+  "aspect": 8.0657,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#4c4a4d",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "jcb": {
+  "id": "jcb",
+  "files": {
+   "color": "jcb.svg",
+   "white": "jcb-white.svg",
+   "black": "jcb-black.svg"
+  },
+  "aspect": 2.589,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#fcaf26",
+    0.58
+   ],
+   [
+    "#ffffff",
+    0.41
+   ],
+   [
+    "#8f6723",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#231f20"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge",
+   "box"
+  ]
+ },
+ "jimbeam": {
+  "id": "jimbeam",
+  "files": {
+   "color": "jimbeam.svg",
+   "white": "jimbeam-white.svg",
+   "black": "jimbeam-black.svg",
+   "reversed": "jimbeam-reversed.svg"
+  },
+  "aspect": 1.2638,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#3c3c3c",
+    0.56
+   ],
+   [
+    "#ab2328",
+    0.35
+   ],
+   [
+    "#cd9300",
+    0.08
+   ],
+   [
+    "#c05a5e",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#fefefe",
+   "#e9c8c9"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "merge",
+   "auto-reversed"
+  ]
+ },
+ "johnniewalker": {
+  "id": "johnniewalker",
+  "files": {
+   "color": "johnniewalker.svg",
+   "white": "johnniewalker-white.svg",
+   "black": "johnniewalker-black.svg"
+  },
+  "aspect": 9.7561,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "soft"
+  ]
+ },
+ "jpmorgan": {
+  "id": "jpmorgan",
+  "files": {
+   "color": "jpmorgan.svg",
+   "white": "jpmorgan-white.svg",
+   "black": "jpmorgan-black.svg"
+  },
+  "aspect": 4.9159,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#503629",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "juliusbaer": {
+  "id": "juliusbaer",
+  "files": {
+   "color": "juliusbaer.svg",
+   "white": "juliusbaer-white.svg",
+   "black": "juliusbaer-black.svg"
+  },
+  "aspect": 5.129,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1f71ac",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "keepersecurity": {
+  "id": "keepersecurity",
+  "files": {
+   "color": "keepersecurity.svg",
+   "white": "keepersecurity-white.svg",
+   "black": "keepersecurity-black.svg",
+   "reversed": "keepersecurity-reversed.svg"
+  },
+  "aspect": 4.2781,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.98
+   ],
+   [
+    "#806400",
+    0.01
+   ],
+   [
+    "#403200",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffc700",
+   "#c09600"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "kering": {
+  "id": "kering",
+  "files": {
+   "color": "kering.svg",
+   "white": "kering-white.svg",
+   "black": "kering-black.svg",
+   "mark": "kering-mark.svg",
+   "markWhite": "kering-mark-white.svg",
+   "markBlack": "kering-mark-black.svg"
+  },
+  "aspect": 3.0151,
+  "markAspect": 1.8433,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "soft"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "kia": {
+  "id": "kia",
+  "files": {
+   "color": "kia.svg",
+   "white": "kia-white.svg",
+   "black": "kia-black.svg"
+  },
+  "aspect": 4.244,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#131e29",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "klarna": {
+  "id": "klarna",
+  "files": {
+   "color": "klarna.svg",
+   "white": "klarna-white.svg",
+   "black": "klarna-black.svg"
+  },
+  "aspect": 4.4818,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "komatsu": {
+  "id": "komatsu",
+  "files": {
+   "color": "komatsu.svg",
+   "white": "komatsu-white.svg",
+   "black": "komatsu-black.svg"
+  },
+  "aspect": 5.2288,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#140a9a",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "kraken": {
+  "id": "kraken",
+  "files": {
+   "color": "kraken.svg",
+   "white": "kraken-white.svg",
+   "black": "kraken-black.svg"
+  },
+  "aspect": 6.249,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#5841d8",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "lamborghini": {
+  "id": "lamborghini",
+  "files": {
+   "color": "lamborghini.svg",
+   "white": "lamborghini-white.svg",
+   "black": "lamborghini-black.svg",
+   "mark": "lamborghini-mark.svg",
+   "markWhite": "lamborghini-mark-white.svg",
+   "markBlack": "lamborghini-mark-black.svg"
+  },
+  "aspect": 4.2419,
+  "markAspect": 0.8576,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "landrover": {
+  "id": "landrover",
+  "files": {
+   "color": "landrover.svg",
+   "white": "landrover-white.svg",
+   "black": "landrover-black.svg"
+  },
+  "aspect": 1.907,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0c121c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "lego": {
+  "id": "lego",
+  "files": {
+   "color": "lego.svg",
+   "white": "lego-white.svg",
+   "black": "lego-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e3000b",
+    0.78
+   ],
+   [
+    "#000000",
+    0.22
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#ffed00"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge",
+   "box"
+  ]
+ },
+ "lenovo": {
+  "id": "lenovo",
+  "files": {
+   "color": "lenovo.svg",
+   "white": "lenovo-white.svg",
+   "black": "lenovo-black.svg"
+  },
+  "aspect": 4.8293,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e60012",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "lexus": {
+  "id": "lexus",
+  "files": {
+   "color": "lexus.svg",
+   "white": "lexus-white.svg",
+   "black": "lexus-black.svg",
+   "mark": "lexus-mark.svg",
+   "markWhite": "lexus-mark-white.svg",
+   "markBlack": "lexus-mark-black.svg"
+  },
+  "aspect": 5.8828,
+  "markAspect": 1.3594,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "libertex": {
+  "id": "libertex",
+  "files": {
+   "color": "libertex.svg",
+   "white": "libertex-white.svg",
+   "black": "libertex-black.svg"
+  },
+  "aspect": 7.0352,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "liquimoly": {
+  "id": "liquimoly",
+  "files": {
+   "color": "liquimoly.svg",
+   "white": "liquimoly-white.svg",
+   "black": "liquimoly-black.svg"
+  },
+  "aspect": 1.5331,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    1
+   ]
+  ],
+  "knocks": [
+   "#d9261c",
+   "#00458f"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "loreal": {
+  "id": "loreal",
+  "files": {
+   "color": "loreal.svg",
+   "white": "loreal-white.svg",
+   "black": "loreal-black.svg"
+  },
+  "aspect": 5.5363,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "louisvuitton": {
+  "id": "louisvuitton",
+  "files": {
+   "color": "louisvuitton.svg",
+   "white": "louisvuitton-white.svg",
+   "black": "louisvuitton-black.svg"
+  },
+  "aspect": 0.8275,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "lucid": {
+  "id": "lucid",
+  "files": {
+   "color": "lucid.svg",
+   "white": "lucid-white.svg",
+   "black": "lucid-black.svg"
+  },
+  "aspect": 17.4725,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "lufthansa": {
+  "id": "lufthansa",
+  "files": {
+   "color": "lufthansa.svg",
+   "white": "lufthansa-white.svg",
+   "black": "lufthansa-black.svg"
+  },
+  "aspect": 5.8102,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0a1d3d",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "lululemon": {
+  "id": "lululemon",
+  "files": {
+   "color": "lululemon.svg",
+   "white": "lululemon-white.svg",
+   "black": "lululemon-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d41935",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "maaden": {
+  "id": "maaden",
+  "files": {
+   "color": "maaden.svg",
+   "white": "maaden-white.svg",
+   "black": "maaden-black.svg",
+   "reversed": "maaden-reversed.svg"
+  },
+  "aspect": 3.1683,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#003e33",
+    0.73
+   ],
+   [
+    "#ffffff",
+    0.19
+   ],
+   [
+    "#d3a02e",
+    0.08
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "maersk": {
+  "id": "maersk",
+  "files": {
+   "color": "maersk.svg",
+   "white": "maersk-white.svg",
+   "black": "maersk-black.svg",
+   "reversed": "maersk-reversed.svg"
+  },
+  "aspect": 4.5014,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#42b0d5",
+    0.5
+   ],
+   [
+    "#0a0b09",
+    0.5
+   ]
+  ],
+  "knocks": [
+   "#fffffe",
+   "#a1d7e9"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "mammoet": {
+  "id": "mammoet",
+  "files": {
+   "color": "mammoet.svg",
+   "white": "mammoet-white.svg",
+   "black": "mammoet-black.svg"
+  },
+  "aspect": 7.5415,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ed1c24",
+    0.78
+   ],
+   [
+    "#a7a9ac",
+    0.22
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "manpowergroup": {
+  "id": "manpowergroup",
+  "files": {
+   "color": "manpowergroup.svg",
+   "white": "manpowergroup-white.svg",
+   "black": "manpowergroup-black.svg"
+  },
+  "aspect": 5.4772,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#567399",
+    0.52
+   ],
+   [
+    "#f0833c",
+    0.26
+   ],
+   [
+    "#779788",
+    0.15
+   ],
+   [
+    "#6197cf",
+    0.08
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "marinabaysands": {
+  "id": "marinabaysands",
+  "files": {
+   "color": "marinabaysands.svg",
+   "white": "marinabaysands-white.svg",
+   "black": "marinabaysands-black.svg",
+   "reversed": "marinabaysands-reversed.svg"
+  },
+  "aspect": 3.6241,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#b3965a",
+    0.65
+   ],
+   [
+    "#231f20",
+    0.35
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "marriott": {
+  "id": "marriott",
+  "files": {
+   "color": "marriott.ui.png",
+   "white": "marriott-white.ui.png",
+   "black": "marriott-black.ui.png"
+  },
+  "aspect": 3.4516,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#fcfcfc",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "marsh": {
+  "id": "marsh",
+  "files": {
+   "color": "marsh.svg",
+   "white": "marsh-white.svg",
+   "black": "marsh-black.svg"
+  },
+  "aspect": 5.7971,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#002c77",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "maserati": {
+  "id": "maserati",
+  "files": {
+   "color": "maserati.svg",
+   "white": "maserati-white.svg",
+   "black": "maserati-black.svg"
+  },
+  "aspect": 2.4653,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "mastercard": {
+  "id": "mastercard",
+  "files": {
+   "color": "mastercard.svg",
+   "white": "mastercard-white.svg",
+   "black": "mastercard-black.svg",
+   "reversed": "mastercard-reversed.svg"
+  },
+  "aspect": 1.2872,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#eb001b",
+    0.46
+   ],
+   [
+    "#f79e1b",
+    0.46
+   ],
+   [
+    "#000000",
+    0.07
+   ]
+  ],
+  "knocks": [
+   "#ff5a00"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [],
+  "keepColor": true
+ },
+ "mastercard-symbol": {
+  "id": "mastercard-symbol",
+  "files": {
+   "color": "mastercard-symbol.svg",
+   "white": "mastercard-symbol-white.svg",
+   "black": "mastercard-symbol-black.svg"
+  },
+  "aspect": 1.6178,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#f79e1b",
+    0.5
+   ],
+   [
+    "#eb001b",
+    0.5
+   ]
+  ],
+  "knocks": [
+   "#ff5f00"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [],
+  "keepColor": true
+ },
+ "mauijim": {
+  "id": "mauijim",
+  "files": {
+   "color": "mauijim.svg",
+   "white": "mauijim-white.svg",
+   "black": "mauijim-black.svg"
+  },
+  "aspect": 1.99,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "mazda": {
+  "id": "mazda",
+  "files": {
+   "color": "mazda.svg",
+   "white": "mazda-white.svg",
+   "black": "mazda-black.svg"
+  },
+  "aspect": 4.1451,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "mcdonalds": {
+  "id": "mcdonalds",
+  "files": {
+   "color": "mcdonalds.svg",
+   "white": "mcdonalds-white.svg",
+   "black": "mcdonalds-black.svg"
+  },
+  "aspect": 1.1448,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffcc00",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "mercadolibre": {
+  "id": "mercadolibre",
+  "files": {
+   "color": "mercadolibre.svg",
+   "white": "mercadolibre-white.svg",
+   "black": "mercadolibre-black.svg"
+  },
+  "aspect": 2.4595,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#2d3277",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "mercedesbenz": {
+  "id": "mercedesbenz",
+  "files": {
+   "color": "mercedesbenz.svg",
+   "white": "mercedesbenz-white.svg",
+   "black": "mercedesbenz-black.svg"
+  },
+  "aspect": 1.0107,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#27343c",
+    0.62
+   ],
+   [
+    "#565f64",
+    0.33
+   ],
+   [
+    "#777f84",
+    0.05
+   ]
+  ],
+  "knocks": [
+   "#fbfbfb",
+   "#c8ccce",
+   "#a4abae"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge"
+  ]
+ },
+ "mercury": {
+  "id": "mercury",
+  "files": {
+   "color": "mercury.svg",
+   "white": "mercury-white.svg",
+   "black": "mercury-black.svg"
+  },
+  "aspect": 4.3315,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "meta": {
+  "id": "meta",
+  "files": {
+   "color": "meta.svg",
+   "white": "meta-white.svg",
+   "black": "meta-black.svg"
+  },
+  "aspect": 1.5052,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0081fb",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "mgmrewards": {
+  "id": "mgmrewards",
+  "files": {
+   "color": "mgmrewards.svg",
+   "white": "mgmrewards-white.svg",
+   "black": "mgmrewards-black.svg"
+  },
+  "aspect": 3.299,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#faf9f5",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "michelin": {
+  "id": "michelin",
+  "files": {
+   "color": "michelin.svg",
+   "white": "michelin-white.svg",
+   "black": "michelin-black.svg"
+  },
+  "aspect": 9.8765,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#27509b",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "micron": {
+  "id": "micron",
+  "files": {
+   "color": "micron.svg",
+   "white": "micron-white.svg",
+   "black": "micron-black.svg"
+  },
+  "aspect": 4.6647,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "microsoft": {
+  "id": "microsoft",
+  "files": {
+   "color": "microsoft.svg",
+   "white": "microsoft-white.svg",
+   "black": "microsoft-black.svg",
+   "reversed": "microsoft-reversed.svg"
+  },
+  "aspect": 4.6921,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#737373",
+    0.48
+   ],
+   [
+    "#f25022",
+    0.13
+   ],
+   [
+    "#00a4ef",
+    0.13
+   ],
+   [
+    "#7fba00",
+    0.13
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "mistral": {
+  "id": "mistral",
+  "files": {
+   "color": "mistral.svg",
+   "white": "mistral-white.svg",
+   "black": "mistral-black.svg"
+  },
+  "aspect": 1.4124,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#e10500",
+    0.3
+   ],
+   [
+    "#ff8205",
+    0.25
+   ],
+   [
+    "#ffaf00",
+    0.2
+   ],
+   [
+    "#fa500f",
+    0.15
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "mobil": {
+  "id": "mobil",
+  "files": {
+   "color": "mobil.svg",
+   "white": "mobil-white.svg",
+   "black": "mobil-black.svg"
+  },
+  "aspect": 3.2787,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#006bb6",
+    0.81
+   ],
+   [
+    "#ed1b2d",
+    0.19
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "mobil1": {
+  "id": "mobil1",
+  "files": {
+   "color": "mobil1.svg",
+   "white": "mobil1-white.svg",
+   "black": "mobil1-black.svg"
+  },
+  "aspect": 4.5174,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#3b4890",
+    0.57
+   ],
+   [
+    "#000000",
+    0.3
+   ],
+   [
+    "#b44533",
+    0.13
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "modocasino": {
+  "id": "modocasino",
+  "files": {
+   "color": "modocasino.svg",
+   "white": "modocasino-white.svg",
+   "black": "modocasino-black.svg"
+  },
+  "aspect": 3.0457,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    0.74
+   ],
+   [
+    "#f12586",
+    0.15
+   ],
+   [
+    "#32a1f5",
+    0.11
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "moet": {
+  "id": "moet",
+  "files": {
+   "color": "moet.svg",
+   "white": "moet-white.svg",
+   "black": "moet-black.svg",
+   "reversed": "moet-reversed.svg"
+  },
+  "aspect": 2.9344,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "black",
+  "inks": [
+   [
+    "#000000",
+    0.74
+   ],
+   [
+    "#e9cc84",
+    0.23
+   ],
+   [
+    "#fce2a5",
+    0.03
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "soft",
+   "auto-reversed"
+  ]
+ },
+ "monzo": {
+  "id": "monzo",
+  "files": {
+   "color": "monzo.svg",
+   "white": "monzo-white.svg",
+   "black": "monzo-black.svg"
+  },
+  "aspect": 5.6643,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff4f40",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "morganstanley": {
+  "id": "morganstanley",
+  "files": {
+   "color": "morganstanley.svg",
+   "white": "morganstanley-white.svg",
+   "black": "morganstanley-black.svg"
+  },
+  "aspect": 6.9565,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "mphasis": {
+  "id": "mphasis",
+  "files": {
+   "color": "mphasis.svg",
+   "white": "mphasis-white.svg",
+   "black": "mphasis-black.svg",
+   "reversed": "mphasis-reversed.svg"
+  },
+  "aspect": 3.0246,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    0.62
+   ],
+   [
+    "#ea2b61",
+    0.13
+   ],
+   [
+    "#62c3e5",
+    0.08
+   ],
+   [
+    "#57b6a8",
+    0.04
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "msccruises": {
+  "id": "msccruises",
+  "files": {
+   "color": "msccruises.svg",
+   "white": "msccruises-white.svg",
+   "black": "msccruises-black.svg"
+  },
+  "aspect": 2.7807,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0b2245",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "nasdaq": {
+  "id": "nasdaq",
+  "files": {
+   "color": "nasdaq.svg",
+   "white": "nasdaq-white.svg",
+   "black": "nasdaq-black.svg",
+   "reversed": "nasdaq-reversed.svg"
+  },
+  "aspect": 3.5177,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0996c7",
+    0.52
+   ],
+   [
+    "#231f20",
+    0.48
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "neft": {
+  "id": "neft",
+  "files": {
+   "color": "neft.svg",
+   "white": "neft-white.svg",
+   "black": "neft-black.svg"
+  },
+  "aspect": 1.5166,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "nestle": {
+  "id": "nestle",
+  "files": {
+   "color": "nestle.svg",
+   "white": "nestle-white.svg",
+   "black": "nestle-black.svg"
+  },
+  "aspect": 1.5267,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#bb1122",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "netapp": {
+  "id": "netapp",
+  "files": {
+   "color": "netapp.svg",
+   "white": "netapp-white.svg",
+   "black": "netapp-black.svg",
+   "reversed": "netapp-reversed.svg"
+  },
+  "aspect": 5.5556,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#010101",
+    0.71
+   ],
+   [
+    "#0067c5",
+    0.29
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "netflix": {
+  "id": "netflix",
+  "files": {
+   "color": "netflix.svg",
+   "white": "netflix-white.svg",
+   "black": "netflix-black.svg"
+  },
+  "aspect": 3.7037,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d81f26",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "newbalance": {
+  "id": "newbalance",
+  "files": {
+   "color": "newbalance.svg",
+   "white": "newbalance-white.svg",
+   "black": "newbalance-black.svg"
+  },
+  "aspect": 1.8234,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e21836",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "newera": {
+  "id": "newera",
+  "files": {
+   "color": "newera.svg",
+   "white": "newera-white.svg",
+   "black": "newera-black.svg"
+  },
+  "aspect": 1.3536,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "nexo": {
+  "id": "nexo",
+  "files": {
+   "color": "nexo.svg",
+   "white": "nexo-white.svg",
+   "black": "nexo-black.svg"
+  },
+  "aspect": 5,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "nike": {
+  "id": "nike",
+  "files": {
+   "color": "nike.svg",
+   "white": "nike-white.svg",
+   "black": "nike-black.svg"
+  },
+  "aspect": 2.807,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ninjaone": {
+  "id": "ninjaone",
+  "files": {
+   "color": "ninjaone.svg",
+   "white": "ninjaone-white.svg",
+   "black": "ninjaone-black.svg",
+   "reversed": "ninjaone-reversed.svg"
+  },
+  "aspect": 4.6243,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.56
+   ],
+   [
+    "#008ab6",
+    0.44
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "nissan": {
+  "id": "nissan",
+  "files": {
+   "color": "nissan.svg",
+   "white": "nissan-white.svg",
+   "black": "nissan-black.svg"
+  },
+  "aspect": 1.1949,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "notion": {
+  "id": "notion",
+  "files": {
+   "color": "notion.svg",
+   "white": "notion-white.svg",
+   "black": "notion-black.svg"
+  },
+  "aspect": 0.9575,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "nouryon": {
+  "id": "nouryon",
+  "files": {
+   "color": "nouryon.svg",
+   "white": "nouryon-white.svg",
+   "black": "nouryon-black.svg"
+  },
+  "aspect": 3.1189,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff5300",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "ntt": {
+  "id": "ntt",
+  "files": {
+   "color": "ntt.svg",
+   "white": "ntt-white.svg",
+   "black": "ntt-black.svg"
+  },
+  "aspect": 3.2699,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0072bc",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "nubank": {
+  "id": "nubank",
+  "files": {
+   "color": "nubank.svg",
+   "white": "nubank-white.svg",
+   "black": "nubank-black.svg"
+  },
+  "aspect": 1.812,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#820ad1",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "nvidia": {
+  "id": "nvidia",
+  "files": {
+   "color": "nvidia.svg",
+   "white": "nvidia-white.svg",
+   "black": "nvidia-black.svg",
+   "reversed": "nvidia-reversed.svg"
+  },
+  "aspect": 5.4096,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.6
+   ],
+   [
+    "#76b900",
+    0.4
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "oakley": {
+  "id": "oakley",
+  "files": {
+   "color": "oakley.svg",
+   "white": "oakley-white.svg",
+   "black": "oakley-black.svg"
+  },
+  "aspect": 2.6667,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "octave": {
+  "id": "octave",
+  "files": {
+   "color": "octave.svg",
+   "white": "octave-white.svg",
+   "black": "octave-black.svg"
+  },
+  "aspect": 6.3745,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ohlins": {
+  "id": "ohlins",
+  "files": {
+   "color": "ohlins.svg",
+   "white": "ohlins-white.svg",
+   "black": "ohlins-black.svg"
+  },
+  "aspect": 2.3043,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#f8b017",
+    0.89
+   ],
+   [
+    "#c19e40",
+    0.05
+   ],
+   [
+    "#898b68",
+    0.03
+   ],
+   [
+    "#517991",
+    0.03
+   ]
+  ],
+  "knocks": [
+   "#1966ba"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "was-padded",
+   "merge"
+  ]
+ },
+ "okta": {
+  "id": "okta",
+  "files": {
+   "color": "okta.svg",
+   "white": "okta-white.svg",
+   "black": "okta-black.svg"
+  },
+  "aspect": 3.0361,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#191919",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "okx": {
+  "id": "okx",
+  "files": {
+   "color": "okx.svg",
+   "white": "okx-white.svg",
+   "black": "okx-black.svg"
+  },
+  "aspect": 3.5635,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "omega": {
+  "id": "omega",
+  "files": {
+   "color": "omega.svg",
+   "white": "omega-white.svg",
+   "black": "omega-black.svg"
+  },
+  "aspect": 2.046,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#c50124",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "on": {
+  "id": "on",
+  "files": {
+   "color": "on.svg",
+   "white": "on-white.svg",
+   "black": "on-black.svg"
+  },
+  "aspect": 0.5094,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "openai": {
+  "id": "openai",
+  "files": {
+   "color": "openai.svg",
+   "white": "openai-white.svg",
+   "black": "openai-black.svg",
+   "mark": "openai-mark.svg",
+   "markWhite": "openai-mark-white.svg",
+   "markBlack": "openai-mark-black.svg"
+  },
+  "aspect": 3.7209,
+  "markAspect": 1.0088,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "oppo": {
+  "id": "oppo",
+  "files": {
+   "color": "oppo.svg",
+   "white": "oppo-white.svg",
+   "black": "oppo-black.svg"
+  },
+  "aspect": 4.2105,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#006b33",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "oracle": {
+  "id": "oracle",
+  "files": {
+   "color": "oracle.svg",
+   "white": "oracle-white.svg",
+   "black": "oracle-black.svg"
+  },
+  "aspect": 7.6827,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#c74634",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "orange": {
+  "id": "orange",
+  "files": {
+   "color": "orange.svg",
+   "white": "orange-white.svg",
+   "black": "orange-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff7900",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "palantir": {
+  "id": "palantir",
+  "files": {
+   "color": "palantir.svg",
+   "white": "palantir-white.svg",
+   "black": "palantir-black.svg"
+  },
+  "aspect": 4.1218,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "paloaltonetworks": {
+  "id": "paloaltonetworks",
+  "files": {
+   "color": "paloaltonetworks.svg",
+   "white": "paloaltonetworks-white.svg",
+   "black": "paloaltonetworks-black.svg",
+   "reversed": "paloaltonetworks-reversed.svg",
+   "mark": "paloaltonetworks-mark.svg",
+   "markWhite": "paloaltonetworks-mark-white.svg",
+   "markBlack": "paloaltonetworks-mark-black.svg"
+  },
+  "aspect": 5.3512,
+  "markAspect": 1.3974,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#141414",
+    0.75
+   ],
+   [
+    "#fa582d",
+    0.25
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "color",
+  "markOnLight": "color"
+ },
+ "paramountplus": {
+  "id": "paramountplus",
+  "files": {
+   "color": "paramountplus.svg",
+   "white": "paramountplus-white.svg",
+   "black": "paramountplus-black.svg"
+  },
+  "aspect": 4.336,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0064ff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "patekphilippe": {
+  "id": "patekphilippe",
+  "files": {
+   "color": "patekphilippe.svg",
+   "white": "patekphilippe-white.svg",
+   "black": "patekphilippe-black.svg",
+   "mark": "patekphilippe-mark.svg",
+   "markWhite": "patekphilippe-mark-white.svg",
+   "markBlack": "patekphilippe-mark-black.svg",
+   "reversed": "patekphilippe-reversed.svg"
+  },
+  "aspect": 1.8846,
+  "markAspect": 1.0006,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.79
+   ],
+   [
+    "#c6ba82",
+    0.21
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ],
+  "markOnDark": "color",
+  "markOnLight": "black"
+ },
+ "paulaner": {
+  "id": "paulaner",
+  "files": {
+   "color": "paulaner.svg",
+   "white": "paulaner-white.svg",
+   "black": "paulaner-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#bf9d1b",
+    0.66
+   ],
+   [
+    "#e22739",
+    0.33
+   ],
+   [
+    "#676237",
+    0.02
+   ]
+  ],
+  "knocks": [
+   "#0f2752",
+   "#ffffff",
+   "#303d48"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "was-padded",
+   "merge"
+  ]
+ },
+ "paypal": {
+  "id": "paypal",
+  "files": {
+   "color": "paypal.svg",
+   "white": "paypal-white.svg",
+   "black": "paypal-black.svg"
+  },
+  "aspect": 2.9795,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "pepejeans": {
+  "id": "pepejeans",
+  "files": {
+   "color": "pepejeans.svg",
+   "white": "pepejeans-white.svg",
+   "black": "pepejeans-black.svg"
+  },
+  "aspect": 2.7207,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1a1a1a",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "pepperstone": {
+  "id": "pepperstone",
+  "files": {
+   "color": "pepperstone.svg",
+   "white": "pepperstone-white.svg",
+   "black": "pepperstone-black.svg",
+   "reversed": "pepperstone-reversed.svg"
+  },
+  "aspect": 5.1419,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#151515",
+    0.57
+   ],
+   [
+    "#0064fa",
+    0.43
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "pepsi": {
+  "id": "pepsi",
+  "files": {
+   "color": "pepsi.svg",
+   "white": "pepsi-white.svg",
+   "black": "pepsi-black.svg"
+  },
+  "aspect": 5.4608,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#03345a",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "perk": {
+  "id": "perk",
+  "files": {
+   "color": "perk.svg",
+   "white": "perk-white.svg",
+   "black": "perk-black.svg"
+  },
+  "aspect": 1.9547,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#14140f",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "peroni": {
+  "id": "peroni",
+  "files": {
+   "color": "peroni.ui.png",
+   "white": "peroni-white.ui.png",
+   "black": "peroni-black.ui.png"
+  },
+  "aspect": 2.852,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#cc0c3c",
+    0.99
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "petronas": {
+  "id": "petronas",
+  "files": {
+   "color": "petronas.svg",
+   "white": "petronas-white.svg",
+   "black": "petronas-black.svg",
+   "reversed": "petronas-reversed.svg"
+  },
+  "aspect": 0.9744,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00a19b",
+    0.73
+   ],
+   [
+    "#3d3935",
+    0.27
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "peugeot": {
+  "id": "peugeot",
+  "files": {
+   "color": "peugeot.svg",
+   "white": "peugeot-white.svg",
+   "black": "peugeot-black.svg"
+  },
+  "aspect": 0.9113,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.99
+   ],
+   [
+    "#404040",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#c0c0c0"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ]
+ },
+ "pictet": {
+  "id": "pictet",
+  "files": {
+   "color": "pictet.svg",
+   "white": "pictet-white.svg",
+   "black": "pictet-black.svg",
+   "reversed": "pictet-reversed.svg"
+  },
+  "aspect": 4.5326,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#3e3e3e",
+    0.64
+   ],
+   [
+    "#a04044",
+    0.36
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "piquadro": {
+  "id": "piquadro",
+  "files": {
+   "color": "piquadro.ui.png",
+   "white": "piquadro-white.ui.png",
+   "black": "piquadro-black.ui.png"
+  },
+  "aspect": 10.4791,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0c0c0c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "pirelli": {
+  "id": "pirelli",
+  "files": {
+   "color": "pirelli.svg",
+   "white": "pirelli-white.svg",
+   "black": "pirelli-black.svg"
+  },
+  "aspect": 3.8369,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ed1c24",
+    1
+   ]
+  ],
+  "knocks": [
+   "#fee102",
+   "#f9af0b",
+   "#f57e13"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "box"
+  ]
+ },
+ "pirelli-wordmark": {
+  "id": "pirelli-wordmark",
+  "files": {
+   "color": "pirelli-wordmark.svg",
+   "white": "pirelli-wordmark-white.svg",
+   "black": "pirelli-wordmark-black.svg"
+  },
+  "aspect": 4.7003,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "playstation": {
+  "id": "playstation",
+  "files": {
+   "color": "playstation.svg",
+   "white": "playstation-white.svg",
+   "black": "playstation-black.svg",
+   "mark": "playstation-mark.svg",
+   "markWhite": "playstation-mark-white.svg",
+   "markBlack": "playstation-mark-black.svg"
+  },
+  "aspect": 5.5172,
+  "markAspect": 1.2952,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "polestar": {
+  "id": "polestar",
+  "files": {
+   "color": "polestar.svg",
+   "white": "polestar-white.svg",
+   "black": "polestar-black.svg"
+  },
+  "aspect": 4.5141,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "porsche": {
+  "id": "porsche",
+  "files": {
+   "color": "porsche.svg",
+   "white": "porsche-white.svg",
+   "black": "porsche-black.svg",
+   "mark": "porsche-mark.ui.png",
+   "markWhite": "porsche-mark.ui.png",
+   "markBlack": "porsche-mark.ui.png"
+  },
+  "aspect": 14.9412,
+  "markAspect": 0.7487,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "box",
+   "rastermark",
+   "was-padded"
+  ],
+  "markOnDark": "color",
+  "markOnLight": "color"
+ },
+ "prada": {
+  "id": "prada",
+  "files": {
+   "color": "prada.svg",
+   "white": "prada-white.svg",
+   "black": "prada-black.svg"
+  },
+  "aspect": 6.4516,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "puma": {
+  "id": "puma",
+  "files": {
+   "color": "puma.svg",
+   "white": "puma-white.svg",
+   "black": "puma-black.svg"
+  },
+  "aspect": 3.205,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "box"
+  ]
+ },
+ "pwc": {
+  "id": "pwc",
+  "files": {
+   "color": "pwc.svg",
+   "white": "pwc-white.svg",
+   "black": "pwc-black.svg",
+   "reversed": "pwc-reversed.svg"
+  },
+  "aspect": 2.0684,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.78
+   ],
+   [
+    "#fd5108",
+    0.22
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "pzero": {
+  "id": "pzero",
+  "files": {
+   "color": "pzero.svg",
+   "white": "pzero-white.svg",
+   "black": "pzero-black.svg"
+  },
+  "aspect": 12.4922,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "qatarairways": {
+  "id": "qatarairways",
+  "files": {
+   "color": "qatarairways.svg",
+   "white": "qatarairways-white.svg",
+   "black": "qatarairways-black.svg"
+  },
+  "aspect": 2.9498,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#5c0632",
+    0.9
+   ],
+   [
+    "#505967",
+    0.1
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "qualcomm": {
+  "id": "qualcomm",
+  "files": {
+   "color": "qualcomm.svg",
+   "white": "qualcomm-white.svg",
+   "black": "qualcomm-black.svg",
+   "reversed": "qualcomm-reversed.svg"
+  },
+  "aspect": 5.3133,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.61
+   ],
+   [
+    "#c33139",
+    0.39
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "rakuten": {
+  "id": "rakuten",
+  "files": {
+   "color": "rakuten.svg",
+   "white": "rakuten-white.svg",
+   "black": "rakuten-black.svg"
+  },
+  "aspect": 3.3613,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#bf0000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ralphlauren": {
+  "id": "ralphlauren",
+  "files": {
+   "color": "ralphlauren.svg",
+   "white": "ralphlauren-white.svg",
+   "black": "ralphlauren-black.svg"
+  },
+  "aspect": 14.0351,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "soft"
+  ]
+ },
+ "ramp": {
+  "id": "ramp",
+  "files": {
+   "color": "ramp.svg",
+   "white": "ramp-white.svg",
+   "black": "ramp-black.svg",
+   "mark": "ramp-mark.svg",
+   "markWhite": "ramp-mark-white.svg",
+   "markBlack": "ramp-mark-black.svg"
+  },
+  "aspect": 3.7471,
+  "markAspect": 1.1782,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "randstad": {
+  "id": "randstad",
+  "files": {
+   "color": "randstad.svg",
+   "white": "randstad-white.svg",
+   "black": "randstad-black.svg"
+  },
+  "aspect": 6.724,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#007cc5",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "rayban": {
+  "id": "rayban",
+  "files": {
+   "color": "rayban.svg",
+   "white": "rayban-white.svg",
+   "black": "rayban-black.svg"
+  },
+  "aspect": 1.8583,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ed1d24",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "box"
+  ],
+  "keepColor": true
+ },
+ "redbull": {
+  "id": "redbull",
+  "files": {
+   "color": "redbull.svg",
+   "white": "redbull-white.svg",
+   "black": "redbull-black.svg"
+  },
+  "aspect": 4.2128,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d2003c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "renault": {
+  "id": "renault",
+  "files": {
+   "color": "renault.svg",
+   "white": "renault-white.svg",
+   "black": "renault-black.svg",
+   "mark": "renault-mark.svg",
+   "markWhite": "renault-mark-white.svg",
+   "markBlack": "renault-mark-black.svg"
+  },
+  "aspect": 1.1429,
+  "markAspect": 0.76,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "repsol": {
+  "id": "repsol",
+  "files": {
+   "color": "repsol.svg",
+   "white": "repsol-white.svg",
+   "black": "repsol-black.svg"
+  },
+  "aspect": 4.2667,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#001e37",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "filter",
+   "soft"
+  ]
+ },
+ "revolut": {
+  "id": "revolut",
+  "files": {
+   "color": "revolut.svg",
+   "white": "revolut-white.svg",
+   "black": "revolut-black.svg"
+  },
+  "aspect": 4.5297,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "richardmille": {
+  "id": "richardmille",
+  "files": {
+   "color": "richardmille.svg",
+   "white": "richardmille-white.svg",
+   "black": "richardmille-black.svg"
+  },
+  "aspect": 12.9032,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "rivian": {
+  "id": "rivian",
+  "files": {
+   "color": "rivian.svg",
+   "white": "rivian-white.svg",
+   "black": "rivian-black.svg",
+   "mark": "rivian-mark.svg",
+   "markWhite": "rivian-mark-white.svg",
+   "markBlack": "rivian-mark-black.svg",
+   "reversed": "rivian-reversed.svg"
+  },
+  "aspect": 5,
+  "markAspect": 1.0313,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "black",
+  "inks": [
+   [
+    "#000000",
+    0.6
+   ],
+   [
+    "#ffb100",
+    0.4
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ],
+  "markOnDark": "color",
+  "markOnLight": "black"
+ },
+ "robinhood": {
+  "id": "robinhood",
+  "files": {
+   "color": "robinhood.svg",
+   "white": "robinhood-white.svg",
+   "black": "robinhood-black.svg"
+  },
+  "aspect": 5.1032,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "rokt": {
+  "id": "rokt",
+  "files": {
+   "color": "rokt.svg",
+   "white": "rokt-white.svg",
+   "black": "rokt-black.svg"
+  },
+  "aspect": 3.5714,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "rolex": {
+  "id": "rolex",
+  "files": {
+   "color": "rolex.svg",
+   "white": "rolex-white.svg",
+   "black": "rolex-black.svg"
+  },
+  "aspect": 5.5172,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#006039",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ruckus": {
+  "id": "ruckus",
+  "files": {
+   "color": "ruckus.svg",
+   "white": "ruckus-white.svg",
+   "black": "ruckus-black.svg"
+  },
+  "aspect": 2.5897,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    0.9
+   ],
+   [
+    "#f37021",
+    0.1
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "merge"
+  ]
+ },
+ "sabic": {
+  "id": "sabic",
+  "files": {
+   "color": "sabic.svg",
+   "white": "sabic-white.svg",
+   "black": "sabic-black.svg",
+   "reversed": "sabic-reversed.svg"
+  },
+  "aspect": 1.8929,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0047af",
+    0.55
+   ],
+   [
+    "#ff9700",
+    0.45
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "saintlaurent": {
+  "id": "saintlaurent",
+  "files": {
+   "color": "saintlaurent.svg",
+   "white": "saintlaurent-white.svg",
+   "black": "saintlaurent-black.svg"
+  },
+  "aspect": 10.1911,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "salesforce": {
+  "id": "salesforce",
+  "files": {
+   "color": "salesforce.svg",
+   "white": "salesforce-white.svg",
+   "black": "salesforce-black.svg"
+  },
+  "aspect": 1.4322,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00a1e0",
+    1
+   ]
+  ],
+  "knocks": [
+   "#fffffe"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "samsung": {
+  "id": "samsung",
+  "files": {
+   "color": "samsung.svg",
+   "white": "samsung-white.svg",
+   "black": "samsung-black.svg"
+  },
+  "aspect": 6.5306,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1428a0",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "sanpellegrino": {
+  "id": "sanpellegrino",
+  "files": {
+   "color": "sanpellegrino.svg",
+   "white": "sanpellegrino-white.svg",
+   "black": "sanpellegrino-black.svg",
+   "reversed": "sanpellegrino-reversed.svg"
+  },
+  "aspect": 3.5088,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#062251",
+    0.88
+   ],
+   [
+    "#e40520",
+    0.12
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "santander": {
+  "id": "santander",
+  "files": {
+   "color": "santander.svg",
+   "white": "santander-white.svg",
+   "black": "santander-black.svg"
+  },
+  "aspect": 5.7348,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ea1d25",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "sap": {
+  "id": "sap",
+  "files": {
+   "color": "sap.svg",
+   "white": "sap-white.svg",
+   "black": "sap-black.svg"
+  },
+  "aspect": 2.0202,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00ace7",
+    0.55
+   ],
+   [
+    "#006db7",
+    0.45
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "schneider": {
+  "id": "schneider",
+  "files": {
+   "color": "schneider.svg",
+   "white": "schneider-white.svg",
+   "black": "schneider-black.svg"
+  },
+  "aspect": 3.3844,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#009e4d",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "servicenow": {
+  "id": "servicenow",
+  "files": {
+   "color": "servicenow.svg",
+   "white": "servicenow-white.svg",
+   "black": "servicenow-black.svg",
+   "reversed": "servicenow-reversed.svg"
+  },
+  "aspect": 6.7797,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#293e40",
+    0.88
+   ],
+   [
+    "#81b5a1",
+    0.12
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "shell": {
+  "id": "shell",
+  "files": {
+   "color": "shell.svg",
+   "white": "shell-white.svg",
+   "black": "shell-black.svg"
+  },
+  "aspect": 1.0815,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#da291c",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffcd00"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [],
+  "keepColor": true
+ },
+ "sherwinwilliams": {
+  "id": "sherwinwilliams",
+  "files": {
+   "color": "sherwinwilliams.svg",
+   "white": "sherwinwilliams-white.svg",
+   "black": "sherwinwilliams-black.svg"
+  },
+  "aspect": 2.3845,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0067b1",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "shieldai": {
+  "id": "shieldai",
+  "files": {
+   "color": "shieldai.svg",
+   "white": "shieldai-white.svg",
+   "black": "shieldai-black.svg",
+   "reversed": "shieldai-reversed.svg",
+   "mark": "shieldai-mark.svg",
+   "markWhite": "shieldai-mark-white.svg",
+   "markBlack": "shieldai-mark-black.svg"
+  },
+  "aspect": 4.507,
+  "markAspect": 0.9663,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "shopify": {
+  "id": "shopify",
+  "files": {
+   "color": "shopify.svg",
+   "white": "shopify-white.svg",
+   "black": "shopify-black.svg",
+   "reversed": "shopify-reversed.svg"
+  },
+  "aspect": 3.5011,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.58
+   ],
+   [
+    "#95bf47",
+    0.28
+   ],
+   [
+    "#5e8e3e",
+    0.15
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "siemens": {
+  "id": "siemens",
+  "files": {
+   "color": "siemens.svg",
+   "white": "siemens-white.svg",
+   "black": "siemens-black.svg"
+  },
+  "aspect": 6.2689,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#009999",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "signify": {
+  "id": "signify",
+  "files": {
+   "color": "signify.svg",
+   "white": "signify-white.svg",
+   "black": "signify-black.svg"
+  },
+  "aspect": 4.1131,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#00e487",
+    0.79
+   ],
+   [
+    "#16d2bc",
+    0.21
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "singaporeairlines": {
+  "id": "singaporeairlines",
+  "files": {
+   "color": "singaporeairlines.svg",
+   "white": "singaporeairlines-white.svg",
+   "black": "singaporeairlines-black.svg",
+   "reversed": "singaporeairlines-reversed.svg"
+  },
+  "aspect": 2.7257,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "black",
+  "inks": [
+   [
+    "#fcb130",
+    0.62
+   ],
+   [
+    "#1d4886",
+    0.38
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "singha": {
+  "id": "singha",
+  "files": {
+   "color": "singha.ui.png",
+   "white": "singha-white.ui.png",
+   "black": "singha-black.ui.png"
+  },
+  "aspect": 0.9792,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "black",
+  "inks": [
+   [
+    "#0c0c0c",
+    0.3
+   ],
+   [
+    "#e4b46c",
+    0.15
+   ],
+   [
+    "#e4cc84",
+    0.13
+   ],
+   [
+    "#fccc84",
+    0.1
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "singtel": {
+  "id": "singtel",
+  "files": {
+   "color": "singtel.svg",
+   "white": "singtel-white.svg",
+   "black": "singtel-black.svg",
+   "reversed": "singtel-reversed.svg"
+  },
+  "aspect": 1.8299,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#231f20",
+    0.75
+   ],
+   [
+    "#ed1a3d",
+    0.25
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "skf": {
+  "id": "skf",
+  "files": {
+   "color": "skf.svg",
+   "white": "skf-white.svg",
+   "black": "skf-black.svg"
+  },
+  "aspect": 4.3011,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0000fe",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "sky": {
+  "id": "sky",
+  "files": {
+   "color": "sky.svg",
+   "white": "sky-white.svg",
+   "black": "sky-black.svg"
+  },
+  "aspect": 1.6343,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#de00b6",
+    0.18
+   ],
+   [
+    "#ff0064",
+    0.18
+   ],
+   [
+    "#ff7506",
+    0.12
+   ],
+   [
+    "#ff5119",
+    0.11
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "image",
+   "mono-source"
+  ]
+ },
+ "snowflake": {
+  "id": "snowflake",
+  "files": {
+   "color": "snowflake.svg",
+   "white": "snowflake-white.svg",
+   "black": "snowflake-black.svg"
+  },
+  "aspect": 4.2216,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#29b5e8",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "sofi": {
+  "id": "sofi",
+  "files": {
+   "color": "sofi.svg",
+   "white": "sofi-white.svg",
+   "black": "sofi-black.svg"
+  },
+  "aspect": 3.7825,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00a2c7",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "softbank": {
+  "id": "softbank",
+  "files": {
+   "color": "softbank.svg",
+   "white": "softbank-white.svg",
+   "black": "softbank-black.svg"
+  },
+  "aspect": 6.7778,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "black",
+  "inks": [
+   [
+    "#474747",
+    0.55
+   ],
+   [
+    "#babcbe",
+    0.45
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "solera": {
+  "id": "solera",
+  "files": {
+   "color": "solera.svg",
+   "white": "solera-white.svg",
+   "black": "solera-black.svg"
+  },
+  "aspect": 8.2156,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#2e2f78",
+    0.7
+   ],
+   [
+    "#5e2d80",
+    0.3
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "sony": {
+  "id": "sony",
+  "files": {
+   "color": "sony.svg",
+   "white": "sony-white.svg",
+   "black": "sony-black.svg"
+  },
+  "aspect": 5.6738,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "sparco": {
+  "id": "sparco",
+  "files": {
+   "color": "sparco.svg",
+   "white": "sparco-white.svg",
+   "black": "sparco-black.svg"
+  },
+  "aspect": 3.7915,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#001689",
+    0.97
+   ],
+   [
+    "#7f8ac4",
+    0.02
+   ],
+   [
+    "#4051a6",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge"
+  ]
+ },
+ "specialized": {
+  "id": "specialized",
+  "files": {
+   "color": "specialized.svg",
+   "white": "specialized-white.svg",
+   "black": "specialized-black.svg"
+  },
+  "aspect": 9.6386,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1a1a1a",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "spotify": {
+  "id": "spotify",
+  "files": {
+   "color": "spotify.svg",
+   "white": "spotify-white.svg",
+   "black": "spotify-black.svg",
+   "mark": "spotify-mark.svg",
+   "markWhite": "spotify-mark-white.svg",
+   "markBlack": "spotify-mark-black.svg"
+  },
+  "aspect": 4.1667,
+  "markAspect": 1,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#1ed760",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "color",
+  "markOnLight": "black"
+ },
+ "standardchartered": {
+  "id": "standardchartered",
+  "files": {
+   "color": "standardchartered.svg",
+   "white": "standardchartered-white.svg",
+   "black": "standardchartered-black.svg",
+   "reversed": "standardchartered-reversed.svg"
+  },
+  "aspect": 2.5479,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#525355",
+    0.4
+   ],
+   [
+    "#0473ea",
+    0.35
+   ],
+   [
+    "#38d200",
+    0.25
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "stc": {
+  "id": "stc",
+  "files": {
+   "color": "stc.svg",
+   "white": "stc-white.svg",
+   "black": "stc-black.svg"
+  },
+  "aspect": 2.0025,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#4f008c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "stephens": {
+  "id": "stephens",
+  "files": {
+   "color": "stephens.svg",
+   "white": "stephens-white.svg",
+   "black": "stephens-black.svg"
+  },
+  "aspect": 3.7665,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#ffffff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "stripe": {
+  "id": "stripe",
+  "files": {
+   "color": "stripe.svg",
+   "white": "stripe-white.svg",
+   "black": "stripe-black.svg"
+  },
+  "aspect": 2.4024,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#635bff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "subaru": {
+  "id": "subaru",
+  "files": {
+   "color": "subaru.svg",
+   "white": "subaru-white.svg",
+   "black": "subaru-black.svg"
+  },
+  "aspect": 7.3704,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "synopsys": {
+  "id": "synopsys",
+  "files": {
+   "color": "synopsys.svg",
+   "white": "synopsys-white.svg",
+   "black": "synopsys-black.svg"
+  },
+  "aspect": 4.6017,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#573885",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "tagheuer": {
+  "id": "tagheuer",
+  "files": {
+   "color": "tagheuer.svg",
+   "white": "tagheuer-white.svg",
+   "black": "tagheuer-black.svg"
+  },
+  "aspect": 1.1561,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#eb192e",
+    0.43
+   ],
+   [
+    "#008c5c",
+    0.39
+   ],
+   [
+    "#000000",
+    0.18
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "taittinger": {
+  "id": "taittinger",
+  "files": {
+   "color": "taittinger.ui.png",
+   "white": "taittinger-white.ui.png",
+   "black": "taittinger-black.ui.png"
+  },
+  "aspect": 9.4301,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0c0c0c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ },
+ "teamviewer": {
+  "id": "teamviewer",
+  "files": {
+   "color": "teamviewer.svg",
+   "white": "teamviewer-white.svg",
+   "black": "teamviewer-black.svg"
+  },
+  "aspect": 7.4766,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#050a52",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "technogym": {
+  "id": "technogym",
+  "files": {
+   "color": "technogym.svg",
+   "white": "technogym-white.svg",
+   "black": "technogym-black.svg"
+  },
+  "aspect": 3.5477,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.91
+   ],
+   [
+    "#7a710b",
+    0.05
+   ],
+   [
+    "#3d3806",
+    0.05
+   ]
+  ],
+  "knocks": [
+   "#f4e116",
+   "#b7a811"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [
+   "merge"
+  ]
+ },
+ "telefonica": {
+  "id": "telefonica",
+  "files": {
+   "color": "telefonica.svg",
+   "white": "telefonica-white.svg",
+   "black": "telefonica-black.svg"
+  },
+  "aspect": 4.1667,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0066ff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "tenneco": {
+  "id": "tenneco",
+  "files": {
+   "color": "tenneco.svg",
+   "white": "tenneco-white.svg",
+   "black": "tenneco-black.svg"
+  },
+  "aspect": 6.1776,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#233e94",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "theory": {
+  "id": "theory",
+  "files": {
+   "color": "theory.svg",
+   "white": "theory-white.svg",
+   "black": "theory-black.svg"
+  },
+  "aspect": 4.2095,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "tiktok": {
+  "id": "tiktok",
+  "files": {
+   "color": "tiktok.svg",
+   "white": "tiktok-white.svg",
+   "black": "tiktok-black.svg",
+   "mark": "tiktok-mark.svg",
+   "markWhite": "tiktok-mark-white.svg",
+   "markBlack": "tiktok-mark-black.svg"
+  },
+  "aspect": 3.4335,
+  "markAspect": 0.885,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [
+   "#00f2ea",
+   "#ff004f"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "tmobile": {
+  "id": "tmobile",
+  "files": {
+   "color": "tmobile.svg",
+   "white": "tmobile-white.svg",
+   "black": "tmobile-black.svg",
+   "mark": "tmobile-mark.svg",
+   "markWhite": "tmobile-mark-white.svg",
+   "markBlack": "tmobile-mark-black.svg"
+  },
+  "aspect": 4.8415,
+  "markAspect": 1,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e20074",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ],
+  "markOnDark": "color",
+  "markOnLight": "color"
+ },
+ "tommyhilfiger": {
+  "id": "tommyhilfiger",
+  "files": {
+   "color": "tommyhilfiger.svg",
+   "white": "tommyhilfiger-white.svg",
+   "black": "tommyhilfiger-black.svg",
+   "reversed": "tommyhilfiger-reversed.svg"
+  },
+  "aspect": 17.9775,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#02154e",
+    0.91
+   ],
+   [
+    "#d61233",
+    0.09
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge",
+   "auto-reversed"
+  ]
+ },
+ "totalenergies": {
+  "id": "totalenergies",
+  "files": {
+   "color": "totalenergies.svg",
+   "white": "totalenergies-white.svg",
+   "black": "totalenergies-black.svg"
+  },
+  "aspect": 1.3734,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#fe0201",
+    0.48
+   ],
+   [
+    "#3156fd",
+    0.13
+   ],
+   [
+    "#0186f5",
+    0.09
+   ],
+   [
+    "#fed700",
+    0.05
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "toyota": {
+  "id": "toyota",
+  "files": {
+   "color": "toyota.svg",
+   "white": "toyota-white.svg",
+   "black": "toyota-black.svg",
+   "mark": "toyota-mark.svg",
+   "markWhite": "toyota-mark-white.svg",
+   "markBlack": "toyota-mark-black.svg"
+  },
+  "aspect": 6.0606,
+  "markAspect": 1.5458,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#eb0a1e",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "toyotagazooracing": {
+  "id": "toyotagazooracing",
+  "files": {
+   "color": "toyotagazooracing.svg",
+   "white": "toyotagazooracing-white.svg",
+   "black": "toyotagazooracing-black.svg",
+   "reversed": "toyotagazooracing-reversed.svg"
+  },
+  "aspect": 12.9032,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#090909",
+    0.75
+   ],
+   [
+    "#ff0000",
+    0.22
+   ],
+   [
+    "#848484",
+    0.01
+   ],
+   [
+    "#474747",
+    0.01
+   ]
+  ],
+  "knocks": [
+   "#ffffff",
+   "#c2c2c2"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge"
+  ],
+  "keepColor": true
+ },
+ "tsmc": {
+  "id": "tsmc",
+  "files": {
+   "color": "tsmc.svg",
+   "white": "tsmc-white.svg",
+   "black": "tsmc-black.svg"
+  },
+  "aspect": 3.9702,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e60012",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "tudor": {
+  "id": "tudor",
+  "files": {
+   "color": "tudor.svg",
+   "white": "tudor-white.svg",
+   "black": "tudor-black.svg",
+   "reversed": "tudor-reversed.svg"
+  },
+  "aspect": 1.7834,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.7
+   ],
+   [
+    "#be0100",
+    0.3
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "twgai": {
+  "id": "twgai",
+  "files": {
+   "color": "twgai.svg",
+   "white": "twgai-white.svg",
+   "black": "twgai-black.svg"
+  },
+  "aspect": 3.9163,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#241f21",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "twitch": {
+  "id": "twitch",
+  "files": {
+   "color": "twitch.svg",
+   "white": "twitch-white.svg",
+   "black": "twitch-black.svg",
+   "mark": "twitch-mark.svg",
+   "markWhite": "twitch-mark-white.svg",
+   "markBlack": "twitch-mark-black.svg"
+  },
+  "aspect": 3.0019,
+  "markAspect": 0.8569,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#9146ff",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": [],
+  "markOnDark": "color",
+  "markOnLight": "color"
+ },
+ "uber": {
+  "id": "uber",
+  "files": {
+   "color": "uber.svg",
+   "white": "uber-white.svg",
+   "black": "uber-black.svg"
+  },
+  "aspect": 2.8829,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#010202",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "ubs": {
+  "id": "ubs",
+  "files": {
+   "color": "ubs.svg",
+   "white": "ubs-white.svg",
+   "black": "ubs-black.svg",
+   "reversed": "ubs-reversed.svg"
+  },
+  "aspect": 2.7604,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e60000",
+    0.59
+   ],
+   [
+    "#000000",
+    0.41
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "uchicagomedicine": {
+  "id": "uchicagomedicine",
+  "files": {
+   "color": "uchicagomedicine.svg",
+   "white": "uchicagomedicine-white.svg",
+   "black": "uchicagomedicine-black.svg"
+  },
+  "aspect": 2.9153,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#8b0021",
+    0.62
+   ],
+   [
+    "#231f20",
+    0.38
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "ukg": {
+  "id": "ukg",
+  "files": {
+   "color": "ukg.svg",
+   "white": "ukg-white.svg",
+   "black": "ukg-black.svg"
+  },
+  "aspect": 2.5237,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#005151",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "underarmour": {
+  "id": "underarmour",
+  "files": {
+   "color": "underarmour.svg",
+   "white": "underarmour-white.svg",
+   "black": "underarmour-black.svg"
+  },
+  "aspect": 1.7134,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "unicredit": {
+  "id": "unicredit",
+  "files": {
+   "color": "unicredit.svg",
+   "white": "unicredit-white.svg",
+   "black": "unicredit-black.svg",
+   "reversed": "unicredit-reversed.svg"
+  },
+  "aspect": 5.1688,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    0.73
+   ],
+   [
+    "#e2001a",
+    0.27
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "united": {
+  "id": "united",
+  "files": {
+   "color": "united.svg",
+   "white": "united-white.svg",
+   "black": "united-black.svg"
+  },
+  "aspect": 5.5172,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1414d2",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "ups": {
+  "id": "ups",
+  "files": {
+   "color": "ups.svg",
+   "white": "ups-white.svg",
+   "black": "ups-black.svg"
+  },
+  "aspect": 0.8406,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#fab80a",
+    1
+   ]
+  ],
+  "knocks": [
+   "#301506"
+  ],
+  "single": false,
+  "badge": true,
+  "flags": []
+ },
+ "vacheronconstantin": {
+  "id": "vacheronconstantin",
+  "files": {
+   "color": "vacheronconstantin.svg",
+   "white": "vacheronconstantin-white.svg",
+   "black": "vacheronconstantin-black.svg",
+   "mark": "vacheronconstantin-mark.svg",
+   "markWhite": "vacheronconstantin-mark-white.svg",
+   "markBlack": "vacheronconstantin-mark-black.svg"
+  },
+  "aspect": 12.9593,
+  "markAspect": 1,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#412c17",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "valarian": {
+  "id": "valarian",
+  "files": {
+   "color": "valarian.svg",
+   "white": "valarian-white.svg",
+   "black": "valarian-black.svg",
+   "mark": "valarian-mark.svg",
+   "markWhite": "valarian-mark-white.svg",
+   "markBlack": "valarian-mark-black.svg"
+  },
+  "aspect": 3.2787,
+  "markAspect": 0.7919,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0e0e0f",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "valvoline": {
+  "id": "valvoline",
+  "files": {
+   "color": "valvoline.svg",
+   "white": "valvoline-white.svg",
+   "black": "valvoline-black.svg",
+   "reversed": "valvoline-reversed.svg"
+  },
+  "aspect": 1.4719,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#002169",
+    0.33
+   ],
+   [
+    "#0082ca",
+    0.33
+   ],
+   [
+    "#e1251b",
+    0.33
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "merge",
+   "auto-reversed"
+  ]
+ },
+ "vastdata": {
+  "id": "vastdata",
+  "files": {
+   "color": "vastdata.svg",
+   "white": "vastdata-white.svg",
+   "black": "vastdata-black.svg",
+   "reversed": "vastdata-reversed.svg"
+  },
+  "aspect": 4.028,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0f0f0f",
+    0.85
+   ],
+   [
+    "#29b8ff",
+    0.15
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "velo": {
+  "id": "velo",
+  "files": {
+   "color": "velo.svg",
+   "white": "velo-white.svg",
+   "black": "velo-black.svg"
+  },
+  "aspect": 3.9604,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#171a1c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "vercel": {
+  "id": "vercel",
+  "files": {
+   "color": "vercel.svg",
+   "white": "vercel-white.svg",
+   "black": "vercel-black.svg"
+  },
+  "aspect": 5,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "verizon": {
+  "id": "verizon",
+  "files": {
+   "color": "verizon.svg",
+   "white": "verizon-white.svg",
+   "black": "verizon-black.svg"
+  },
+  "aspect": 4.4568,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#f50a23",
+    0.97
+   ],
+   [
+    "#f57621",
+    0.02
+   ],
+   [
+    "#f5a220",
+    0.01
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "viagogo": {
+  "id": "viagogo",
+  "files": {
+   "color": "viagogo.svg",
+   "white": "viagogo-white.svg",
+   "black": "viagogo-black.svg",
+   "reversed": "viagogo-reversed.svg"
+  },
+  "aspect": 3.5625,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "black",
+  "inks": [
+   [
+    "#4c5055",
+    0.66
+   ],
+   [
+    "#89cf28",
+    0.34
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded",
+   "auto-reversed"
+  ]
+ },
+ "viatris": {
+  "id": "viatris",
+  "files": {
+   "color": "viatris.svg",
+   "white": "viatris-white.svg",
+   "black": "viatris-black.svg",
+   "reversed": "viatris-reversed.svg"
+  },
+  "aspect": 3.7647,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#2a276e",
+    0.71
+   ],
+   [
+    "#f1cb14",
+    0.15
+   ],
+   [
+    "#703e97",
+    0.15
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "visa": {
+  "id": "visa",
+  "files": {
+   "color": "visa.svg",
+   "white": "visa-white.svg",
+   "black": "visa-black.svg"
+  },
+  "aspect": 3.0829,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#1434cb",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "visitqatar": {
+  "id": "visitqatar",
+  "files": {
+   "color": "visitqatar.svg",
+   "white": "visitqatar-white.svg",
+   "black": "visitqatar-black.svg",
+   "reversed": "visitqatar-reversed.svg"
+  },
+  "aspect": 1.8441,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00627b",
+    0.96
+   ],
+   [
+    "#c7711b",
+    0.02
+   ],
+   [
+    "#7d002a",
+    0.02
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "vistajet": {
+  "id": "vistajet",
+  "files": {
+   "color": "vistajet.svg",
+   "white": "vistajet-white.svg",
+   "black": "vistajet-black.svg"
+  },
+  "aspect": 5.4237,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#747678",
+    0.82
+   ],
+   [
+    "#c60c30",
+    0.18
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "vodafone": {
+  "id": "vodafone",
+  "files": {
+   "color": "vodafone.svg",
+   "white": "vodafone-white.svg",
+   "black": "vodafone-black.svg"
+  },
+  "aspect": 4.0302,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#e60000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "volkswagen": {
+  "id": "volkswagen",
+  "files": {
+   "color": "volkswagen.svg",
+   "white": "volkswagen-white.svg",
+   "black": "volkswagen-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#001e50",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "volvo": {
+  "id": "volvo",
+  "files": {
+   "color": "volvo.svg",
+   "white": "volvo-white.svg",
+   "black": "volvo-black.svg",
+   "mark": "volvo-mark.svg",
+   "markWhite": "volvo-mark-white.svg",
+   "markBlack": "volvo-mark-black.svg"
+  },
+  "aspect": 12.9032,
+  "markAspect": 1,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "whatsapp": {
+  "id": "whatsapp",
+  "files": {
+   "color": "whatsapp.svg",
+   "white": "whatsapp-white.svg",
+   "black": "whatsapp-black.svg"
+  },
+  "aspect": 1.0006,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "black",
+  "inks": [
+   [
+    "#02e677",
+    1
+   ]
+  ],
+  "knocks": [
+   "#f6fefa"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "whoop": {
+  "id": "whoop",
+  "files": {
+   "color": "whoop.svg",
+   "white": "whoop-white.svg",
+   "black": "whoop-black.svg"
+  },
+  "aspect": 6.3426,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "wilkinsonsword": {
+  "id": "wilkinsonsword",
+  "files": {
+   "color": "wilkinsonsword.svg",
+   "white": "wilkinsonsword-white.svg",
+   "black": "wilkinsonsword-black.svg"
+  },
+  "aspect": 2.5078,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "wise": {
+  "id": "wise",
+  "files": {
+   "color": "wise.svg",
+   "white": "wise-white.svg",
+   "black": "wise-black.svg"
+  },
+  "aspect": 4.3866,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#163300",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "workday": {
+  "id": "workday",
+  "files": {
+   "color": "workday.svg",
+   "white": "workday-white.svg",
+   "black": "workday-black.svg",
+   "reversed": "workday-reversed.svg"
+  },
+  "aspect": 2.0802,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0057ae",
+    0.73
+   ],
+   [
+    "#fc5b05",
+    0.27
+   ]
+  ],
+  "knocks": [],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "xbox": {
+  "id": "xbox",
+  "files": {
+   "color": "xbox.svg",
+   "white": "xbox-white.svg",
+   "black": "xbox-black.svg",
+   "mark": "xbox-mark.svg",
+   "markWhite": "xbox-mark-white.svg",
+   "markBlack": "xbox-mark-black.svg"
+  },
+  "aspect": 1.2559,
+  "markAspect": 0.9994,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "xerox": {
+  "id": "xerox",
+  "files": {
+   "color": "xerox.svg",
+   "white": "xerox-white.svg",
+   "black": "xerox-black.svg"
+  },
+  "aspect": 4.5714,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#d40e2a",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "xiaomi": {
+  "id": "xiaomi",
+  "files": {
+   "color": "xiaomi.svg",
+   "white": "xiaomi-white.svg",
+   "black": "xiaomi-black.svg"
+  },
+  "aspect": 1,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff6900",
+    1
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": []
+ },
+ "xmtrading": {
+  "id": "xmtrading",
+  "files": {
+   "color": "xmtrading.svg",
+   "white": "xmtrading-white.svg",
+   "black": "xmtrading-black.svg"
+  },
+  "aspect": 7.8049,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "yeti": {
+  "id": "yeti",
+  "files": {
+   "color": "yeti.svg",
+   "white": "yeti-white.svg",
+   "black": "yeti-black.svg"
+  },
+  "aspect": 3.653,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#00263c",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "youtube": {
+  "id": "youtube",
+  "files": {
+   "color": "youtube.svg",
+   "white": "youtube-white.svg",
+   "black": "youtube-black.svg",
+   "reversed": "youtube-reversed.svg"
+  },
+  "aspect": 4.6377,
+  "markAspect": null,
+  "mode": "knock",
+  "onDark": "reversed",
+  "onLight": "color",
+  "inks": [
+   [
+    "#ff0033",
+    0.53
+   ],
+   [
+    "#000000",
+    0.47
+   ]
+  ],
+  "knocks": [
+   "#ffffff"
+  ],
+  "single": false,
+  "badge": false,
+  "flags": [
+   "auto-reversed"
+  ]
+ },
+ "zcg": {
+  "id": "zcg",
+  "files": {
+   "color": "zcg.svg",
+   "white": "zcg-white.svg",
+   "black": "zcg-black.svg"
+  },
+  "aspect": 2.7964,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#111111",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "was-padded"
+  ]
+ },
+ "zenith": {
+  "id": "zenith",
+  "files": {
+   "color": "zenith.svg",
+   "white": "zenith-white.svg",
+   "black": "zenith-black.svg",
+   "mark": "zenith-mark.svg",
+   "markWhite": "zenith-mark-white.svg",
+   "markBlack": "zenith-mark-black.svg"
+  },
+  "aspect": 2.6891,
+  "markAspect": 1.0512,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [],
+  "markOnDark": "white",
+  "markOnLight": "color"
+ },
+ "zoom": {
+  "id": "zoom",
+  "files": {
+   "color": "zoom.svg",
+   "white": "zoom-white.svg",
+   "black": "zoom-black.svg"
+  },
+  "aspect": 4.3956,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0b5cff",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "zoox": {
+  "id": "zoox",
+  "files": {
+   "color": "zoox.svg",
+   "white": "zoox-white.svg",
+   "black": "zoox-black.svg"
+  },
+  "aspect": 5.5172,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "white",
+  "onLight": "color",
+  "inks": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": [
+   "box"
+  ]
+ },
+ "zscaler": {
+  "id": "zscaler",
+  "files": {
+   "color": "zscaler.svg",
+   "white": "zscaler-white.svg",
+   "black": "zscaler-black.svg"
+  },
+  "aspect": 4.6512,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#0076be",
+    1
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "badge": false,
+  "flags": []
+ },
+ "zyn": {
+  "id": "zyn",
+  "files": {
+   "color": "zyn.ui.png",
+   "white": "zyn-white.ui.png",
+   "black": "zyn-black.ui.png"
+  },
+  "aspect": 2.4151,
+  "markAspect": null,
+  "mode": "flat",
+  "onDark": "color",
+  "onLight": "color",
+  "inks": [
+   [
+    "#249ce4",
+    0.97
+   ]
+  ],
+  "knocks": [],
+  "single": true,
+  "flags": [
+   "raster"
+  ],
+  "raster": true
+ }
+}

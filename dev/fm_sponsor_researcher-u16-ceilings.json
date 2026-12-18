@@ -1,0 +1,158 @@
+{
+"googlegemini": [
+90,
+120
+],
+"aws": [
+80,
+110
+],
+"amazon": [
+80,
+100
+],
+"nvidia": [
+80,
+100
+],
+"openai": [
+80,
+100
+],
+"salesforce": [
+60,
+80
+],
+"ibm": [
+60,
+80
+],
+"lenovo": [
+70,
+85
+],
+"dell": [
+45,
+70
+],
+"cisco": [
+40,
+65
+],
+"sap": [
+45,
+65
+],
+"qualcomm": [
+45,
+65
+],
+"intel": [
+45,
+60
+],
+"amd": [
+45,
+60
+],
+"americanexpress": [
+70,
+90
+],
+"jpmorgan": [
+60,
+90
+],
+"chase": [
+60,
+80
+],
+"santander": [
+60,
+80
+],
+"hsbc": [
+50,
+75
+],
+"barclays": [
+50,
+65
+],
+"citi": [
+40,
+65
+],
+"ubs": [
+45,
+60
+],
+"paypal": [
+40,
+60
+],
+"standardchartered": [
+40,
+55
+],
+"shell": [
+60,
+85
+],
+"adnoc": [
+40,
+80
+],
+"bp": [
+45,
+65
+],
+"totalenergies": [
+40,
+60
+],
+"maaden": [
+40,
+60
+],
+"stc": [
+45,
+65
+],
+"eand": [
+45,
+65
+],
+"louisvuitton": [
+80,
+100
+],
+"kering": [
+60,
+75
+],
+"emirates": [
+70,
+85
+],
+"qatarairways": [
+60,
+80
+],
+"cocacola": [
+60,
+80
+],
+"heineken": [
+80,
+90
+],
+"adidas": [
+60,
+75
+],
+"cognizant": [
+40,
+55
+]
+}

@@ -1,0 +1,12 @@
+{
+  "vertexCount": 35664,
+  "triCount": 47888,
+  "droppedHead": 33695,
+  "droppedFeet": 10848,
+  "byteLengths": {
+    "pos": 427968,
+    "uv0": 285312,
+    "reg": 35664,
+    "idx": 574656
+  }
+}

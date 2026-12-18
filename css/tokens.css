@@ -1,0 +1,25 @@
+/* F1 26 design tokens. Owned by root. Every screen and the HUD use these; do not redefine them elsewhere. */
+@import url('https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,600;1,700&display=swap');
+:root {
+  --font-display: 'Saira Condensed', 'Titillium Web', sans-serif;   /* titles, big numbers, 24px+ */
+  --font-body: 'Titillium Web', system-ui, sans-serif;              /* everything else, HUD included */
+  --c-bg: #0b0b0f;            /* page background (carbon black) */
+  --c-bg-2: #15151e;          /* broadcast panel base (F1 timing graphics) */
+  --c-surface: rgba(21, 21, 30, 0.88);
+  --c-surface-2: #1f1f2b;
+  --c-border: rgba(255, 255, 255, 0.12);
+  --c-text: #ffffff;
+  --c-text-2: #c8c8d2;
+  --c-muted: #8e8ea0;
+  --c-red: #e10600;           /* primary accent */
+  --c-red-hover: #ff1e14;
+  --c-purple: #b138dd;        /* session best */
+  --c-green: #2bd65a;         /* personal best, green flag */
+  --c-yellow: #ffd400;        /* slower, yellow flag */
+  --c-soft: #ff3333; --c-medium: #ffd400; --c-hard: #f4f4f4; --c-inter: #3ecf5a; --c-wet: #2d7dff;   /* Pirelli compound colors */
+  --text-xs: 12px; --text-sm: 14px; --text-base: 16px; --text-lg: 20px; --text-xl: 28px; --text-2xl: 40px; --text-3xl: 64px;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-12: 48px;
+  --radius: 6px; --radius-lg: 12px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --t-ui: 180ms var(--ease);
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}

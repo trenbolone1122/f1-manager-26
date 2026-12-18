@@ -1,0 +1,42 @@
+[
+  {
+    "name": "hero_chase",
+    "js": "window.__dev.set('quality', 'high'); window.__dev.set('team', 'ferrari'); window.__dev.set('livery', false); window.__dev.set('wet', 0.0); window.__dev.set('rain', 0.0); window.__dev.set('tarmacWet', 0.30); window.__dev.set('brake', 0.0); window.__dev.set('rainLight', false); window.__dev.set('wheelCover', true); window.__dev.set('speed', 0); window.__dev.set('compound', 'S'); window.__dev.set('toneMapping', 'agx'); window.__dev.cam([0, 1.38, -5.3], [0, 0.78, 3.2], 56);",
+    "wait": 250
+  },
+  {
+    "name": "hero_front34",
+    "js": "window.__dev.set('team', 'ferrari'); window.__dev.set('livery', true); window.__dev.set('wet', 0.0); window.__dev.set('rain', 0.0); window.__dev.set('compound', 'S'); window.__dev.cam([2.95, 1.02, 3.35], [0, 0.44, 0.05], 44);",
+    "wait": 220
+  },
+  {
+    "name": "closeup_paint",
+    "js": "window.__dev.set('team', 'mercedes'); window.__dev.set('livery', false); window.__dev.set('wet', 0.0); window.__dev.set('rain', 0.0); window.__dev.cam([1.42, 0.94, 1.15], [0.22, 0.56, 0.50], 30);",
+    "wait": 200
+  },
+  {
+    "name": "closeup_carbon",
+    "js": "window.__dev.set('team', 'ferrari'); window.__dev.set('livery', false); window.__dev.set('rainLight', true); window.__dev.cam([-1.25, 0.96, -2.85], [-0.12, 0.66, -1.96], 32);",
+    "wait": 200
+  },
+  {
+    "name": "closeup_tyre",
+    "js": "window.__dev.set('rainLight', false); window.__dev.set('wheelCover', true); window.__dev.set('compound', 'S'); window.__dev.set('wet', 0.0); window.__dev.set('rain', 0.0); window.__dev.set('brake', 0.0); window.__dev.cam([1.52, 0.44, 2.38], [0.76, 0.36, 1.75], 32);",
+    "wait": 200
+  },
+  {
+    "name": "closeup_tyre_wet",
+    "js": "window.__dev.set('wheelCover', true); window.__dev.set('compound', 'I'); window.__dev.set('wet', 0.88); window.__dev.set('rain', 0.85); window.__dev.cam([1.38, 0.66, 2.66], [0.74, 0.37, 1.76], 32);",
+    "wait": 200
+  },
+  {
+    "name": "closeup_brake",
+    "js": "window.__dev.set('wet', 0.0); window.__dev.set('rain', 0.0); window.__dev.set('compound', 'S'); window.__dev.set('wheelCover', false); window.__dev.set('brake', 0.90); window.__dev.cam([1.50, 0.38, 1.98], [0.74, 0.35, 1.75], 24);",
+    "wait": 200
+  },
+  {
+    "name": "closeup_rain_beads",
+    "js": "window.__dev.set('wheelCover', true); window.__dev.set('brake', 0.0); window.__dev.set('team', 'redbull'); window.__dev.set('livery', false); window.__dev.set('wet', 0.90); window.__dev.set('rain', 0.88); window.__dev.set('speed', 32); window.__dev.cam([0.92, 0.94, 1.28], [0.16, 0.72, 0.34], 32);",
+    "wait": 220
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "t": 3.5,
+    "cam": "chase",
+    "name": "spa_night_dry_chase",
+    "js": "const d = window.__drive, L = d.world.path.length, sky = d.view.look.sky; d.world.body.place(L - 130, 0, 39); d.world.body.damage = 0; d.world.body.steerAngle = 0; d.world.setWeather({ rain: 0, wet: 0 }); d.view.weather.state.init = false; d.view.setCamera('chase'); d.freeze = true; sky.setPreset('night'); console.warn('[drive sky-diag]', JSON.stringify({ shot: 'spa_night_dry_chase', preset: sky.preset, nightFactor: +sky.nightFactor.toFixed(3), exposure: +sky.exposure.toFixed(3), sunI: +sky.sun.intensity.toFixed(3), ambI: +sky.ambient.intensity.toFixed(3) }));"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "spa_night_dry_cockpit"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "spa_night_dry_eau_rouge_chase",
+    "js": "const d = window.__drive; d.world.body.place(900, 0, 39); d.world.body.damage = 0; d.world.body.steerAngle = 0; d.view.setCamera('chase');"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "spa_night_dry_kemmel_forest_chase",
+    "js": "const d = window.__drive; d.world.body.place(2260, 0, 39); d.world.body.damage = 0; d.world.body.steerAngle = 0; d.view.setCamera('chase');"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "spa_night_heavy_rain_chase",
+    "js": "const d = window.__drive, L = d.world.path.length, sky = d.view.look.sky; d.world.body.place(L - 130, 0, 39); d.world.body.damage = 0; d.world.body.steerAngle = 0; d.world.setWeather({ rain: 0.8, wet: 0.88 }); d.view.weather.state.init = false; d.view.setCamera('chase'); console.warn('[drive sky-diag]', JSON.stringify({ shot: 'spa_night_heavy_rain_chase', preset: sky.preset, nightFactor: +sky.nightFactor.toFixed(3), rain: d.world.weather.rain, wet: d.world.weather.wet }));"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "spa_night_heavy_rain_cockpit"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "spa_night_heavy_rain_kemmel_chase",
+    "js": "const d = window.__drive; d.world.body.place(2260, 0, 39); d.world.body.damage = 0; d.world.body.steerAngle = 0; d.view.setCamera('chase');"
+  }
+]

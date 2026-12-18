@@ -1,0 +1,1711 @@
+{{Short description|Junior open-wheel racing championship}}
+
+{{Motorsport season
+| series = E4 Championship
+| title = [[E4 Championship]] 
+| previous = 2025
+| year =2026}}
+
+The '''2026 E4 Championship''' was the fourth season of the [[E4 Championship]] (previously titled Euro 4 Championship). It was a multi-event [[Motorsport#Motor racing|motor racing]] championship for [[Open-wheel car|open wheel]], [[Formula racing|formula racing cars]] regulated according to [[Fédération Internationale de l'Automobile|FIA]] [[Formula 4]] regulations, run by [[Automobile Club d'Italia|ACI Sport]] and WSK Promotion. The championship uses [[Tatuus F4-T421]] chassis.
+
+== Teams and drivers ==
+{|
+|
+{| class="wikitable" style="font-size: 85%"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Class
+! Rounds
+|-
+|rowspan=10| {{flagicon|ITA}} [[Prema Racing]]
+| 1
+| {{flagicon|ESP}} Christian Costoya<ref>{{Cite web |title=Costoya to make full-time F4 debut with PREMA Racing|url=https://premaracing.com/en/news/19682-promising-spaniard-set-for-full-2026-formula-4-programme|website=[[Prema Racing]]|date=12 February 2026|access-date=12 February 2026|language=en}}</ref>
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 4
+| {{flagicon|GBR}} Roman Kamyab 
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 5
+| {{flagicon|ITA}} Filippo Sala 
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 3
+|-
+| 10
+| {{flagicon|TUR}} [[Alp Aksoy]]<ref>{{Cite web |date=15 December 2025|title=Former PREMA karting driver set for car racing debut |url=https://premaracing.com/en/news/19653-former-prema-karting-driver-set-for-car-racing-debut |access-date=17 December 2025|website=[[Prema Racing]]|language=en}}</ref>
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 12
+| {{flagicon|BRA}} [[Vicky Farfus]]
+|style="text-align:center"| {{motorsport class|Rookie}} {{motorsport class|Woman trophy}}
+| 3
+|-
+| 19
+| {{flagicon|ITA}} [[Niccolò Maccagnani]]<ref>{{Cite web |date=2025-12-15 |title=15-year-old Italian set for Italian F4, E4 efforts |url=https://premaracing.com/en/news/19676-15-year-old-italian-set-for-2026-italian-f4-e4-efforts |access-date=2025-12-17 |website=[[Prema Racing]]|language=en}}</ref>
+|
+| 1–2
+|-
+| 27
+| {{flagicon|UKR}} [[Oleksandr Bondarev]]<ref>{{Cite web |date=17 December 2025|title=Ukrainian racer returns to F4 after learning year |url=https://premaracing.com/en/news/19662-ukrainian-racer-returns-to-f4-after-learning-year |access-date=17 December 2025|website=[[Prema Racing]]|language=en}}</ref>
+|
+| 1–2
+|-
+| 69
+| {{flagicon|ITA}} {{Tooltip|Kingsley Zheng|Mandarin name: Zheng Kwan Ho}}<ref>{{Cite web |date=19 December 2025|title=PREMA, Zheng join forces for 2026 F4 season |url=https://premaracing.com/en/news/19678-prema-zheng-join-forces-for-2026-f4-season |access-date=19 December 2025|website=[[Prema Racing]]|language=en}}</ref>{{efn|Zheng is a Chinese driver competing under an Italian licence.<ref name="MisanoList">{{cite web|url=https://www.acisport.it/public/2026/pdf/F4/2026_8289System.String[]//Elenco_verificati_misano_10052026_verificati_if4c.pdf|title=IF4C Elenco Verificati Misano 2026|website=[[ACI Sport]]|date=10 May 2026|access-date=21 May 2026}}</ref>}}
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 73
+| {{flagicon|BGR}} Lyuboslav Ruykov
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 3
+|-
+| 98
+| {{flagicon|CHE}} Georgiy Zasov
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+|rowspan=3 nowrap| {{flagicon|NED}} [[Van Amersfoort Racing]]
+| 3
+| {{flagicon|POL}} [[Aleksander Ruta]]<ref>{{Cite web |title=Van Amersfoort Racing continues with Alex Ruta for 2026 Formula 4 programme|url=https://www.vanamersfoortracing.nl/news/2026/van-amersfoort-racing-continues-with-alex-ruta-for-2026-formula-4-programme/|access-date=2026-01-20 |website=[[Van Amersfoort Racing]]|language=en}}</ref>
+|
+| All
+|-
+| 53
+| {{flagicon|BRA}} Pedro Lima<ref>{{Cite web |title=Pedro Lima joins Van Amersfoort Racing for full Formula 4 Campaign |url=https://www.vanamersfoortracing.nl/news/2025/pedro-lima-joins-van-amersfoort-racing-for-full-formula-4-campaign/ |access-date=2025-12-19 |website=[[Van Amersfoort Racing]]|language=en}}</ref>
+|
+| All
+|-
+| 87
+| {{flagicon|GBR}} [[Thomas Bearman]]<ref>{{Cite web |title=Van Amersfoort Racing welcomes Thomas Bearman to its Formula 4 programme |url=https://www.vanamersfoortracing.nl/news/2026/van-amersfoort-racing-welcomes-thomas-bearman-to-its-formula-4-programme/ |access-date=2026-01-19 |website=[[Van Amersfoort Racing]]|language=en}}</ref>
+|
+| All
+|-
+|rowspan=5| {{flagicon|DEU}} [[PHM Racing]]
+| 6
+| {{flagicon|MCO}} Oscar Repetto{{efn|Repetto is a New Zealand and Monégasque driver competing under a Monégasque licence.}}
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 28
+| {{flagicon|ITA}} Iacopo Martinese
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 1–2
+|-
+| 40
+| {{flagicon|USA}} Andre Rodriguez
+|
+| 1–2
+|-
+| 47
+| {{flagicon|EST}} Roland Kuklane
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 81
+| {{flagicon|ITA}} Alexander Chartier{{efn|Chartier is a Canadian driver competing under an Italian licence.}}
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 1
+|-
+|rowspan=8| {{flagicon|DEU}} [[US Racing]]
+| 7
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+|
+| All
+|-
+| 9
+| {{flagicon|ESP}} [[Edu Robinson]]
+|
+| 1–2
+|-
+| 13
+| {{flagicon|AUS}} Noah Killion<ref name="BansalKillionSavinkov" />
+|
+| All
+|-
+| 17
+| {{flagicon|ITA}} Oleksandr Savinkov<ref name="BansalKillionSavinkov" />{{efn|Savinkov is a Russo-Ukrainian driver competing under an Italian licence.}}
+|
+| All
+|-
+| 28
+| {{flagicon|ITA}} Iacopo Martinese
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 3
+|-
+| 29
+| {{flagicon|ITA}} Ludovico Busso
+|
+| All
+|-
+| 46
+| {{flagicon|IND}} [[Ary Bansal]]<ref name="BansalKillionSavinkov">{{Cite web |date=22 December 2025|title=US Racing signs GB4 and AU4 champions Bansal and Killion for 2026|url=https://formulascout.com/us-racing-signs-gb4-and-au4-champions-bansal-and-killion-for-2026/137087|access-date=22 December 2025|website=Formula Scout|last=Wood|first=Wood}}</ref>
+|
+| All
+|-
+| 62
+| {{flagicon|DEU}} [[Arjen Kräling]]
+|
+| All
+|-
+|rowspan=7| {{flagicon|ITA}} [[Trident Motorsport]]
+| 16
+| {{flagicon|ITA}} Bernardo Bernoldi{{efn|Bernoldi is a Brazilian driver competing under an Italian licence.}}
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 48
+| {{flagicon|CHN}} Yibei Sun
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 3
+|-
+| 50
+| {{flagicon|CHE}} Florentin Hattemer<ref>{{Cite web |last=MotorSport |first=Trident |title=Hattemer named Trident driver in Formula 4 |url=https://www.tridentmotorsport.com/en/news/hattemer-named-trident-driver-in-formula-4.html |access-date=2025-12-17 |website=[[Trident Motorsport|Trident]]|language=it}}</ref>
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 51
+| {{flagicon|BRA}} Augustus Toniolo<ref>{{Cite web |date=2025-06-09 |title=Trident announces brazilian Toniolo as the first driver for the F4 entry |url=https://www.tridentmotorsport.com/en/news/trident-announces-brazilian-toniolo-as-the-first-driver-for-the-f4-entry.html |website=[[Trident Motorsport]]}}</ref>
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 67
+| {{flagicon|CZE}} Dominik Šimek<ref>{{Cite web |last=MotorSport |first=Trident |title=Triple commitment for Dominik Simek in F4 with Trident |url=https://www.tridentmotorsport.com/en/news/triple-commitment-for-dominik-simek-in-f4-with-trident.html |access-date=2025-12-19 |website=[[Trident Motorsport|Trident]]|language=it}}</ref>
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 73
+| {{flagicon|BGR}} Lyuboslav Ruykov<ref>{{Cite web |last=MotorSport |first=Trident |title=Ruykov and Trident together in the 2026 Italian F4 Championship |url=https://www.tridentmotorsport.com/en/news/ruykov-and-trident-together-in-the-2026-italian-f4-championship.html |access-date=2025-12-17 |website=[[Trident Motorsport|Trident]]|language=it}}</ref>
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 1–2
+|-
+| 77
+| {{flagicon|ARE}} Lucas Pasquinetti
+|
+| 3
+|-
+|rowspan=3| {{flagicon|CHE}} [[Jenzer Motorsport]]
+| 20
+| {{flagicon|CZE}} Teo Borenstein
+|
+| 2–3
+|-
+| 21
+| {{flagicon|CZE}} Ella Häkkinen
+|style="text-align:center" nowrap| {{motorsport class|Rookie}} {{motorsport class|Woman trophy}}
+| 2
+|-
+| 26
+| {{flagicon|QAT}} [[Bader Al Sulaiti]]
+|
+| 2
+|-
+|rowspan=6| {{flagicon|FRA}} [[R-ace GP]]
+| 30
+| {{flagicon|FRA}} [[Andy Consani]]<ref name="MercJunior">{{cite news |title=Introducing our 2026 Junior Driver Line-Up! |url=https://www.mercedesamgf1.com/news/introducing-our-2026-junior-driver-line-up |access-date=23 February 2026 |work=Mercedes AMG F1 Team |date=23 February 2026}}</ref>
+|
+| All
+|-
+| 32
+| {{flagicon|GRE}} Jean-Paul Karras
+|
+| All
+|-
+| 33
+| {{flagicon|HUN}} Tamás Gender
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 1–2
+|-
+| 34
+| {{flagicon|GBR}} [[Kenzo Craigie]]<ref name="MercJunior" />
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 35
+| {{flagicon|USA}} [[Payton Westcott]]
+|style="text-align:center"| {{motorsport class|Woman trophy}}
+| 3
+|-
+| 36
+| {{flagicon|GRE}} Philippe Armand Karras
+|
+| All
+|-
+|rowspan=2| {{flagicon|ITA}} [[Cram Motorsport]]
+| 38
+| {{flagicon|DEU}} Simon Rechenmacher
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 3
+|-
+| 70
+| {{flagicon|USA}} Dean Pedersen
+|
+| 3
+|-
+| {{flagicon|ROU}} Real Racing
+| 41
+| {{flagicon|DNK}} Knud Nielsen
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| {{flagicon|ARG}} Scuderia Buell
+| 52
+| {{flagicon|ARG}} Joaquin Rubino
+|
+| 1
+|-
+| {{flagicon|ITA}} PA Racing
+| 64
+| {{flagicon|ITA}} [[Ginevra Panzeri]]
+|style="text-align:center"| {{motorsport class|Woman trophy}}
+| 2–3
+|-
+|rowspan=3| {{flagicon|SMR}} AKM Motorsport
+| 66
+|nowrap| {{flagicon|AUS}} George Proudford-Nalder
+|style="text-align:center"| {{motorsport class|Rookie}}
+| 1
+|-
+| 88
+| {{flagicon|ITA}} Vittorio Orsini
+|style="text-align:center"| {{motorsport class|Rookie}}
+| All
+|-
+| 96
+| {{flagicon|KSA}} [[Abdullah Kamel]]
+|
+| 2
+|-
+!colspan=5| Source: <ref>{{Cite web |title=Final Entry List - Round 1 |url=https://app-cdn.sportity.com/3cdd69d7-f9ae-4125-9353-4594316a49e5/bb99cb64-da85-4d7a-8972-49c381b0063d_CIF4-ELENCO%20ISCRITTI.pdf |access-date=9 May 2026 |website=app-cdn.sportity.com|language=en|publisher=Race Control|date=2026-05-09}}</ref>
+|}
+|style="vertical-align:top"|
+{| class="wikitable" style="font-size: 85%"
+! Icon
+! Legend
+|-
+|style="text-align:center"| {{motorsport class|Rookie}}
+| Rookie
+|-
+|style="text-align:center"| {{motorsport class|Woman trophy}}
+| Woman Trophy
+|}
+|}
+* Bernardo Bernoldi was scheduled to compete for [[Prema Racing]], but later moved to [[Trident Motorsport|Trident]].<ref>{{Cite web |date=13 December 2025|title=Young Brazilian racer moves up from PREMA karting team |url=https://premaracing.com/en/news/19652-young-brazilian-racer-moves-up-from-prema-karting-team |access-date=13 December 2025|website=[[Prema Racing]]|language=en}}</ref><ref>{{Cite web |last=MotorSport |first=Trident |title=Beco Bernoldi |url=https://www.tridentmotorsport.com/en/team-trident/beco-bernoldi.html |access-date=2026-05-09 |website=Trident Motorsport |language=it}}</ref>
+
+== Race calendar and results ==
+The calendar was initially revealed in early October 2025.<ref>{{Cite web |last=Wood |first=Ida |title=Italian F4 to race exclusively in Italy for first time since 2017 next year |url=https://formulascout.com/italian-f4-to-race-exclusively-in-italy-for-first-time-since-2017-next-year/135285 |website=Formula Scout |language=en |date=14 October 2025}}</ref><ref>{{Cite web |title=Ecco il calendario degli ACI Racing Weekend 2026 |url=https://www.acisport.it/it/acisport/news/notizie/93675/ecco-il-calendario-degli-aci-racing--weekend-2026 |website=ACI Sport |language=it |date=4 December 2025}}</ref>
+
+<div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="font-size: 85%"
+!colspan=2| Round
+! Circuit
+! Date
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+! Secondary Class Winner
+! Supporting
+|-
+!rowspan=3| 1
+! R1
+|rowspan=3| {{flagicon|ITA}} [[Vallelunga Circuit]]
+| 4 July
+| {{flagicon|ITA}} [[Niccolò Maccagnani]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]
+|rowspan=3| ''[[2026 Porsche Carrera Cup Italia|Porsche Carrera Cup Italia]]<br>[[2026 GT4 Italian Series|GT4 Italian Series]]''
+|-
+! R2
+|rowspan=2| 5 July
+| {{flagicon|GBR}} Roman Kamyab
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]
+|-
+! R3
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|ESP}} Christian Costoya
+|-
+!rowspan=3| 2
+! R1
+|rowspan=3| {{flagicon|FRA}} [[Circuit Paul Ricard]]
+| 18 July
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|TUR}} [[Alp Aksoy]]
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]]<br> W: {{flagicon|ITA}} [[Ginevra Panzeri]]
+|rowspan=3 nowrap| ''[[2026 International GT Open|International GT Open]]<br>[[2026 Euroformula Open Championship|Euroformula Open Championship]]<br>[[2026 Formula Regional European Championship|Formula Regional European Championship]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]''
+|-
+! R2
+|rowspan=2| 19 July
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]<br> W: {{flagicon|CZE}} Ella Häkkinen
+|-
+! R3
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]<br> W: {{flagicon|ITA}} [[Ginevra Panzeri]]
+|-
+!rowspan=3| 3
+! R1
+|rowspan=3| {{flagicon|ITA}} [[Monza Circuit]]
+|rowspan=3| 9–11 October
+| {{flagicon|IND}} [[Ary Bansal]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FRA}} [[R-ace GP]] 
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]<br> W: {{flagicon|ITA}} [[Ginevra Panzeri]]
+|rowspan=3| ''[[2026 Italian GT Championship Sprint Cup|Italian GT Championship Sprint Cup]]<br>[[2026 GT4 Italian Series|GT4 Italian Series]]''
+|-
+! R2
+| {{flagicon|BRA}} Augustus Toniolo
+| {{flagicon|IND}} [[Ary Bansal]]
+| {{flagicon|IND}} [[Ary Bansal]]
+| {{flagicon|GER}} [[US Racing]]
+| R: {{flagicon|ITA}} Iacopo Martinese<br> W: {{flagicon|BRA}} [[Vicky Farfus]]
+|-
+! R3
+| {{flagicon|FRA}} [[Andy Consani]]
+| {{flagicon|ITA}} Iacopo Martinese
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|GER}} [[US Racing]]
+| R: {{flagicon|BRA}} Augustus Toniolo<br> W: {{flagicon|USA}} [[Payton Westcott]]
+|}
+</div>
+
+== Championship standings ==
+Points are awarded to the top 15 classified finishers in each race. No points are awarded for pole position or fastest lap. The final classifications for the secondary class standings is obtained by summing up the scores on the 7 best results obtained during the races held.
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! Position
+|style="background:#FFFFBF"| '''1st'''
+|style="background:#DFDFDF"| '''2nd'''
+|style="background:#FFDF9F"| '''3rd'''
+|style="background:#DFFFDF"| '''4th'''
+|style="background:#DFFFDF"| '''5th'''
+|style="background:#DFFFDF"| '''6th'''
+|style="background:#DFFFDF"| '''7th'''
+|style="background:#DFFFDF"| '''8th'''
+|style="background:#DFFFDF"| '''9th'''
+|style="background:#DFFFDF"| '''10th'''
+|style="background:#DFFFDF"| '''11th'''
+|style="background:#DFFFDF"| '''12th'''
+|style="background:#DFFFDF"| '''13th'''
+|style="background:#DFFFDF"| '''14th'''
+|style="background:#DFFFDF"| '''15th''' 
+|-
+! Points
+|style="background:#FFFFBF"| 30
+|style="background:#DFDFDF"| 26
+|style="background:#FFDF9F"| 22
+|style="background:#DFFFDF"| 20
+|style="background:#DFFFDF"| 18
+|style="background:#DFFFDF"| 16
+|style="background:#DFFFDF"| 14
+|style="background:#DFFFDF"| 12
+|style="background:#DFFFDF"| 10
+|style="background:#DFFFDF"| 9
+|style="background:#DFFFDF"| 8
+|style="background:#DFFFDF"| 6
+|style="background:#DFFFDF"| 4
+|style="background:#DFFFDF"| 2
+|style="background:#DFFFDF"| 1
+|}
+
+=== Drivers' championship ===
+<div class="overflowbugx" style="overflow-x:auto;">
+{|
+|
+{| class="wikitable" style="font-size: 85%; text-align:center"
+!rowspan=2| Pos
+!rowspan=2| Driver
+!colspan=3| [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+!colspan=3| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=3| [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+!rowspan=2| Pts
+|-
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+|-
+! 1
+|style="text-align:left"| {{flagicon|GBR}} [[Kenzo Craigie]]
+|style="background:#DFFFDF"| 6
+|style="background:#FFFFBF"| ''1''
+|style="background:#DFFFDF"| 9
+|style="background:#FFDF9F"| '''''3'''''
+|style="background:#FFFFBF"| '''''1'''''
+|style="background:#FFFFBF"| '''''1'''''
+|style="background:#FFFFBF"| ''1''
+|style="background:#CFCFFF"| 28†
+|style="background:#FFDF9F"| 3
+! 190
+|-
+! 2
+|style="text-align:left"| {{flagicon|FIN}} [[Luka Sammalisto]]
+|style="background:#FFFFBF"| ''1''
+|style="background:#FFDF9F"| 3
+|style="background:#FFFFBF"| '''''1'''''
+|style="background:#DFFFDF"| 4
+|style="background:#FFDF9F"| 3
+|style="background:#CFCFFF"| 28
+|style="background:#DFFFDF"| 9
+|style="background:#DFDFDF"| 2
+|style="background:#FFFFBF"| 1
+! 190
+|-
+! 3
+|style="text-align:left"| {{flagicon|FRA}} [[Andy Consani]]
+|style="background:#DFFFDF"| 9
+|style="background:#CFCFFF"| 26
+|style="background:#CFCFFF"| 21
+|style="background:#DFDFDF"| 2
+|style="background:#DFFFDF"| 4
+|style="background:#DFDFDF"| 2
+|style="background:#DFFFDF"| 10
+|style="background:#DFFFDF"| 4
+|style="background:#DFFFDF"| '''4'''
+! 131
+|-
+! 4
+|style="text-align:left"| {{flagicon|TUR}} [[Alp Aksoy]]
+|style="background:#DFFFDF"| 8
+|style="background:#DFFFDF"| 5
+|style="background:#DFFFDF"| 8
+|style="background:#FFFFBF"| 1
+|style="background:#DFDFDF"| 2
+|style="background:#DFFFDF"| 7
+|style="background:#FFFFFF"| WD
+|style="background:#FFFFFF"| WD
+|style="background:#FFFFFF"| WD
+! 112
+|-
+! 5
+| style="text-align:left" | {{flagicon|ITA}} Oleksandr Savinkov
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+! 110
+|-
+! 6
+|style="text-align:left"| {{flagicon|IND}} [[Ary Bansal]]
+|style="background:#CFCFFF"| 21
+|style="background:#DFFFDF"| 10
+|style="background:#DFFFDF"| 5
+|style="background:#DFFFDF"| 11
+|style="background:#DFFFDF"| 6
+|style="background:#FFDF9F"| 3
+|style="background:#CFCFFF"| '''27†'''
+|style="background:#FFFFBF"| ''1''
+|style="background:#CFCFFF"| 20
+! 103
+|-
+! 7
+|style="text-align:left"| {{flagicon|POL}} [[Aleksander Ruta]]
+|style="background:#CFCFFF"| 20
+|style="background:#DFFFDF"| 12
+|style="background:#CFCFFF"| 31†
+|style="background:#DFFFDF"| 9
+|style="background:#CFCFFF"| 17
+|style="background:#DFFFDF"| 10
+|style="background:#FFDF9F"| 3
+|style="background:#DFFFDF"| 6
+|style="background:#DFFFDF"| 5
+! 81
+|-
+! 8
+| style="text-align:left" | {{flagicon|UKR}} [[Oleksandr Bondarev]]
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 4
+|
+|
+|
+! 78
+|-
+! 9
+|style="text-align:left"| {{flagicon|AUS}} Noah Killion
+|style="background:#DFFFDF"| 7
+|style="background:#EFCFFF"| Ret
+|style="background:#DFDFDF"| 2
+|style="background:#DFFFDF"| 6
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 9
+|style="background:#CFCFFF"| 21
+|style="background:#CFCFFF"| 25
+|style="background:#DFFFDF"| 10
+! 75
+|-
+! 10
+| style="text-align:left" | {{flagicon|ESP}} Christian Costoya
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 30
+! 75
+|-
+! 11
+|style="text-align:left"| {{flagicon|ITA}} Iacopo Martinese
+|style="background:#CFCFFF"| 23
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 19
+|style="background:#CFCFFF"| 17
+|style="background:#CFCFFF"| 16
+|style="background:#CFCFFF"| 31
+|style="background:#DFDFDF"| 2
+|style="background:#FFDF9F"| 3
+|style="background:#DFFFDF"| ''6''
+! 64
+|-
+! 12
+|style="text-align:left"| {{flagicon|ESP}} [[Edu Robinson]]
+|style="background:#DFFFDF"| 11
+|style="background:#DFFFDF"| 8
+|style="background:#DFFFDF"| 7
+|style="background:#CFCFFF"| 31
+|style="background:#DFFFDF"| 5
+|style="background:#DFFFDF"| 8
+|
+|
+|
+! 64
+|-
+! 13
+|style="text-align:left"| {{flagicon|ITA}} [[Niccolò Maccagnani]]
+|style="background:#DFDFDF"| '''2'''
+|style="background:#DFFFDF"| 9
+|style="background:#FFFFFF"| WD
+|style="background:#DFFFDF"| 10
+|style="background:#DFFFDF"| 9
+|style="background:#DFFFDF"| 14
+|
+|
+|
+! 57
+|-
+! 14
+|style="text-align:left"| {{flagicon|GBR}} Roman Kamyab
+|style="background:#DFFFDF"| 10
+|style="background:#DFDFDF"| '''2'''
+|style="background:#CFCFFF"| 27
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 20
+|style="background:#CFCFFF"| 21
+|style="background:#DFFFDF"| 13
+|style="background:#DFFFDF"| 12
+|style="background:#DFFFDF"| 14
+! 47
+|-
+! 15
+|style="text-align:left"| {{flagicon|DEU}} [[Arjen Kräling]]
+|style="background:#DFFFDF"| 4
+|style="background:#DFFFDF"| 4
+|style="background:#CFCFFF"| 32†
+|style="background:#DFFFDF"| 15
+|style="background:#CFCFFF"| 18
+|style="background:#DFFFDF"| 12
+|style="background:#EFCFFF"| Ret
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 29
+! 47
+|-
+! 16
+|style="text-align:left"| {{flagicon|ITA}} Ludovico Busso
+|style="background:#CFCFFF"| 16
+|style="background:#DFFFDF"| 11
+|style="background:#DFFFDF"| 10
+|style="background:#DFFFDF"| 13
+|style="background:#DFFFDF"| 8
+|style="background:#CFCFFF"| 30
+|style="background:#CFCFFF"| 28†
+|style="background:#DFFFDF"| 14
+|style="background:#DFFFDF"| 8
+! 47
+|-
+! 17
+|style="text-align:left"| {{flagicon|GBR}} [[Thomas Bearman]]
+|style="background:#CFCFFF"| 27
+|style="background:#CFCFFF"| 21
+|style="background:#DFFFDF"| 11
+|style="background:#CFCFFF"| 16
+|style="background:#DFFFDF"| 11
+|style="background:#DFFFDF"| 13
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 7
+|style="background:#DFFFDF"| 12
+! 40
+|-
+! 18
+|style="text-align:left"| {{flagicon|ITA}} Filippo Sala
+|
+|
+|
+|
+|
+|
+|style="background:#DFFFDF"| 7
+|style="background:#DFFFDF"| 5
+|style="background:#CFCFFF"| 18
+! 32
+|-
+! 19
+|style="text-align:left"| {{flagicon|GRE}} Jean-Paul Karras
+|style="background:#CFCFFF"| 32
+|style="background:#CFCFFF"| 30
+|style="background:#CFCFFF"| 22
+|style="background:#DFFFDF"| 7
+|style="background:#CFCFFF"| 36
+|style="background:#DFFFDF"| 11
+|style="background:#CFCFFF"| 16
+|style="background:#DFFFDF"| 9
+|style="background:#CFCFFF"| 32
+! 32
+|-
+! 20
+|style="text-align:left"| {{flagicon|BRA}} Augustus Toniolo
+|style="background:#CFCFFF"| 19
+|style="background:#CFCFFF"| 24
+|style="background:#DFFFDF"| 15
+|style="background:#CFCFFF"| 20
+|style="background:#CFCFFF"| 22
+|style="background:#CFCFFF"| 18
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| '''27†'''
+|style="background:#DFDFDF"| 2
+! 27
+|-
+! 21
+|style="text-align:left"| {{flagicon|ITA}} {{Tooltip|Kingsley Zheng|Mandarin name: Zheng Kwan Ho}}
+|style="background:#DFFFDF"| 14
+|style="background:#CFCFFF"| 32
+|style="background:#CFCFFF"| 18
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 25
+|style="background:#CFCFFF"| 16
+|style="background:#DFFFDF"| 4
+|style="background:#CFCFFF"| 17
+|style="background:#CFCFFF"| 23
+! 22
+|-
+! 22
+|style="text-align:left"| {{flagicon|GRE}} Philippe Armand Karras
+|style="background:#CFCFFF"| 35†
+|style="background:#CFCFFF"| 25
+|style="background:#DFFFDF"| 13
+|style="background:#DFFFDF"| 8
+|style="background:#DFFFDF"| 13
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 25
+|style="background:#CFCFFF"| 23
+|style="background:#EFCFFF"| Ret
+! 20
+|-
+! 23
+|style="text-align:left"| {{flagicon|DNK}} Knud Nielsen
+|style="background:#DFFFDF"| 13
+|style="background:#DFFFDF"| 14
+|style="background:#CFCFFF"| 26
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 23
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 8
+|style="background:#CFCFFF"| 20
+|style="background:#CFCFFF"| 27
+! 18
+|-
+! 24
+|style="text-align:left"| {{flagicon|EST}} Roland Kuklane
+|style="background:#CFCFFF"| 33
+|style="background:#CFCFFF"| 22
+|style="background:#CFCFFF"| 16
+|style="background:#CFCFFF"| 32
+|style="background:#CFCFFF"| 30
+|style="background:#CFCFFF"| 20
+|style="background:#DFFFDF"| 6
+|style="background:#CFCFFF"| 22
+|style="background:#CFCFFF"| 19
+! 16
+|-
+! 25
+|style="text-align:left"| {{flagicon|CZE}} Dominik Šimek
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 18
+|style="background:#DFFFDF"| 12
+|style="background:#CFCFFF"| 23
+|style="background:#CFCFFF"| 21
+|style="background:#CFCFFF"| 19
+|style="background:#CFCFFF"| 22
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 9
+! 16
+|-
+! 26
+|style="text-align:left"| {{flagicon|DEU}} Simon Rechenmacher
+|
+|
+|
+|
+|
+|
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 8
+|style="background:#CFCFFF"| 16
+! 12
+|-
+! 27
+|style="text-align:left"| {{flagicon|CHE}} Florentin Hattemer
+|style="background:#CFCFFF"| 25
+|style="background:#CFCFFF"| 16
+|style="background:#CFCFFF"| 24
+|style="background:#CFCFFF"| 18
+|style="background:#DFFFDF"| 10
+|style="background:#DFFFDF"| 15
+|style="background:#EFCFFF"| Ret
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 15
+! 11
+|-
+! 28
+|style="text-align:left"| {{flagicon|CHE}} Georgiy Zasov
+|style="background:#CFCFFF"| 22
+|style="background:#CFCFFF"| 23
+|style="background:#DFFFDF"| 14
+|style="background:#CFCFFF"| 24
+|style="background:#CFCFFF"| 26
+|style="background:#CFCFFF"| 22
+|style="background:#CFCFFF"| 26
+|style="background:#CFCFFF"| 29†
+|style="background:#DFFFDF"| 11
+! 10
+|-
+! 29
+|style="text-align:left"| {{flagicon|USA}} Dean Pedersen
+|
+|
+|
+|
+|
+|
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 10
+|style="background:#EFCFFF"| Ret
+! 9
+|-
+! 30
+|style="text-align:left"| {{flagicon|BGR}} Lyuboslav Ruykov
+|style="background:#CFCFFF"| 26
+|style="background:#CFCFFF"| 29
+|style="background:#CFCFFF"| 23
+|style="background:#CFCFFF"| 25
+|style="background:#CFCFFF"| 24
+|style="background:#CFCFFF"| 26
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 11
+|style="background:#CFCFFF"| 26
+! 8
+|-
+! 31
+|style="text-align:left"| {{flagicon|ITA}} Vittorio Orsini
+|style="background:#CFCFFF"| 31
+|style="background:#CFCFFF"| 33
+|style="background:#CFCFFF"| 29
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 31
+|style="background:#CFCFFF"| 25
+|style="background:#DFFFDF"| 11
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 31
+! 8
+|-
+! 32
+|style="text-align:left" nowrap| {{flagicon|AUS}} George Proudford-Nalder
+|style="background:#DFFFDF"| 12
+|style="background:#CFCFFF"| 19
+|style="background:#EFCFFF"| Ret
+|
+|
+|
+|
+|
+|
+! 6
+|-
+! 33
+|style="text-align:left"| {{flagicon|ITA}} [[Ginevra Panzeri]]
+|
+|
+|
+|style="background:#CFCFFF"| 33
+|style="background:#CFCFFF"| 32
+|style="background:#CFCFFF"| 29
+|style="background:#DFFFDF"| 12
+|style="background:#CFCFFF"| 21
+|style="background:#CFCFFF"| 24
+! 6
+|-
+! 34
+|style="text-align:left"| {{flagicon|CZE}} Teo Borenstein
+|
+|
+|
+|style="background:#CFCFFF"| 21
+|style="background:#DFFFDF"| 15
+|style="background:#CFCFFF"| 17
+|style="background:#DFFFDF"| 15
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 13
+! 6
+|-
+! 35
+|style="text-align:left"| {{flagicon|BRA}} [[Vicky Farfus]]
+|
+|
+|
+|
+|
+|
+|style="background:#CFCFFF"| 17
+|style="background:#DFFFDF"| 13
+|style="background:#EFCFFF"| Ret
+! 4
+|-
+! 36
+|style="text-align:left"| {{flagicon|MCO}} Oscar Repetto
+|style="background:#CFCFFF"| 24
+|style="background:#CFCFFF"| 17
+|style="background:#CFCFFF"| 17
+|style="background:#CFCFFF"| 22
+|style="background:#DFFFDF"| 14
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 14
+|style="background:#CFCFFF"| 16
+|style="background:#CFCFFF"| 25
+! 4
+|-
+! 37
+|style="text-align:left"| {{flagicon|QAT}} [[Bader Al Sulaiti]]
+|
+|
+|
+|style="background:#DFFFDF"| 14
+|style="background:#CFCFFF"| 19
+|style="background:#EFCFFF"| Ret
+|
+|
+|
+! 2
+|-
+! 38
+|style="text-align:left"| {{flagicon|ITA}} Bernardo Bernoldi
+|style="background:#CFCFFF"| 17
+|style="background:#DFFFDF"| 15
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 19
+|style="background:#CFCFFF"| 33
+|style="background:#CFCFFF"| 33†
+|style="background:#CFCFFF"| 29†
+|style="background:#DFFFDF"| 15
+|style="background:#CFCFFF"| 17
+! 2
+|-
+! 39
+|style="text-align:left"| {{flagicon|ARE}} Lucas Pasquinetti
+|
+|
+|
+|
+|
+|
+|style="background:#CFCFFF"| 18
+|style="background:#CFCFFF"| 18
+|style="background:#CFCFFF"| 28
+! 0
+|-
+! 40
+|style="text-align:left"| {{flagicon|ITA}} Alexander Chartier
+|style="background:#CFCFFF"| 18
+|style="background:#CFCFFF"| 20
+|style="background:#CFCFFF"| 25
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 41
+|style="text-align:left"| {{flagicon|CHN}} Yibei Sun
+|
+|
+|
+|
+|
+|
+|style="background:#CFCFFF"| 19
+|style="background:#CFCFFF"| 24
+|style="background:#CFCFFF"| 21
+! 0
+|-
+! 42
+|style="text-align:left"| {{flagicon|USA}} [[Payton Westcott]]
+|
+|
+|
+|
+|
+|
+|style="background:#CFCFFF"| 20
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 22
+! 0
+|-
+! 43
+|style="text-align:left"| {{flagicon|BRA}} Pedro Lima
+|style="background:#CFCFFF"| 29
+|style="background:#CFCFFF"| 27
+|style="background:#CFCFFF"| 20
+|style="background:#CFCFFF"| 28
+|style="background:#CFCFFF"| 35
+|style="background:#CFCFFF"| 27
+|style="background:#CFCFFF"| 23
+|style="background:#CFCFFF"| 26
+|style="background:#EFCFFF"| Ret
+! 0
+|-
+! 44
+|style="text-align:left"| {{flagicon|KSA}} [[Abdullah Kamel]]
+|
+|
+|
+|style="background:#CFCFFF"| 30
+|style="background:#CFCFFF"| 28
+|style="background:#CFCFFF"| 23
+|
+|
+|
+! 0
+|-
+! 45
+|style="text-align:left"| {{flagicon|HUN}} Tamás Gender
+|style="background:#CFCFFF"| 30
+|style="background:#CFCFFF"| 31
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 26
+|style="background:#CFCFFF"| 34
+|style="background:#CFCFFF"| 24
+|
+|
+|
+! 0
+|-
+! 46
+|style="text-align:left"| {{flagicon|CZE}} Ella Häkkinen
+|
+|
+|
+|style="background:#EFCFFF"| Ret
+|style="background:#CFCFFF"| 27
+|style="background:#CFCFFF"| 32†
+|
+|
+|
+! 0
+|-
+! 47
+|style="text-align:left"| {{flagicon|USA}} Andre Rodriguez
+|style="background:#CFCFFF"| 28
+|style="background:#CFCFFF"| 28
+|style="background:#CFCFFF"| 28
+|style="background:#CFCFFF"| 29
+|style="background:#CFCFFF"| 29
+|style="background:#EFCFFF"| Ret
+|
+|
+|
+! 0
+|-
+! 48
+|style="text-align:left"| {{flagicon|ARG}} Joaquin Rubino
+|style="background:#CFCFFF"| 34
+|style="background:#CFCFFF"| 34†
+|style="background:#CFCFFF"| 30
+|
+|
+|
+|
+|
+|
+! 0
+|-
+!rowspan=2| Pos
+!rowspan=2| Driver
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+!rowspan=2| Pts
+|-
+!colspan=3| [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+!colspan=3| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=3| [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+|}
+|style="vertical-align:top"| {{F1 driver results legend}}
+<span style="font-size: 85%">'''Bold''' – Pole<br>''Italics'' – Fastest Lap<br>† — Did not finish, but classified</span>
+|}</div>
+
+=== Secondary classes standings ===
+<div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="font-size: 85%; text-align:center"
+!rowspan=2| Pos
+!rowspan=2| Driver
+!colspan=3| [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+!colspan=3| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=3| [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+!rowspan=2| Pts
+|-
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+|-
+!colspan=12| Rookies' championship
+|-
+! 1
+|style="text-align:left"| {{flagicon|GBR}} [[Kenzo Craigie]]
+|style="background:#FFFFBF"| 1
+|style="background:#FFFFBF"| 1
+|style="background:#FFDF9F"| 3
+|
+|
+|
+|
+|
+|
+! 82
+|-
+! 2
+|style="text-align:left"| {{flagicon|TUR}} [[Alp Aksoy]]
+|style="background:#DFDFDF"| 2
+|style="background:#FFDF9F"| 3
+|style="background:#DFDFDF"| 2
+|
+|
+|
+|
+|
+|
+! 74
+|-
+! 3
+|style="text-align:left"| {{flagicon|ESP}} Christian Costoya
+|style="background:#DFFFDF"| 7
+|style="background:#DFFFDF"| 4
+|style="background:#FFFFBF"| 1
+|
+|
+|
+|
+|
+|
+! 64
+|-
+! 4
+|style="text-align:left"| {{flagicon|GBR}} Roman Kamyab
+|style="background:#FFDF9F"| 3
+|style="background:#DFDFDF"| 2
+|style="background:#DFFFDF"| 15
+|
+|
+|
+|
+|
+|
+! 49
+|-
+! 5
+|style="text-align:left"| {{flagicon|DNK}} Knud Nielsen
+|style="background:#DFFFDF"| 5
+|style="background:#DFFFDF"| 5
+|style="background:#DFFFDF"| 14
+|
+|
+|
+|
+|
+|
+! 38
+|-
+! 6
+|style="text-align:left"| {{flagicon|CZE}} Dominik Šimek
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 9
+|style="background:#DFFFDF"| 4
+|
+|
+|
+|
+|
+|
+! 30
+|-
+! 7
+|style="text-align:left"| {{flagicon|CHE}} Georgiy Zasov
+|style="background:#DFFFDF"| 11
+|style="background:#DFFFDF"| 13
+|style="background:#DFFFDF"| 5
+|
+|
+|
+|
+|
+|
+! 30
+|-
+! 8
+|style="text-align:left" nowrap=""| {{flagicon|AUS}} George Proudford-Nalder
+|style="background:#DFFFDF"| 4
+|style="background:#DFFFDF"| 10
+|style="background:#EFCFFF"| Ret
+|
+|
+|
+|
+|
+|
+! 29
+|-
+! 9
+|style="text-align:left"| {{flagicon|ITA}} Bernardo Bernoldi
+|style="background:#DFFFDF"| 8
+|style="background:#DFFFDF"| 6
+|style="background:#EFCFFF"| Ret
+|
+|
+|
+|
+|
+|
+! 28
+|-
+! 10
+|style="text-align:left"| {{flagicon|MCO}} Oscar Repetto
+|style="background:#DFFFDF"| 13
+|style="background:#DFFFDF"| 8
+|style="background:#DFFFDF"| 8
+|
+|
+|
+|
+|
+|
+! 28
+|-
+! 11
+|style="text-align:left"| {{flagicon|BRA}} Augustus Toniolo
+|style="background:#DFFFDF"| 10
+|style="background:#DFFFDF"| 14
+|style="background:#DFFFDF"| 6
+|
+|
+|
+|
+|
+|
+! 27
+|-
+! 12
+|style="text-align:left"| {{flagicon|ITA}} {{Tooltip|Kingsley Zheng|Mandarin name: Zheng Kwan Ho}}
+|style="background:#DFFFDF"| 6
+|style="background:#CFCFFF"| 17
+|style="background:#DFFFDF"| 9
+|
+|
+|
+|
+|
+|
+! 26
+|-
+! 13
+|style="text-align:left"| {{flagicon|CHE}} Florentin Hattemer
+|style="background:#DFFFDF"| 14
+|style="background:#DFFFDF"| 7
+|style="background:#DFFFDF"| 12
+|
+|
+|
+|
+|
+|
+! 22
+|-
+! 14
+|style="text-align:left"| {{flagicon|ITA}} Alexander Chartier
+|style="background:#DFFFDF"| 9
+|style="background:#DFFFDF"| 11
+|style="background:#DFFFDF"| 13
+|
+|
+|
+|
+|
+|
+! 22
+|-
+! 15
+|style="text-align:left"| {{flagicon|EST}} Roland Kuklane
+|style="background:#CFCFFF"| 18
+|style="background:#DFFFDF"| 12
+|style="background:#DFFFDF"| 7
+|
+|
+|
+|
+|
+|
+! 20
+|-
+! 16
+|style="text-align:left"| {{flagicon|ITA}} Iacopo Martinese
+|style="background:#DFFFDF"| 12
+|style="background:#EFCFFF"| Ret
+|style="background:#DFFFDF"| 10
+|
+|
+|
+|
+|
+|
+! 15
+|-
+! 17
+|style="text-align:left"| {{flagicon|BGR}} Lyuboslav Ruykov
+|style="background:#DFFFDF"| 15
+|style="background:#DFFFDF"| 15
+|style="background:#DFFFDF"| 11
+|
+|
+|
+|
+|
+|
+! 10
+|-
+! 18
+|style="text-align:left"| {{flagicon|HUN}} Tamás Gender
+|style="background:#CFCFFF"| 16
+|style="background:#CFCFFF"| 16
+|style="background:#EFCFFF"| Ret
+|
+|
+|
+|
+|
+|
+! 0
+|-
+!19
+|style="text-align:left"| {{flagicon|ITA}} Vittorio Orsini
+|style="background:#CFCFFF"| 17
+|style="background:#CFCFFF"| 18
+|style="background:#CFCFFF"| 16
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! –
+|style="text-align:left"| {{flagicon|CZE}} Ella Häkkinen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! –
+|-
+!colspan=12| Women's championship
+|-
+! –
+|style="text-align:left"| {{flagicon|CZE}} Ella Häkkinen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! –
+|-
+! –
+|style="text-align:left"| {{flagicon|ITA}} [[Ginevra Panzeri]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! –
+|-
+!rowspan=2| Pos
+!rowspan=2| Driver
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+!rowspan=2| Pts
+|-
+!colspan=3| [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+!colspan=3| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=3| [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+|}
+</div>
+
+=== Teams' championship ===
+''Each team acquired the points earned by their two best drivers in each race.''
+<div class="overflowbugx" style="overflow-x:auto;">
+{|
+|
+{| class="wikitable" style="font-size: 85%; text-align:center"
+!rowspan=2| Pos
+!rowspan=2| Team
+!colspan=3| [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+!colspan=3| [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+!colspan=3| [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+!rowspan=2| Pts
+|-
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+|-
+!rowspan=2| 1
+|rowspan=2 style="text-align:left"| {{flagicon|DEU}} [[US Racing]]
+|style="background:#FFFFBF"| 1
+|style="background:#FFDF9F"| 3
+|style="background:#FFFFBF"| 1
+|
+|
+|
+|
+|
+|
+!rowspan=2| 150
+|-
+|style="background:#FFDF9F"| 3
+|style="background:#DFFFDF"| 4
+|style="background:#DFDFDF"| 2
+|
+|
+|
+|
+|
+|
+|-
+!rowspan=2| 2
+|rowspan=2 style="text-align:left"| {{flagicon|ITA}} [[Prema Racing]]
+|style="background:#DFDFDF"| 2
+|style="background:#DFDFDF"| 2
+|style="background:#FFDF9F"| 3
+|
+|
+|
+|
+|
+|
+!rowspan=2| 130
+|-
+|style="background:#DFFFDF"| 5
+|style="background:#DFFFDF"| 5
+|style="background:#DFFFDF"| 4
+|
+|
+|
+|
+|
+|
+|-
+!rowspan=2| 3
+|rowspan=2 style="text-align:left"| {{flagicon|FRA}} [[R-ace GP]]
+|style="background:#DFFFDF"| 6
+|style="background:#FFFFBF"| 1
+|style="background:#DFFFDF"| 9
+|
+|
+|
+|
+|
+|
+!rowspan=2| 70
+|-
+|style="background:#DFFFDF"| 9
+|style="background:#CFCFFF"| 25
+|style="background:#DFFFDF"| 13
+|
+|
+|
+|
+|
+|
+|-
+!rowspan=2| 4
+|rowspan=2 style="text-align:left"| {{flagicon|NLD}} [[Van Amersfoort Racing]]
+|style="background:#CFCFFF"| 20
+|style="background:#DFFFDF"| 12
+|style="background:#DFFFDF"| 11
+|
+|
+|
+|
+|
+|
+!rowspan=2| 14
+|-
+|style="background:#CFCFFF"| 27
+|style="background:#CFCFFF"| 21
+|style="background:#CFCFFF"| 20
+|
+|
+|
+|
+|
+|
+|-
+!rowspan=2| 5
+|rowspan=2 style="text-align:left"| {{flagicon|ITA}} [[Trident Motorsport]]
+|style="background:#CFCFFF"| 17
+|style="background:#DFFFDF"| 15
+|style="background:#DFFFDF"| 12
+|
+|
+|
+|
+|
+|
+!rowspan=2| 8
+|-
+|style="background:#CFCFFF"| 19
+|style="background:#CFCFFF"| 16
+|style="background:#DFFFDF"| 15
+|
+|
+|
+|
+|
+|
+|-
+!rowspan=2| 6
+|rowspan=2 style="text-align:left"| {{flagicon|SMR}} AKM Motorsport
+|style="background:#DFFFDF"| 12
+|style="background:#CFCFFF"| 19
+|style="background:#CFCFFF"| 29
+|
+|
+|
+|
+|
+|
+!rowspan=2| 6
+|-
+|style="background:#CFCFFF"| 31
+|style="background:#CFCFFF"| 33
+|style="background:#EFCFFF"| Ret
+|
+|
+|
+|
+|
+|
+|-
+! 7
+|style="text-align:left"| {{flagicon|ROU}} Real Racing
+|style="background:#DFFFDF"| 13
+|style="background:#DFFFDF"| 14
+|style="background:#CFCFFF"| 26
+|
+|
+|
+|
+|
+|
+! 6
+|-
+!rowspan=2| 8
+|rowspan=2 style="text-align:left"| {{flagicon|DEU}} [[PHM Racing]]
+|style="background:#CFCFFF"| 18
+|style="background:#CFCFFF"| 17
+|style="background:#CFCFFF"| 16
+|
+|
+|
+|
+|
+|
+!rowspan=2| 0
+|-
+|style="background:#CFCFFF"| 23
+|style="background:#CFCFFF"| 20
+|style="background:#CFCFFF"| 17
+|
+|
+|
+|
+|
+|
+|-
+! 9
+|style="text-align:left"| {{flagicon|ARG}} Scuderia Buell
+|style="background:#CFCFFF"| 34
+|style="background:#CFCFFF"| 34†
+|style="background:#CFCFFF"| 30
+|
+|
+|
+|
+|
+|
+! 0
+|-
+!rowspan=2| –
+|rowspan=2 style="text-align:left"| {{flagicon|CHE}} [[Jenzer Motorsport]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!rowspan=2| –
+|-
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! –
+|style="text-align:left"| {{flagicon|ITA}} PA Racing
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! –
+|-
+!rowspan=2| Pos
+!rowspan=2| Team
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+!rowspan=2| Pts
+|-
+!colspan=3| [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+!colspan=3| [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+!colspan=3| [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+|}
+|style="vertical-align:top"| {{F1 driver results legend}}
+<span style="font-size: 85%">'''Bold''' – Pole<br>''Italics'' – Fastest Lap<br>† — Did not finish, but classified</span>
+|}
+</div>
+
+== See also ==
+* [[2026 Italian F4 Championship]]
+
+== Notes ==
+{{reflist|group="N"}}
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [http://www.acisport.it/en/F4/home ACI Sport page]
+
+{{FIA F4 Championships}}
+
+[[Category:2026 in Formula 4|E4]]

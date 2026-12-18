@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0f">
+<title>F1 Manager 26: screen harness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23e10600'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Arial,sans-serif' font-size='34' font-weight='900' font-style='italic' fill='%23fff'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/app.css">
+<link rel="stylesheet" href="../css/race.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage" aria-hidden="true"><canvas id="showroom"></canvas><div id="stage-shade"></div></div>
+<div id="app" data-screen="boot"><div class="boot" role="status"><div class="boot-mark">F1 Manager <i>26</i></div><div class="boot-bar"><i></i></div></div></div>
+<div id="session" hidden></div>
+<div id="overlay"></div>
+<script>window.__API_BASE__ = '__PORT_8003__';</script>
+<script type="module" src="./screen.js"></script>
+</body>
+</html>

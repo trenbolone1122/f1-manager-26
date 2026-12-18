@@ -1,0 +1,334 @@
+<noinclude><!--
+
+The following stats have been updated for the 2025 Abu Dhabi Grand Prix:
+   - entries, poles, starts, wins, podiums, fastestlaps, seasonpoints, careerpoints, seasonposition
+
+The following have been updated following the sprint race, but will need to be updated again based on the points awarded during the main race:
+   - 
+
+The following stats still need to be updated:
+   - 
+
+--></noinclude>{{safesubst:<noinclude />#switch: {{{1|}}}
+ | UPTO = 2025 Abu Dhabi Grand Prix<noinclude><!-- Try to always make this a corresponding article's name: e.g. "2025 Monaco Grand Prix" instead of "qualifying for the 2025 Monaco Grand Prix", as this may be automatically wikilinked --></noinclude>
+
+<!-- Drivers who are contracted to compete in 2026 -->
+
+ | ALB = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 130
+ | starts         = 128
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 2
+ | fastestlaps    = 1
+ | careerpoints   = 313
+ | seasonpoints   = 73
+ | seasonposition = 8th
+}}
+ | ALO = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 428
+ | starts         = 425
+ | poles          = 22
+ | wins           = 32
+ | podiums        = 106
+ | fastestlaps    = 26
+ | careerpoints   = 2393
+ | seasonpoints   = 56
+ | seasonposition = 10th
+}}
+ | ANT = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 24
+ | starts         = 24
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 3
+ | fastestlaps    = 3
+ | careerpoints   = 150
+ | seasonpoints   = 150
+ | seasonposition = 7th
+}}
+ | BEA = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 27
+ | starts         = 27
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 0
+ | careerpoints   = 48
+ | seasonpoints   = 41
+ | seasonposition = 13th
+}}
+ | BOR = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 24
+ | starts         = 24
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 0
+ | careerpoints   = 19
+ | seasonpoints   = 19
+ | seasonposition = 19th
+}}
+ | BOT = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 247
+ | starts         = 246
+ | poles          = 20
+ | wins           = 10
+ | podiums        = 67
+ | fastestlaps    = 19
+ | careerpoints   = 1797
+ | seasonpoints   = 0
+ | seasonposition = -
+}}
+ | COL = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 27
+ | starts         = 26
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 0
+ | careerpoints   = 5
+ | seasonpoints   = 0
+ | seasonposition = 20th
+}}
+ | GAS = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 178
+ | starts         = 177
+ | poles          = 0
+ | wins           = 1
+ | podiums        = 5
+ | fastestlaps    = 3
+ | careerpoints   = 458
+ | seasonpoints   = 22
+ | seasonposition = 18th
+}}
+ | HAD = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 24
+ | starts         = 23
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 1
+ | fastestlaps    = 0
+ | careerpoints   = 51
+ | seasonpoints   = 51
+ | seasonposition = 12th
+}}
+ | HAM = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 380
+ | starts         = 380
+ | poles          = 104
+ | wins           = 105
+ | podiums        = 202
+ | fastestlaps    = 68
+ | careerpoints   = 5018.5
+ | seasonpoints   = 156
+ | seasonposition = 12th
+}}
+ | HUL = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 254
+ | starts         = 250
+ | poles          = 1
+ | wins           = 0
+ | podiums        = 1
+ | fastestlaps    = 2
+ | careerpoints   = 622
+ | seasonpoints   = 51
+ | seasonposition = 11th
+}}
+ | LAW = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 35
+ | starts         = 35
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 0
+ | careerpoints   = 44
+ | seasonpoints   = 38
+ | seasonposition = 14th
+}}
+ | LEC = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 173
+ | starts         = 171
+ | poles          = 27
+ | wins           = 8
+ | podiums        = 50
+ | fastestlaps    = 11
+ | careerpoints   = 1672
+ | seasonpoints   = 242
+ | seasonposition = 5th
+}}
+ | LIN = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 0
+ | starts         = 0
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 0
+ | careerpoints   = 0
+ | seasonpoints   = 0
+ | seasonposition = -
+}}
+ | NOR = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 152
+ | starts         = 152
+ | poles          = 16
+ | wins           = 11
+ | podiums        = 44
+ | fastestlaps    = 18
+ | careerpoints   = 1430
+ | seasonpoints   = 423
+ | seasonposition = 1st
+}}
+ | OCO = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 180
+ | starts         = 180
+ | poles          = 0
+ | wins           = 1
+ | podiums        = 4
+ | fastestlaps    = 1
+ | careerpoints   = 483
+ | seasonpoints   = 38
+ | seasonposition = 15th
+}}
+ | PER = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 285
+ | starts         = 281
+ | poles          = 3
+ | wins           = 6
+ | podiums        = 39
+ | fastestlaps    = 12
+ | careerpoints   = 1638
+ | seasonpoints   = 0
+ | seasonposition = -
+}}
+ | PIA = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 70
+ | starts         = 70
+ | poles          = 6
+ | wins           = 9
+ | podiums        = 26
+ | fastestlaps    = 9
+ | careerpoints   = 799
+ | seasonpoints   = 410
+ | seasonposition = 3rd
+}}
+ | RUS = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 152
+ | starts         = 152
+ | poles          = 7
+ | wins           = 5
+ | podiums        = 24
+ | fastestlaps    = 11
+ | careerpoints   = 1033
+ | seasonpoints   = 319
+ | seasonposition = 4th
+}}
+ | SAI = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 233
+ | starts         = 229
+ | poles          = 6
+ | wins           = 4
+ | podiums        = 29
+ | fastestlaps    = 4
+ | careerpoints   = 1336.5
+ | seasonpoints   = 64
+ | seasonposition = 9th
+}}
+ | STR = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 193
+ | starts         = 189
+ | poles          = 1
+ | wins           = 0
+ | podiums        = 3
+ | fastestlaps    = 0
+ | careerpoints   = 325
+ | seasonpoints   = 33
+ | seasonposition = 16th
+}}
+ | VER = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 233
+ | starts         = 233
+ | poles          = 48
+ | wins           = 71
+ | podiums        = 127
+ | fastestlaps    = 36
+ | careerpoints   = 3444.5
+ | seasonpoints   = 421
+ | seasonposition = 2nd
+}}
+
+<!-- Drivers who last competed in 2025 -->
+
+ | DOO = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 7
+ | starts         = 7
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 0
+ | careerpoints   = 0
+ | seasonpoints   = 0
+ | seasonposition = 21st
+}}
+ | TSU = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 114
+ | starts         = 111
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 1
+ | careerpoints   = 124
+ | seasonpoints   = 33
+ | seasonposition = 17th
+}}
+
+<!-- Drivers who last competed in 2024 -->
+
+ | MAG = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 187
+ | starts         = 185
+ | poles          = 1
+ | wins           = 0
+ | podiums        = 1
+ | fastestlaps    = 3
+ | careerpoints   = 202
+ | seasonpoints   = 0
+ | seasonposition = -
+}}
+ | RIC = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 258
+ | starts         = 257
+ | poles          = 3
+ | wins           = 8
+ | podiums        = 32
+ | fastestlaps    = 17
+ | careerpoints   = 1329
+ | seasonpoints   = 0
+ | seasonposition = -
+}}
+ | SAR = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 37
+ | starts         = 36
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 0
+ | careerpoints   = 1
+ | seasonpoints   = 0
+ | seasonposition = -
+}}
+ | ZHO = {{safesubst:<noinclude />#switch: {{{2|}}}
+ | entries        = 68
+ | starts         = 68
+ | poles          = 0
+ | wins           = 0
+ | podiums        = 0
+ | fastestlaps    = 2
+ | careerpoints   = 16
+ | seasonpoints   = 0
+ | seasonposition = -
+}}
+
+}}<noinclude>
+{{Documentation}}
+</noinclude>

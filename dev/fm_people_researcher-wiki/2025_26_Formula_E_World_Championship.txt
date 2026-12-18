@@ -1,0 +1,1711 @@
+{{Short description|Motorsport racing series}}
+{{Use dmy dates|date=June 2025}}
+{{Motorsport season
+| series = Formula E
+| title = [[Formula E|FIA Formula E World Championship]]
+| year = 2025–26
+| previous = 2024–25
+| next = 2026–27
+| link = Formula E World Championship
+| footer = 
+| subheader={{nowrap|{{small|World Drivers' Champion:}}<br>[[Pascal Wehrlein]]}}<br> {{small|World Teams' Champion:}}<br>[[Jaguar TCS Racing]] <br> {{small|Manufacturers' Champion:}}<br>[[Porsche]]}}
+{{Multiple image
+| perrow            = 1/2
+| total_width       = 275
+| image1            = 2024-05-10 Motorsport, ABB FIA Formula E World Championship, Berlin E-Prix 2024 STP 2554 by Stepro.jpg
+| footer            = [[Pascal Wehrlein]] (top) won his second Drivers' Championship. [[Jake Dennis]] (middle left) ended the season as runner-up, while [[Mitch Evans]] (middle right) finished third. [[Jaguar TCS Racing]] (bottom left) won the Teams' standings. [[Porsche]] (bottom right) won the Manufacturers' Championship.
+| image2            = Jake dennis.jpg
+| image3            = 2025-07-12 Motorsport, ABB FIA Formula E World Championship, Berlin E-Prix 2025 STP 0427 (cropped).jpg
+| image4            = 2025-07-11 Motorsport, ABB FIA Formula E World Championship, Berlin E-Prix 2025 STP 0110.jpg
+| image5            = Wehrlein Valencia FE test 2025.jpg
+}}
+The '''2025–26 ABB FIA Formula E World Championship''' was the twelfth season of the FIA [[Formula E]] championship, a motor racing championship for [[electric vehicles|electrically powered vehicles]] recognised by motorsport's governing body, the [[Fédération Internationale de l'Automobile]] (FIA), as the highest class of competition for electric [[open-wheel cars|open-wheel racing cars]]. It began in December 2025 and ended in August 2026. 
+
+It was the fourth and final season of the [[Formula E Gen3]], with the [[Formula E Gen4|Gen4]] regulations coming into effect the following season.<ref>{{Cite web |title=FIA confirms Formula E GEN4 specs {{!}} RACER |url=https://racer.com/2025/06/10/fia-confirms-formula-e-gen4-specs |access-date=2025-07-08 |website=racer.com |language=en}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}</ref> 
+
+[[Pascal Wehrlein]], who had won the Drivers' Championship in [[2023–24 Formula E World Championship|2023–24]], became the second ever two-time Formula E champion, a feat that only [[Jean-Éric Vergne]] had achieved before. Wehrlein, driving for [[Porsche Formula E Team|Porsche]], was crowned champion after the final race in [[2026 London ePrix|London]], while rivals [[Jaguar TCS Racing]] won the Teams' Championship. [[Porsche]] defended their Manufacturer's Championship title with two races to spare.
+
+== Teams and drivers ==
+All teams used the [[Formula E Gen3|Formula E Gen3 Evo]] car on [[Hankook]] tyres.<ref>{{Cite web |date=2024-04-25 |title=Formula E and FIA unveil GEN3 Evo race car capable of 0-60mph in 1.82s |url=https://www.fiaformulae.com/en/news/496038 |access-date=2024-12-10 |website=The Official Home of Formula E|language=en}}</ref>
+
+{| class="wikitable" style=font-size:85%;
+!Team
+!Powertrain
+!No.
+!Drivers
+!Rounds
+|-
+| rowspan="2" | {{flagicon|JPN}} [[Nissan Formula E Team]]
+| rowspan="2" | [[Nissan]] e-4ORCE 05
+| align="center" | 1
+| {{flagicon|GBR}} [[Oliver Rowland]]<ref name="NissanFELineup"/>
+|All
+|-
+| align="center" | 23
+|nowrap| {{Flagicon|FRA}} [[Norman Nato]]<ref name="NissanFELineup">{{Cite web |date=7 August 2025|title=Nissan confirm Rowland and Nato for 2025/26 |url=https://www.fiaformulae.com/en/news/756080|access-date=7 August 2025|website=The Official Home of Formula E|language=en}}</ref>
+|All
+|-
+| rowspan="2" nowrap | {{flagicon|USA}} [[Cupra Racing|Cupra]] [[Kiro Race Co|Kiro]]<ref>{{cite web|url=https://racer.com/2025/08/14/paffett-named-racing-director-for-cupra-kiro|title=Paffett named racing director for Cupra Kiro|last=Wilde|first=Dominik|work=Racer|date=August 14, 2025|accessdate=August 22, 2025|archive-url=https://web.archive.org/web/20251102224450/https://racer.com/2025/08/14/paffett-named-racing-director-for-cupra-kiro|archive-date=2 November 2025|url-status=dead}}</ref>
+| rowspan="2" nowrap | [[Porsche]] 99X Electric WCG3
+| align="center" | 3
+| {{flagicon|ESP}} [[Pepe Martí]]<ref name="Marti">{{Cite web |date=21 October 2025|title=Pepe Martí joins CUPRA KIRO for 2025/26 FIA Formula E season|url=https://kiroraceco.com/latest/pepe-mart-joins-cupra-kiro-for-202526-fia-formula-e-season|access-date=21 October 2025|website=[[Kiro Race Co]]|language=en}}</ref>
+|All
+|-
+| align="center" | 33
+| {{Flagicon|GBR}} [[Dan Ticktum]]<ref>{{Cite web |date=20 October 2025|title=CUPRA KIRO extends relationship with Dan Ticktum for Season 12|url=https://kiroraceco.com/latest/cupra-kiro-extends-relationship-with-dan-ticktum-for-season-12|access-date=20 October 2025|website=[[Kiro Race Co]]|language=en}}</ref>
+|All
+|-
+| rowspan="2" | {{flagicon|USA}} [[DS Penske]]
+| rowspan="2" nowrap | [[DS Automobiles|DS]] E-Tense FE25
+| align="center" | 7
+| {{flagicon|DEU}} [[Maximilian Günther]]<ref name="DSPenske">{{Cite web |last=Lauernt|first=Didier|date=15 September 2025|title=DS Penske signs Barnard alongside Guenther for 2025-26 Formula E line-up |url=https://www.motorsport.com/formula-e/news/ds-penske-signs-barnard-alongside-guenther-for-2025-26-formula-e-line-up/10759572/|access-date=15 September 2025|website=Motorsport.com|language=en}}</ref>
+|All
+|-
+| align="center" | 77
+| {{flagicon|GBR}} [[Taylor Barnard]]<ref name="DSPenske" />
+|All
+|-
+| rowspan="2" | {{flagicon|GBR}} [[Jaguar TCS Racing]]
+| rowspan="2" | [[Jaguar Cars|Jaguar]] I-Type 7
+| align="center" | 9
+| {{flagicon|NZL}} [[Mitch Evans]]<ref name=":0">{{Cite web |last=Fairman |first=Katy |date=14 August 2025 |title=How the Formula E silly season is shaping up |url=https://www.autosport.com/formula-e/news/how-the-formula-e-silly-season-is-shaping-up/10750610/ |access-date=17 August 2025 |website=www.autosport.com |language=en}}</ref>
+|All
+|-
+| align="center" | 13
+| nowrap | {{Flagicon|POR}} [[António Félix da Costa]]<ref name="DAC">{{Cite web |date=8 October 2025 |title=ANTÓNIO FÉLIX DA COSTA JOINS JAGUAR TCS RACING TO COMPLETE SEASON 12 DRIVER LINE-UP|url=https://media.jaguarracing.com/news/2025/10/antonio-felix-da-costa-joins-jaguar-tcs-racing-complete-season-12-driver-line|website=[[Jaguar TCS Racing]]|language=en}}</ref>
+|All
+|-
+| rowspan="2" nowrap |{{flagicon|GBR}} [[Lola Cars|Lola]] [[Yamaha Motor Company|Yamaha]] [[Abt Sportsline|ABT]] Formula E Team
+| rowspan="2" |[[Lola Cars|Lola]]-[[Yamaha Motor Company|Yamaha]] T001
+| align="center" | 11
+| {{Flagicon|BRA}} [[Lucas di Grassi]]<ref name="LolaYamahaFELineup">{{Cite web |last=Ponnuri |first=Vyas |date=2025-09-23 |title=Lola Yamaha ABT confirm di Grassi and Maloney for Formula E's Season 12 |url=https://www.dive-bomb.com/article/lola-yamaha-abt-confirm-di-grassi-and-maloney-for-formula-e-s-season-12 |access-date=2025-09-23 |website=DIVEBOMB Motorsport |language=en}}</ref>
+|All
+|-
+| align="center" | 22
+| {{Flagicon|BRB}} [[Zane Maloney]]<ref name="LolaYamahaFELineup" />
+|All
+|-
+| rowspan="2" | {{flagicon|GBR}} [[Envision Racing]]
+| rowspan="2" | [[Jaguar Cars|Jaguar]] I-Type 7
+| align="center" | 14
+| {{flagicon|SWE}} [[Joel Eriksson (racing driver)|Joel Eriksson]]<ref name="ErikssonEnvision">{{Cite web |date=3 September 2025 |title=Joel Eriksson joins Envision Racing to complete its driver line-up for Season 12|url=https://www.fiaformulae.com/en/news/757991/joel-eriksson-joins-envision-racing-to-complete-its-driver-line-up-for-season-12|access-date=3 September 2025 |website=FIA Formula E |language=en}}</ref>
+|All
+|-
+| align="center" | 16
+| {{flagicon|CHE}} [[Sébastien Buemi]]<ref name="BuemiEnvision">{{Cite web |date=28 August 2025 |title=Sebastien Buemi signs multi-year deal with Envision Racing |url=https://www.fiaformulae.com/en/news/757682/sebastien-buemi-signs-multi-year-deal-with-envision-racing |access-date=28 August 2025 |website=FIA Formula E |language=en}}</ref>
+|All
+|-
+| rowspan="2 " |{{flagicon|IND}} [[Mahindra Racing]]
+| rowspan="2" |[[Mahindra Electric|Mahindra]] M12Electro
+| align="center" |21
+|{{flagicon|NED}} [[Nyck de Vries]]<ref name=":1">{{Cite web |date=17 September 2025 |title=Formula E on X: 'Our Season 12 grid is starting to take shape 👀' |url=https://x.com/FIAFormulaE/status/1968355517870506473 |access-date=21 September 2025 |website=X}}</ref>
+|All
+|-
+| align="center" style="text-align: center;" |48
+|{{flagicon|SUI}} [[Edoardo Mortara]]<ref name=":1" />
+|All
+|-
+| rowspan="2" | {{flagicon|FRA}} [[Citroën Racing]]<ref name="CitroënFormulaE">{{Cite web |title=Citroën Racing joins Formula E|url=https://www.fiaformulae.com/en/news/758597|date=12 September 2025|access-date=12 September 2025|website=The Official Home of Formula E |language=en}}</ref><ref>{{Cite web |title=2025 - 2026 ABB FIA FORMULA E WORLD CHAMPIONSHIP São Paulo Entry List|url=https://results.formulae.fia.com/api/getfile/formula-e/files/noticeboard/11_Season%2012%20-%202025-26/01_R01%20Sao%20Paulo/001_Doc%201%20-%20Entry%20List.pdf|access-date=6 December 2025|language=en}}</ref>
+| rowspan="2" | [[Citroën]] ë-CX{{efn|The Citroën powertrain is a rebadged DS E-Tense FE25, contributing points towards Stellantis' total in the Manufacturers' Standings.}}
+| align="center" | 25
+| {{flagicon|FRA}} [[Jean-Éric Vergne]]<ref name="CitroënFELineups">{{Cite web |title=CITROËN REJOINT LA FORMULA E AVEC DEUX PILOTES D’EXCEPTION ! |url=https://www.media.stellantis.com/fr-fr/citroen/press/citroen-rejoint-la-formula-e-avec-deux-pilotes-d-exception |access-date=2025-09-16 |website=www.media.stellantis.com |language=fr}}</ref>
+|All
+|-
+| align="center" | 37
+| {{flagicon|NZL}} [[Nick Cassidy]]<ref name="CitroënFELineups" />
+|All
+|-
+| rowspan="2" | {{flagicon|USA}} [[Andretti Global|Andretti Formula E]]
+| rowspan="2" | [[Porsche]] 99X Electric 
+| align="center" | 27
+| {{flagicon|GBR}} [[Jake Dennis]]<ref>{{Cite web |last=Golding |first=Nick |date=19 August 2025 |title=Andretti shuts down Jake Dennis Formula E exit speculation |url=https://racingnews365.com/andretti-shuts-down-jake-dennis-formula-e-exit-speculation |access-date=19 August 2025 |website=RacingNews365 |language=en}}</ref>
+|All
+|-
+| align="center" | 28
+| {{Flagicon|BRA}} [[Felipe Drugovich]]<ref>{{Cite web |date=2025-09-24 |title=Felipe Drugovich joins Andretti |url=https://www.fiaformulae.com/en/news/759653/www.fiaformulae.com/en/news/759653/felipe-drugovich-joins-andretti |access-date=2025-09-24 |website=The Official Home of Formula E |language=en}}</ref>
+|All
+|-
+| rowspan="2" | {{flagicon|DEU}} [[Porsche Formula E Team]]
+| rowspan="2" | [[Porsche]] 99X Electric
+| align="center" | 51
+| {{Flagicon|CHE}} [[Nico Müller]]<ref name="MuellerPorsche">{{Cite web |date=2025-10-13 |title=Mueller joins Wehrlein at Porsche for 2025/26 Formula E season|url=https://www.fiaformulae.com/en/news/760894/mueller-joins-wehrlein-at-porsche-for-2025-26-formula-e-season|access-date=2025-10-13 |website=Formula E |language=en}}</ref>
+|All
+|-
+| align="center" | 94
+| {{flagicon|DEU}} [[Pascal Wehrlein]]<ref name=":0" />
+|All
+|- class="sortbottom"
+| colspan="5" style="background-color:#EAECF0;text-align:center" |'''Sources:'''<ref>{{Cite web |title=Formula E Results {{!}} Full Racing Results {{!}} FIA Formula E World Championship |url=https://www.fiaformulae.com/en/results-and-standings?season=12 |access-date=2025-10-28 |website=The Official Home of Formula E |language=en}}</ref><ref>{{Cite web |title=Formula E Standings {{!}} Results Table By Team & Driver {{!}} ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/results-and-standings?tab=drivers&season=12 |access-date=2025-10-28 |website=The Official Home of Formula E |language=en}}</ref><ref>{{Cite web|title=Entry Lists|url=https://results.formulae.fia.com/notice-board|access-date=2025-12-05|website=The Official Home of Formula E|language=en}}</ref>
+|}
+
+=== Team changes ===
+After three years of competing in the series, [[McLaren]] announced in April 2025 that the [[McLaren Formula E Team]] would not return to the championship for the 2025–26 season to focus on its [[LMDh]] project in the [[FIA World Endurance Championship|World Endurance Championship]].<ref>{{Cite web |date=2025-04-25 |title=McLaren makes its Formula E exit after 2025 season official |url=https://www.the-race.com/formula-e/mclaren-formula-e-exit-official-end-of-2025/ |access-date=2025-06-10 |website=The Race |language=en}}</ref> The team did not find a buyer and shut down, leaving Nissan without a customer team for the first time since the [[2021–22 Formula E World Championship|2021–22 season]].<ref>{{Cite web |date=2025-07-07 |title=McLaren Formula E team set to close without buyer |url=https://www.motorsport.com/formula-e/news/mclaren-formula-e-team-set-to-close-without-buyer/10740363/ |access-date=2025-07-08 |website=www.motorsport.com |language=en}}</ref>
+
+[[Citroën]] announced they would be joining Formula E in the 2025–26 season, as [[Stellantis]] replaced [[Maserati MSG Racing]], which had competed in the series for 3 years, with the Citroën brand.<ref name="CitroënFormulaE"/> This marked the marque's debut in top-level single-seater racing.<ref>{{Cite web |last=Wilde |first=Dominik |date=12 September 2025 |title=Citroën Racing to join Formula E {{!}} RACER |url=https://racer.com/2025/09/12/citro-n-racing-to-join-formula-e |access-date=12 September 2025 |website=racer.com |language=en}}</ref>
+
+[[TAG Heuer]] ended their partnership with [[Porsche Formula E Team|Porsche]] after being their title sponsor for six seasons.<ref>{{Cite web |date=8 October 2025 |title=New name, new partner for Porsche in Formula E |url=https://newsroom.porsche.com/en/2025/motorsports/porsche-formula-e-factory-team-partner-40748.html|access-date=8 October 2025 |website=Porsche Newsroom|language=en}}</ref>
+
+=== Driver changes ===
+[[Envision Racing]] and [[Robin Frijns]] parted ways at the end of the 2024–25 season following six seasons together across two spells, with Frijns focusing on his [[2026 FIA World Endurance Championship|FIA WEC Hypercar]] program with [[W Racing Team|BMW M Team WRT]].<ref>{{Cite web|date=2025-08-14 |title=Frijns out of Envision - what went wrong?|url=https://www.the-race.com/formula-e/frijns-out-of-formula-e-what-went-wrong/ |access-date=2025-08-14 |website=The Race |language=en}}</ref><ref>{{cite web|url=https://www.press.bmwgroup.com/global/article/detail/T0454240EN/hypercar-line-up-2026:-bmw-m-motorsport-relies-on-consistency-in-the-cockpits-of-the-four-bmw-m-hybrid-v8s|title=Hypercar line-up 2026: BMW M Motorsport relies on consistency in the cockpits of the four BMW M Hybrid V8s.|website=[[BMW]]|publisher=[[BMW Group]]|date=1 December 2025|access-date=1 December 2025}}</ref> To replace Frijns, the team signed Jaguar's reserve driver [[Joel Eriksson (racing driver)|Joel Eriksson]], who entered ten Formula E races in 2021 and 2024, for his full-season debut.<ref name="ErikssonEnvision" />
+
+Departing team [[McLaren Formula E Team|McLaren]] saw [[Sam Bird]] not returning to race in the series after having taken part in every season since the championship's inauguration, instead taking up a reserve driver role at [[Nissan Formula E Team|Nissan]]. [[Taylor Barnard]] moved to [[DS Penske]], replacing [[Jean-Éric Vergne]], who ended his affiliation with the [[DS Automobiles]] brand after eight seasons.<ref>{{Cite web |date=20 November 2025|title=Bird makes surprise Formula E return with Nissan role|url=https://www.the-race.com/formula-e/bird-makes-surprise-formula-e-return-with-nissan-role/|last=Smith|first=Sam|access-date=20 November 2025|website=The Race|language=en}}</ref><ref name="DSPenske"/> Vergne moved over to newly entered [[Stellantis]] sister brand Citroën, where he was joined by season eleven runner-up [[Nick Cassidy]], who departed [[Jaguar TCS Racing]] after two seasons with the team.<ref>{{Cite web |date=2025-05-28 |title=Cassidy's Formula E options as sensational Jaguar exit revealed |url=https://www.the-race.com/formula-e/nick-cassidy-formula-e-options-post-jaguar-exit/ |access-date=2025-06-10 |website=The Race |language=en}}</ref><ref name="CitroënFELineups" /> This saw former champion [[Stoffel Vandoorne]] leave [[Maserati MSG Racing]] to become [[Jaguar Racing (Formula E)|Jaguar]]'s reserve driver on a multi-year deal with the outfit, whilst [[Jake Hughes]] became Mahindra's reserve driver and competed full-time in the [[2026 European Le Mans Series|European Le Mans Series LMP2 Class]] with [[Algarve Pro Racing]].<ref>{{Cite web |date=24 October 2025|title=Stoffel Vandoorne finds surprise new Formula E home after Maserati exit |url=https://racingnews365.com/stoffel-vandoorne-finds-surprise-new-formula-e-home-after-maserati-exit|last=Golding|first=Nick |access-date=24 October 2025|website=RacingNews365 |language=en}}</ref><ref>{{Cite web |date=6 January 2026|title=Jake Hughes joins Mahindra Racing as Reserve and Simulator Driver|url=https://www.fiaformulae.com/en/news/824314/jake-hughes-joins-mahindra-racing-as-reserve-and-simulator-driver|access-date=6 January 2026|website=Formula E World Championship|language=en}}</ref><ref>{{cite web|url=https://www.endurance-info.com/auto/article/119442-tristan-vautier-et-jake-hughes-chez-algarve-pro-racing|title=Tristan Vautier and Jake Hughes at Algarve Pro Racing|website=Endurance-Info|date=27 February 2026|access-date=27 February 2026}}</ref>
+
+[[António Félix da Costa]] departed the [[Porsche Formula E Team]] after three seasons as he moved to [[Jaguar TCS Racing]] to replace Citroën-bound Cassidy.<ref>{{Cite web|date=19 September 2025|title=Porsche bids farewell to António Félix da Costa|url=https://newsroom.porsche.com/en/2025/motorsports/porsche-99x-electric-abb-fia-formula-e-team-farewell-antonio-felix-da-costa-40573.html?linkId=300000031992118|access-date=19 September 2025|website=[[Porsche]]|language=en}}</ref><ref name="DAC"/> The team signed [[Nico Müller]], who departed [[Andretti Global|Andretti]] after a single season with the American team where he finished 15th in the standings.<ref>{{Cite web |last=Wirtz |first=Tobias |date=23 September 2025 |title=Auf dem Weg zu Porsche? Nico Müller verlässt Andretti nach nur einer Formel-E-Saison - e-Formel.de |url=https://e-formel.de/nachrichten/formel-e-news/formel-e-news-detail/auf-dem-weg-zu-porsche-nico-mueller-verlaesst-andretti-nach-nur-einer-formel-e-saison-55281 |access-date=23 September 2025 |website=e-formel.de |language=de}}</ref><ref name="MuellerPorsche" /> To replace Müller, Andretti signed [[2022 Formula 2 Championship|2022 Formula 2 Champion]] [[Felipe Drugovich]] for his full-season debut after he made a one-round appearance in the 2024–25 season with Mahindra Racing.<ref>{{Cite web |date=24 September 2025|title=Felipe Drugovich lands Andretti Formula E seat as F1 dream fades |url=https://racingnews365.com/felipe-drugovich-lands-andretti-formula-e-seat-as-f1-dream-fades|last=Golding|first=Nick |access-date=24 September 2025|website=RacingNews365 |language=en}}</ref>
+
+[[David Beckmann]] left [[Kiro Race Co|Cupra Kiro]] after a season with the team and returned to reserve driver duties at [[Porsche Formula E Team|Porsche]].<ref>{{Cite web |date=17 October 2025|title=Thank You, David|url=https://kiroraceco.com/latest/thank-you-david|access-date=17 October 2025|website=[[Kiro Race Co]]|language=en}}</ref><ref>{{Cite web|title=Back to the roots: Porsche Formula E team presents David Beckmann as reserve driver - e-formula.news|url=https://e-formula.news/news/short-news/short-news-detail/back-to-the-roots-porsche-presents-david-beckmann-as-formula-e-replacement-driver-85167|website=e-formula.news|access-date=2025-11-27}}</ref> He was replaced by former [[Red Bull Junior Team|Red Bull junior]] driver [[Pepe Martí]], who graduated from [[2025 Formula 2 Championship|Formula 2]], where he drove for [[Campos Racing]].<ref name="Marti"/>
+
+== Calendar==
+The official calendar was released on 16 October 2025.<ref name="calendar">{{Cite web |date=2025-10-16 |title=Sanya returns while Formula E updates Sporting and Financial Regulations |url=https://www.fiaformulae.com/en/news/761110/sanya-returns-while-formula-e-updates-sporting-and-financial-regulations |access-date=2025-10-16 |website=The Official Home of Formula E |language=en}}</ref> It was the longest season in championship history, consisting of a record 17 races.
+
+{|class="wikitable" style="font-size: 85%;"
+!Round
+!E-Prix
+!Country
+!Circuit
+!Date
+|-
+!1
+|[[São Paulo ePrix]]
+|{{BRA}}
+|[[São Paulo Street Circuit]]
+|6 December 2025
+|-
+!2
+|[[Mexico City ePrix]]
+|{{MEX}}
+|[[Autódromo Hermanos Rodríguez]]
+|10 January 2026
+|-
+!3
+|[[Miami ePrix]]
+|{{USA}}
+|[[Miami International Autodrome]]
+|31 January 2026
+|-
+!4
+|rowspan="2"|[[Jeddah ePrix]]
+| rowspan="2" |{{KSA}}
+|rowspan="2"|[[Jeddah Corniche Circuit]]
+|13 February 2026
+|-
+!5
+|14 February 2026
+|-
+!6
+|[[Madrid ePrix]]
+|{{ESP}}
+|[[Circuito del Jarama]]
+|21 March 2026
+|-
+!7
+|rowspan="2"|[[Berlin ePrix]]
+| rowspan="2" |{{DEU}}
+|rowspan="2"|[[Tempelhof Airport Street Circuit]]
+|2 May 2026
+|-
+!8
+|3 May 2026
+|-
+!9
+|rowspan="2"|[[Monaco ePrix]]
+| rowspan="2" |{{MCO}}
+|rowspan="2"|[[Circuit de Monaco]]
+|16 May 2026
+|-
+!10
+|17 May 2026
+|-
+!11
+|[[Sanya ePrix]]
+| rowspan="3" |{{CHN}}
+|[[Sanya Street Circuit]]
+|20 June 2026
+|-
+!12
+|rowspan="2"|[[Shanghai ePrix]]
+| rowspan="2" |[[Shanghai International Circuit]]
+|4 July 2026
+|-
+!13
+|5 July 2026
+|-
+!14
+|rowspan="2"|[[Tokyo ePrix]]
+| rowspan="2" |{{JPN}}
+|rowspan="2"|[[Tokyo Street Circuit]]
+|25 July 2026
+|-
+!15
+|26 July 2026
+|-
+!16
+|rowspan="2"|[[London ePrix]]
+| rowspan="2" |{{GBR}}
+|rowspan="2"|[[ExCeL London#Motorsport|ExCeL London Circuit]]
+|15 August 2026
+|-
+!17
+|16 August 2026
+|-
+! colspan="5" |Source: <ref>{{Cite web |date=2025-10-16 |title=SEASON 12 CALENDAR: All the important dates for the 2025/2026 Formula E season |url=https://www.fiaformulae.com/en/news/751912/season-12-calendar-all-the-important-dates-for-the-2025-2026-formula-e-season |access-date=2025-10-16 |website=The Official Home of Formula E |language=en}}</ref>
+|}
+
+===Location changes===
+*The [[Miami ePrix]] once again changed its venue: After just a single year of running on the [[Homestead-Miami Speedway]] road course, the race switched to the [[Miami International Autodrome]], the venue which also hosts Formula One's [[Miami Grand Prix]].<ref>{{Cite web |date=2025-06-10 |title=Formula E announces record calendar for 2025-26 campaign |url=https://www.autosport.com/formula-e/news/formula-e-announces-record-calendar-for-2025-26-campaign/10731238/ |access-date=2025-06-10 |website=www.autosport.com |language=en}}</ref>
+*Formula E made its racing debut at [[Circuito del Jarama]], with the track holding the inaugural [[Madrid ePrix]] after previously hosting season eleven's pre-season test when the [[Circuit Ricardo Tormo]] was unavailable due to flooding in the area. Jarama is the longest Formula E track, beating a record set by [[Homestead–Miami Speedway]] in Season 11.<ref>{{Cite web |date=2025-06-10 |title=Formula E calendar adds a current F1 venue - and a past one |url=https://www.the-race.com/formula-e/formula-e-calendar-revealed-2025-2026-miami-jarama/ |access-date=2025-06-10 |website=The Race |language=en}}</ref>
+*The [[Sanya ePrix]] returned after last being raced at in Season 5, while the [[Jakarta ePrix]] was dropped after a contract fell through.<ref name="calendar" />
+
+===ePrix locations===
+{{Location map many|World|label5_size=100|position=right|
+|width=775|float=left|alt=ePrix locations in the world|caption=Location of ePrix in season 12<br/>([[Image:Green pog.svg|8px]]: ePrix - Single Race)<br/>([[Image:Red pog.svg|8px]]: ePrix - Double Header)
+|coordinates1={{coord|21|37|N|39|6|E}}|position1=right|label1_size=100|mark1=Red pog.svg|label1=[[Jeddah ePrix|Jeddah]]
+|coordinates2={{coord|19|25|N|99|07|W}}|position2=left|label2_size=100|mark2=Green pog.svg|label2=[[Mexico City ePrix|Mexico City]]
+|coordinates3={{coord|23|34|S|46|38|W}}|position3=bottom|label3_size=100|mark3=Green pog.svg|label3=[[São Paulo ePrix|São Paulo]]
+|coordinates4={{coord|35|42|N|139|44|E}}|position4=right|mark4=Red pog.svg|label4=[[Tokyo ePrix|Tokyo]]
+|coordinates5={{coord|25|27|N|80|24|W}}|position5=right|mark5=Green pog.svg|label5=[[Miami ePrix|Miami]]
+|coordinates6={{coord|43|44|N|7|25|E}}|position6=right|label6_size=100|mark6=Red pog.svg|label6=[[Monaco ePrix|Monaco]]
+|coordinates7={{coord|52|31|N|13|24|E}}|position7=right|label7_size=100|mark7=Red pog.svg|label7=[[Berlin ePrix|Berlin]]
+|coordinates8={{coord|31|23|N|121|47|E}}|position8=left|mark8=Red pog.svg|label8_size=100|label8=[[Shanghai ePrix|Shanghai]]
+|coordinates9={{coord|40|37|N|3|36|W}}|position9=bottom|label9_size=100|mark9=Green pog.svg|label9=[[Madrid ePrix|Madrid]] 
+|coordinates10={{coord|51|30|N|0|1|E}}|position10=left|label10_size=100|mark10=Red pog.svg|label10=[[London ePrix|London]]
+|coordinates11={{coord|18|21|N|109|44|E}}|position11=bottom|mark11=Green pog.svg|label11_size=100|label11=[[Sanya ePrix|Sanya]]
+}}
+{{clear}}
+
+== Regulation changes ==
+
+=== Sporting regulations ===
+The format used in qualifying has been slightly altered, with the two group stage sessions shortened from twelve to ten minutes each. The requirement for every driver to set a laptime in the first half of group qualifying has also been removed.<ref name="calendar" />
+
+Races including a mandatory pit boost stop now require drivers to only take attack mode once instead of twice.<ref name="calendar" />
+
+== Season report ==
+
+=== Pre-season ===
+After the pre-season test for the 2024–25 season had to be relocated to [[Circuito del Jarama]] due to [[2024 Spanish floods|flooding in Valencia]], Formula E returned to [[Circuit Ricardo Tormo]] ahead of the 2025–26 season, with six sessions held on 27–30 October. [[Mahindra Racing|Mahindra]]'s [[Edoardo Mortara]] posted the fastest time of the test in the penultimate session, leading [[Nissan Formula E Team|Nissan]]'s defending champion [[Oliver Rowland]], [[DS Penske]]'s new signing [[Taylor Barnard]] and the second Nissan of [[Norman Nato]], with the top four separated by less than a hundreth of a second and the whole field less than 0.9 seconds apart.<ref>{{Cite web |date=2025-10-31 |title=2026 Formula E pre-season testing - Overall results |url=https://racingnews365.com/2026-formula-e-pre-season-testing-overall-results |access-date=2025-11-04 |website=RacingNews365 |language=en}}</ref> The test once again featured a mock race which was also used to test yellow flag and red flag procedures during pit boost stops and was won by [[Porsche Formula E Team|Porsche]]'s [[Nico Müller]].<ref>{{Cite web |last=Smith |first=Sam |date=2025-10-31 |title=Closest season ever? Everything we learned from Formula E testing |url=https://www.the-race.com/formula-e/closest-season-ever-formula-e-testing-2025-26-everything-we-learned/ |access-date=2025-11-04 |website=The Race |language=en}}</ref> Like in the season before, the official pre-season test was followed by an all-female test, this time consisting of two separate sessions. [[2025 F1 Academy season|F1 Academy]] driver [[Chloe Chambers]] posted the fastest time for Mahindra, ahead of [[Abbi Pulling]]'s Nissan.<ref>{{Cite web |last=Smith |first=Sam |last2=Williams |first2=Georgia |date=2025-11-01 |title=Who impressed in Formula E's latest all-female test? |url=https://www.the-race.com/formula-e/who-impressed-in-formula-es-latest-all-female-test/ |access-date=2025-11-04 |website=The Race |language=en}}</ref>
+
+=== Opening rounds ===
+Porsche's [[Pascal Wehrlein]] was fastest in qualifying for the season-opening [[2025 São Paulo ePrix|São Paulo ePrix]], but a penalty demoted him to fourth on the grid and allowed [[Andretti Formula E Team|Andretti]]'s [[Jake Dennis]] to start the race first. Dennis, Mortara, Wehrlein, Nato and [[Jaguar Racing (Formula E)|Jaguar]]'s [[António Félix da Costa]] formed the top group in the opening stages, with Rowland and [[Citroën Racing|Citroën]]'s [[Jean-Éric Vergne]] joining the lead battle through the first round of attack mode activations. The two Nissan drivers collided on lap 17, with Nato suffering a puncture. Citroën's [[Nick Cassidy]] rose through the field after taking his second attack mode. A clash between Mortara and [[Lola Cars|Lola]]'s [[Lucas di Grassi]] on lap 22 caused a safety car, with all leaders bar Dennis already into their second attack mode. That allowed him to take attack mode and the lead once racing resumed, but [[Cupra Racing|Cupra]] [[Kiro Race Co|Kiro]]'s [[Pepe Martí]] then misjudged a full course yellow thrown for Jaguar's [[Mitch Evans]]. He heavily collided with two other cars, flew into the air and caused a red flag. Dennis led the one-lap resumption, winning ahead of Rowland and Cassidy.<ref>{{Cite web |last=Beer |first=Matt |date=2025-12-06 |title=Formula E opener: Rookie's huge aerial crash precedes Dennis win |url=https://www.the-race.com/formula-e/formula-e-opener-rookies-huge-aerial-crash-precedes-dennis-win/ |access-date=2025-12-11 |website=The Race |language=en}}</ref>
+
+Pole position for the [[2026 Mexico City ePrix|Mexico City ePrix]] went to [[Envision Racing|Envision]]'s [[Sébastien Buemi]] ahead of Barnard after the latter's final lap was judged to be outside track limits and deleted. Buemi went straight on at the opening corner and dropped to the back, handing the lead to Barnard before Wehrlein took over at the front after being the first to activate attack mode. That saw him fall back down the order later on, however, before a retirement for Mahindra's [[Nyck de Vries]] caused an interruption on lap 17. That favored the drivers who had not yet taken their attack mode, among them Cassidy, who took a six-minute activation to rise from outside the top ten into the lead. He led a queue of cars that all had four minutes of attack mode left, while he had only two. Still, he was able to fend off Mortara and Dennis over the final laps, with Rowland using the battle at the front to get past Barnard into fourth. That turned into third when Dennis ran out of energy at the end of the race, while Cassidy held on to win Formula E's 150th race and claim the championship lead.<ref>{{Cite web |last=Beer |first=Matt |date=2026-01-10 |title=Citroen gets first Formula E win via Cassidy brilliance |url=https://www.the-race.com/formula-e/citroen-gets-first-formula-e-win-via-cassidy-brilliance/ |access-date=2026-01-12 |website=The Race |language=en}}</ref><ref>{{Cite web |last=Hardy |first=Ed |date=2025-01-11 |title=Formula E Mexico: Nick Cassidy masterclass gives Citroen its first win |url=https://www.motorsport.com/formula-e/news/formula-e-mexico-nick-cassidy-citroen-win/10789237/ |access-date=2025-01-12 |website=[[motorsport.com]]}}</ref>
+
+Müller secured his maiden Formula E pole position in the series' inaugural qualifying session around the [[Miami International Autodrome]].<ref>{{Cite web |last=Golding |first=Nick |date=2026-01-31 |title=Nico Müller storms to first Formula E pole as title favourites suffer Miami slip |url=https://racingnews365.com/nico-muller-storms-to-first-formula-e-pole-as-title-favourites-suffer-miami-slip |access-date=2026-02-03 |website=RacingNews365 |language=en}}</ref> Rain ahead of the race saw the field start behind the safety car, with a standing start afterwards. Andretti's [[Felipe Drugovich]] was the first to take attack mode, using it to claim the lead as the top seven broke away from the rest of the field. Müller and Drugovich traded first place, each trying to conserve energy, before Da Costa and Evans also joined the fight. The latter had taken his first attack mode on lap nineteen to rise up the field and end up third. The Jaguar drivers ran side by side entering lap 24, with Evans moving into second behind Müller. Da Costa was then removed from contention when Drugovich outbraked himself and ran into his back on lap 26. Evans took the lead from Müller with a great move on lap 27, holding on throughout the final round of attack modes to secure a record-breaking fifteenth Formula E win. Wehrlein took third to close up to two points behind Cassidy in the standings.<ref>{{Cite web |last=Rogerson |first=Fleur |date=2026-01-31 |title=Mitch Evans claims Formula E record with Miami E-Prix victory |url=https://www.motorsportweek.com/2026/01/31/mitch-evans-claims-formula-e-record-with-miami-e-prix-victory/ |access-date=2026-02-03 |website=Motorsport Week |language=en-GB}}</ref>
+
+Mortara took Mahindra’s first pole position since 2024 in qualifying for the first of the two [[Jeddah ePrix]] races.<ref>{{Cite web |last=Smith |first=Jack Oliver |date=2026-02-13 |title=Edo Mortara storms to Formula E Jeddah E-Prix Race 1 pole |url=https://www.motorsportweek.com/2026/02/13/edo-mortara-storms-to-formula-e-jeddah-e-prix-race-1-pole/ |access-date=2026-02-24 |website=Motorsport Week |language=en-GB}}</ref> However, his start to the race was disastrous as he bogged down and fell to fifth. Günther took the lead and held it through an early safety car phase, with Nato, Barnard and Wehrlein behind him. Nato took first place after the restart, while Wehrlein made his way into second on lap 14. By that point, the pitstop window for the first use of pit boost of the season began to open. A third of the field stopped on lap 15, with others electing to first take their sole attack mode in hopes of overcutting other cars. Günther was among those who first activated the 350kw power mode, and it saw him reclaim the lead after the stops had played out. However, Wehrlein was right behind him and had yet to take his attack mode. He did so on lap 20, took the lead right away and drew out a seven-second gap to win his 100th Formula E race and take the championship lead. Günther dropped down further as Mortara and Evans completed the podium.<ref>{{Cite web |date=2026-02-13 |title=REPORT: Pascal Wehrlein marks his 100th Formula E race with 2026 Jeddah E-Prix Round 4 win |url=https://fiaformulae.com/en/news/873986/fiaformulae.com/en/news/873986/report-pascal-wehrlein-marks-his-100th-formula-e-race-with-2026-jeddah-e-prix-round-4-win |access-date=2026-02-24 |website=[[Formula E World Championship]] |language=en}}</ref><ref>{{Cite web |last=Rogerson |first=Fleur |date=2026-02-13 |title=Pascal Wehrlein takes Formula E title lead with Jeddah E-Prix masterclass |url=https://www.motorsportweek.com/2026/02/13/pascal-wehrlein-takes-formula-e-title-lead-with-jeddah-e-prix-masterclass/ |access-date=2026-02-24 |website=Motorsport Week |language=en-GB}}</ref>
+
+The second race in Jeddah saw Mortara go back-to-back in qualifying as he claimed another pole position by beating Dennis in the final.<ref>{{Cite web |last=Smith |first=Jack Oliver |date=2026-02-14 |title=Formula E 2026 Jeddah E-Prix &#8211; Race 2 Qualifying Results |url=https://www.motorsportweek.com/2026/02/14/formula-e-2026-jeddah-e-prix-race-2-qualifying-results/ |access-date=2026-02-25 |website=Motorsport Week |language=en-GB}}</ref> This time, he was able to defend his lead at the start, before the field started working to conserve energy and the lead changed hands multiple times. Rowland, Buemi and Da Costa all held first place during the opening part, before the first round of attack mode activations began on lap eleven. Rowland activated his higher power mode on lap 16 and hit the front shortly after. Da Costa followed a lap later and claimed the lead on lap 20. Rowland fell to third behind Cupra Kiro's [[Dan Ticktum]], before he activated his second attack mode. Da Costa crucially managed to hold on to the lead when taking his second attack mode, and with Ticktum defending from Rowland, the Portuguese was able to build a gap. That allowed him to claim his first race win for Jaguar, with Buemi taking second and Rowland having to settle for third. Points leader Wehrlein came eighth, his lead gap reduced to six points.<ref>{{Cite web |date=2026-02-14 |title=REPORT: Da Costa steers to first win with Jaguar in Jeddah E-Prix Round 5 |url=https://www.fiaformulae.com/en/news/874298/www.fiaformulae.com/en/news/874298/report-da-costa-steers-to-first-win-with-jaguar-in-jeddah-e-prix-round-5 |access-date=2026-02-25 |website=[[Formula E World Championship]] |language=en}}</ref><ref>{{Cite web |last=Crump |first=Teagan |date=2026-02-14 |title=da Costa delivers dominant victory in Jeddah E-Prix |url=https://www.dive-bomb.com/article/da-costa-delivers-dominant-victory-in-jeddah-e-prix |access-date=2026-02-25 |website=DIVEBOMB Motorsport |language=en}}</ref>
+
+=== Mid-season rounds ===
+Formula E's competitive debut around the [[Circuito del Jarama]] began with Cassidy besting De Vries in the qualifying final to take pole position.<ref>{{Cite web |last=Golding |first=Nick |date=2026-03-21 |title=2026 Formula E Madrid E-Prix – Qualifying results |url=https://racingnews365.com/2026-formula-e-madrid-e-prix-qualifying-results |access-date=2026-04-02 |website=RacingNews365 |language=en}}</ref> De Vries lost positions shortly after the start and crashed into Wehrlein when he attempted to get back to the front, removing him from competition. Cassidy held the lead until both Kiro cars passed him after activating their attack modes. Da Costa was among the first drivers to take their pit boost stop, which would prove crucial as the front group waited until lap 14 until they came in. By that point, they were undercut by the earlier stoppers, with Cassidy dropping outside the top ten. Günther assumed the lead after fighting off Da Costa, before the Portuguese came back past on lap 17. The top group then all activated their attack mode, with Evans utilizing it best to climb up to second place. Team orders kept him from fighting Da Costa, who secured back-to-back wins and led a Jaguar 1-2 as Wehrlein beat Ticktum to third exiting the final corner of the race, thereby extending his lead to eleven points.<ref>{{Cite web |last=Sáez |first=Juanjo |last2=Jose Carlos |first2=de Celis |date=2026-03-21 |title=Formula E Madrid E-Prix: Antonio Felix da Costa leads 1-2 for Jaguar |url=https://www.motorsport.com/formula-e/news/formula-e-madrid-e-prix-antonio-felix-da-costa-leads-1-2-for-jaguar/10807151/ |access-date=2026-04-02 |website=[[motorsport.com]]}}</ref><ref>{{Cite web |last=du Manoir |first=Louise |date=2026-03-21 |title=Madrid E-Prix: António Félix da Costa takes a Jaguar double |url=https://www.autohebdof1.com/news/car/formula-e/th-prize-of-madrid-antonio-felix-da-costa-leads-a-double-jaguar.html |access-date=2026-04-02 |website=AutoHebdo}}</ref>
+
+Next came the [[Berlin ePrix]]: Mortara was back on top in qualifying for the first race and Wehrlein started from second.<ref>{{Cite web |last=Golding |first=Nick |date=2026-05-02 |title=2026 Formula E Berlin E-Prix - Qualifying results |url=https://racingnews365.com/2026-formula-e-berlin-e-prix-qualifying-results |access-date=2026-05-13 |website=RacingNews365 |language=en}}</ref> The race began with Mortara leading from the line as Rowland immediately jumped Wehrlein for second and then overtook Mortara for the lead on the second lap. The lead changed hands multiple times as drivers intentionally dropped back to focus on energy conservation. Drivers began stopping for their pit boost on lap 21, while Rowland waited until lap 26 to regain the lead via an overcut. During this period, championship leader Wehrlein suffered a puncture that forced him into an early stop and out of contention. On Lap 28, Müller activated his six-minute attack mode after amassing a 4% energy advantage and sliced through the field, moving from sixth to first by Lap 29. Dennis was on a similar trajectory, but failed to activate his attack mode twice. Müller ultimately secured his maiden Formula E victory ahead of Cassidy and Rowland as Mortara took over the championship lead from the non-scoring Wehrlein.<ref>{{Cite web |date=2026-05-02 |title=REPORT: Maiden win for Mueller as Porsche celebrates motor racing anniversary in Hankook Berlin E-Prix Round 7 |url=https://www.fiaformulae.com/en/news/1063364/report-maiden-win-for-mueller-as-porsche-celebrates-motor-racing-anniversary-in-hankook-berlin-e-prix-round-7 |access-date=2026-05-13 |website=The Official Home of Formula E |language=en}}</ref><ref>{{Cite web |last=Thukral |first=Rachit |date=2026-05-02 |title=Formula E Berlin E-Prix: Nico Muller scores maiden win in Porsche’s home race |url=https://www.motorsport.com/formula-e/news/formula-e-berlin-e-prix-nico-muller-scores-maiden-win-in-porsches-home-race/10817311/ |access-date=2026-05-13 |website=[[motorsport.com]] |language=en}}</ref>
+
+A day later, Wehrlein bounced back from his non-score and took pole position ahead of Barnard as several frontrunners intentionally compromised their qualifying to save tires for the race.<ref>{{Cite web |last=Wilde |first=Dominik |date=2026-05-03 |title=Wehrlein puts Porsche on pole for second Berlin E-Prix race |url=https://racer.com/2026/05/03/wehrlein-puts-porsche-on-pole-for-second-berlin-e-prix-race |access-date=2026-05-15 |website=racer.com}}</ref> The race began with a phase of heavy energy saving, leading to multiple lead changes among the close pack. De Vries and Cassidy both suffered damage after collisions and eventually retired from the race. The Nissan pair of Rowland and Nato rose to the front after taking their first attack mode, with Nato building a two-second gap by lap 21. Evans followed the pair up the order a few laps later, before a crucial six-minute attack mode activation on lap 27 allowed him to take the lead. Wehrlein briefly moved back in front during the final round of attack mode activations, but he retook the position on lap 33 once Wehrlein’s boost expired. Evans held on through a late full course yellow to extend his win record and move into second in the standings. Rowland took third and Wehrlein reclaimed the championship lead in third, just three points ahead of Evans.<ref>{{Cite web |last=Phillips |first=James |date=2026-05-03 |title=Mitch Evans wins chaos filled Berlin E-Prix |url=https://www.motorsportweek.com/2026/05/03/mitch-evans-wins-chaos-filled-berlin-e-prix/ |access-date=2026-05-15 |website=Motorsport Week |language=en-GB}}</ref><ref>{{Cite web |last=Alvin |first=Richard |date=2026-05-03 |title=Evans makes Formula E history with record-breaking 16th win in Berlin thriller |url=https://evpowered.co.uk/electric-powered-motorsport/formula-e/mitch-evans-record-16th-win-berlin-e-prix-2026/ |access-date=2026-05-15 |website=EV Powered |language=en-GB}}</ref>
+
+Ticktum claimed pole position for the first race of the [[Monaco ePrix]] double-header, with De Vries lining up beside him.<ref>{{Cite web |last=Golding |first=Nick |date=2026-05-16 |title=2026 Formula E Monaco E-Prix - Qualifying results |url=https://racingnews365.com/2026-formula-e-monaco-e-prix-qualifying-results |access-date=2026-05-27 |website=RacingNews365 |language=en}}</ref> He maintained his lead at the start before the title battle took a significant turn on lap 12 when Müller collided with his teammate Wehrlein. The contact gave championship leader Wehrlein a puncture that dropped him to the back of the field. De Vries was among the first drivers to make his mandatory pit stop on lap 16. That allowed him to undercut Ticktum before he used his attack mode to overtake Da Costa for the lead, which he held until the finish. Behind him, the battle for the final podium spot ended in a late-race collision between Ticktum and Da Costa exiting the tunnel. Da Costa retired, while Ticktum finished third on the road before a penalty for the collision demoted him to 12th place. De Vries claimed his first victory for Mahindra and his first in Formula E since 2022. Evans finished second, overtaking Wehrlein for the lead of the championship by 15 points, while Martí took his maiden career podium in third.<ref>{{Cite web |date=2026-05-16 |title=Formula E Monaco: Nyck de Vries storms to victory, Dan Ticktum loses podium due to penalty |url=https://www.motorsport.com/formula-e/news/formula-e-monaco-nyck-de-vries-storms-to-victory-dan-ticktum-loses-podium-due-to-penalty/10821321/ |access-date=2026-05-27 |website=[[motorsport.com]] |language=en}}</ref><ref>{{Cite web |date=2026-05-16 |title=First Formula E win in years for De Vries and Mahindra |url=https://www.the-race.com/formula-e/monaco-formulae-mahindra-race-report-nyck-de-vries/ |access-date=2026-05-27 |website=the-race.com}}</ref>
+
+Qualifying for the second race of the weekend saw Ticktum take pole position again, recording the largest pole margin of the season at 0.676 seconds.<ref>{{Cite web |date=2026-05-17 |title=QUALI REPORT: Dan Ticktum banks back-to-back poles in Monaco |url=https://fiaformulae.com/en/news/1068826/quali-report-dan-ticktum-banks-back-to-back-poles-in-monaco |access-date=2026-06-03 |website=[[Formula E World Championship]] |language=en}}</ref> Da Costa qualified second, but dropped to the back of the field following a first-lap collision with Mortara at the Nouvelle Chicane. Mortara was subsequently handed a ten-second penalty for the incident. Ticktum initially stayed in front, but a belated attack mode activation saw him drop behind the other front-runners. A penalty for speeding under a full course yellow then eliminated him from contention. Rowland, starting from eighth, utilized a patient energy-saving strategy to move up the order while other front-runners faltered. He took the lead with five laps remaining and maintained his advantage to claim his first victory of the season. Drugovich finished in a career-best second place, securing his first Formula E podium. After a great recovery from the rear of the pack, Da Costa rounded out the podium in third. Evans finished fourth, thereby extending his championship lead to 19 points.<ref>{{Cite web |last= |first= |date=2026-05-17 |title=Oliver Rowland delivers Monaco masterclass to win FE race 2 |url=https://motorsport.tech/formula-e/oliver-rowland-delivers-monaco-masterclass-to-win-fe-race-2 |access-date=2026-06-03 |website=Motorsport Technology |language=en-US}}</ref><ref>{{Cite web |last=Hermoso |first=Pol |date=2026-05-17 |title=Formula E Monaco E-Prix: Oliver Rowland reignites title challenge with first win of season |url=https://www.motorsport.com/formula-e/news/formula-e-monaco-e-prix-oliver-rowland-reignites-title-challenge-with-first-win-of-2025-25/10821677/ |access-date=2026-06-03 |website=[[motorsport.com]]}}</ref>
+
+Round eleven of the season saw the return of the [[Sanya ePrix]], and Dennis took pole position ahead of his teammate Drugovich for the first race held there since 2019.<ref>{{Cite web |last=Ponnuri |first=Vyas |date=2026-06-20 |title=Dennis takes pole after all-Andretti final in Sanya E-Prix qualifying |url=https://www.dive-bomb.com/article/dennis-takes-pole-after-all-andretti-final-in-sanya-e-prix-qualifying |access-date=2026-06-30 |website=DIVEBOMB Motorsport |language=en}}</ref> He kept his lead at the start, before Wehrlein, who had charged through the field from eighth, took the lead on lap 8. A chaotic middle phase then saw frequent lead changes between Ticktum, Cassidy and Mortara before a red flag was triggered on lap 19 when a collision between Ticktum and Evans caused a multi-car pile-up. Championship leader Evans was unable to resume the race on the lead lap, ending his point-scoring streak. Following the restart, Dennis worked his way back to the front, reclaiming the lead on lap 34 as rivals Rowland crashed out and Da Costa was hit with a penalty. Dennis secured victory, with Drugovich initially making it an Andretti 1-2 before a post-race penalty promoted Marti to second and De Vries to third. Despite his non-score, Evans maintained his championship lead as his title rivals Rowland, Mortara and Wehrlein also failed to score points.<ref>{{Cite web |last=Ferle |first=Lena |date=2026-06-20 |title=Jake Dennis leads historic Andretti 1-2 as strategy and chaos shapes Formula E thriller in Sanya |url=https://www.motorsportweek.com/2026/06/20/jake-dennis-wins-formula-e-sanya-e-prix/ |access-date=2026-06-30 |website=Motorsport Week |language=en-GB}}</ref><ref>{{Cite web |date=2026-06-20 |title=Andretti loses first Formula E 1-2 after penalty |url=https://www.the-race.com/formula-e/andretti-loses-first-formula-e-1-2-after-penalty/ |access-date=2026-06-30 |website=The Race |language=en}}</ref>
+
+=== Closing rounds ===
+Wehrlein claimed pole position for the first race of the [[Shanghai ePrix]] double-header, two tenths ahead of championship leader Evans.<ref>{{Cite web |last=Golding |first=Nick |date=2026-07-04 |title=Pascal Wehrlein edges out Mitch Evans for Shanghai Formula E pole |url=https://racingnews365.com/pascal-wehrlein-edges-out-mitch-evans-for-shanghai-formula-e-pole |access-date=2026-07-22 |website=RacingNews365 |language=en}}</ref> He retained his lead at the start of the race and only briefly lost first place to Dennis, before pitting for his mandatory pit boost stop at the end of lap 15 and cycling back into the lead once the stops had played out. Rain began falling from lap five, before a heavy downpour on lap 19 saw the race director deploy the safety car. That decision denied multiple drivers the full use of their attack mode, among them Mortara, who had climbed to third, Martí, Ticktum and Cassidy. Racing resumed on lap 22 with one lap added to the race, and Wehrlein immediately activated his attack mode to pull away, allowing him to claim victory. Da Costa was unable to close back on him in the latter stages and finished second, 1.6 seconds behind. Dennis completed the podium ahead of Andretti teammate Drugovich, while Evans finished eighth, his pre-race championship lead over Wehrlein cut from 19 points to just three.<ref>{{Cite web |last=Corghi |first=Francesco |date=2027-07-04 |title=Formula E Shanghai E-Prix: Pascal Wehrlein dominates in both dry and wet conditions for victory |url=https://www.motorsport.com/formula-e/news/fe-porsche-triumph-in-shanghai-wehrlein-dominates-in-both-dry-and-wet-conditions/10836084/ |access-date=2026-07-22 |website=[[motorsport.com]]}}</ref><ref>{{Cite web |date=2026-07-04 |title=Wehrlein waltes [sic!] to win - Closing in on standings lead in 2026 Shanghai E-Prix Round 12 |url=https://www.fia.com/news/wehrlein-waltes-win-closing-standings-lead-2026-shanghai-e-prix-round-12 |access-date=2026-07-22 |website=[[Federation Internationale de l'Automobile]] |language=en}}</ref>
+
+Qualifying for the second race saw Drugovich claim his maiden pole position.<ref>{{Cite news |date=2026-07-05 |title=Shanghai E-Prix Round 13: Felipe Drugovich claims maiden pole in rainy qualifying, Pascal Wehrlein takes third on the grid |url=https://timesofindia.indiatimes.com/sports/formula-e/shanghai-e-prix-round-13-felipe-drugovich-claims-maiden-pole-in-rainy-qualifying-pascal-wehrlein-takes-third-on-the-grid/articleshow/132190560.cms |access-date=2026-07-23 |work=The Times of India |issn=0971-8257}}</ref> Wet conditions forced the race to start behind the safety car, with a standing start following on lap four. Drugovich held the lead, but Wehrlein moved ahead after taking his first attack mode, with Müller working alongside him at the front. Buemi and Eriksson then rose into contention on superior energy, with the duo demoting Wehrlein from the lead. A full course yellow was triggered on lap 24 when Maloney stopped on the start/finish straight, neutralising the attack modes Eriksson and Vergne had just activated. Di Grassi, who still had his in hand, passed Eriksson on the penultimate lap as Vergne took the lead. Di Grassi then swept around Vergne on the final lap to reclaim first place, holding on for Lola Yamaha's maiden win and his own first victory since 2022. Vergne came second ahead of Eriksson's first podium, while Wehrlein came home fourth. Evans, who failed to start the race after a technical issue, lost the championship lead to Wehrlein by nine points.<ref>{{Cite web |last=Ponnuri |first=Vyas |date=2026-07-05 |title=Di Grassi takes maiden win for Lola in wet and wild Formula E Shanghai E-Prix |url=https://www.dive-bomb.com/article/di-grassi-takes-maiden-win-for-lola-in-wet-and-wild-formula-e-shanghai-e-prix |access-date=2026-07-23 |website=DIVEBOMB Motorsport |language=en}}</ref><ref>{{Cite news |last= |first= |date=2026-07-05 |title=Lucas di Grassi beats Eriksson and Vergne to win Shanghai ePrix Race 2 |url=https://motorsport.tech/formula-e/lucas-di-grassi-beats-eriksson-and-vergne-to-win-shanghai-eprix-race-2 |access-date=2026-07-23 |work=Motorsport Technology |language=en-US}}</ref>
+
+The penultimate race weekend of the year, the [[Tokyo ePrix]], saw Dennis take pole position ahead of Mortara as championship leaders Evans and Wehrlein both failed to reach the duel stage.<ref>{{Cite web |last=Crump |first=Teagan |date=2026-07-25 |title=Dennis takes pole in red-flagged Formula E Tokyo qualifying |url=https://www.dive-bomb.com/article/dennis-takes-pole-in-red-flagged-formula-e-tokyo-qualifying |access-date=2026-08-10 |website=DIVEBOMB Motorsport |language=en}}</ref> Dennis kept his lead through the opening stint, before Ticktum, who employed an aggressive strategy of an early attack mode activation coupled with an early pit stop, was able to use the clean air after his stop to overcut him and cycle to the front. While Dennis was able to retake the lead with six laps to go, he was forced to heavily conserve energy in the final stages of the race. Ticktum initially refrained from attacking Dennis, working together with him to gap the rest of the field led by Cassidy and Evans. On the final lap however, he reclaimed the lead with a move into the penultimate corner, securing his second career victory. Evans' fourth-place finish after qualifying 16th saw meant he was able to retake the lead of the championship by three points, after pre-event leader Wehrlein collided with Da Costa during a mid-race battle and retired.<ref>{{Cite web |last=D'Alessandro |first=Gianluca |date=2026-07-25 |title=Formula E Tokyo E-Prix: Ticktum pulls off last-lap overtake on Dennis for victory |url=https://www.autosport.com/formula-e/news/formula-e-tokyo-e-prix-dan-ticktum-pulls-off-last-lap-overtake-on-jake-dennis-for-victory/10841720/ |access-date=2026-08-10 |website=www.autosport.com |language=en}}</ref><ref>{{Cite web |date=2026-07-25 |title=Big twist in Formula E title fight with three races left |url=https://www.the-race.com/formula-e/big-twist-in-formula-e-title-fight-with-three-races-left/ |access-date=2026-08-10 |website=The Race |language=en}}</ref>
+
+Mortara took pole position for the second race ahead of Da Costa, tying the single-season record of four pole positions.<ref>{{Cite web |date=2026-07-26 |title=Mortara delivers on favorite status to snatch Tokyo ePrix Race 2 pole - Grande Prêmio in English |url=https://grandepremio.com/en/formula-e/edoardo-mortara-delivers-on-favorite-status-to-snatch-tokyo-eprix-race-2-pole/ |access-date=2026-08-11 |website=Grande Premio EN |language=en-US}}</ref> Heavy rain shortly before the race saw the grid split between wet and dry setups. Mortara led the field away after an initial lap behind the safety car, before Da Costa took the lead on lap 4. With the track drying rapidly, the dry setup quickly became the favorable one, leading to Rowland and Barnard moving to the front. De Vries, who had started fifth, was able to take the lead on lap 28, before a multi-car collision between Mortara and Eriksson blocked the circuit, triggering a late-race red flag. Cassidy and Dennis, also both running dry setups, ran behind De Vries at that point, with Dennis' attack mode activation neutralized by the stoppage. De Vries held on to his lead through a one-lap restart, claiming victory ahead of Cassidy and Dennis. With Evans and Wehrlein both out of the points again, Dennis was able to take a two-point championship lead while also helping Porsche defend their Manufacturer's Championship title.<ref>{{Cite web |date=2026-07-26 |title=Porsche and Jaguar collapse as Formula E gets new points leader |url=https://www.the-race.com/formula-e/nine-driver-formula-e-title-decider-set-up-by-wild-tokyo-race/ |access-date=2026-08-11 |website=The Race |language=en}}</ref><ref>{{Cite web |last=D'Alessandro |first=Gianluca |date=2026-07-26 |title=Formula E Tokyo E-Prix: Nyck De Vries wins chaotic race as Jake Dennis takes championship lead |url=https://www.motorsport.com/formula-e/news/formula-e-tokyo-e-prix-nyck-de-vries-wins-chaotic-race-as-jake-dennis-takes-championship-lead/10842076/ |access-date=2026-08-11 |website=[[motorsport.com]] |language=en}}</ref>
+
+The final double-header of the season, the [[London ePrix]], began with a Porsche 1-2 in qualifying of Wehrlein ahead of Müller.<ref>{{Cite web |last=Phillips |first=James |date=2026-08-15 |title=Pascal Wehrlein and Porsche dominate London E-Prix qualifying |url=https://www.motorsportweek.com/2026/08/15/pascal-wehrlein-and-porsche-dominate-london-e-prix-qualifying/ |access-date=2026-09-29 |website=Motorsport Week |language=en-GB}}</ref> That result saw Müller hold up the pack around the tight circuit, allowing Wehrlein to build a gap up front early on. Evans, stuck behind Müller in third, pitted on lap 16 and took attack mode right away, hoping to undercut Wehrlein once the leader would make his stop. On lap 21, a full course yellow for Di Grassi's stricken car allowed Wehrlein, Dennis and Da Costa to make their pitstops while the field was running at reduced speed. That allowed Wehrlein to retain the net lead, while Dennis was able to pass Da Costa for third place after their stops. Wehrlein cycled back to the front once everyone had stopped, before both Dennis and Da Costa passed Ticktum, who had risen up the order to second but was struggling with energy saving. Wehrlein led the rest of the race, with his victory also handing him a five-point lead over Dennis. Evans finished eighth and dropped to third in the standings, 19 points behind the leader.<ref>{{Cite web |last=Wilde |first=Dominik |date=2026-08-15 |title=Wehrlein dominates opening London E-Prix to take title lead into Formula E finale |url=https://racer.com/2026/08/15/wehrlein-dominates-opening-london-e-prix-to-take-title-lead-into-formula-e-finale |access-date=2026-09-29 |website=Racer}}</ref><ref>{{Cite web |date=2026-08-15 |title=REPORT: Advantage Wehrlein as Porsche driver wins Round 16 in London |url=https://www.fiaformulae.com/en/news/analysis/report-advantage-wehrlein-as-porsche-driver-wins-round-16-in-london |access-date=2026-09-29 |website=[[FIA Formula E World Championship]] |language=en}}</ref>
+
+Qualifying for the season finale produced an all-Mahindra front row after De Vries beat Mortara in the final.<ref>{{Cite web |title=REPORT: Mahindra dominate front-row as de Vries starts from pole in London |url=https://www.fiaformulae.com/en/news/analysis/report-london-nyck-pole |access-date=2026-10-05 |website=[[FIA Formula E Championship]] |language=en}}</ref> Wehrlein started third, with Evans fifth and Dennis down in 16th place. Da Costa passed Wehrlein after an early attack mode and held him behind in an effort to aid his teammate. That allowed the two Mahindras and Barnard, who had moved into third, to gap the rest of the field. Da Costa and Wehrlein continued battling, with Evans getting past both of them in the process. A stern defensive move by Da Costa saw both of them fall outside the points on lap 27, with Dennis moving ahead of the pair. He then collided with Eriksson on lap 31, spinning the Envision driver around and blocking the path for both himself and Wehrlein, resulting in both falling to the back of the field. Evans, running in fourth at that point, would have needed a win to take the title, but with just one lap to go, Barnard took his maiden victory after beating both Mahindra drivers. Wehrlein therefore took the title, with Jaguar winning the Teams' Championship.<ref>{{Cite web |last=Ponnuri |first=Vyas |date=2026-08-16 |title=Barnard wins out in intense London finale; Formula E champions crowned |url=https://www.dive-bomb.com/article/barnard-wins-out-in-intense-london-finale-formula-e-champions-crowned |access-date=2026-10-05 |website=DIVEBOMB Motorsport |language=en}}</ref><ref>{{Cite web |last=Chambenoit |first=Mathieu |date=2026-08-16 |title=London E-Prix - Race 2: Wehrlein takes the title after a dramatic race, Barnard gives victory to DS |url=https://www.autohebdof1.com/news/car/formula-e/London-race-2--Wehrlein-wins-the-title-after-a-dramatic-race--Barnard-offers-the-victory-to-DS.html |access-date=2026-10-05 |website=AutoHebdo |language=en}}</ref>
+
+== Results and standings ==
+
+=== E-Prix ===
+{| class="wikitable" style="font-size: 85%;"
+! Round
+! E-Prix
+! [[Pole position]]
+! [[Fastest lap]]
+! Winning driver
+! Winning team
+! Winning manufacturer
+! {{Tooltip|Report|Race report}}
+|-
+! 1
+| {{flagicon|BRA}} [[São Paulo ePrix|São Paulo]]
+| nowrap | {{flagicon|DEU}} [[Pascal Wehrlein]]{{Efn|[[Pascal Wehrlein]] set the fastest time in qualifying and was credited with pole position, but received a 3-place grid penalty for wheelspinning in the pitlane during qualifying. [[Jake Dennis]] started the race from first place.}}
+| {{flagicon|FRA}} {{FLnote|[[Norman Nato]]|[[Oliver Rowland]]}}
+| {{flagicon|GBR}} [[Jake Dennis]]
+| {{flagicon|USA}} [[Andretti Formula E Team|Andretti Formula E]]
+| {{flagicon|DEU}} [[Porsche]]
+| [[2025 São Paulo ePrix|Report]]
+|-
+! 2
+| nowrap | {{flagicon|MEX}} [[Mexico City ePrix|Mexico City]]
+| {{flagicon|CHE}} [[Sébastien Buemi]]
+| {{flagicon|GBR}} [[Jake Dennis]]
+| {{flagicon|NZL}} [[Nick Cassidy]]
+| {{flagicon|FRA}} [[Citroën Racing]]
+| {{flagicon|NED}} [[Stellantis]]
+| [[2026 Mexico City ePrix|Report]]
+|-
+! 3
+| {{flagicon|USA}} [[Miami ePrix|Miami]]
+| {{flagicon|CHE}} [[Nico Müller]]
+| {{flagicon|GBR}} {{FLnote|[[Oliver Rowland]]|[[Mitch Evans]]}}
+| {{flagicon|NZL}} [[Mitch Evans]]
+| {{flagicon|GBR}} [[Jaguar Racing (Formula E)|Jaguar TCS Racing]]
+| {{flagicon|GBR}} [[Jaguar Cars|Jaguar]]
+| [[2026 Miami ePrix|Report]]
+|-
+! 4
+| rowspan="2" | {{flagicon|SAU}} [[Jeddah ePrix|Jeddah]]
+| {{flagicon|SUI}} [[Edoardo Mortara]]
+| {{flagicon|GBR}} {{FLnote|[[Dan Ticktum]]|[[Pascal Wehrlein]]}}
+| {{flagicon|DEU}} [[Pascal Wehrlein]]
+| {{flagicon|DEU}} [[Porsche Formula E Team]]
+| {{flagicon|DEU}} [[Porsche]]
+| rowspan="2" | [[2026 Jeddah ePrix|Report]]
+|-
+! 5
+| {{flagicon|SUI}} [[Edoardo Mortara]]
+| {{flagicon|GBR}} {{FLnote|[[Jake Dennis]]|[[Pepe Martí]]}}
+| nowrap | {{flagicon|POR}} [[António Félix da Costa]]
+| {{flagicon|GBR}} [[Jaguar Racing (Formula E)|Jaguar TCS Racing]]
+| {{flagicon|GBR}} [[Jaguar Cars|Jaguar]]
+|-
+! 6
+| {{flagicon|ESP}} [[Madrid ePrix|Madrid]]
+| {{flagicon|NZL}} [[Nick Cassidy]]
+| {{flagicon|NED}} {{FLnote|[[Nyck de Vries]]|[[Nico Müller]]}}
+| {{flagicon|POR}} [[António Félix da Costa]]
+| {{flagicon|GBR}} [[Jaguar Racing (Formula E)|Jaguar TCS Racing]]
+| {{flagicon|GBR}} [[Jaguar Cars|Jaguar]]
+| [[2026 Madrid ePrix|Report]]
+|-
+! 7
+| rowspan="2" | {{flagicon|DEU}} [[Berlin ePrix|Berlin]]
+| {{flagicon|SUI}} [[Edoardo Mortara]]
+| {{flagicon|DEU}} {{FLnote|[[Pascal Wehrlein]]|[[Jake Dennis]]}}
+| {{flagicon|CHE}} [[Nico Müller]]
+| {{flagicon|DEU}} [[Porsche Formula E Team]]
+| {{flagicon|DEU}} [[Porsche]]
+| rowspan="2" | [[2026 Berlin ePrix|Report]]
+|-
+! 8
+| {{flagicon|DEU}} [[Pascal Wehrlein]]
+| {{flagicon|GBR}} [[Oliver Rowland]]
+| {{flagicon|NZL}} [[Mitch Evans]]
+| {{flagicon|GBR}} [[Jaguar Racing (Formula E)|Jaguar TCS Racing]]
+| {{flagicon|GBR}} [[Jaguar Cars|Jaguar]]
+|-
+! 9
+| rowspan="2" | {{flagicon|MCO}} [[Monaco ePrix|Monaco]]
+| {{flagicon|GBR}} [[Dan Ticktum]]
+| nowrap | {{flagicon|GER}} [[Maximilian Günther]]
+| {{flagicon|NED}} [[Nyck de Vries]]
+| {{flagicon|IND}} [[Mahindra Racing]]
+| {{flagicon|IND}} [[Mahindra & Mahindra|Mahindra]]
+| rowspan="2" | [[2026 Monaco ePrix|Report]]
+|-
+! 10
+| {{flagicon|GBR}} [[Dan Ticktum]]
+| {{flagicon|FRA}} {{FLnote|[[Jean-Éric Vergne]]|[[Oliver Rowland]]}}
+| {{flagicon|GBR}} [[Oliver Rowland]]
+| {{flagicon|JPN}} [[Nissan Formula E Team]]
+| {{flagicon|JPN}} [[Nissan]]
+|-
+! 11
+| {{flagicon|CHN}} [[Sanya ePrix|Sanya]]
+| {{flagicon|GBR}} [[Jake Dennis]]
+| {{flagicon|NED}} [[Nyck de Vries]]
+| {{flagicon|GBR}} [[Jake Dennis]]
+| {{flagicon|USA}} [[Andretti Formula E Team|Andretti Formula E]]
+| {{flagicon|DEU}} [[Porsche]]
+| [[2026 Sanya ePrix|Report]]
+|-
+! 12
+| rowspan="2" | {{flagicon|CHN}} [[Shanghai ePrix|Shanghai]]
+| {{flagicon|DEU}} [[Pascal Wehrlein]]
+| {{flagicon|SUI}} {{Fastest lap note|[[Edoardo Mortara]]|[[António Félix da Costa]]}}
+| {{flagicon|DEU}} [[Pascal Wehrlein]]
+| {{flagicon|DEU}} [[Porsche Formula E Team]]
+| {{flagicon|DEU}} [[Porsche]]
+| rowspan="2" | [[2026 Shanghai ePrix|Report]]
+|-
+! 13
+| {{flagicon|BRA}} [[Felipe Drugovich]]
+| {{flagicon|GBR}} [[Oliver Rowland]]
+| {{flagicon|BRA}} [[Lucas di Grassi]]
+| nowrap | {{flagicon|GBR}} [[Lola Cars|Lola]] [[Yamaha Motor Company|Yamaha]] [[Abt Sportsline|ABT]] Formula E Team
+| nowrap | {{flagicon|GBR}} [[Lola Cars|Lola]]-[[Yamaha Motor Company|Yamaha]]
+|-
+! 14
+| rowspan="2" | {{flagicon|JPN}} [[Tokyo ePrix|Tokyo]]
+| {{flagicon|GBR}} [[Jake Dennis]]
+| {{flagicon|GBR}} [[Dan Ticktum]]
+| {{flagicon|GBR}} [[Dan Ticktum]]
+| {{flagicon|USA}} [[Cupra Racing|Cupra]] [[Kiro Race Co|Kiro]]
+| {{flagicon|DEU}} [[Porsche]]
+| rowspan="2" | [[2026 Tokyo ePrix|Report]]
+|-
+! 15
+| {{flagicon|SUI}} [[Edoardo Mortara]]
+| {{flagicon|GBR}} [[Jake Dennis]]
+| {{flagicon|NED}} [[Nyck de Vries]]
+| {{flagicon|IND}} [[Mahindra Racing]]
+| {{flagicon|IND}} [[Mahindra & Mahindra|Mahindra]]
+|-
+! 16
+| rowspan="2" | {{flagicon|GBR}} [[London ePrix|London]]
+| {{flagicon|DEU}} [[Pascal Wehrlein]]
+| {{flagicon|GBR}} [[Oliver Rowland]]
+| {{flagicon|DEU}} [[Pascal Wehrlein]]
+| {{flagicon|DEU}} [[Porsche Formula E Team]]
+| {{flagicon|DEU}} [[Porsche]]
+| rowspan="2" | [[2026 London ePrix|Report]]
+|-
+! 17
+| {{flagicon|NED}} [[Nyck de Vries]]
+| {{flagicon|GBR}} {{Fastest lap note|[[Dan Ticktum]]|[[Oliver Rowland]]}}
+| {{flagicon|GBR}} [[Taylor Barnard]]
+| {{flagicon|USA}} [[DS Penske]]
+| {{flagicon|NED}} [[Stellantis]]
+|- class="sortbottom"
+| colspan="8" style="background-color:#EAECF0;text-align:center"|'''Source:'''<ref>{{Cite web |title=Race Results - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/results-and-standings?season=12 |access-date=2025-12-10 |website=The Official Home of Formula E |language=en}}</ref>
+|}
+
+=== Drivers' Championship ===
+Points were awarded using the following structure:
+{| class="wikitable" style="font-size:85%; text-align:center"
+! scope="row" |Position
+! style="background:#ffffbf;" |&nbsp;1st&nbsp;
+! style="background:#dfdfdf;" |&nbsp;2nd&nbsp;
+! style="background:#ffdf9f;" |&nbsp;3rd&nbsp;
+! style="background:#dfffdf;" |&nbsp;4th&nbsp;
+! style="background:#dfffdf;" |&nbsp;5th&nbsp;
+! style="background:#dfffdf;" |&nbsp;6th&nbsp;
+! style="background:#dfffdf;" |&nbsp;7th&nbsp;
+! style="background:#dfffdf;" |&nbsp;8th&nbsp;
+! style="background:#dfffdf;" |&nbsp;9th&nbsp;
+! style="background:#dfffdf;" |&nbsp;10th&nbsp;
+!&nbsp;Pole&nbsp;
+!&nbsp;{{tooltip|FL|Fastest lap between TOP-10 drivers}}&nbsp;
+|-
+! scope="row" |Points
+| style="background:#ffffbf;" |25
+| style="background:#dfdfdf;" |18
+| style="background:#ffdf9f;" |15
+| style="background:#dfffdf;" |12
+| style="background:#dfffdf;" |10
+| style="background:#dfffdf;" |8
+| style="background:#dfffdf;" |6
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |2
+| style="background:#dfffdf;" |1
+|3
+|1
+|- class="sortbottom"
+| colspan="13" style="background-color:#EAECF0;text-align:center"|'''Source:'''<ref>{{Cite web |title=Rules and Regulations |url=https://www.fiaformulae.com/en/championship/rules-and-regulations |access-date=2024-12-10 |website=The Official Home of Formula E |language=en}}</ref>
+|}
+
+{|
+| valign="top" |
+{| class="wikitable" style="font-size:85%; text-align:center"
+! valign="middle" |{{Tooltip|Pos.|Position}}
+! valign="middle" |Driver
+![[2025 São Paulo ePrix|SAO]]<br>{{Flagicon|BRA}}
+![[2026 Mexico City ePrix|MEX]]<br>{{flagicon|MEX}}
+! scope="col" |[[2026 Miami ePrix|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Jeddah ePrix|JED]]<br>{{flagicon|KSA}}
+![[2026 Madrid ePrix|MAD]]<br>{{Flag icon|ESP}}
+! colspan="2" |[[2026 Berlin ePrix|BER]]<br>{{flagicon|GER}}
+! colspan="2" |[[2026 Monaco ePrix|MCO]]<br>{{flagicon|MCO}}
+![[2026 Sanya ePrix|SYX]]<br>{{Flag icon|CHN}}
+! colspan="2" |[[2026 Shanghai ePrix|SHA]]<br>{{Flagicon|CHN}}
+! colspan="2" |[[2026 Tokyo ePrix|TKO]]<br>{{Flagicon|JPN}}
+! colspan="2" |[[2026 London ePrix|LDN]]<br>{{flagicon|GBR}}
+!{{Tooltip|Pts|Points}}
+|-
+! 1
+| align="left" |{{flagicon|DEU}} [[Pascal Wehrlein]]
+| style="background:#dfffdf;" | '''4'''
+| style="background:#dfffdf;" | 6
+| style="background:#ffdf9f;" | 3
+| style="background:#FFFFBF;" | ''1''
+| style="background:#DFFFDF;" | 8
+| style="background:#ffdf9f;" | 3
+| style="background:#cfcfff;" | 19
+| style="background:#ffdf9f;" | '''3'''
+| style="background:#cfcfff;" | 18
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 14
+| style="background:#ffffbf;" | '''1'''
+| style="background:#DFFFDF;" | 4
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 13
+| style="background:#FFFFBF;" | '''1'''
+| style="background:#cfcfff;" | 14
+! 169
+|-
+! 2
+| align="left" |{{flagicon|GBR}} [[Jake Dennis]]
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | ''5''
+| style="background:#dfffdf;" | 10
+| style="background:#DFFFDF;" | 9
+| style="background:#cfcfff;" | 19
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | ''5''
+| style="background:#dfffdf;" | 6
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 12
+| style="background:#ffffbf;" | '''1'''
+| style="background:#ffdf9f;" | 3
+| style="background:#CFCFFF;" | 13
+| style="background:#DFDFDF;" | '''2'''
+| style="background:#ffdf9f;" | ''3''
+| style="background:#DFDFDF;" | 2
+| style="background:#cfcfff;" | 18
+! 164
+|-
+! 3
+| align="left" |{{flagicon|NZL}} [[Mitch Evans]]
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 11
+| style="background:#ffffbf;" | ''1''
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 7
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#ffffbf;" | 1
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 4
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 8
+| style="background:#ffffff;" | DNS
+| style="background:#DFFFDF;" | 4
+| style="background:#efcfff;" | Ret
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 4
+! 160
+|-
+! 4
+| align="left" |{{flagicon|GBR}} [[Oliver Rowland]]
+| style="background:#dfdfdf;" | ''2''
+| style="background:#ffdf9f;" | 3
+| style="background:#cfcfff;" | 12
+| style="background:#CFCFFF;" | 17
+| style="background:#FFDF9F;" | 3
+| style="background:#cfcfff;" | 16
+| style="background:#ffdf9f;" | 3
+| style="background:#DFDFDF;" | ''2''
+| style="background:#cfcfff;" | 15
+| style="background:#ffffbf;" | ''1''
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 12
+| style="background:#DFFFDF;" | ''8''
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | ''10''
+| style="background:#DFFFDF;" | ''9''
+! 137
+|-
+! 5
+| align="left" |{{flagicon|SUI}} [[Edoardo Mortara]]
+| style="background:#efcfff;" | Ret
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 6
+| style="background:#DFDFDF;" | '''2'''
+| style="background:#DFFFDF;" | '''4'''
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | '''4'''
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 17
+| style="background:#dfffdf;" | 5
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 15
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 5
+| style="background:#efcfff;" | '''Ret'''
+| style="background:#DFFFDF;" | 7
+| style="background:#ffdf9f;" | 3
+! 137
+|-
+! 6
+| align="left" nowrap="" |{{Flagicon|POR}} [[António Félix da Costa]]
+| style="background:#cfcfff;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 8
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 10
+| style="background:#cfcfff;" | 18
+| style="background:#efcfff;" | Ret
+| style="background:#ffdf9f;" | 3
+| style="background:#dfffdf;" | 4
+| style="background:#DFDFDF;" | ''2''
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 9
+| style="background:#cfcfff;" | 14
+| style="background:#FFDF9F;" | 3
+| style="background:#cfcfff;" | 15
+! 128
+|-
+! 7
+| align="left" |{{flagicon|NED}} [[Nyck de Vries]]
+| style="background:#dfffdf;" | 9
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 5
+| style="background:#FFFFFF;" | DNS
+| style="background:#cfcfff;" | 20
+| style="background:#cfcfff;" | 18
+| style="background:#dfffdf;" | 9
+| style="background:#efcfff;" | Ret
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | 8
+| style="background:#ffdf9f;" | ''3''
+| style="background:#dfffdf;" | 5
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#ffffbf;" | 1
+| style="background:#CFCFFF;" | 13
+| style="background:#DFDFDF;" |'''2'''
+! 115
+|-
+! 8
+| align="left" |{{flagicon|NZL}} [[Nick Cassidy]]
+| style="background:#ffdf9f;" | 3
+| style="background:#ffffbf;" | 1
+| style="background:#cfcfff;" | 16
+| style="background:#DFFFDF;" | 6
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | '''17'''
+| style="background:#DFDFDF;" | 2
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 9
+| style="background:#cfcfff;" | 18
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 19
+| style="background:#CFCFFF;" | 15
+| style="background:#ffdf9f;" | 3
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 6
+! 114
+|-
+! 9
+| align="left" |{{Flagicon|CHE}} [[Nico Müller]]
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 9
+| style="background:#dfdfdf;" | '''2'''
+| style="background:#DFFFDF;" | 4
+| style="background:#cfcfff;" | 16
+| style="background:#dfffdf;" | ''8''
+| style="background:#FFFFBF;" | 1
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 11
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 10
+| style="background:#DFFFDF;" | 7
+| style="background:#cfcfff;" | 18
+| style="background:#dfffdf;" | 7
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 12
+! 102
+|-
+! 10
+| align="left" |{{flagicon|CHE}} [[Sébastien Buemi]]
+| style="background:#dfffdf;" | 8
+| style="background:#cfcfff;" | '''17'''
+| style="background:#dfffdf;" | 7
+| style="background:#DFFFDF;" | 7
+| style="background:#DFDFDF;" | 2
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | 5
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 17
+| style="background:#DFFFDF;" | 5
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 15
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 5
+! 97
+|-
+! 11
+| align="left" |{{flagicon|GBR}} [[Taylor Barnard]]
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 4
+| style="background:#cfcfff;" | 14
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 10
+| style="background:#cfcfff;" | 19
+| style="background:#dfffdf;" | 8
+| style="background:#CFCFFF;" | 11
+| style="background:#dfffdf;" | 7
+| style="background:#CFCFFF;" | 15
+| style="background:#dfffdf;" | 9
+| style="background:#cfcfff;" | 16
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1
+! 68
+|-
+! 12
+| align="left" |{{flagicon|FRA}} [[Jean-Éric Vergne]]
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 8
+| style="background:#cfcfff;" | 15
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 9
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 14
+| style="background:#dfffdf;" | 8
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 16
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 6
+| style="background:#DFDFDF;" | 2
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 5
+| style="background:#EFCFFF;" | Ret
+| style="background:#dfffdf;" | 7
+! 68
+|-
+! 13
+| align="left" |{{flagicon|ESP}} [[Pepe Martí]]
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 9
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | ''6''
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 7
+| style="background:#CFCFFF;" | 12
+| style="background:#ffdf9f;" | 3
+| style="background:#efcfff;" | Ret
+| style="background:#DFDFDF;" | 2
+| style="background:#cfcfff;" | 14
+| style="background:#CFCFFF;" | 12
+| style="background:#dfffdf;" | 8
+| style="background:#efcfff;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#dfffdf;" | 8
+! 66
+|-
+! 14
+| align="left" |{{Flagicon|BRA}} [[Felipe Drugovich]]
+| style="background:#CFCFFF;" | 12
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 18
+| style="background:#CFCFFF;" | 15
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 4
+| style="background:#DFDFDF;" | 2
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 4
+| style="background:#DFFFDF;" | '''6'''
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 13
+! 65
+|-
+! 15
+| align="left" |{{Flagicon|GBR}} [[Dan Ticktum]]
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 5
+| style="background:#dfffdf;" | 4
+| style="background:#CFCFFF;" | 20†
+| style="background:#CFCFFF;" | 14
+| style="background:#cfcfff;" | '''12'''
+| style="background:#cfcfff;" | '''14'''
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 11
+| style="background:#FFFFBF;" | ''1''
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 16
+! 62
+|-
+! 16
+| align="left" |{{flagicon|SWE}} [[Joel Eriksson (racing driver)|Joel Eriksson]]
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 14
+| style="background:#dfffdf;" | 4
+| style="background:#CFCFFF;" | 18
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 10
+| style="background:#CFCFFF;" | 16
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 7
+| style="background:#FFDF9F;" | 3
+| style="background:#cfcfff;" | 12
+| style="background:#efcfff;" | Ret
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+! 55
+|-
+! 17
+| align="left" |{{Flagicon|BRA}} [[Lucas di Grassi]]
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 13
+| style="background:#CFCFFF;" | 16
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 16
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 18
+| style="background:#FFFFBF;" | 1
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+! 32
+|-
+! 18
+| align="left" |{{flagicon|DEU}} [[Maximilian Günther]]
+| style="background:#dfffdf;" | 6
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 19
+| style="background:#CFCFFF;" | 11
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 15
+| style="background:#dfffdf;" | ''10''
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 15
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 11
+! 23
+|-
+! 19
+| align="left" |{{Flagicon|FRA}} [[Norman Nato]]
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 17
+| style="background:#CFCFFF;" | 13
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 18
+| style="background:#dfffdf;" | 5
+| style="background:#cfcfff;" | 14
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 20
+| style="background:#CFCFFF;" | 17
+| style="background:#cfcfff;" | 16
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 10
+! 20
+|-
+! 20
+| align="left" |{{Flagicon|BRB}} [[Zane Maloney]]
+| style="background:#DFFFDF;" | 10
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#cfcfff;" | 18
+| style="background:#cfcfff;" | 20
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#cfcfff;" | 19
+| style="background:#dfffdf;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#cfcfff;" | 17
+! 3
+|-
+!{{Tooltip|Pos.|Position}}
+!Driver
+![[2025 São Paulo ePrix|SAO]]<br>{{Flagicon|BRA}}
+![[2026 Mexico City ePrix|MEX]]<br>{{flagicon|MEX}}
+! scope="col" |[[2026 Miami ePrix|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Jeddah ePrix|JED]]<br>{{flagicon|KSA}}
+![[2026 Madrid ePrix|MAD]]<br>{{Flag icon|ESP}}
+! colspan="2" |[[2026 Berlin ePrix|BER]]<br>{{flagicon|GER}}
+! colspan="2" |[[2026 Monaco ePrix|MCO]]<br>{{flagicon|MCO}}
+![[2026 Sanya ePrix|SYX]]<br>{{Flag icon|CHN}}
+! colspan="2" |[[2026 Shanghai ePrix|SHA]]<br>{{Flagicon|CHN}}
+! colspan="2" |[[2026 Tokyo ePrix|TKO]]<br>{{Flagicon|JPN}}
+! colspan="2" |[[2026 London ePrix|LDN]]<br>{{flagicon|GBR}}
+!{{Tooltip|Pts|Points}}
+|- class="sortbottom"
+| colspan="20" style="background-color:#EAECF0;text-align:center"|'''Source:'''<ref>{{Cite web |title=Drivers Championship Standings - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/results-and-standings?tab=drivers&season=12 |access-date=2025-12-10 |website=The Official Home of Formula E |language=en}}</ref>
+|}
+
+| valign="top" |{{Motorsport driver results legend}}
+'''Bold'''&nbsp;– Pole
+
+''Italics''&nbsp;– {{Tooltip|Fastest lap|Marks the driver who was given one point for fastest lap.}}
+|}
+
+=== Teams' Championship ===
+{| class="wikitable" style="font-size:85%; text-align:center"
+! valign="middle" |{{Tooltip|Pos.|Position}}
+! valign="middle" |Team
+!{{Tooltip|No.|Car number}}
+![[2025 São Paulo ePrix|SAO]]<br>{{Flagicon|BRA}}
+![[2026 Mexico City ePrix|MEX]]<br>{{flagicon|MEX}}
+! scope="col" |[[2026 Miami ePrix|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Jeddah ePrix|JED]]<br>{{flagicon|KSA}}
+![[2026 Madrid ePrix|MAD]]<br>{{Flag icon|ESP}}
+! colspan="2" |[[2026 Berlin ePrix|BER]]<br>{{flagicon|GER}}
+! colspan="2" |[[2026 Monaco ePrix|MCO]]<br>{{flagicon|MCO}}
+![[2026 Sanya ePrix|SYX]]<br>{{Flag icon|CHN}}
+! colspan="2" |[[2026 Shanghai ePrix|SHA]]<br>{{Flagicon|CHN}}
+! colspan="2" |[[2026 Tokyo ePrix|TKO]]<br>{{Flagicon|JPN}}
+! colspan="2" |[[2026 London ePrix|LDN]]<br>{{flagicon|GBR}}
+!{{Tooltip|Pts|Points}}
+|-
+! rowspan="2" | 1
+| rowspan="2" align="left" |{{flagicon|GBR}} [[Jaguar TCS Racing]]
+| align="center" |9
+| style="background:#efcfff;" | Ret
+| style="background:#CFCFFF;" | 11
+| style="background:#ffffbf;" | ''1''
+| style="background:#ffdf9f;" | 3
+| style="background:#dfffdf;" | 7
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 6
+| style="background:#ffffbf;" | 1
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 4
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 8
+| style="background:#ffffff;" | DNS
+| style="background:#dfffdf;" | 4
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 4
+! rowspan="2" | 288
+|-
+| align="center" |13
+| style="background:#cfcfff;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 8
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 18
+| style="background:#efcfff;" | Ret
+| style="background:#ffdf9f;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#dfdfdf;" | ''2''
+| style="background:#cfcfff;" | 14
+| style="background:#dfffdf;" | 9
+| style="background:#cfcfff;" | 14
+| style="background:#ffdf9f;" | 3
+| style="background:#cfcfff;" | 15
+|-
+! rowspan="2" | 2
+| rowspan="2" align="left" |{{flagicon|DEU}} [[Porsche Formula E Team]]
+| align="center" |51
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 9
+| style="background:#dfdfdf;" | '''2'''
+| style="background:#DFFFDF;" | 4
+| style="background:#cfcfff;" | 16
+| style="background:#DFFFDF;" | ''8''
+| style="background:#ffffbf;" | 1
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 11
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 7
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 18
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 12
+! rowspan="2" | 271
+|-
+| align="center" |94
+| style="background:#dfffdf;" | '''4'''
+| style="background:#DFFFDF;" | 6
+| style="background:#ffdf9f;" | 3
+| style="background:#ffffbf;" | ''1''
+| style="background:#DFFFDF;" | 8
+| style="background:#ffdf9f;" | 3
+| style="background:#cfcfff;" | 19
+| style="background:#ffdf9f;" | '''3'''
+| style="background:#cfcfff;" | 18
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 14
+| style="background:#ffffbf;" | '''1'''
+| style="background:#dfffdf;" | 4
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 13
+| style="background:#ffffbf;" | '''1'''
+| style="background:#cfcfff;" | 14
+|-
+! rowspan="2" | 3
+| rowspan="2" align="left" |{{flagicon|IND}} [[Mahindra Racing]]
+| align="center" |21
+| style="background:#dfffdf;" | 9
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFFF;" | DNS
+| style="background:#cfcfff;" | 20
+| style="background:#cfcfff;" | 18
+| style="background:#dfffdf;" | 9
+| style="background:#efcfff;" | Ret
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | 8
+| style="background:#ffdf9f;" | ''3''
+| style="background:#dfffdf;" | 5
+| style="background:#cfcfff;" | 18
+| style="background:#cfcfff;" | 17
+| style="background:#ffffbf;" | 1
+| style="background:#cfcfff;" | 13
+| style="background:#DFDFDF;" | '''2'''
+! rowspan="2" | 252
+|-
+| align="center" |48
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#dfdfdf;" | '''2'''
+| style="background:#dfffdf;" | '''4'''
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | '''4'''
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 17
+| style="background:#DFFFDF;" | 5
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 16
+| style="background:#dfffdf;" | 5
+| style="background:#efcfff;" | '''Ret'''
+| style="background:#dfffdf;" | 7
+| style="background:#ffdf9f;" | 3
+|-
+! rowspan="2" | 4
+| rowspan="2 " align="left" |{{flagicon|USA}} [[Andretti Global|Andretti Formula E]]
+| align="center" |27
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | ''5''
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 9
+| style="background:#cfcfff;" | 19
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | ''5''
+| style="background:#dfffdf;" | 6
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 12
+| style="background:#ffffbf;" | '''1'''
+| style="background:#ffdf9f;" | 3
+| style="background:#cfcfff;" | 13
+| style="background:#dfdfdf;" | '''2'''
+| style="background:#ffdf9f;" | ''3''
+| style="background:#dfdfdf;" | 2
+| style="background:#cfcfff;" | 18
+! rowspan="2" | 229
+|-
+| align="center" |28
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 18
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 4
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | '''6'''
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 13
+|-
+! rowspan="2" | 5
+| rowspan="2" align="left" |{{flagicon|FRA}} [[Citroën Racing]]
+| align="center" |25
+| style="background:#efcfff;" | Ret
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 9
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 14
+| style="background:#DFFFDF;" | 8
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 16
+| style="background:#DFFFDF;" | 8
+| style="background:#dfffdf;" | 6
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 5
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 7
+! rowspan="2" | 182
+|-
+| align="center" |37
+| style="background:#ffdf9f;" | 3
+| style="background:#ffffbf;" | 1
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 6
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | '''17'''
+| style="background:#DFDFDF;" | 2
+| style="background:#efcfff;" | Ret
+| style="background:#DFFFDF;" | 9
+| style="background:#cfcfff;" | 18
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 19
+| style="background:#cfcfff;" | 15
+| style="background:#ffdf9f;" | 3
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 9
+| style="background:#dfffdf;" | 6
+|-
+! rowspan="2" | 6
+| rowspan="2" align="left" |{{flagicon|JPN}} [[Nissan Formula E Team]]
+| align="center" |1
+| style="background:#dfdfdf;" | ''2''
+| style="background:#FFDF9F;" | 3
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 17
+| style="background:#ffdf9f;" | 3
+| style="background:#cfcfff;" | 16
+| style="background:#ffdf9f;" | 3
+| style="background:#dfdfdf;" | ''2''
+| style="background:#cfcfff;" | 15
+| style="background:#ffffbf;" | ''1''
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | ''8''
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 4
+| style="background:#DFFFDF;" | ''10''
+| style="background:#dfffdf;" | ''9''
+! rowspan="2" | 157
+|-
+| align="center" |23
+| style="background:#efcfff;" | Ret
+| style="background:#DFFFDF;" | 10
+| style="background:#cfcfff;" | 17
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 17
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 18
+| style="background:#dfffdf;" | 5
+| style="background:#cfcfff;" | 14
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 20
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 16
+| style="background:#dfffdf;" | 6
+| style="background:#cfcfff;" | 15
+| style="background:#dfffdf;" | 10
+|-
+! rowspan="2" | 7
+| rowspan="2" align="left" |{{flagicon|GBR}} [[Envision Racing]]
+| align="center" |14
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 14
+| style="background:#DFFFDF;" | 4
+| style="background:#cfcfff;" | 18
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 16
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 6
+| style="background:#DFFFDF;" | 7
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 7
+| style="background:#ffdf9f;" | 3
+| style="background:#cfcfff;" | 12
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 14
+| style="background:#efcfff;" | Ret
+! rowspan="2" | 152
+|-
+| align="center" |16
+| style="background:#dfffdf;" | 8
+| style="background:#CFCFFF;" | '''17'''
+| style="background:#DFFFDF;" | 7
+| style="background:#dfffdf;" | 7
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 12
+| style="background:#DFFFDF;" | 4
+| style="background:#dfffdf;" | 5
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 17
+| style="background:#dfffdf;" | 5
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 15
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | 5
+|-
+! rowspan="2" | 8
+| rowspan="2" align="left" |{{flagicon|USA}} [[Cupra Racing|Cupra]] [[Kiro Race Co|Kiro]]
+| align="center" |3
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 9
+| style="background:#cfcfff;" | 14
+| style="background:#DFFFDF;" | ''6''
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 12
+| style="background:#ffdf9f;" | 3
+| style="background:#efcfff;" | Ret
+| style="background:#DFDFDF;" | 2
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 8
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 8
+! rowspan="2" |128
+|-
+| align="center" |33
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 4
+| style="background:#cfcfff;" | 20†
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | '''12'''
+| style="background:#cfcfff;" | '''14'''
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 11
+| style="background:#ffffbf;" | ''1''
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 6
+| style="background:#cfcfff;" | 16
+|-
+! rowspan="2" | 9
+| rowspan="2" align="left" |{{flagicon|USA}} [[DS Penske]]
+| align="center" |7
+| style="background:#dfffdf;" | 6
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 19
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 15
+| style="background:#dfffdf;" | ''10''
+| style="background:#cfcfff;" | 13
+| style="background:#DFFFDF;" | 6
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 15
+| style="background:#dfffdf;" | 9
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 11
+! rowspan="2" | 91
+|-
+| align="center" |77
+| style="background:#cfcfff;" | 13
+| style="background:#dfffdf;" | 4
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 10
+| style="background:#cfcfff;" | 19
+| style="background:#dfffdf;" | 8
+| style="background:#cfcfff;" | 11
+| style="background:#dfffdf;" | 7
+| style="background:#cfcfff;" | 15
+| style="background:#DFFFDF;" | 9
+| style="background:#cfcfff;" | 16
+| style="background:#dfffdf;" | 9
+| style="background:#DFFFDF;" | 10
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 5
+| style="background:#ffffbf;" | 1
+|-
+! rowspan="2" |10
+| rowspan="2" align="left" |{{flagicon|GBR}} [[Lola Cars|Lola]] [[Yamaha Motor Company|Yamaha]] [[Abt Sportsline|ABT]] Formula E Team
+| align="center" |11
+| style="background:#efcfff;" | Ret
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 13
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 16
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 10
+| style="background:#cfcfff;" | 18
+| style="background:#FFFFBF;" | 1
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+! rowspan="2" | 35
+|-
+| align="center" |22
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 18
+| style="background:#cfcfff;" | 20
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 13
+| style="background:#DFFFDF;" | 10
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 19
+| style="background:#DFFFDF;" | 10
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 17
+|-
+!{{Tooltip|Pos.|Position}}
+!Team
+!{{Tooltip|No.|Car number}}
+![[2025 São Paulo ePrix|SAO]]<br>{{Flagicon|BRA}}
+![[2026 Mexico City ePrix|MEX]]<br>{{flagicon|MEX}}
+! scope="col" |[[2026 Miami ePrix|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Jeddah ePrix|JED]]<br>{{flagicon|KSA}}
+![[2026 Madrid ePrix|MAD]]<br>{{Flag icon|ESP}}
+! colspan="2" |[[2026 Berlin ePrix|BER]]<br>{{flagicon|GER}}
+! colspan="2" |[[2026 Monaco ePrix|MCO]]<br>{{flagicon|MCO}}
+![[2026 Sanya ePrix|SYX]]<br>{{Flag icon|CHN}}
+! colspan="2" |[[2026 Shanghai ePrix|SHA]]<br>{{Flagicon|CHN}}
+! colspan="2" |[[2026 Tokyo ePrix|TKO]]<br>{{Flagicon|JPN}}
+! colspan="2" |[[2026 London ePrix|LDN]]<br>{{flagicon|GBR}}
+!{{Tooltip|Pts|Points}}
+|- class="sortbottom"
+| colspan="20" style="background-color:#EAECF0;text-align:center"|'''Source:'''<ref>{{Cite web |title=Teams Championship Standings - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/results-and-standings?tab=teams&season=12 |access-date=2025-12-10 |website=The Official Home of Formula E |language=en}}</ref>
+|}
+
+=== Manufacturers' Championship ===
+The highest-placed two cars per powertrain manufacturer per race scored points towards that manufacturer's position in the standings. The cars that did not score any points do not appear in the standings and the points were allocated to the following Manufacturer's car eligible to score points. Points allocated for the driver obtaining the Pole Position and the Fastest Lap were not counted.<ref>{{Cite web |date=12 Dec 2024 |title=2024-2025 FIA FORMULA E WORLD CHAMPIONSHIP SPORTING REGULATIONS |url=https://www.fia.com/sites/default/files/2024-2025_fia_formula_e_world_championship_-_sporting_regulations_12.12.2024_-_clean.pdf |access-date=13 Jan 2025 |website=Federation Internationale de l'Automobile}}</ref>
+{| class="wikitable" style="font-size:85%; text-align:center"
+! valign="middle" |{{Tooltip|Pos.|Position}}
+! valign="middle" |Manufacturer
+![[2025 São Paulo ePrix|SAO]]<br>{{Flagicon|BRA}}
+![[2026 Mexico City ePrix|MEX]]<br>{{flagicon|MEX}}
+! scope="col" |[[2026 Miami ePrix|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Jeddah ePrix|JED]]<br>{{flagicon|KSA}}
+![[2026 Madrid ePrix|MAD]]<br>{{Flag icon|ESP}}
+! colspan="2" |[[2026 Berlin ePrix|BER]]<br>{{flagicon|GER}}
+! colspan="2" |[[2026 Monaco ePrix|MCO]]<br>{{flagicon|MCO}}
+![[2026 Sanya ePrix|SYX]]<br>{{Flag icon|CHN}}
+! colspan="2" |[[2026 Shanghai ePrix|SHA]]<br>{{Flagicon|CHN}}
+! colspan="2" |[[2026 Tokyo ePrix|TKO]]<br>{{Flagicon|JPN}}
+! colspan="2" |[[2026 London ePrix|LDN]]<br>{{flagicon|GBR}}
+!{{Tooltip|Pts|Points}}
+|-
+! rowspan="2" | 1
+| rowspan="2" align="left" |{{flagicon|DEU}} [[Porsche]]
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | 5
+| style="background:#DFDFDF;" | 2
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | 5
+| style="background:#FFDF9F;" | 3
+| style="background:#ffffbf;" | 1
+| style="background:#FFDF9F;" | 3
+| style="background:#ffdf9f;" | 3
+| style="background:#DFDFDF;" | 2
+| style="background:#ffffbf;" | 1
+| style="background:#ffffbf;" | 1
+| style="background:#DFFFDF;" | 4
+| style="background:#ffffbf;" | 1
+| style="background:#ffdf9f;" | 3
+| style="background:#ffffbf;" | 1
+| style="background:#DFFFDF;" | 7
+! rowspan="2" | 498
+|-
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | 6
+| style="background:#FFDF9F;" | 3
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | 6
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 6
+| style="background:#dfffdf;" | 4
+| style="background:#DFFFDF;" | 6
+| style="background:#dfdfdf;" | 2
+| style="background:#ffdf9f;" | 3
+| style="background:#DFFFDF;" | 6
+| style="background:#dfdfdf;" | 2
+| style="background:#DFFFDF;" | 7
+| style="background:#dfdfdf;" | 2
+| style="background:#DFFFDF;" | 10
+|-
+! rowspan="2" | 2
+| rowspan="2" align="left" |{{flagicon|GBR}} [[Jaguar Cars|Jaguar]]
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 8
+| style="background:#FFFFBF;" | 1
+| style="background:#ffdf9f;" | 3
+| style="background:#ffffbf;" | 1
+| style="background:#ffffbf;" | 1
+| style="background:#DFFFDF;" | 6
+| style="background:#ffffbf;" | 1
+| style="background:#dfdfdf;" | 2
+| style="background:#ffdf9f;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#dfdfdf;" | 2
+| style="background:#ffdf9f;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 10
+| style="background:#ffdf9f;" | 3
+| style="background:#DFFFDF;" | 4
+! rowspan="2" | 400
+|-
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 10
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 5
+| style="background:#dfdfdf;" | 2
+| style="background:#dfdfdf;" | 2
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 9
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 8
+| style="background:#CFCFFF;" | 11
+| style="background:#dfffdf;" | 4
+| style="background:#DFFFDF;" | 5
+|-
+! rowspan="2" | 3
+| rowspan="2" align="left" |{{flagicon|NED}} [[Stellantis]]
+| style="background:#ffdf9f;" | 3
+| style="background:#ffffbf;" | 1
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 6
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 8
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 8
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 10
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 5
+| style="background:#dfdfdf;" | 2
+| style="background:#ffdf9f;" | 3
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 5
+| style="background:#ffffbf;" | 1
+! rowspan="2" | 292
+|-
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 4
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 7
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#dfffdf;" | 9
+| style="background:#DFFFDF;" | 8
+| style="background:#cfcfff;" | 11
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 5
+| style="background:#dfffdf;" | 7
+| style="background:#DFFFDF;" | 6
+|-
+! rowspan="2" | 4
+| rowspan="2" align="left" |{{flagicon|IND}} [[Mahindra & Mahindra|Mahindra]]
+| style="background:#dfffdf;" | 8
+| style="background:#dfdfdf;" | 2
+| style="background:#DFFFDF;" | 5
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | 5
+| style="background:#DFFFDF;" | 4
+| style="background:#dfffdf;" | 7
+| style="background:#ffffbf;" | 1
+| style="background:#DFFFDF;" | 5
+| style="background:#ffdf9f;" | 3
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | 9
+| style="background:#DFFFDF;" | 5
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | 6
+| style="background:#dfdfdf;" | 2
+! rowspan="2" | 251
+|-
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#DFFFDF;" | 6
+| style="background:#FFFFFF;" | DNS
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 11
+| style="background:#DFFFDF;" | 8
+| style="background:#efcfff;" | Ret
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 7
+| style="background:#efcfff;" | Ret
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 9
+| style="background:#ffdf9f;" | 3
+|-
+! rowspan="2" | 5
+| rowspan="2" align="left" |{{flagicon|JPN}} [[Nissan]]
+| style="background:#dfdfdf;" | 2
+| style="background:#ffdf9f;" | 3
+| style="background:#DFFFDF;" | 8
+| style="background:#dfffdf;" | 8
+| style="background:#ffdf9f;" | 3
+| style="background:#dfffdf;" | 6
+| style="background:#ffdf9f;" | 3
+| style="background:#dfdfdf;" | 2
+| style="background:#dfffdf;" | 10
+| style="background:#ffffbf;" | 1
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 4
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 8
+! rowspan="2" | 189
+|-
+| style="background:#efcfff;" | Ret
+| style="background:#dfffdf;" | 7
+| style="background:#CFCFFF;" | 12
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 10
+| style="background:#CFCFFF;" | 12
+| style="background:#dfffdf;" | 5
+| style="background:#CFCFFF;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 6
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 9
+|-
+! rowspan="2" | 6
+| rowspan="2" align="left" |{{flagicon|GBR}} [[Lola Cars|Lola]]-[[Yamaha Motor Company|Yamaha]]
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 10
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 8
+| style="background:#dfffdf;" | 7
+| style="background:#dfffdf;" | 8
+| style="background:#ffffbf;" | 1
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 8
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 11
+! rowspan="2" | 85
+|-
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 11
+| style="background:#DFFFDF;" | 9
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 11
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 9
+| style="background:#dfffdf;" | 8
+| style="background:#cfcfff;" | 11
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 12
+| style="background:#dfffdf;" | 9
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+|-
+!{{Tooltip|Pos.|Position}}
+!Manufacturer
+![[2025 São Paulo ePrix|SAO]]<br>{{Flagicon|BRA}}
+![[2026 Mexico City ePrix|MEX]]<br>{{flagicon|MEX}}
+! scope="col" |[[2026 Miami ePrix|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Jeddah ePrix|JED]]<br>{{flagicon|KSA}}
+![[2026 Madrid ePrix|MAD]]<br>{{Flag icon|ESP}}
+! colspan="2" |[[2026 Berlin ePrix|BER]]<br>{{flagicon|GER}}
+! colspan="2" |[[2026 Monaco ePrix|MCO]]<br>{{flagicon|MCO}}
+![[2026 Sanya ePrix|SYX]]<br>{{Flag icon|CHN}}
+! colspan="2" |[[2026 Shanghai ePrix|SHA]]<br>{{Flagicon|CHN}}
+! colspan="2" |[[2026 Tokyo ePrix|TKO]]<br>{{Flagicon|JPN}}
+! colspan="2" |[[2026 London ePrix|LDN]]<br>{{flagicon|GBR}}
+!{{Tooltip|Pts|Points}}
+|- class="sortbottom"
+| colspan="20" style="background-color:#EAECF0;text-align:center"|'''Source:'''<ref>{{Cite web |title=Manufacturers Championship Standings - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/results-and-standings?tab=manufacturers&season=12 |access-date=2025-12-10 |website=The Official Home of Formula E |language=en}}</ref>
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.fiaformulae.com/en}}
+
+{{Formula E}}
+{{FE ePrix Season 11-20}}
+{{World championships in 2026}}
+
+{{DEFAULTSORT:2025-26 Formula E World Championship}}
+[[Category:Formula E seasons]]
+[[Category:2025–26 Formula E season| ]]
+[[Category:2025 in formula racing|Formula E]]
+[[Category:2026 in formula racing|Formula E]]

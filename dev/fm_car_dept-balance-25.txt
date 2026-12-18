@@ -1,0 +1,98 @@
+25 seasons, player haas, seed 5
+season       mclar ferra redbu merce aston willi  audi alpin  haas racin cadil  spread  engines (power)
+2026 end      93.1  95.1  94.0 100.0  59.0  68.0  79.3  81.6  74.2  81.9  56.1    43.9  merc 97/93x4 ferr 94/93x3 redb 93/90x2 hond 80/60x1 audi 88/87x1
+2027 start    94.2  95.8  93.9 100.0  63.5  72.0  80.7  82.1  74.6  83.2  66.0    36.5  merc 97/95x4 ferr 94/93x3 redb 93/92x2 hond 85/73x1 audi 91/89x1  regs 2030 full
+2027 end      93.6  95.4  94.0 100.0  64.0  73.1  80.6  82.2  75.2  84.1  66.7    36.0  merc 97/95x4 ferr 94/93x3 redb 94/92x2 hond 87/78x1 audi 92/89x1
+2028 start   100.0  95.0  94.4  99.3  73.8  76.4  83.9  84.9  74.9  84.5  74.9    26.2  merc 97/94x4 ferr 93/94x3 redb 94/96x2 hond 91/81x1 audi 93/90x1  regs 2030 full
+2028 end     100.0  94.2  93.5 100.0  75.5  77.6  84.1  86.1  75.3  85.7  77.7    24.7  merc 97/94x4 ferr 94/94x3 redb 94/96x2 hond 92/85x1 audi 94/90x1
+2029 start   100.0  92.5  94.4  99.4  72.9  77.6  84.8  83.7  74.4  87.7  75.2    27.1  merc 98/96x4 ferr 93/94x3 redb 94/98x2 hond 92/87x1 audi 95/94x1  regs 2030 full
+2029 end      99.4  92.7  94.8 100.0  74.9  78.2  84.1  84.3  74.4  88.3  76.1    25.6  merc 98/96x4 ferr 94/94x3 redb 95/98x2 hond 93/87x1 audi 95/94x1
+2030 start    98.3  93.9  97.9 100.0  87.4  85.0  92.0  92.6  79.4  92.1  84.1    20.6  merc 96/90x3 ferr 89/90x2 redb 95/98x2 hond 96/84x1 audi 95/87x1 gm 90/87x1 byd 90/85x1  regs 2035 aero
+2030 end      97.3  93.4  97.8 100.0  87.0  83.8  91.3  91.1  77.6  91.4  84.0    22.4  merc 96/90x3 ferr 90/90x2 redb 95/98x2 hond 96/84x1 audi 95/87x1 gm 91/87x1 byd 91/86x1
+2031 start    99.0  94.2  99.4 100.0  88.9  85.0  91.8  91.3  76.7  89.8  85.3    23.3  merc 96/88x3 ferr 90/90x2 redb 95/97x2 hond 96/87x1 audi 95/90x1 gm 91/89x1 byd 92/88x1  regs 2035 aero
+2031 end      98.8  94.9  98.4 100.0  87.9  84.7  91.4  90.2  73.7  89.8  84.7    26.3  merc 96/88x3 ferr 91/90x2 redb 95/97x2 hond 96/87x1 audi 95/90x1 gm 92/89x1 byd 93/88x1
+2032 start   100.0  92.0  97.0  98.1  86.3  86.3  88.1  87.2  73.2  89.6  83.4    26.8  merc 94/91x3 ferr 91/92x2 redb 94/95x2 hond 97/90x1 audi 94/92x1 gm 90/89x1 byd 92/92x1  regs 2035 aero
+2032 end     100.0  91.6  97.1  96.6  87.0  86.0  87.1  87.1  70.7  90.0  83.8    29.3  merc 95/91x3 ferr 92/92x2 redb 94/95x2 hond 97/90x1 audi 94/92x1 gm 92/89x1 byd 93/92x1
+2033 start   100.0  93.9  97.6  96.9  85.7  89.4  89.7  88.3  72.5  91.7  84.9    27.5  merc 95/89x3 ferr 93/92x2 redb 96/93x2 hond 96/90x1 audi 94/92x1 gm 93/88x1 byd 94/93x1  regs 2035 aero
+2033 end     100.0  93.6  97.8  96.5  86.2  88.0  90.0  87.4  72.4  91.6  84.6    27.6  merc 95/89x3 ferr 94/92x2 redb 96/93x2 hond 96/90x1 audi 95/92x1 gm 93/88x1 byd 94/93x1
+2034 start    99.9  95.2  99.8 100.0  91.0  93.4  95.7  94.5  76.0  94.7  89.5    24.0  merc 96/94x3 ferr 94/93x2 redb 96/94x2 hond 96/91x1 audi 96/94x1 gm 94/89x1 byd 96/93x1  regs 2035 aero
+2034 end      99.6  95.4  98.8 100.0  91.6  94.0  97.1  95.4  74.8  96.4  90.3    25.3  merc 96/94x3 ferr 95/93x2 redb 96/94x2 hond 96/91x1 audi 96/94x1 gm 94/89x1 byd 96/93x1
+2035 start    88.6  91.1  94.7  87.7  90.7 100.0  91.6  89.8  76.2  89.5  87.2    23.8  merc 97/95x3 ferr 93/95x2 redb 95/94x2 hond 95/93x1 audi 94/94x1 gm 93/91x1 byd 94/92x1  regs 2040 full
+2035 end      88.5  89.9  93.3  86.8  90.3 100.0  90.6  87.7  74.9  89.4  86.1    25.1  merc 97/95x3 ferr 93/95x2 redb 95/94x2 hond 95/93x1 audi 94/94x1 gm 93/91x1 byd 94/92x1
+2036 start    94.3  96.4  97.7  89.1  96.7 100.0  95.0  92.6  80.9  93.5  92.0    19.1  merc 97/96x3 ferr 93/93x2 redb 94/92x2 hond 95/92x1 audi 94/97x1 gm 94/95x1 byd 95/93x1  regs 2040 full
+2036 end      94.3  97.0  97.2  89.1  97.9 100.0  94.5  92.7  80.2  93.3  92.1    19.8  merc 97/96x3 ferr 93/93x2 redb 94/92x2 hond 95/92x1 audi 94/97x1 gm 95/95x1 byd 95/93x1
+2037 start   100.0  98.5  98.3  89.8  99.5  98.7  95.7  96.0  81.2  96.2  92.0    18.8  merc 97/96x3 ferr 93/94x2 redb 94/94x2 hond 94/91x1 audi 94/96x1 gm 94/95x1 byd 95/94x1  regs 2040 full
+2037 end     100.0  96.6  97.4  88.8  98.3  97.0  93.7  94.5  78.7  93.6  90.4    21.3  merc 97/96x3 ferr 93/94x2 redb 94/94x2 hond 95/91x1 audi 94/96x1 gm 95/95x1 byd 95/94x1
+2038 start   100.0  96.1  95.6  89.0  97.0  93.8  91.2  97.0  82.3  92.0  90.6    17.7  merc 97/96x3 ferr 94/95x2 redb 94/93x2 hond 94/92x1 audi 96/95x1 gm 95/93x1 byd 95/93x1  regs 2040 full
+2038 end     100.0  98.5  96.2  91.2  98.7  95.5  92.3 100.0  83.3  93.2  92.4    16.7  merc 97/96x3 ferr 94/95x2 redb 94/93x2 hond 94/92x1 audi 96/95x1 gm 95/93x1 byd 95/93x1
+2039 start    99.7  97.6  97.6  94.4  97.1  92.8  92.3 100.0  86.6  92.2  94.1    13.4  merc 97/94x3 ferr 94/96x2 redb 95/93x2 hond 93/92x1 audi 96/99x1 gm 96/95x1 byd 94/92x1  regs 2040 full
+2039 end     100.0  98.3  97.9  95.4  97.6  93.2  93.6  99.4  87.3  92.3  94.4    12.7  merc 97/94x3 ferr 94/96x2 redb 95/93x2 hond 94/92x1 audi 96/99x1 gm 96/95x1 byd 95/92x1
+2040 start    94.8  88.8  98.1 100.0  97.9  97.3  89.1  89.9  89.1  92.6  94.2    11.2  merc 97/88x3 ferr 89/92x2 redb 90/88x2 hond 88/89x1 audi 89/98x1 gm 87/92x1 byd 86/83x1  regs 2044 aero
+2040 end      94.1  87.9  97.8 100.0  98.3  96.0  89.3  87.3  88.2  91.5  93.3    12.7  merc 97/88x3 ferr 90/92x2 redb 91/88x2 hond 90/89x1 audi 90/98x1 gm 89/92x1 byd 88/87x1
+2041 start    94.9  91.0  98.1 100.0  96.0  99.5  91.6  86.9  91.1  94.6  94.5    13.1  merc 98/90x3 ferr 91/91x2 redb 93/90x2 hond 90/90x1 audi 92/96x1 gm 90/94x1 byd 89/90x1  regs 2044 aero
+2041 end      95.3  91.5  98.4 100.0  95.6  99.4  92.1  87.0  90.7  94.4  92.9    13.0  merc 98/90x3 ferr 92/91x2 redb 94/90x2 hond 92/90x1 audi 93/96x1 gm 91/94x1 byd 90/90x1
+2042 start    96.9  94.3  95.7 100.0  97.0  98.6  92.0  88.1  92.6  96.1  95.5    11.9  merc 97/91x3 ferr 95/93x2 redb 96/93x2 hond 94/92x1 audi 93/97x1 gm 93/92x1 byd 93/95x1  regs 2044 aero
+2042 end      97.2  94.8  94.9 100.0  97.0  98.3  92.7  86.8  91.7  95.6  94.5    13.2  merc 97/91x3 ferr 95/93x2 redb 96/93x2 hond 95/92x1 audi 94/97x1 gm 94/92x1 byd 94/95x1
+2043 start    94.7  96.6  95.5 100.0  96.4  96.3  93.1  89.3  91.3  97.5  96.1    10.7  merc 97/90x3 ferr 95/95x1 redb 95/93x2 hond 94/93x1 audi 93/93x1 gm 93/93x1 toyo 88/82x1 byd 95/94x1  regs 2044 aero
+2043 end      94.3  96.2  94.8 100.0  96.3  96.4  92.3  88.9  90.9  97.7  96.2    11.1  merc 97/90x3 ferr 95/95x1 redb 95/93x2 hond 94/93x1 audi 94/93x1 gm 94/93x1 toyo 90/87x1 byd 95/94x1
+2044 start    88.9  98.9  89.3 100.0  93.9  91.5  96.5  87.3  92.0  96.2  93.9    12.7  merc 98/91x3 ferr 97/94x1 redb 95/93x2 hond 94/91x1 audi 94/92x1 gm 95/93x1 toyo 91/90x1 byd 96/94x1  regs 2048 full
+2044 end      89.9 100.0  89.5  99.7  95.2  92.3  97.9  88.2  92.3  96.3  95.4    11.8  merc 98/91x3 ferr 97/94x1 redb 95/93x2 hond 95/91x1 audi 94/92x1 gm 95/93x1 toyo 92/90x1 byd 96/94x1
+2045 start    89.8  98.2  89.6 100.0  96.6  87.9  96.7  86.4  92.7  99.2  92.3    13.6  merc 96/91x3 ferr 97/93x1 redb 96/94x2 hond 94/91x1 audi 94/93x1 gm 95/93x1 toyo 93/90x1 byd 96/95x1  regs 2048 full
+2045 end      90.3  97.7  88.9 100.0  96.4  87.5  95.6  86.0  91.2  98.4  90.6    14.0  merc 96/91x3 ferr 97/93x1 redb 96/94x2 hond 95/91x1 audi 95/93x1 gm 95/93x1 toyo 94/90x1 byd 96/95x1
+2046 start    92.8  98.5  92.3 100.0  99.3  94.0  99.7  90.5  97.4  99.1  93.5     9.5  merc 95/92x3 ferr 97/91x1 redb 95/94x2 hond 94/91x1 audi 93/94x1 gm 94/96x1 toyo 93/90x1 byd 96/94x1  regs 2048 full
+2046 end      92.8  97.7  93.3 100.0  98.9  94.8  99.9  90.9  97.2  99.8  93.5     9.1  merc 95/92x3 ferr 97/91x1 redb 95/94x2 hond 95/91x1 audi 93/94x1 gm 95/96x1 toyo 94/90x1 byd 96/94x1
+2047 start    93.2  99.2  92.4  96.6  99.2  98.2 100.0  94.5  95.3  97.7  96.2     7.6  merc 95/91x3 ferr 97/92x1 redb 94/93x2 hond 93/92x1 audi 93/95x1 gm 93/94x1 toyo 92/89x1 byd 95/91x1  regs 2048 full
+2047 end      93.5  99.1  93.3  96.4  99.7  97.5 100.0  94.3  94.8  96.5  96.2     6.7  merc 95/91x3 ferr 97/92x1 redb 94/93x2 hond 94/92x1 audi 93/95x1 gm 94/94x1 toyo 93/89x1 byd 95/91x1
+2048 start    85.6 100.0  93.2  88.7  92.9  98.5  94.3  94.3  87.6  88.7  94.9    14.4  merc 93/85x3 ferr 97/86x1 redb 92/88x2 hond 94/86x1 audi 93/92x1 gm 92/90x1 toyo 91/84x1 byd 95/88x1  regs 2053 aero
+2048 end      85.5 100.0  94.4  88.8  93.5  98.1  93.7  94.5  87.1  88.8  94.9    14.5  merc 93/87x3 ferr 97/86x1 redb 93/88x2 hond 95/87x1 audi 93/92x1 gm 93/90x1 toyo 93/87x1 byd 95/88x1
+2049 start    88.2 100.0  94.7  94.0  95.7  98.1  94.5  98.1  87.7  93.8  96.0    12.3  merc 95/88x3 ferr 97/90x1 redb 92/88x2 hond 95/89x1 audi 94/93x1 gm 93/92x1 toyo 93/91x1 byd 96/93x1  regs 2053 aero
+2049 end      90.4 100.0  96.3  95.6  97.7  98.9  94.8  97.7  86.7  95.2  96.0    13.3  merc 95/88x3 ferr 97/90x1 redb 93/88x2 hond 95/89x1 audi 95/93x1 gm 93/92x1 toyo 94/91x1 byd 96/93x1
+2050 start    88.6 100.0  96.1  93.0  95.8  96.3  94.8  98.8  86.8  95.7  91.8    13.2  merc 96/89x3 ferr 97/94x1 redb 94/89x2 hond 95/87x1 audi 95/89x1 gm 92/92x1 toyo 93/92x1 byd 96/94x1  regs 2053 aero
+2050 end      89.5 100.0  98.5  94.2  96.4  96.7  94.5  99.2  87.6  96.7  91.9    12.4  merc 96/89x3 ferr 97/94x1 redb 94/89x2 hond 95/87x1 audi 95/89x1 gm 93/92x1 toyo 94/92x1 byd 96/94x1
+
+14.2 s, save 773 KB, dismissals 1
+
+constructors order by season:
+  2026  merc redb ferr mcla alpi raci audi haas will asto cadi
+  2027  merc redb ferr mcla raci audi alpi will haas asto cadi
+  2028  mcla merc ferr redb raci audi alpi asto will cadi haas
+  2029  merc mcla redb ferr raci audi alpi will cadi asto haas
+  2030  merc redb ferr mcla alpi raci audi will cadi asto haas
+  2031  merc redb mcla ferr raci cadi audi asto alpi will haas
+  2032  mcla merc redb ferr raci cadi asto alpi audi will haas
+  2033  mcla redb merc ferr raci audi cadi alpi will asto haas
+  2034  redb merc raci audi mcla alpi ferr asto will cadi haas
+  2035  will redb audi ferr merc mcla asto raci alpi cadi haas
+  2036  will ferr redb audi asto mcla alpi raci merc cadi haas
+  2037  redb mcla will ferr raci alpi asto audi cadi merc haas
+  2038  mcla alpi redb ferr will asto raci cadi audi merc haas
+  2039  mcla asto redb alpi ferr will audi cadi merc raci haas
+  2040  asto merc will redb cadi mcla audi raci alpi haas ferr
+  2041  redb merc asto will mcla cadi raci ferr audi alpi haas
+  2042  merc will asto mcla redb ferr audi haas cadi raci alpi
+  2043  merc cadi redb will mcla asto ferr raci audi haas alpi
+  2044  ferr merc audi cadi raci asto mcla will haas redb alpi
+  2045  merc asto audi raci ferr haas mcla redb will cadi alpi
+  2046  merc asto raci audi cadi haas ferr will redb alpi mcla
+  2047  audi asto will ferr cadi raci merc haas mcla alpi redb
+  2048  will cadi ferr audi alpi asto merc redb mcla raci haas
+  2049  alpi will cadi ferr merc raci redb audi asto mcla haas
+  2050  ferr audi redb raci alpi asto merc will cadi mcla haas
+
+reliability / tyre wear / aero / power at the end:
+  mclaren      pace   89.5 aero   93.9 power   96.2 tyre   92.0 rel   90.1  engine byd (works)  facilities 55555455
+  ferrari      pace  100.0 aero  100.0 power   96.7 tyre   92.0 rel   91.5  engine ferrari (works)  facilities 44455555
+  redbull      pace   98.5 aero   97.0 power   96.2 tyre   91.6 rel   87.7  engine redbullford (works)  facilities 44354555
+  mercedes     pace   94.2 aero   94.3 power   98.7 tyre   91.6 rel   86.6  engine mercedes (works)  facilities 35355555
+  astonmartin  pace   96.4 aero   97.2 power   94.4 tyre   91.2 rel   87.0  engine honda (works)  facilities 44345554
+  williams     pace   96.7 aero   97.5 power   97.6 tyre   91.3 rel   86.6  engine mercedes  facilities 35534544
+  audi         pace   94.5 aero   94.8 power   95.1 tyre   91.0 rel   88.4  engine audi (works)  facilities 35444555
+  alpine       pace   99.2 aero   98.5 power   99.1 tyre   91.3 rel   88.8  engine mercedes  facilities 33332522
+  haas         pace   87.6 aero   91.6 power   95.8 tyre   91.0 rel   87.7  engine toyota (works)  facilities 35423534
+  racingbulls  pace   96.7 aero   96.1 power   96.6 tyre   91.7 rel   87.2  engine redbullford  facilities 13343544
+  cadillac     pace   91.9 aero   89.9 power   97.2 tyre   90.8 rel   88.2  engine gm (works)  facilities 23354534
+
+fastest car at season end: mercedes 12, mclaren 5, ferrari 4, williams 2, alpine 1, audi 1
+longest run as fastest car: 4 seasons; spread min 6.7 max 43.9; reliability range 64..96; pinned stats 0
+makers in F1 at the end: Mercedes, Ferrari, Red Bull Ford, Honda, Audi, Cadillac, Toyota, BYD
+ok

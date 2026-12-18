@@ -1,0 +1,10 @@
+[
+  { "name": "01_parity_low_135m", "js": "window.__sheet.auditFarParity({ dist: 135, alphaToCov: 0.0 })", "wait": 200 },
+  { "name": "02_parity_high_135m", "js": "window.__sheet.auditFarParity({ dist: 135, alphaToCov: 1.0 })", "wait": 200 },
+  { "name": "03_conifer_stone_pine_trio", "js": "window.__sheet.show('conifer_stone_pine', 'trio')", "wait": 250 },
+  { "name": "04_broadleaf_cherry_trio", "js": "window.__sheet.show('broadleaf_cherry', 'trio')", "wait": 250 },
+  { "name": "05_broadleaf_jacaranda_trio", "js": "window.__sheet.show('broadleaf_jacaranda', 'trio')", "wait": 250 },
+  { "name": "06_broadleaf_ginkgo_trio", "js": "window.__sheet.show('broadleaf_ginkgo', 'trio')", "wait": 250 },
+  { "name": "07_broadleaf_japanese_maple_trio", "js": "window.__sheet.show('broadleaf_japanese_maple', 'trio')", "wait": 250 },
+  { "name": "08_palm_coconut_trio", "js": "window.__sheet.show('palm_coconut', 'trio')", "wait": 250 }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "t": 0.4,
+    "cam": "chase",
+    "name": "01_spa_night_grid",
+    "js": "const d=window.__drive, w=d.world, L=w.path.length; d.freeze=true; w.body.place(L-24, 0, 0); d.view.setCamera('chase'); if(w.track && w.track.setStartLights) w.track.setStartLights(5);"
+  },
+  {
+    "t": 0.1,
+    "cam": "chase",
+    "name": "02_spa_night_pit_roof",
+    "js": "const d=window.__drive, w=d.world; d.freeze=true; w.body.place(32, -9.8, 0); d.view.setCamera('chase');"
+  },
+  {
+    "t": 0.1,
+    "cam": "chase",
+    "name": "03_spa_night_eau_rouge",
+    "js": "const d=window.__drive, w=d.world; d.freeze=true; w.body.place(860, 0, 0); d.view.setCamera('chase');"
+  },
+  {
+    "t": 0.1,
+    "cam": "chase",
+    "name": "04_spa_night_mast_close",
+    "js": "const d=window.__drive, w=d.world; d.freeze=true; w.body.place(1275, 2.5, 0); d.view.setCamera('chase');"
+  },
+  {
+    "t": 0.25,
+    "cam": "chase",
+    "name": "05_spa_night_rain_mirror",
+    "js": "const d=window.__drive, w=d.world, L=w.path.length; d.freeze=true; w.weather.rain=0.85; w.weather.wet=0.90; w.body.place(L-24, 0, 0); d.view.setCamera('chase');"
+  },
+  {
+    "t": 0.1,
+    "cam": "chase",
+    "name": "06_spa_night_low",
+    "js": "const d=window.__drive, w=d.world, L=w.path.length; d.freeze=true; w.weather.rain=0; w.weather.wet=0; if(d.view.look && d.view.look.props) d.view.look.props.setQuality('low'); w.body.place(L-24, 0, 0); d.view.setCamera('chase');"
+  },
+  {
+    "t": 0.3,
+    "cam": "chase",
+    "name": "07_spa_day_toggle",
+    "js": "const d=window.__drive, w=d.world, L=w.path.length; d.freeze=true; w.weather.rain=0; w.weather.wet=0; if(d.view.look && d.view.look.props) d.view.look.props.setQuality('high'); if(d.view.look && d.view.look.sky) d.view.look.sky.setPreset('clear'); w.body.place(L-24, 0, 0); d.view.setCamera('chase');"
+  }
+]

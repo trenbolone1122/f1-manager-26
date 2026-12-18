@@ -1,0 +1,504 @@
+{
+ "note": "Every recording the sound packs are built from (tools/audio-pack-build.py). Licence checked on each page when it was downloaded.",
+ "sources": [
+  {
+   "file": "raw/dyno190e_19_2500_Distant.ogg",
+   "title": "19_2500_Distant.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162508/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_19_2500_D6.ogg",
+   "title": "19_2500_D6.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162509/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_19_2500_4062.ogg",
+   "title": "19_2500_4062.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162510/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_20_6500_Distant.ogg",
+   "title": "20_6500_Distant.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162511/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_20_6500_D6.ogg",
+   "title": "20_6500_D6.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162512/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_20_6500_4062.ogg",
+   "title": "20_6500_4062.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162513/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_21_2500_Distant.ogg",
+   "title": "21_2500_Distant.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162517/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_21_2500_D6.ogg",
+   "title": "21_2500_D6.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162518/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_21_2500_4062.ogg",
+   "title": "21_2500_4062.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162519/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_21_6500_Distant.ogg",
+   "title": "21_6500_Distant.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162520/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_21_6500_D6.ogg",
+   "title": "21_6500_D6.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162521/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/dyno190e_21_6500_4062.ogg",
+   "title": "21_6500_4062.wav",
+   "author": "Chippy569",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/162522/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/gear_shift_lever.ogg",
+   "title": "S07-08 Car gear shift lever.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/675264/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/tire_squeal_circle.ogg",
+   "title": "Chrysler LHS tire squeal 04 (04-25-2009).wav",
+   "author": "audible-edge",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/71739/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/tire_squeals_assorted.ogg",
+   "title": "G39-21-Tire Squeals.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/438638/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/rumble_strip_pass.ogg",
+   "title": "TRANSPORTATION CAR PASS BY 01.wav",
+   "author": "sengjinn",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/176215/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/tire_thump.ogg",
+   "title": "tire_thump.wav",
+   "author": "ChemiCatz",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/267921/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/car_cobblestone.ogg",
+   "title": "Car rolling on cobblestone.wav",
+   "author": "orlandorizo",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/591078/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/tires_gravel.ogg",
+   "title": "Tires on Gravel Road 1",
+   "author": "OBXJohn",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/251661/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/scraping_metal.ogg",
+   "title": "Scraping metal 004.wav",
+   "author": "shpira",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/656203/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/chair_scrape_concrete.ogg",
+   "title": "Scraping Plastic-Metal Chair over Concrete in Large Basement.aif",
+   "author": "RutgerMuller",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/104348/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/car_strong_wind.ogg",
+   "title": "Car Strong Wind Noise.mp3",
+   "author": "FunWithSound",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/439242/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/car_highway_interior.ogg",
+   "title": "Car driving in highway with muffled wind on front window open, recorded from the inside in 29 Palms",
+   "author": "felix.blume",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/685078/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/heavy_rain.ogg",
+   "title": "Heavy rain outside window",
+   "author": "FrostCP",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/587000/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/wet_road_pass.ogg",
+   "title": "Passing Car (Wet road)",
+   "author": "Breviceps",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/462862/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/thunder_clap_ky.ogg",
+   "title": "Thunder Clap OWB KY 441x16.wav",
+   "author": "Dave Welsh",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/194364/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/thunder_clap.ogg",
+   "title": "Thunder Clap",
+   "author": "kangaroovindaloo",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/585077/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/thunder_distant.ogg",
+   "title": "Distant Thunder Clap_Gentle.wav",
+   "author": "mikala_oidua",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/347562/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/water_splashes.ogg",
+   "title": "water_splash_10shots.wav",
+   "author": "vibe_crc",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/50623/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/crash_metal.ogg",
+   "title": "S36-08 Car crash metal sweetener.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/675469/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/air_release.ogg",
+   "title": "Slips air release v2",
+   "author": "mcpable",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/131933/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/stadium_crowd.ogg",
+   "title": "Stadium Crowd",
+   "author": "stomachache",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/274516/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/timer_beep.ogg",
+   "title": "Setting Electronic Timer 1 Beep",
+   "author": "Rudmer_Rotteveel",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/536422/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/servo_motor.ogg",
+   "title": "Servo motor",
+   "author": "Burningmonkey",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/322021/",
+   "format": "HQ OGG preview from the sound page"
+  },
+  {
+   "file": "raw/kenney_interface/confirmation_001.ogg",
+   "title": "Interface Sounds: confirmation_001",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/confirmation_002.ogg",
+   "title": "Interface Sounds: confirmation_002",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/confirmation_003.ogg",
+   "title": "Interface Sounds: confirmation_003",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/confirmation_004.ogg",
+   "title": "Interface Sounds: confirmation_004",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/error_006.ogg",
+   "title": "Interface Sounds: error_006",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/select_005.ogg",
+   "title": "Interface Sounds: select_005",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/maximize_002.ogg",
+   "title": "Interface Sounds: maximize_002",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/toggle_001.ogg",
+   "title": "Interface Sounds: toggle_001",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/question_003.ogg",
+   "title": "Interface Sounds: question_003",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_interface/back_002.ogg",
+   "title": "Interface Sounds: back_002",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "format": "OGG from the pack archive"
+  },
+  {
+   "file": "raw/kenney_ui51/switch10.wav",
+   "title": "51 UI sound effects (buttons, switches and clicks): switch10",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "format": "WAV from the pack archive"
+  },
+  {
+   "file": "raw/kenney_ui51/rollover2.wav",
+   "title": "51 UI sound effects (buttons, switches and clicks): rollover2",
+   "author": "Kenney (kenney.nl)",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+   "format": "WAV from the pack archive"
+  },
+  {
+   "file": null,
+   "pack_keys": [
+    "wheelgun_a",
+    "wheelgun_b"
+   ],
+   "title": "Impact wrench - Ingersoll Rand 5040t - Start 4",
+   "author": "ldezem",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/386320/",
+   "format": "already cut and encoded in pack-drive.js; the builder carries these items over unchanged"
+  },
+  {
+   "file": null,
+   "pack_keys": [
+    "crunch_a"
+   ],
+   "title": "Breaking Plastic Hollow Crunching Crackling Break Snap - Fast & Hard w Tail",
+   "author": "ChristopherJngs",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/868269/",
+   "format": "already cut and encoded in pack-drive.js; the builder carries these items over unchanged"
+  },
+  {
+   "file": null,
+   "pack_keys": [
+    "crunch_b"
+   ],
+   "title": "Breaking Plastic Hollow Crunching Crackling Break Snap - Slow & Hard",
+   "author": "ChristopherJngs",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/868274/",
+   "format": "already cut and encoded in pack-drive.js; the builder carries these items over unchanged"
+  },
+  {
+   "file": null,
+   "pack_keys": [
+    "crowd_big_a"
+   ],
+   "title": "Crowd Cheer",
+   "author": "FoolBoyMedia",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/397434/",
+   "format": "already cut and encoded in pack-drive.js; the builder carries these items over unchanged"
+  },
+  {
+   "file": null,
+   "pack_keys": [
+    "crowd_big_b"
+   ],
+   "title": "MLB Crowd Cheer - 09032022.wav",
+   "author": "tylermyers1992",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/649156/",
+   "format": "already cut and encoded in pack-drive.js; the builder carries these items over unchanged"
+  },
+  {
+   "file": null,
+   "pack_keys": [
+    "crowd_small_a"
+   ],
+   "title": "applause cheer ext medium crowd enthusiastic whistling for outdoor show nice if take out close claps.flac",
+   "author": "kyles",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/455659/",
+   "format": "already cut and encoded in pack-drive.js; the builder carries these items over unchanged"
+  },
+  {
+   "file": null,
+   "pack_keys": [
+    "crowd_small_b"
+   ],
+   "title": "applause cheer medium crowd ext close outdoor festival performance.flac",
+   "author": "kyles",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://freesound.org/s/629852/",
+   "format": "already cut and encoded in pack-drive.js; the builder carries these items over unchanged"
+  }
+ ]
+}

@@ -1,0 +1,1900 @@
+{{Short description|Motor racing championship}}
+{{Use dmy dates|date=October 2025}}
+{{Motorsport season
+|title=[[Formula Regional Middle East Championship|Formula Regional Middle East Trophy]]
+|series=Formula Regional Middle East Trophy
+|year=2026
+|previous=2025 (FRMEC)
+|previouslink=2025 Formula Regional Middle East Championship
+|next=2027
+|footer=<small>Support series:</small><br>[[2026 UAE4 Series|UAE4 Series]]
+|subheader=<small>Drivers' Champion:<br></small>[[Kean Nakamura-Berta]]<br><small>Rookie Cup winner:<br></small>[[Kean Nakamura-Berta]]<br><small>Teams' Champion:<br></small>[[Mumbai Falcons Racing Limited]]
+}}
+
+The '''2026 Formula Regional Middle East Trophy''' was a multi-event [[Formula Regional]] [[Open-wheel car|open-wheel single seater]] [[Motorsport|motor racing]] championship. The championship featured a mix of professional and amateur drivers, competing in Formula Regional cars. Known since 2023 as the Formula Regional Middle East Championship, the series was rebranded under the Trophy guise after the [[Fédération Internationale de l'Automobile|FIA]] introduced a new concept for single-seater championships held over shorter, constrained timeframes.<ref>{{Cite web |date=10 June 2025 |title=Milestones set at World Motor Sport Council in Macau |url=https://www.fia.com/news/milestones-set-world-motor-sport-council-macau |access-date=26 June 2025 |website=[[Federation Internationale de l'Automobile]] |language=en}}</ref> The change in guise coincided with a change in technical regulations, as the series switched to a new chassis and engine spec.<ref name=":0">{{Cite web |title=Formula Regional Middle East Announces GEN2 Car for 2026 Season - TOP SPEED SPORTS EVENTS LS LIMITED |url=https://en.fregionalme.com/NEWS/14038 |access-date=2025-10-31 |website=en.fregionalme.com}}</ref>
+
+The championship was held over four rounds in January and February 2026.<ref name=":1">{{Cite web |date=2025-10-31 |title=Formula Regional Middle East Trophy on Instagram: '💥Announce the 2026 Formula Middle East Calendar!' |url=https://www.instagram.com/p/DQd50VNkVBG/?hl=en |access-date=2025-10-31 |website=[[Instagram]]}}</ref> [[Kean Nakamura-Berta]] won the Drivers' Championship title at the final race of the season and in doing so also won the Rookie Cup and helped his team, the [[Mumbai Falcons|Mumbai Falcons Racing Limited]], to defend their Teams' Championship title.
+
+[[File:Kean Nakamura-Berta Macau 2025.jpg|thumb|[[Mumbai Falcons]] driver [[Kean Nakamura-Berta]] won both the overall Drivers' Championship title and the Rookie Cup.]]
+
+== Teams and drivers ==
+The championship retired the [[Tatuus F3 T-318]] chassis it had used since its inception and replaced it with the new [[Tatuus T-326]], powered by a 1.6 litre, 3-cylinder [[Toyota]] engine running on [[Pirelli]] tires.<ref name=":0" /> The eleven teams competing in the 2026 season were announced on 12 December 2025.<ref>{{Cite web |title=Formula Regional Middle East unveils 11-strong powerhouse team entry - TOP SPEED SPORTS EVENTS LS LIMITED |url=https://en.fregionalme.com/NEWS/14547 |website=[[Formula Regional Middle East Championship|Formula Regional Middle East Trophy]] |date=12 December 2025 |access-date=12 December 2025}}</ref><ref>{{Cite web |title=The new Tatuus T-326 set for its competitive debut at Yas Marina |url=https://www.tatuus.it/en/media-room/new-tatuus-t-326-competitive-debut-at-yas-marina |website=tatuus.it |publisher=[[Tatuus]] |date=January 2026 |access-date=17 January 2026}}</ref>
+{|
+|
+{| class="wikitable" style="font-size:85%"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Status
+! Rounds
+|-
+| rowspan=3 | {{flagicon|NZL}} [[Rodin Motorsport]]
+| 2
+| {{flagicon|AUS}} [[Alex Ninovic]]<ref name="Rodin">{{Cite web |date=7 January 2026 |title=rodinmotorsport on Instagram: 'Say hello to the lineup' |url=https://www.instagram.com/p/DTM7Rr5iHQm/?igsh=MXVuejE0OHFwMzZ1Yw%3D%3D |access-date=7 January 2026 |website=[[Instagram]]}}</ref>
+|
+| All
+|-
+| 4
+| {{flagicon|GBR}} [[Reza Seewooruthun]]<ref name="Rodin" />
+|
+| All
+|-
+| 18
+| {{flagicon|DEU}} [[Maxim Rehm]]<ref name="Rodin" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=3 | {{flagicon|ITA}} [[Trident Motorsport|Trident]]
+| 3
+| {{flagicon|ITA}} [[Maximilian Popov]]{{efn|Popov is Russian-Grenadian, but he competes under an Italian licence as Russian national emblems were banned by the [[Fédération Internationale de l'Automobile|FIA]] following the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]].}}<ref name="Trident">{{Cite web |date=9 January 2026 |title=Trident with Daryanani in the Middle East and European Regional series |url=https://www.tridentmotorsport.com/en/news/trident-with-daryanani-in-the-middle-east-and-european-regional-series.html |access-date=9 January 2026 |website=[[Trident Racing]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 47
+| {{flagicon|SRB}} [[Andrija Kostić]]<ref name="Trident" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 87
+| {{flagicon|GBR}} [[Kai Daryanani]]{{efn|Daryanani is an Indian driver competing under a British licence.}}<ref name="Trident" />
+|
+| All
+|-
+| rowspan=3 | {{flagicon|ITA}} [[Race Performance Motorsport|RPM]]
+| 5
+| {{flagicon|BRA}} [[Miguel Costa (racing driver)|Miguel Costa]]<ref name="RPM">{{Cite web |last=Wood |first=Ida |date=2 January 2026 |title=Maschio continues with Race Performance Motorsport in FREC |url=https://formulascout.com/maschio-continues-with-race-performance-motorsport-in-frec/137384 |access-date=2 January 2026 |website=Formula Scout}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 8
+| {{flagicon|POL}} [[Jan Przyrowski]]<ref>{{Cite web |last=Wood |first=Ida |date=15 December 2025 |title=Przyrowski steps up to FRegional with Race Performance Motorsport |url=https://formulascout.com/przyrowski-steps-up-to-fregional-with-race-performance-motorsport/136904 |access-date=15 December 2025 |website=Formula Scout}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 99
+| {{flagicon|ITA}} [[Giovanni Maschio]]<ref name="RPM" />
+|
+| All
+|-
+| rowspan=4 | {{flagicon|ITA}} CL Motorsport
+| 6
+| {{flagicon|CHE}} [[Enea Frey]]<ref>{{Cite web |date=23 December 2025 |title=CL MOTORSPORT CONFIRMS ENEA FREY FOR THE FRME |url=https://clmotorsport.it/cl-motorsport-confirms-enea-frey-for-the-frme/ |access-date=23 December 2025 |website=CL Motorsport |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 28
+| {{flagicon|ITA}} [[Zhenrui Chi]]{{efn|Chi is a Chinese driver competing under an Italian licence.}}<ref name="CL">{{Cite web |date=13 January 2026 |title=frmiddleeasttrophyon Instagram: '[Enea FREY],[CHI Zhenrui], and [Michael BELOV] to Race with [CL MOTORSPORT] in 2026 Formula Regional Middle East Trophy |url=https://www.instagram.com/p/DTdAyOaEbRo/|access-date=13 January 2026 |website=[[Instagram]]}}</ref>
+| 
+| All
+|-
+| 57
+| {{flagicon|KGZ}} [[Michael Belov]]{{efn|Belov and Severiukhin are Russian, but they compete under a Kyrgyz and a British licence, respectively, as Russian national emblems were banned by the [[Fédération Internationale de l'Automobile|FIA]] following the [[Russian invasion of Ukraine]].|name=Russians}}<ref name="CL"/>
+| 
+| 1
+|-
+| 69
+| {{flagicon|NLD}} [[Reno Francot]]<ref name="Rd3">{{Cite web |date=28 January 2026 |title=Here is the entry list for this weekend's FR Middle East round at Dubai|url=https://x.com/feeder_series/status/2016500234516394430/photo/1|access-date=28 January 2026|website=x.com|language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 3–4
+|-
+| rowspan=4 | {{flagicon|FRA}} [[ART Grand Prix]]
+| 7
+| nowrap| {{flagicon|THA}} [[Tasanapol Inthraphuvasak]]<ref>{{Cite web |date=2026-01-13 |title=Formula Regional Middle East Trophy on Instagram: '‼️DRIVER ANNOUNCEMENT‼️' |url=https://www.instagram.com/frmiddleeasttrophy/p/DTdED12kbax/ |access-date=2026-01-14 |website=[[Instagram]]}}</ref>
+|
+| 4
+|-
+| 19
+| {{flagicon|SGP}} [[Kabir Anurag]]<ref>{{Cite web |date=15 December 2025 |title=Kabir Anurag joins ART in FREC/FREMEC in 2026 |url=https://www.art-grandprix.com/en/kabir-anurag-joins-art-in-frec-fremec-in-2026/ |access-date=15 December 2025 |website=[[ART Grand Prix]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 27
+| {{flagicon|MCO}} Matteo Giaccardi<ref>{{Cite web |date=8 January 2026|title=ART announces Matteo Giaccardi for the 2026 FREC/FRME|url=https://www.art-grandprix.com/en/art-announces-matteo-giaccardi-for-the-2026-frec-frme/|access-date=8 January 2026|website=[[ART Grand Prix]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 89
+| {{flagicon|JPN}} [[Taito Kato]]<ref name="HFDP">{{Cite news|url=https://global.honda/en/newsroom/news/2026/c260109beng.html|title=Honda 2026 Motorsports Program Overview|date=9 January 2026|access-date=9 January 2026|work=Honda}}</ref>
+|
+| 1–3
+|-
+| rowspan=3 | {{flagicon|NLD}} [[Van Amersfoort Racing]]
+| 11
+| {{flagicon|PRT}} [[Francisco Macedo (racing driver)|Francisco Macedo]]<ref>{{Cite web |date=2026-01-14 |title=Francisco Macedo signs with Van Amersfoort Racing for Formula Regional |url=https://www.vanamersfoortracing.nl/news/2026/francisco-macedo-signs-with-van-amersfoort-racing-for-formula-regional/ |access-date=2026-01-14 |website=[[Van Amersfoort Racing]] |language=en}}</ref>
+|
+| All
+|-
+| 55
+| {{flagicon|IND}} [[Dion Gowda]]<ref>{{Cite web |date=9 January 2026 |title=Dion Gowda continues with Van Amersfoort Racing in Formula Regional |url=https://www.vanamersfoortracing.nl/news/2025/dion-gowda-continues-with-van-amersfoort-racing-in-formula-regional/ |access-date=9 January 2026 |website=[[Van Amersfoort Racing]] |language=en}}</ref>
+|
+| All
+|-
+| 68
+| {{flagicon|CHN}} Yuhao Fu<ref>{{Cite web |date=17 December 2025 |title=Van Amersfoort Racing welcomes Felix Fu for Formula Regional Middle East Trophy |url=https://www.vanamersfoortracing.nl/news/2025/van-amersfoort-racing-welcomes-felix-fu-for-formula-regional-middle-east-trophy/ |access-date=17 December 2025 |website=[[Van Amersfoort Racing]] |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|FRA}} [[R-ace GP]]
+|12
+| {{flagicon|JPN}} [[Yuki Sano]]<ref>{{cite news |date=19 December 2025 |title=TOYOTA GAZOO Racing Presents its 2026 motorsport team setups in Japan |url=https://toyotagazooracing.com/pressrelease/2025/1219-01/ |access-date=19 December 2025 |work=[[Toyota Gazoo Racing]]}}</ref>
+|
+| All
+|-
+| 71
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]<ref name="R-ace">{{Cite web |last=Wood |first=Ida |date=2026-01-13 |title=MP Motorsport and R-ace GP announce FRegional Middle East line-ups |url=https://formulascout.com/mp-motorsport-and-r-ace-gp-announce-fregional-middle-east-line-ups/137552 |access-date=2026-01-13 |website=Formula Scout |language=en-US}}</ref>
+|
+| All
+|-
+| rowspan=2 | 73
+| {{flagicon|CHN}} [[Gerrard Xie]]<ref>{{Cite web |date=2026-01-13 |title=R-ace GP on Instagram: 'And last but not least, Formula 3 driver @gerrard_xie_official will compete in the first two rounds of the @frmiddleeasttrophy with R-ace GP 🔥' |url=https://www.instagram.com/r.ace.gp/p/DTdh3zvDKrp/ |access-date=2026-01-14 |website=[[Instagram]]}}</ref>
+|
+| 1–2
+|-
+| {{flagicon|ITA}} [[Emanuele Olivieri]]<ref>{{Cite web |date=2026-01-14 |title=Feeder Series on X: 'DRIVER ANNOUNCEMENT {{!}} 🇮🇹 Emanuele Olivieri joins R-ace GP for the final two rounds of Formula Regional Middle East Trophy, replacing Gerrard Xie.' |url=https://x.com/feeder_series/status/2011370007062798549 |access-date=2026-01-14 |website=X}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| 3–4
+|-
+| rowspan=3 | {{flagicon|CHE}} [[G4 Racing]]
+| 14
+| {{flagicon|GBR}} [[Artem Severiukhin]]{{efn|name=Russians}}<ref>{{Cite web |date=12 January 2026 |title=G4 Racing confirms Artem Severiukhin for FRMET 2026 |url=https://g4-racing.com/g4-racing-confirms-artem-severiukhin-for-frmet-2026/ |access-date=12 January 2026 |website=[[G4 Racing]] |language=en-US}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| All
+|-
+| 24
+| {{flagicon|FRA}} [[Jules Roussel]]<ref>{{Cite web |last=Chambenoit |first=Mathieu |date=9 January 2026 |title=Jules Roussel to FRMET with G4 Racing |url=https://www.autohebdof1.com/news/car/Jules-Roussel-towards-the-front-with-G4-Racing.html |access-date=9 January 2026 |website=AUTOHebdo}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 67
+| {{flagicon|FRA}} [[Andrea Dupé]]<ref>{{Cite web |date=11 January 2026 |title=G4 Racing confirms Andrea Dupé for FRMET 2026 |url=https://g4-racing.com/g4-racing-confirms-andrea-dupe-for-frmet-2026/ |access-date=11 January 2026 |website=[[G4 Racing]] |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|NLD}} [[MP Motorsport]]
+| 15
+| {{flagicon|KAZ}} [[Alexander Abkhazava]]<ref name="MP">{{Cite web |date=13 January 2026|title=MP Motorsport announces three-car line-up for 2026 FR Middle East Trophy|url=https://www.mpmotorsport.com/news/mp-motorsport-announces-three-car-line-up-for-2026-fr-middle-east-trophy|access-date=13 January 2026|website=[[MP Motorsport]]|language=en-US}}</ref>
+|
+| All
+|-
+| rowspan=2| 16
+| {{flagicon|SGP}} [[Christian Ho]]<ref name="MP" />
+|
+| 1–2
+|-
+| {{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]<ref name="Rd3" />
+|
+| 3–4
+|-
+| 17
+| {{flagicon|BRA}} [[Alceu Feldmann Neto]]<ref name="MP" />
+|
+| All
+|-
+| rowspan=2 | {{flagicon|IRL}} [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| 29
+| {{flagicon|ARE}} [[August Raber]]{{efn|Raber is a Swedish driver competing under an Emirati licence.}}<ref name="Pinnacle">{{Cite web |last=Wood |first=Ida |date=12 January 2026 |title=Alex Powell headed to FRME as G4 Racing and Pinnacle grow line-ups |url=https://formulascout.com/alex-powell-headed-to-frme-as-g4-racing-and-pinnacle-reveal-line-ups/137534 |access-date=12 January 2026 |website=Formula Scout}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| All
+|-
+| 41
+| {{flagicon|USA}} [[Alex Powell]]<ref name="Pinnacle" />
+| align="center" |{{motorsport class|Rookie}}
+| All
+|-
+| rowspan=3 nowrap| {{flagicon|IND}} [[Mumbai Falcons|Mumbai Falcons Racing Limited]]
+| 51
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]{{efn|Nakamura-Berta is a Japanese-Slovak driver competing under a British licence.}}<ref>{{Cite web |title=Italian F4 Champion Kean Nakamura-Berta joins the Williams F1 Team Driver Academy |url=https://www.williamsf1.com/articles/51c5fa34-42c2-486f-b9ad-dbc704da5562/kean-nakamura-berta-williams-f1-team-driver-academy |access-date=2026-01-09 |website=Atlassian Williams F1 Team |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 88
+| {{flagicon|COL}} [[Salim Hanna]]
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 98
+| {{flagicon|USA}} [[Sebastian Wheldon]]
+| align="center" | {{motorsport class|Rookie}}
+| All
+|}
+| valign="top" |
+{| class="wikitable"
+! Icon
+! Status
+|-
+| style="text-align:center"| {{motorsport class|Rookie}}
+| Rookie
+|}
+|}
+
+== Calendar ==
+The 2026 calendar was officially announced on 31 October 2025.<ref name=":1" /> The adoption of the Formula Regional Trophy format saw the number of race weekends reduced to four, with the series making two visits in [[Dubai Autodrome|Yas Marina Circuit]], compared to three in the previous year.
+<div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="font-size:85%"
+! colspan=2 | Round
+! Circuit
+! Date
+! Support bill
+! Map of circuit locations
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|ARE}} [[Yas Marina Circuit]], [[Yas Island]]<br><small>(Grand Prix Circuit)</small>
+| 17 January
+| rowspan=3 | ''Gulf Radical Cup<br>[[2026 UAE4 Series|UAE4 Series]]''
+| rowspan=13 | {{Location map+|Persian Gulf|caption=|width=350|float=right|places=
+
+{{location map~ |Persian Gulf |lat=24.467222 |long=54.603056 |label='''[[Yas Marina Circuit|Yas Marina]]''' |position=left}}
+
+{{location map~ |Persian Gulf |lat=25.050633 |long=55.239128 |label='''[[Dubai Autodrome|Dubai]]''' |position=left}}
+
+{{location map~ |Persian Gulf |lat=25.49 |long=51.454167 |label='''[[Lusail International Circuit|Lusail]]''' |position=left}}}}
+|-
+! R2
+| rowspan=2 | 18 January
+|-
+! R3
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | {{flagicon|ARE}} [[Yas Marina Circuit]], [[Yas Island]]<br><small>(Corkscrew Circuit)</small>
+| 24 January
+| rowspan=3 | ''[[2026 UAE4 Series|UAE4 Series]]''
+|-
+! R5
+| rowspan=2 | 25 January
+|-
+! R6
+|-
+! rowspan=3 | 3
+! R7
+| rowspan=3 | {{flagicon|ARE}} [[Dubai Autodrome]], [[Dubai Motor City]]<br><small>(Grand Prix Circuit)</small>
+| 30 January
+| rowspan=3 nowrap| ''[[2025–26 Asian Le Mans Series|Asian Le Mans Series]]<br>[[2026 UAE4 Series|UAE4 Series]]''
+|-
+! R8
+| rowspan=2 | 1 February
+|-
+! R9
+|-
+! rowspan=3 | 4
+! R10
+| rowspan=3 | {{flagicon|QAT}} [[Lusail International Circuit]], [[Lusail]]<br><small>(Grand Prix Circuit)</small>
+| nowrap| 12 February
+| rowspan=3 | ''[[2026 UAE4 Series|UAE4 Series]]''
+|-
+! R11
+| rowspan=2 nowrap| 13 February
+|-
+! R12
+|-
+|}
+</div>
+
+== Season report ==
+The 2026 Formula Regional Middle East Trophy began with two race weekends at [[Yas Marina Circuit]]. [[MP Motorsport]]'s [[Alexander Abkhazava]] and [[R-ace GP]]'s [[Rashid Al Dhaheri]] shared pole positions in qualifying at the first weekend. The first race of the season began with Abkhazava keeping Al Dhaheri and [[Trident]]'s [[Maximilian Popov]] behind at the start before winning a processional race with little changes in the order.<ref>{{Cite web |date=2026-01-18 |title=Abkhazava and Bondarev claim first spoils of 2026 season at Yas Marina |url=https://en.fregionalme.com/NEWS/14689 |access-date=2026-01-20 |website=[[Formula Regional Middle East Trophy]]}}</ref> The second race began with multiple cars stalling, among them [[Rodin Motorsport|Rodin]]'s [[Reza Seewooruthun]], who was then heavily hit by CL Motorsport's [[Michael Belov]], causing a red flag. Trident's [[Andrija Kostić]] led the restart before being handed a drive-through penalty, which handed the lead to [[Race Performance Motorsport|RPM]]'s [[Miguel Costa (racing driver)|Miguel Costa]] before MP's [[Christian Ho]] overtook him to claim victory. Rodin's [[Alex Ninovic]] took third, before stalling off the front row in race three. That allowed Al Dhaheri to pull away, leading [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle]]'s [[Alex Powell]] and Ho through a second red flag-interrupted race to take his maiden Formula Regional victory and the lead in the standings.<ref>{{Cite web |date=2026-01-19 |title=Al Dhaheri and Bondarev lead the way after action-packed Abu Dhabi season-opener |url=https://en.fregionalme.com/NEWS/14789 |access-date=2026-01-20 |website=[[Formula Regional Middle East Trophy]]}}</ref><ref>{{Cite web |last= |first= |date=2026-01-19 |title=Feeder Series weekend review, results and standings: 15–18 January |url=https://feederseries.net/2026/01/19/feeder-series-weekend-review-results-and-standings-15-18-january/ |access-date=2026-01-20 |website=Feeder Series |language=en}}</ref>
+
+Round two used Yas Marina's corkscrew layout, and pole positions in qualifying were claimed by the [[Mumbai Falcons]] pair of [[Kean Nakamura-Berta]] and [[Sebastian Wheldon]]. Al Dhaheri moved past Nakamura-Berta at the start of the opening race as Powell slotted into third. The race was red-flagged with five laps to go after contact between MP’s [[Alceu Feldmann Neto]] and [[Van Amersfoort Racing|VAR]]’s Yuhao Fu saw the Brazilian's car flipped upside down, but the order at the top remained static. Ninovic started race two on reverse-grid pole position, with most drivers starting on wet tyres after pre-race rain. He lost the lead to RPM's [[Jan Przyrowski]] at the start, but was able to regain it on lap five. He then gapped Przyrowski and Popov before the race finished under safety car. Race three saw Al Dhaheri once again move past the polesitter at the start, with Wheldon also losing out to Nakamura-Berta one corner later. Al Dhaheri remained faultless throughout two safety car periods to claim victory and grow his championship lead to 35 points over Nakamura-Berta.<ref>{{Cite web |last=Wood |first=Ida |date=2026-01-26 |title=Al Dhaheri pulls away in FRegional Middle East title fight with two wins |url=https://formulascout.com/al-dhaheri-pulls-away-in-fregional-middle-east-title-fight-with-two-wins/137655 |access-date=2026-01-27 |website=Formula Scout |language=en-US}}</ref>
+
+The [[Dubai Autodrome]] hosted round three, where [[ART Grand Prix]] driver [[Taito Kato]] and Powell shared pole positions in qualifying. Defensive driving at the start of the opening race saw Kato hold off Abkhazava, while Nakamura-Berta fended off Al Dhaheri. The top four positions remained static, handing Kato his maiden Formula Regional win.<ref>{{Cite web |last=Wood |first=Ida |date=2026-01-31 |title=Kato converts pole into victory in FRME's first Dubai Autodrome race |url=https://formulascout.com/kato-converts-pole-into-victory-in-frmes-first-dubai-autodrome-race/137780 |access-date=2026-02-05 |website=Formula Scout |language=en-US}}</ref> Powell started the second race form reversed-grid pole position ahead of Mumbai Falcons driver [[Salim Hanna]], but a bad start saw him drop to fourth exiting the opening corner. Hanna claimed the lead ahead of Ninovic and Przyrowski and led throughout two safety car interruptions to take victory.<ref>{{Cite web |last=Wood |first=Ida |date=2026-02-01 |title=Salim Hanna keeps it cool for first FRegional Middle East win at Dubai |url=https://formulascout.com/salim-hanna-keeps-it-cool-for-first-fregional-middle-east-win-at-dubai/137815 |access-date=2026-02-05 |website=Formula Scout |language=en-US}}</ref> Powell crashed and retired, with subsequent repairs forcing him to miss race three. With R-ace GP's [[Yuki Sano]] also missing the race, Abkhazava had a clear road ahead despite originally qualifying third. He had to fend off Nakamura-Berta multiple times before being able to take the win. R-ace GP's [[Emanuele Olivieri]] came third, with Al Dhaheri not scoring and his lead over Nakamura-Berta reduced to 24 points.<ref>{{Cite web |last=Wood |first=Ida |date=2026-02-01 |title=Abkhazava win puts energy back into FRegional Middle East title fight |url=https://formulascout.com/abkhazava-win-puts-energy-back-into-fregional-middle-east-title-fight/137829 |access-date=2026-02-05 |website=Formula Scout |language=en-US}}</ref>
+
+The final round was held at [[Lusail International Circuit]], and it began with disruptions. Engine drive belt defects for multiple drivers in free practice prompted organizers to order spare parts from Europe. That saw the schedule reduced to just two races, with the reversed-grid race cancelled.<ref name=":2" /> When qualifying came around, championship chaser Nakamura-Berta was the man to beat as he claimed both pole positions. Poor starts to the first race for Powell and Al Dhaheri saw Wheldon and Przyrowski move past them into the podium positions. After initial attacks by Wheldon, positions stabilized and Nakamura-Berta took victory. With Al Dhaheri finishing sixth, the gap in the championship was reduced to just seven points. Race two saw Nakamura-Berta able to stay in first as Wheldon and Powell fought over second place. A safety car followed after multiple incidents further down the field. Nakamura-Berta had a faultless restart and a trouble-free rest of the race, which, coupled with a seventh-place finish for Al Dhaheri, saw him claim the championship title by 12 points.<ref>{{Cite web |last=Wood |first=Ida |date=2026-02-13 |title=Nakamura-Berta steals FRegional Middle East title with Losail double |url=https://formulascout.com/nakamura-berta-steals-fregional-middle-east-title-with-losail-double/138026 |access-date=2026-02-19 |website=Formula Scout |language=en-US}}</ref>
+
+== Race results ==
+{| class="wikitable" style="font-size:85%"
+! colspan=2 | Round
+! Circuit
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+! Rookie winner
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|ARE}} [[Yas Marina Circuit]]<br><small>(Grand Prix Circuit)</small>
+| {{flagicon|KAZ}} [[Alexander Abkhazava]]
+| nowrap| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| {{flagicon|KAZ}} [[Alexander Abkhazava]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+| {{flagicon|ITA}} [[Maximilian Popov]]
+|-
+! R2
+|
+| {{flagicon|SGP}} [[Christian Ho]]
+| {{flagicon|SGP}} [[Christian Ho]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+| {{flagicon|BRA}} [[Miguel Costa (racing driver)|Miguel Costa]]
+|-
+! R3
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| {{flagicon|USA}} [[Alex Powell]]
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | {{flagicon|ARE}} [[Yas Marina Circuit]]<br><small>(Corkscrew Circuit)</small>
+| nowrap| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| nowrap| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+|-
+! R5
+|
+| {{flagicon|USA}} [[Alex Powell]]
+| {{flagicon|AUS}} [[Alex Ninovic]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|POL}} [[Jan Przyrowski]]
+|-
+! R6
+| {{flagicon|USA}} [[Sebastian Wheldon]]
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+|-
+! rowspan=3 | 3
+! R7
+| rowspan=3 | {{flagicon|ARE}} [[Dubai Autodrome]]<br><small>(Grand Prix Circuit)</small>
+| {{flagicon|JPN}} [[Taito Kato]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| {{flagicon|JPN}} [[Taito Kato]]
+| {{flagicon|FRA}} [[ART Grand Prix]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+|-
+! R8
+|
+| {{flagicon|ITA}} [[Maximilian Popov]]
+| {{flagicon|COL}} [[Salim Hanna]]
+| {{flagicon|IND}} [[Mumbai Falcons Racing Limited]]
+| {{flagicon|COL}} [[Salim Hanna]]
+|-
+! R9
+| {{flagicon|USA}} [[Alex Powell]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| {{flagicon|KAZ}} [[Alexander Abkhazava]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+|-
+! rowspan=3 | 4
+! R10
+| rowspan=3 nowrap| {{flagicon|QAT}} [[Lusail International Circuit]]<br><small>(Grand Prix Circuit)</small>
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| {{flagicon|USA}} [[Sebastian Wheldon]]
+| nowrap| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| nowrap| {{flagicon|IND}} [[Mumbai Falcons Racing Limited]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+|-
+! R11
+|
+| colspan=4 align="center"| ''Race cancelled due to issues with spec engine parts requiring replacement''<ref name=":2">{{Cite web |date=2026-02-13 |title=Defekt am Motorteil verkürzt Saisonfinale der FR Middle East Trophy 2026 |trans-title=Engine component defect shortens FR Middle East Trophy 2026 season finale |url=https://www.motorsporttelevision.de/formula-regional/fr-middle-east-trophy/news-2/3004153_defekt-am-motorteil-verkuerzt-saisonfinale-der-fr-middle-east-trophy-2026 |access-date=2026-05-25|website=motorsporttelvision.de |language=de|archive-url=https://web.archive.org/web/20260518043125/https://www.motorsporttelevision.de/formula-regional/fr-middle-east-trophy/news/3004153_defekt-am-motorteil-verkuerzt-saisonfinale-der-fr-middle-east-trophy-2026|archive-date=2026-05-18}}</ref>
+|-
+! R12
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| {{flagicon|ITA}} [[Emanuele Olivieri]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| {{flagicon|IND}} [[Mumbai Falcons Racing Limited]]
+| {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+|}
+
+== Championship standings ==
+
+=== Scoring system ===
+Points were awarded to the top ten classified finishers as follows:<ref>{{Cite web |title=Formula Regional Middle East Trophy – Final Sporting Regulations 2026 (V2)|url=https://www.motorsporttelevision.de/_downloads/873fd4e60b4bdab960032d1730547da7 |access-date=2026-01-12 |language=en |publisher=Top Speed Sports Events LS Limited & FIA |format=pdf|website=motorsporttelevision.de|date=2026-01-12|archive-date=2026-05-25|archive-url=https://web.archive.org/web/20260525203808/https://www.motorsporttelevision.de/_downloads/873fd4e60b4bdab960032d1730547da7}}</ref>
+{| class="wikitable" style="font-size:85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | '''1st''' 
+| style="background:#DFDFDF" | '''2nd''' 
+| style="background:#FFDF9F" | '''3rd''' 
+| style="background:#DFFFDF" | '''4th''' 
+| style="background:#DFFFDF" | '''5th''' 
+| style="background:#DFFFDF" | '''6th''' 
+| style="background:#DFFFDF" | '''7th''' 
+| style="background:#DFFFDF" | '''8th''' 
+| style="background:#DFFFDF" | '''9th''' 
+| style="background:#DFFFDF" | '''10th''' 
+|-
+! Points
+| style="background:#FFFFBF" | 25
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+|}
+
+=== Drivers' Championship ===
+{|
+|
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Driver
+! colspan=3 | [[Yas Marina Circuit|YMC1]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Yas Marina Circuit|YMC2]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Dubai Autodrome|DUB]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Lusail International Circuit|LUS]]<br>{{flagicon|QAT}}
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+|-
+! 1
+| align="left" | {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| style="background:#DFFFDF" | ''4''
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | '''2'''
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | ''3''
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | '''1'''
+! 151
+|-
+! 2
+| align="left" | {{flagicon|ARE}} [[Rashid Al Dhaheri]]
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 7
+! 139
+|-
+! 3
+| align="left" | {{flagicon|KAZ}} [[Alexander Abkhazava]]
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 26
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! 95
+|-
+! 4
+| align="left" | {{flagicon|USA}} [[Alex Powell]]
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 23
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | ''28''
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | '''DNS'''
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#FFDF9F" | 3
+! 76
+|-
+! 5
+| align="left" | {{flagicon|USA}} [[Sebastian Wheldon]]
+| style="background:#CFCFFF" | 31
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | '''3'''
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+! 71
+|-
+! 6
+| align="left" | {{flagicon|POL}} [[Jan Przyrowski]]
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+! 71
+|-
+! 7
+| align="left" | {{flagicon|ITA}} [[Maximilian Popov]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | ''4''
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 11
+! 70
+|-
+! 8
+| align="left" | {{flagicon|AUS}} [[Alex Ninovic]]
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 18
+! 66
+|-
+! 9
+| align="left" | {{flagicon|SGP}} [[Kabir Anurag]]
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+! 62
+|-
+! 10
+| align="left" | {{flagicon|COL}} [[Salim Hanna]]
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 6
+! 54
+|-
+! 11
+| align="left" | {{flagicon|JPN}} [[Taito Kato]]
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | '''1'''
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+|
+|
+|
+! 49
+|-
+! 12
+| align="left" | {{flagicon|SGP}} [[Christian Ho]]
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 11
+|
+|
+|
+|
+|
+|
+! 44
+|-
+! 13
+| align="left" | {{flagicon|JPN}} [[Yuki Sano]]
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+! 37
+|-
+! 14
+| align="left" | {{flagicon|ITA}} [[Emanuele Olivieri]]
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | ''8''
+! 31
+|-
+! 15
+| align="left" | {{flagicon|BRA}} [[Miguel Costa (racing driver)|Miguel Costa]]
+| style="background:#DFFFDF" | 10
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 10
+! 27
+|-
+! 16
+| align="left" | {{flagicon|ITA}} [[Zhenrui Chi]]
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 25
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 19
+! 20
+|-
+! 17
+| align="left" | {{flagicon|KGZ}} [[Artem Severiukhin]]
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! 14
+|-
+! 18
+| align="left" | {{flagicon|PRT}} [[Francisco Macedo (racing driver)|Francisco Macedo]]
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 25†
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 21
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 14
+! 12
+|-
+! 19
+| align="left" | {{flagicon|FRA}} [[Jules Roussel]]
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 16
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 15
+! 7
+|-
+! 20
+| align="left" | {{flagicon|DEU}} [[Maxim Rehm]]
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | C
+| style="background:#FFFFFF" | DNS
+! 6
+|-
+! 21
+| align="left" | {{flagicon|SRB}} [[Andrija Kostić]]
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#000000;color:white" | DSQ
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 19
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 21
+! 4
+|-
+! 22
+| align="left" | {{flagicon|GBR}} [[Reza Seewooruthun]]
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 29†
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 24
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 23
+! 2
+|-
+! 23
+| align="left" | {{flagicon|FRA}} [[Andrea Dupé]]
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 20
+! 1
+|-
+! 24
+| align="left" | {{flagicon|IND}} [[Dion Gowda]]
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 23
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 17
+! 1
+|-
+! 25
+| align="left" | {{flagicon|CHN}} [[Gerrard Xie]]
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+|
+|
+|
+|
+|
+|
+! 1
+|-
+! 26
+| align="left" | {{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFFF" | C
+| style="background:#000000;color:white" | DSQ
+! 0
+|-
+! 27
+| align="left" | {{flagicon|CHE}} [[Enea Frey]]
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! 0
+|-
+! 28
+| align="left" nowrap| {{flagicon|THA}} [[Tasanapol Inthraphuvasak]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 28
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 12
+! 0
+|-
+! 29
+| align="left" | {{flagicon|NLD}} [[Reno Francot]]
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 14
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 22
+! 0
+|-
+! 30
+| align="left" | {{flagicon|MCO}} Matteo Giaccardi
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 27
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 13
+! 0
+|-
+! 31
+| align="left" | {{flagicon|CHN}} Yuhao Fu
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 31
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 26
+! 0
+|-
+! 32
+| align="left" | {{flagicon|ITA}} [[Giovanni Maschio]]
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 30
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 24
+! 0
+|-
+! 33
+| align="left" | {{flagicon|GBR}} [[Kai Daryanani]]
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 16
+! 0
+|-
+! 34
+| align="left" | {{flagicon|BRA}} [[Alceu Feldmann Neto]]
+| style="background:#CFCFFF" | 32
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 29
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! 0
+|-
+! 35
+| align="left" | {{flagicon|ARE}} [[Michael Belov]]
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 36
+| align="left" | {{flagicon|ARE}} [[August Raber]]
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 25
+! 0
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Yas Marina Circuit|YMC1]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Yas Marina Circuit|YMC2]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Dubai Autodrome|DUB]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Lusail International Circuit|LUS]]<br>{{flagicon|QAT}}
+|}
+| valign="top" | {{Motorsport driver results legend}}'''Bold''' – Pole
+
+''Italics'' – Fastest Lap
+
+† – Driver did not finish the race, <br>but was classified as they completed <br>more than 75% of the race distance.
+|}
+<div class="overflowbugx" style="overflow-x:auto;">
+
+=== Rookie Cup ===
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Driver
+! colspan=3 | [[Yas Marina Circuit|YMC1]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Yas Marina Circuit|YMC2]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Dubai Autodrome|DUB]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Lusail International Circuit|LUS]]<br>{{flagicon|QAT}}
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+|-
+! 1
+| align="left" | {{flagicon|GBR}} [[Kean Nakamura-Berta]]
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | 1
+! 195
+|-
+! 2
+| align="left" | {{flagicon|ITA}} [[Maximilian Popov]]
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+! 119
+|-
+! 3
+| align="left" | {{flagicon|POL}} [[Jan Przyrowski]]
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+! 115
+|-
+! 4
+| align="left" | {{flagicon|USA}} [[Alex Powell]]
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#FFDF9F" | 3
+! 105
+|-
+! 5
+| align="left" | {{flagicon|SGP}} [[Kabir Anurag]]
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+! 101
+|-
+! 6
+| align="left" | {{flagicon|USA}} [[Sebastian Wheldon]]
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+! 92
+|-
+! 7
+| align="left" | {{flagicon|COL}} [[Salim Hanna]]
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 6
+! 85
+|-
+! 8
+| align="left" | {{flagicon|BRA}} [[Miguel Costa (racing driver)|Miguel Costa]]
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 13
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+! 60
+|-
+! 9
+| align="left" | {{flagicon|KGZ}} [[Artem Severiukhin]]
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! 50
+|-
+! 10
+| align="left" | {{flagicon|ITA}} [[Emanuele Olivieri]]
+|
+|
+|
+|
+|
+|
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 7
+! 47
+|-
+! 11
+| align="left" | {{flagicon|FRA}} [[Andrea Dupé]]
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 12
+! 34
+|-
+! 12
+| align="left" | {{flagicon|FRA}} [[Jules Roussel]]
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 11
+! 29
+|-
+! 13
+| align="left" | {{flagicon|DEU}} [[Maxim Rehm]]
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | C
+| style="background:#FFFFFF" | DNS
+! 27
+|-
+! 14
+| align="left" | {{flagicon|SRB}} [[Andrija Kostić]]
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#000000;color:white" |DSQ
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 14
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 13
+! 22
+|-
+! 15
+| align="left" | {{flagicon|CHE}} [[Enea Frey]]
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 17†
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 16
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! 14
+|-
+! 16
+| align="left" | {{flagicon|MCO}} Matteo Giaccardi
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 10
+! 5
+|-
+! 17
+| align="left" | {{flagicon|ARE}} [[August Raber]]
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 15
+! 4
+|-
+! 18
+| align="left" | {{flagicon|NLD}} [[Reno Francot]]
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 18†
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 14
+! 4
+|-
+! 19
+| align="left" | {{flagicon|CHN}} Yuhao Fu
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 18
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 16
+! 3
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Yas Marina Circuit|YMC1]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Yas Marina Circuit|YMC2]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Dubai Autodrome|DUB]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Lusail International Circuit|LUS]]<br>{{flagicon|QAT}}
+|}
+
+=== Teams' Championship ===
+Ahead of each event, teams nominated two drivers who accumulated points for the Teams' championship.
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Team
+! rowspan=2 valign="middle" | {{Tooltip|No.|Car number}}
+! colspan=3 | [[Yas Marina Circuit|YMC1]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Yas Marina Circuit|YMC2]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Dubai Autodrome|DUB]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Lusail International Circuit|LUS]]<br>{{flagicon|QAT}}
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+|-
+! rowspan=2 | 1
+| rowspan=2 align="left" nowrap| {{flagicon|IND}} [[Mumbai Falcons|Mumbai Falcons Racing Limited]]
+| 51
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | 1
+! rowspan=2 | 222
+|-
+| 98
+| style="background:#CFCFFF" | 31
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+|-
+! rowspan=3 | 2
+| rowspan=3 align="left" | {{flagicon|FRA}} [[R-ace GP]]
+| 12
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+|
+|
+|
+|
+|
+|
+! rowspan=3 | 199
+|-
+| 71
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 7
+|-
+| 73
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+|-
+! rowspan=2 | 3
+| rowspan=2 align="left" | {{flagicon|NLD}} [[MP Motorsport]]
+| 15
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 26
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! rowspan=2 | 139
+|-
+| 16
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFFF" | C
+| style="background:#000000;color:white" | DSQ
+|-
+! rowspan=3 | 4
+| rowspan=3 align="left" | {{flagicon|FRA}} [[ART Grand Prix]]
+| 7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 28
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 12
+! rowspan=3 | 111
+|-
+| 19
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+|-
+| 89
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+|
+|
+|
+|-
+! rowspan=2 | 5
+| rowspan=2 align="left" | {{flagicon|ITA}} [[Race Performance Motorsport|RPM]]
+| 5
+| style="background:#DFFFDF" | 10
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 10
+! rowspan=2 | 98
+|-
+| 8
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+|-
+! rowspan=2 | 6
+| rowspan=2 align="left" | {{flagicon|IRL}} [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| 29
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 25
+! rowspan=2 | 76
+|-
+| 41
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 23
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 28
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#FFDF9F" | 3
+|-
+! rowspan=3 | 7
+| rowspan=3 align="left" | {{flagicon|ITA}} [[Trident Motorsport|Trident]]
+| 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 11
+! rowspan=3 | 74
+|-
+| 47
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#000000;color:white" | DSQ
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 13
+|
+|
+|
+|-
+| 87
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 18
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 16
+|-
+! rowspan=2 | 8
+| rowspan=2 align="left" | {{flagicon|AUS}} [[Rodin Motorsport]]
+| 2
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 18
+! rowspan=2 | 68
+|-
+| 4
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 29†
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 24
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 23
+|-
+! rowspan=3 | 9
+| rowspan=3 align="left" | {{flagicon|CHE}} [[G4 Racing]]
+| 14
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+! rowspan=3 | 21
+|-
+| 24
+|
+|
+|
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 16
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 15
+|-
+| 67
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 23
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! rowspan=4 | 10
+| rowspan=4 align="left" | {{flagicon|ITA}} CL Motorsport
+| 6
+|
+|
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 28
+|
+|
+|
+|
+|
+|
+! rowspan=4 | 20
+|-
+| 28
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 25
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 19
+|-
+| 57
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+| 69
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 14
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 22
+|-
+! rowspan=2 | 11
+| rowspan=2 align="left" | {{flagicon|NLD}} [[Van Amersfoort Racing]]
+| 11
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 25†
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 21
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 14
+! rowspan=2 | 13
+|-
+| 55
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 23
+| style="background:#FFFFFF" | C
+| style="background:#CFCFFF" | 17
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! rowspan=2 | {{Tooltip|No.|Car number}}
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Yas Marina Circuit|YMC1]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Yas Marina Circuit|YMC2]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Dubai Autodrome|DUB]]<br>{{flagicon|ARE}}
+! colspan=3 | [[Lusail International Circuit|LUS]]<br>{{flagicon|QAT}}
+|}</div>
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|en.fregionalme.com}}
+
+{{Formula Regional}}
+
+[[Category:2026 in Formula Three|Formula Regional Middle East]]
+[[Category:2026 in Asian sport|Formula Regional Middle East]]
+[[Category:2026 in formula racing|Formula Regional Middle East]]
+[[Category:Motorsport in West Asia]]

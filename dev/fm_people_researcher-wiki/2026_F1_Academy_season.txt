@@ -1,0 +1,1339 @@
+{{Short description|Ongoing women's motor racing championship}}
+{{Use dmy dates|date=February 2026}}
+{{Motorsport season
+| series = F1 Academy (championship)
+| title = [[F1 Academy]]
+| link = F1 Academy season
+| year = 2026
+| previous = 2025
+| next = 2027
+| footer = <small>Parent series:</small><br>[[2026 Formula One World Championship|Formula One World Championship]]<br>[[2026 Formula 2 Championship|Formula 2 Championship]]<br>[[2026 FIA Formula 3 Championship|FIA Formula 3 Championship]]<br>[[2026 Porsche Supercup|Porsche Supercup]]
+|subheader={{small|Drivers' Champion:}}<br>[[Alisha Palmowski]]<br>{{small|Teams' Champion:}}<br> [[Campos Racing]]}}
+[[File:2026-08-23_Motorsport,_Großer_Preis_der_Niederlande_2026,_F1_Academy_STP_2837.jpg|thumb|right|[[Alisha Palmowski]] won the Drivers' Championship.]]
+
+The '''2026 F1 Academy season''' was the fourth edition of [[F1 Academy]], an all-female, [[Formula 4]]–level, open-wheel racing championship founded and organized by Formula Motorsport Limited. For the third year running, it supported selected rounds of the [[2026 Formula One World Championship|FIA Formula One World Championship]]. 10 of the 18 cars sport liveries sponsored by 10 of the 11 Formula One teams, with new entrant [[Cadillac in Formula One|Cadillac]] supporting an eleventh F1 Academy livery starting in 2027.<ref>{{Cite web |title=All F1 teams reaffirm commitment to F1 ACADEMY |url=https://www.formula1.com/en/latest/article/all-f1-teams-reaffirm-commitment-to-f1-academy-in-continued-multi-year.7AbmiTXtP9d1z6SUMu5tsT |access-date=17 November 2025 |website=Formula 1}}</ref>
+
+The season's drivers' championship was won by [[Alisha Palmowski]]. Her team, [[Campos Racing]], claimed their first teams' championship in the final race of the season, dethroning three-time and defending teams' champion [[Prema Racing]].
+
+== Entries ==
+F1 Academy was a [[One-design#Car racing|spec series]]; all teams competing with an identical [[Tatuus F4-T421]] chassis and tyre compounds developed by [[Pirelli]]. Each car was powered by a {{convert|165|hp|disp=flip|adj=on}} turbocharged 4-cylinder engine developed by Autotecnica.<ref name="rules and regs"/><ref>{{cite web |title=F1 ACADEMY drives forward with full F1 team support in continued multi-year partnership|url=https://www.f1academy.com/Latest/2xGcr6x5oARnhJf6av5Vs/f1-academy-drives-forward-with-full-f1-team-support-in-continued-multi-year|website=F1 Academy |date=13 November 2025|access-date=13 November 2025}}</ref>
+
+{| class="wikitable" style="font-size: 85%;"
+!colspan=6 align=center| Full season entries
+|-
+! Teams
+! {{Tooltip|No.|Car number}}
+! Driver
+!nowrap| Supporting F1 team
+! Rounds
+! {{Abbr|Ref.|References}}
+|-
+| rowspan="3" | {{flagicon|NLD}} [[MP Motorsport]]
+| 3
+| {{flagicon|NLD}} [[Nina Gademan]]
+| {{flagicon|FRA}} [[Alpine Academy|Alpine]]
+| All
+| align="center" |<ref name="Gademan">{{cite web|url=https://www.mpmotorsport.com/news/nina-gademan-and-mp-motorsport-join-forces-for-f1-academy-attack-in-2026|title=Nina Gademan and MP Motorsport join forces for F1 Academy attack in 2026|website=[[MP Motorsport]]|date=14 January 2026|access-date=14 January 2026}}</ref>
+|-
+| 12
+| {{flagicon|DNK}} [[Alba Larsen]]
+| {{flagicon|ITA}} [[Ferrari Driver Academy|Ferrari]]
+| All
+| align="center" |<ref name="Larsen">{{cite web|url=https://www.ferrari.com/en-EN/fda/articles/sfda-alba-larsen|title=Alba Larsen to Compete in F1 Academy in 2026 with Scuderia Ferrari HP colors|website=[[Ferrari]]|date=11 December 2025|access-date=11 December 2025}}</ref>
+|-
+| 32
+| {{flagicon|NLD}} [[Esmee Kosterman]]
+| {{N/A}}
+| All
+| align="center" nowrap|<ref name="Kosterman">{{cite web|url=https://www.motorsport.com/f1-academy/news/lego-to-release-f1-academy-car-field-team-on-2026-grid/10778024/|title=LEGO to release F1 Academy car, field team on 2026 grid|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Cleeren|first=Filip|date=20 November 2025|access-date=20 November 2025}}</ref><ref name="KostermanMP">{{cite web|url=https://nl.motorsport.com/f1academy/news/mp-motorsport-lego-auto-esmee-kosterman-f1-academy/10794122/|title=MP Motorsport runt LEGO-auto van Esmee Kosterman in F1 Academy|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|language=nl|last=Jaeggi|first=Erwin|date=30 January 2026|access-date=31 January 2026}}</ref>
+|-
+| rowspan="3" | {{flagicon|ESP}} [[Campos Racing]]
+| 4
+| {{flagicon|GBR}} [[Megan Bruce]]
+| {{N/A}}
+| All
+| align="center" |<ref name="Bruce">{{cite web|url=https://www.f1academy.com/Latest/5NskJH1ZwHFMkmwFAYEMqt/megan-bruce-joins-the-2026-grid-with-tag-heuer|title=Megan Bruce joins the 2026 F1 ACADEMY grid with TAG Heuer|website=F1 Academy|date=24 February 2026|access-date=24 February 2026}}</ref>
+|-
+| 18
+| {{flagicon|BRA}} [[Rafaela Ferreira]]
+| {{flagicon|ITA}} [[Red Bull Junior Team#Red Bull Academy Programme|Racing Bulls]]
+| All
+| align="center" |<ref name="FerreiraPalmowski">{{cite web|url=https://www.f1academy.com/Latest/9dwcodVQ7R5Uu3J4b8a16/alisha-palmowski-and-rafaela-ferreira-retained-for-2026-campaign|title=Red Bull Racing's Alisha Palmowski and Racing Bulls' Rafaela Ferreira retained for 2026 campaign|website=F1 Academy|date=20 November 2025|access-date=20 November 2025}}</ref>
+|-
+| 21
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+|nowrap| {{flagicon|AUT}} [[Red Bull Junior Team#Red Bull Academy Programme|Red Bull Racing]]
+| All
+| align="center" |<ref name="FerreiraPalmowski"/>
+|-
+| rowspan="3" nowrap| {{flagicon|NZL}} [[Rodin Motorsport]]
+| 5
+| {{flagicon|AUT}} [[Emma Felbermayr]]
+| {{flagicon|DEU}} [[Audi Driver Development Programme|Audi]]
+| All
+| align="center" |<ref>{{cite web|url=https://www.rodinmotorsport.com/news/emma-felbermayr-continues-with-rodin-motorsport-to-complete-2026-f1-academy-lineup|title=Emma Felbermayr continues with Rodin Motorsport to complete 2026 F1 Academy lineup|website=[[Rodin Motorsport]]|date=5 February 2026|access-date=5 February 2026}}</ref>
+|-
+| 20
+| {{flagicon|GBR}} [[Ella Lloyd]]
+| {{flagicon|GBR}} [[McLaren Driver Development Programme|McLaren]]
+| All
+| align="center" |<ref name="LloydStevens">{{cite web |last1=Mitchell-Malm |first1=Scott |title=Ella Hakkinen joins expanded McLaren female driver programme |url=https://www.the-race.com/junior/ella-hakkinen-joins-expanded-mclaren-female-driver-programme/ |website=The Race |access-date=17 November 2025 |date=17 November 2025}}</ref>
+|-
+| 28
+| {{flagicon|GBR}} [[Ella Stevens (racing driver)|Ella Stevens]]
+| {{N/A}}{{Efn|Stevens is a [[McLaren Driver Development Programme]] member, but her entry is not directly supported by the F1 team.}}
+| All
+| align="center" |<ref name="LloydStevens"/>
+|-
+| rowspan="3" | {{flagicon|ITA}} [[Prema Racing]]
+| 8
+| {{flagicon|DEU}} [[Mathilda Paatz]]
+| {{flagicon|GBR}} [[Aston Martin in Formula One#Driver development programme|Aston Martin]]
+| All
+| align="center" |<ref name="Paatz">{{cite web|url=https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-announces-mathilda-paatz-as-2026-f1-academy-driver|title=Aston Martin Aramco announces Mathilda Paatz as its 2026 F1 ACADEMY representative and Driver Academy member|website=Aston Martin F1 Team|date=29 November 2025|access-date=29 November 2025}}</ref>
+|-
+| {{tooltip|9|Car is numbered #09, but is entered and timed as #9}}
+| {{flagicon|USA}} [[Payton Westcott]]
+| {{flagicon|DEU}} [[Mercedes Junior Programme|Mercedes]]
+| All
+| align="center" |<ref name="Westcott">{{cite web|url=https://www.nytimes.com/athletic/7033517/2026/02/09/payton-westcott-mercedes-f1-academy/|title=16-year-old American Payton Westcott to represent Mercedes in 2026 F1 Academy season|website=[[The New York Times]]|publisher=[[The Athletic]]|last=Coleman|first=Madeline|date=9 February 2026|access-date=9 February 2026}}</ref>
+|-
+| 19
+| {{flagicon|ESP}} [[Natalia Granada]]
+| {{N/A}}
+| All
+| align="center" |<ref name="Granada">{{cite web|url=https://www.si.com/onsi/f1/glamour-comes-to-the-f1-academy-grid-with-sephora-partnership-for-the-2026-season|title=Glamour Comes to the F1 Academy Grid With Sephora Partnership for the 2026 Season|website=[[Sports Illustrated]]|last=Tucci|first=Kaitlin|date=11 March 2026|access-date=11 March 2026}}</ref>
+|-
+| rowspan="3" | {{flagicon|FRA}} [[ART Grand Prix]]
+| 14
+| {{flagicon|FRA}} [[Lisa Billard]]
+| {{N/A}}
+| All
+| align="center" |<ref name="Billard">{{cite web|url=https://www.racers-behindthehelmet.com/post/lisa-billard-earns-full-time-seat-in-f1-academy-at-art-gp-with-gatorade-support|title=Lisa Billard earns full-time seat in F1 Academy at ART GP with Gatorade support|website=Racers - Behind the Helmet|date=20 November 2025|access-date=20 November 2025}}</ref>
+|-
+| 91
+|nowrap| {{flagicon|USA}} [[Kaylee Countryman]]
+| {{flagicon|USA}} [[Haas F1 Team#Driver development program|Haas]]
+| All
+| align="center" |<ref name="Countryman">{{cite web|url=https://www.haasf1team.com/news/moneygram-haas-f1-team-announces-kaylee-countryman-race-2026-f1-academy-season|title=MoneyGram Haas F1 Team Announces Kaylee Countryman to Race in 2026 F1 Academy Season|website=Haas F1 Team|date=16 December 2025|access-date=16 December 2025}}</ref>
+|-
+| 95
+| {{flagicon|FRA}} [[Jade Jacquet]]
+| {{flagicon|GBR}} [[Williams Driver Academy|Williams]]
+| All
+| align="center" |<ref name="Jacquet">{{cite web|url=https://www.williamsf1.com/posts/8d0371a4-d07e-4513-b533-1809c540ba6c/jade-jacquet-atlassian-williams-racing-f1-academy?cid=sm_twx_news_120225|title=Jade Jacquet to drive for Atlassian Williams Racing in F1 Academy|website=[[Williams Racing]]|date=2 December 2025|access-date=2 December 2025}}</ref>
+|-
+| rowspan="2" | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| 55
+| {{flagicon|USA}} [[Ava Dobson]]
+| {{N/A}}
+| All
+| align="center" |<ref name="Dobson">{{cite web|url=https://www.formula1.com/en/latest/article/american-express-confirms-ava-dobson-for-2026-f1-academy-campaign.4TyUvmooDoPSFD2VF1QUuK|title=American Express confirms Ava Dobson for 2026 F1 ACADEMY campaign|website=F1 - The Official Home of Formula 1® Racing|date=4 February 2026|access-date=4 February 2026}}</ref>
+|-
+| 56
+| {{flagicon|GBR}} [[Rachel Robertson]]
+| {{N/A}}
+| All
+| align="center" |<ref name="Robertson">{{cite web|url=https://www.motorsport.com/f1-academy/news/puma-announces-2026-f1-academy-driver-after-impressive-2025-stand-in-performance/10789700/|title=PUMA announces 2026 F1 Academy driver after impressive 2025 stand-in performance|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Mee|first=Lydia|date=13 January 2026|access-date=14 January 2026}}</ref>
+|-
+! colspan="6" | Wildcard entries 
+|-
+| rowspan="6" | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| 6
+| {{flagicon|CHE}} [[Chiara Bättig]]
+| {{N/A}}{{Efn|Bättig is a [[Red Bull Junior Team]] member, but her entry is not supported by either of the Red Bull–owned teams.}}
+| 3
+| align="center" |<ref name="Battig">{{cite web|url=https://www.f1academy.com/Latest/03tr7bWH68PWgrzxw4iXY/chiara-baettig-to-represent-wella-professionals-as-f1-academy-wild-card-driver-at-silverstone|title=Chiara Bättig to represent Wella Professionals as F1 ACADEMY Wild Card driver at Silverstone|website=F1 Academy|date=24 June 2026|access-date=24 June 2026}}</ref>
+|-
+| 10
+| {{flagicon|ESP}} [[Luna Fluxá]]
+| {{N/A}}{{Efn|Fluxá is a [[Mercedes Junior Programme]] member, but her entry is not supported by the F1 team.}}
+| 6
+| align="center" |<ref name="Fluxá">{{cite web|url=https://www.f1academy.com/Latest/6QGfc1yBmTpKsjs3niNuWY/luna-fluxa-cross-selected-as-wild-card-entry-for-f1-academy-season-finale-in-las-vegas|title=Luna Fluxa Cross selected as Wild Card entry for F1 ACADEMY season finale in Las Vegas|website=F1 Academy|date=5 November 2026|access-date=5 November 2026}}</ref>
+|-
+| 15
+| {{flagicon|ROU}} [[Zoe Florescu Potolea|Zoe Florescu]]
+| {{N/A}}
+| 4
+| align="center" |<ref name="Florescu">{{cite web|url=https://www.racers-behindthehelmet.com/post/zoe-florescu-confirmed-for-f1-academy-zandvoort-wild-card-entry-with-dirt-is-good-partnership|title=Zoe Florescu confirmed for F1 Academy Zandvoort Wild Card entry with Dirt Is Good partnership|website=Racers - Behind the Helmet|date=18 May 2026|access-date=18 May 2026}}</ref>
+|-
+| 24
+| {{flagicon|CHN}} Shi Wei
+| {{N/A}}
+| 1
+| align="center" |<ref name="ShiWei">{{Cite web |title=Shi Wei returns as first 2026 F1 ACADEMY Wild Card driver|url=https://www.f1academy.com/Latest/VHoiGjqcY3gPBgnp28Yuh/shi-wei-returns-as-first-2026-f1-academy-wild-card-driver |date=10 February 2026|access-date=10 February 2026|website=F1 Academy |language=en}}</ref>
+|-
+| 45
+| {{flagicon|SWE}} [[Alexia Danielsson]]
+| {{N/A}}
+| 5
+| align="center" |<ref name="Danielsson">{{cite web|url=https://www.f1academy.com/Latest/I9lOBwjo2voJ9QzJcu09b/alexia-danielsson-announced-as-austin-wild-card-entry-with-teamviewer|title=Alexia Danielsson announced as Austin Wild Card entry with TeamViewer|website=F1 Academy|date=17 September 2026|access-date=17 September 2026}}</ref>
+|-
+| 77
+| {{flagicon|CAN}} Autumn Fisher
+| {{N/A}}
+| 2
+| align="center" |<ref name="Fisher">{{cite web|url=https://www.formula1.com/en/latest/article/autumn-fisher-confirmed-as-standard-chartereds-wild-card-for-f1-academy-montreal-round.55WxWojn4Jq8A0ENYyGu0s|title=Autumn Fisher confirmed as Standard Chartered's Wild Card for F1 ACADEMY Montreal round|website=F1 - The Official Home of Formula 1® Racing|date=12 May 2026|access-date=12 May 2026}}</ref>
+|-
+! colspan="6" | Sources:<ref>{{Cite web |title=Teams & Drivers - F1 ACADEMY™ Racing Series |url=https://www.f1academy.com/ |access-date=5 January 2026 |website=F1 Academy}}</ref>
+|}
+
+=== Driver changes ===
+* Prema Racing saw reigning champion [[Doriane Pin]] move to [[2026 European Le Mans Series|European Le Mans Series]]' LMP2 class with [[Duqueine Team]], Nina Gademan move teams to MP Motorsport, and [[Tina Hausmann]] leave the series.<ref>{{cite web|url=https://www.autohebdof1.com/news/endurance/Elms/Doriane-Pin-will-compete-against-Duqueine-in-LMP2-Pro-Am..html|title=Doriane Pin will compete in the ELMS with Duqueine in LMP2 PRO/AM|website=autohebdof1|language=en|date=9 February 2026|access-date=9 February 2026}}</ref><ref name="Gademan"/> Montreal wildcard driver [[Mathilda Paatz]] replaced Hausmann as the new [[Aston Martin in Formula One#Driver development programme|Aston Martin]]-backed driver, while Las Vegas wildcard driver [[Payton Westcott]] succeeded Pin in the [[Mercedes Junior Programme|Mercedes]] seat.<ref name="Paatz"/><ref name="Westcott"/> [[Iron Dames]] karter [[Natalia Granada]] rounded out the lineup with backing from [[Sephora]].<ref name="Granada"/>
+* [[Joanne Ciconte]] left the series to compete in [[2026 Kyojo Cup season|Kyojo Cup]] with [[KC Motorgroup|KCMG]].<ref>{{cite web|title=2026 KYOJO CUPエントリーリスト|url=https://kyojocup.jp/news/159.html|website=[[Kyojo Cup]]|language=ja|date=5 February 2026|access-date=5 February 2026}}</ref> [[Alba Larsen]] remained with MP Motorsport but switched to [[Ferrari Driver Academy|Ferrari]], taking over from title runner-up [[Maya Weug]].<ref name="Larsen"/> The team signed [[Alpine Academy]] driver [[Nina Gademan]], who finished 6th with [[Prema Racing]].<ref name="Gademan"/> Zandvoort wildcard driver [[Esmee Kosterman]] will make her full-season debut with MP Motorsport and [[Lego]] sponsorship.<ref name="Kosterman"/><ref name="KostermanMP"/>
+* Rodin Motorsport replaced [[Chloe Chong]] with new [[McLaren Driver Development Programme|McLaren]] junior [[Ella Stevens (racing driver)|Ella Stevens]], backed by McLaren [[Neom#Oxagon|Oxagon]]. Stevens will be making her single-seater debut after topping the 2025 rookie test.<ref name="LloydStevens"/><ref>{{cite web|url=https://www.autohebdo.fr/actualites/monoplace/f1-academy/rookie-test-f1-academy-ella-stevens.html|title=Ella Stevens : qui est la jeune pilote avec le meilleur temps du Rookie Test ?|website=AutoHebdo|language=fr|last=Du Manoir|first=Louise|date=20 September 2025|access-date=29 November 2025}}</ref>
+* ART Grand Prix lost both [[Lia Block]], who returned to rallying, and [[Aurelia Nobels]], who graduated to the [[2026 GB3 Championship|GB3 Championship]].<ref>{{cite web|url=https://dirtfish.com/rally/wrc/lia-block-leaves-f1-academy-and-targets-wrc/|title=Lia Block leaves F1 Academy and targets WRC|website=DirtFish|last=Evans|first=David|date=24 November 2025|access-date=29 November 2025}}</ref><ref>{{cite web|url=https://www.derbyshiretimes.co.uk/sport/other-sport/promising-driver-aurelia-nobels-signs-up-for-hillspeed-5624982|title=Promising driver Aurelia Nobels signs up for Hillspeed|website=[[Derbyshire Times]]|publisher=[[National World]]|date=9 March 2026|access-date=13 March 2026}}</ref> They replaced them with a pair of French F4 graduates in Singapore wildcard driver [[Lisa Billard]], who retained the support of [[Gatorade]], and [[Jade Jacquet]], who succeeded Block as the [[Williams Driver Academy|Williams]]-backed driver.<ref name="Billard"/><ref name="Jacquet"/> 16-year-old [[Kaylee Countryman]] moved over from USF Juniors and into the [[Haas F1 Team#Driver development program|Haas]] seat, previously occupied by [[Courtney Crone]].<ref name="Countryman"/>
+* [[Hitech GP|Hitech]] will have an all-new line up, as [[Aiva Anagnostiadis]] was replaced by her Las Vegas substitute driver [[Rachel Robertson]], who secured [[Puma (brand)|Puma]] sponsorship. Miami wildcard entry [[Ava Dobson]] took over from [[Nicole Havrda]] as the [[American Express]]–supported driver.<ref name="Robertson"/><ref name="Dobson"/>
+* Campos Racing replaced [[Chloe Chambers]] with Singapore substitute driver [[Megan Bruce]], who succeeded Anagnostiadis as the [[TAG Heuer]]–supported driver.<ref name="Bruce"/>
+
+=== Wildcard entries ===
+* Chinese driver Shi Wei returned as the wildcard entry for Round 1 at Shanghai, with the support of Juss Sports.<ref name="ShiWei"/>
+* Canadian Autumn Fisher was the wildcard entry for Round 2 at Montreal, with the support of [[Standard Chartered]].<ref name="Fisher"/>
+* Swiss [[Chiara Bättig]] was the wildcard entry for Round 3 at Silverstone, with the support of [[Wella|Wella Professionals]].<ref name="Battig"/>
+* Romanian [[Zoe Florescu Potolea|Zoe Florescu]] was the wildcard entry for Round 4 at Zandvoort, with the support of [[Unilever]] brand Dirt Is Good.<ref name="Florescu"/>
+* Swede [[Alexia Danielsson]] was the wildcard entry for Round 5 at Austin, with the support of [[TeamViewer (company)|TeamViewer]].<ref name="Danielsson"/>
+* Spaniard [[Luna Fluxá]] was the wildcard entry for Round 6 at Las Vegas, with the support of Visit Las Vegas.<ref name="Fluxá"/>
+
+== Calendar ==
+The calendar for the 2026 season was announced on 10 December 2025, and amended on 14 March 2026. All six rounds will support the [[2026 Formula One World Championship]].<ref name="calendar">{{Cite web |title=F1 ACADEMY unveils calendar for 2026 season |url=https://www.formula1.com/en/latest/article/f1-academy-unveils-calendar-for-2026-season.7nDrvikRZ2Q0UaDPd3HzZ |access-date=10 December 2025 |website=Formula 1}}</ref> A three-race format for [[Circuit Gilles Villeneuve|Montreal]] and [[Circuit of the Americas|Austin]] was used to account for the cancelled round at [[Jeddah Corniche Circuit|Jeddah]].<ref name="NewFormat">{{Cite web |title=F1 ACADEMY introduces three-race weekend format in Montreal and Austin |url=https://www.f1academy.com/Latest/2yLXCGLOvdRDoHwDlYxj6h/f1-academy-introduces-three-race-weekend-format-in-montreal-and-austin |website=F1 Academy™ |date=1 April 2026 |access-date=1 April 2026 |language=en}}</ref>
+{| class="wikitable" style="font-size:85%;"
+!Round
+!Circuit
+!Opening race
+!Reverse-grid race
+!Feature race
+|-
+!1
+| nowrap |{{flagicon|CHN}} [[Shanghai International Circuit]], [[Shanghai]]
+|{{N/A}}
+|14 March
+|15 March
+|-
+!2
+|{{flagicon|CAN}} [[Circuit Gilles Villeneuve]], [[Montreal]]
+|23 May
+|23 May
+|24 May
+|-
+!3
+| nowrap="" |{{flagicon|GBR}} [[Silverstone Circuit]], [[Silverstone]]
+|{{N/A}}
+|4 July
+|5 July
+|-
+!4
+|{{flagicon|NED}} [[Circuit Zandvoort]], [[Zandvoort]]
+|{{N/A}}
+|22 August
+|23 August
+|-
+!5
+|{{flagicon|USA}} [[Circuit of the Americas]], [[Austin, Texas|Austin]]
+|nowrap |24 October
+|24 October
+|25 October
+|-
+!6
+|nowrap |{{flagicon|USA}} [[Las Vegas Strip Circuit]], [[Paradise, Nevada|Paradise]]
+|{{N/A}}
+| nowrap="" |20 November
+| nowrap |21 November
+|-
+! colspan="5" |Source:<ref name="calendar" />
+|}
+
+===Cancelled races===
+{| class="sortable wikitable" style="font-size: 85%;"
+! Circuit
+! nowrap="" | Reverse-grid race
+! nowrap="" | Feature race
+|-
+| nowrap |{{flagicon|SAU}} [[Jeddah Corniche Circuit]], [[Jeddah]]
+|18 April
+|19 April
+|-
+|}
+
+=== Calendar changes ===
+* The [[Silverstone Circuit]] was added to the calendar for the first time and the [[Circuit of the Americas]] was reinstated, having previously appeared in the [[2023 F1 Academy season]]. These tracks replaced the [[Miami International Autodrome]] and the [[Marina Bay Street Circuit]].
+* Round 2 was set to be held at the [[Jeddah Corniche Circuit]] but was cancelled due to the [[2026 Iran war]].<ref>{{Cite web |date=14 March 2026 |title=Bahrain and Saudi Arabian GPs will not take place in April |url=https://www.formula1.com/en/latest/article/bahrain-and-saudi-arabian-grands-prix-will-not-take-place-in-april.1hnqllVG85RSt8pbFc5Ivx |access-date=14 March 2026 |website=Formula One}}</ref> An additional opening race was subsequently added to the rounds at [[Circuit Gilles Villeneuve]] and [[Circuit of the Americas]].<ref name="NewFormat"/>
+
+== Season summary ==
+
+=== Round 1: Shanghai ===
+[[Alisha Palmowski]] took her maiden pole position at the [[Shanghai International Circuit|Shanghai]] season opener ahead of [[Alba Larsen]]. [[Nina Gademan]] qualified in eighth place, which gave her the reverse-grid pole for race one.<ref>{{Cite web |date=13 March 2026 |title=QUALIFYING: Alisha Palmowski clinches maiden pole position in lively Shanghai session |url=https://www.f1academy.com/Latest/p33ltuaWGpXl9N0uABT33/qualifying-palmowski-clinches-maiden-pole-position-in-lively-shanghai |access-date=2026-03-16 |website=F1 Academy™ |language=en}}</ref>
+
+The reverse-grid race saw [[Alpine F1 Team|Alpine]]-backed Gademan convert her pole position into an early lead. On lap 7, [[Scuderia Ferrari|Ferrari]]-backed Larsen collided with [[Audi in Formula One|Audi]]-backed [[Emma Felbermayr]], which brought out the safety car in order to retrieve debris from Larsen's front wing. Larsen finished in last place after pitting to change her front wing; despite that, she set the [[fastest lap]].<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=uN1OGqc79NA |title=Race 1 Highlights {{!}} Shanghai 2026 {{!}} F1 ACADEMY |date=2026-03-14 |last=F1 Academy |access-date=2026-03-16 |via=YouTube}}</ref> On the final lap, Felbermayr overtook [[Rafaela Ferreira]] to claim third. Gademan led every lap and won the first race of the 2026 F1 Academy season. Rookie driver [[Natalia Granada]] finished in second place, while Felbermayr rounded out the podium.<ref>{{Cite web |date=14 March 2026 |title=Gademan takes F1 ACADEMY Race 1 victory in Shanghai |url=https://www.formula1.com/en/latest/article/f1-academy-gademan-in-full-control-to-take-race-1-victory-in-shanghai.2oGYEPVCLJjzg74ykEtgpN |access-date=2026-03-16 |website=www.formula1.com |language=en}}</ref>
+
+In the feature race, [[Red Bull Racing|Red Bull]]-backed Palmowski had a slow start from pole position, dropping behind Larsen and Felbermayr.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=tu0Ibz_rc8g |title=Race 2 Highlights {{!}} Shanghai 2026 {{!}} F1 ACADEMY |date=2026-03-15 |last=F1 Academy |access-date=2026-03-16 |via=YouTube}}</ref> Granada sustained front wing damage after she collided with the back of Ferreira in the opening lap. [[Williams Racing|Williams]]-backed [[Jade Jacquet]] locked up and collided with the back of [[Esmee Kosterman]] on lap 6, triggering the safety car. At the restart, Larsen had a snap of oversteer through the final corner and ran into the gravel, losing the lead of the race and falling to eighth place. On lap 10, [[Rachel Robertson]] collided with wild card driver Shi Wei, leading to a retirement for Wei. Felbermayr held off Palmowski to win, with [[Mercedes-Benz in Formula One|Mercedes]]-backed rookie [[Payton Westcott]] completing the podium.<ref>{{Cite web |date=14 March 2026 |title=Felbermayr pips Palmowski to Race 2 victory in Shanghai |url=https://www.formula1.com/en/latest/article/f1-academy-felbermayr-pips-palmowski-to-victory-in-hectic-shanghai-race-2.6XYEPjyNNdIpWeor1sGtYh |access-date=2026-03-16 |website=www.formula1.com |language=en}}</ref>
+
+=== Round 2: Canada ===
+Due to the cancellation of the race weekend in [[Jeddah Corniche Circuit|Saudi Arabia]], three races were held at the [[Circuit Gilles Villeneuve]]. Ahead of the weekend, [[Emma Felbermayr]] led the championship standings.<ref>{{Cite web |title=The storylines to follow as F1 ACADEMY returns in Montreal |url=https://www.formula1.com/en/latest/article/the-storylines-to-keep-an-eye-on-as-f1-academy-returns-in-montreal.76NV21NlriLpaZ6zLaZDX1 |access-date=2026-06-15 |website=www.formula1.com |language=en}}</ref> [[Alisha Palmowski]] dominated qualifying, taking pole position for both the opening race and feature race. [[Payton Westcott]] and [[Megan Bruce]] qualified second and third for the feature race, and third and second for the opening race.
+
+Palmowski led from pole in the opening race while championship leader Felbermayr stalled on the grid, dropping from fourth to fifteenth place. [[Natalia Granada]] spun in the opening lap, making contact with [[Lisa Billard]] and damaging the front wing of Billard’s car. On lap 6, [[Esmee Kosterman]] pitted due to a puncture and front wing damage from contact with [[Ava Dobson]]. Westcott dropped from third to eighth on lap 8 after an off-track excursion; she had to pit a few laps later due to overheating caused by grass stuck in the radiator of her car. Palmowski led every lap of the race for a crushing win, with her [[Campos Racing|Campos]] teammate Bruce in second and [[Aston Martin in Formula One|Aston Martin]]-backed driver [[Mathilda Paatz]] in third; both Bruce and Paatz taking their first F1 Academy podiums.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=UDEctepDegM |title=Opening Race Highlights {{!}} Montreal 2026 {{!}} F1 ACADEMY |date=2026-05-23 |last=F1 Academy |access-date=2026-06-15 |via=YouTube}}</ref> 
+
+In the reverse-grid race, [[Rafaela Ferreira]] started from second place and took the lead from [[Kaylee Countryman]], who started on pole. Felbermayr spun on the opening lap, after making contact with [[Alba Larsen]]. Further back, separate incidents saw both Dobson and [[Rachel Robertson]] retire from the race with damage, bringing out the safety car. Ferreira led the grid after the safety car restart on lap 6. A concertina effect on lap 13 resulted in Bruce's front wing tapping her teammate Palmowski, and [[Nina Gademan]] making contact with the rear of Bruce's car after being left with nowhere to go. The safety car was called; Gademan ultimately retired from the race, while Palmowski finished out of the points and Bruce finished in seventh. Ferreira made another good restart after the safety car came in on lap 16 and crossed the finish line first, however, she was given a five-second time penalty for a [[false start]], which dropped her down to eighth. Paatz, who had passed Countryman for second on the road before the safety car came out, thus won her maiden F1 Academy race, which was also Aston Martin's first victory in the series.<ref>{{Cite web |title=REVERSE GRID RACE: Mathilda Paatz snatches maiden victory in Montreal after last-lap drama |url=https://www.f1academy.com/Latest/27uYWmYPVmq0CynHNn84Qc/reverse-grid-race-paatz-snatches-maiden-victory-in-montreal-after-last-lap-drama |access-date=2026-06-15 |website=F1 Academy™ |language=en}}</ref> Ferrari-backed Larsen finished in third, but was given a post-race penalty for the opening lap contact with Felbermayr, which demoted her to 11th.<ref>{{Cite web |title=Alba Larsen, Ella Lloyd and Autumn Fisher penalised following Montreal Reverse Grid Race |url=https://www.f1academy.com/Latest/5yOo1ulm9qbnzpWfUYcFG2/larsen-lloyd-and-fisher-penalised-following-montreal-reverse-grid-race |access-date=2026-06-15 |website=F1 Academy™ |language=en}}</ref> The final classification had Paatz in first, with Countryman in second and Westcott in third.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=5F2Lvyq7-uo |title=Reverse Grid Race Highlights {{!}} Montreal 2026 {{!}} F1 ACADEMY |date=2026-05-23 |last=F1 Academy |access-date=2026-06-15 |via=YouTube}}</ref>
+
+Palmowski returned to pole position for the feature race which was held in wet conditions, and kept the lead into turn 1 with a good start. Further down the grid, [[Ella Lloyd]] dodged her teammate [[Ella Stevens (racing driver)|Ella Stevens]], who stalled on the grid. Later in the opening lap, Lloyd collided with the side of Billard, which sent the latter into a spin. Felbermayr took advantage of an error by Westcott on lap 14 to move into third place; she continued her charge and overtook Bruce for second three laps later. Despite reporting an engine problem over the radio on the last lap, Palmowski had built a large enough lead to still finish in first and take her second win of the weekend, 10.9 seconds ahead of Felbermayr in second and Bruce in third.<ref>{{Cite web |title=Palmowski takes F1 ACADEMY win in wet Montreal Feature Race |url=https://www.formula1.com/en/latest/article/f1-academy-palmowski-takes-lights-to-flag-win-in-wet-montreal-feature-race.5r5EygetZXIDTRa41JJXy7 |access-date=2026-06-15 |website=www.formula1.com |language=en}}</ref> This was the largest winning margin in F1 Academy history, breaking Palmowski's own record from the opening race. Palmowski left the weekend as the championship leader, 25 points ahead of Felbermayr.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=7NSsG_FuZ8w |title=Feature Race Highlights {{!}} Montreal 2026 {{!}} F1 ACADEMY |date=2026-05-24 |last=F1 Academy |access-date=2026-06-15 |via=YouTube}}</ref>
+
+=== Round 3: Silverstone ===
+[[File:Chiara Bättig - 2026 F1 Academy Silverstone.jpg|thumb|right|Silverstone wildcard entry and pole-sitter [[Chiara Bättig]], pictured in qualifying.]]
+Qualifying at [[Silverstone Circuit|Silverstone]] saw wildcard entry [[Chiara Bättig]] take pole, thus becoming the first wildcard to take pole in F1 Academy history and the youngest driver to top a session. Championship leader [[Alisha Palmowski]] qualified second, with [[Lisa Billard]] in third.<ref>{{cite web |url=https://www.formula1.com/en/latest/article/f1-academy-battig-achieves-historic-pole-position-on-wild-card-debut-at-silverstone.3WmrzotZyiK13TbONqAbAz |title=F1 ACADEMY: Battig achieves historic pole position on Wild Card debut at Silverstone |website=formula1.com |date=3 July 2026 |access-date=6 August 2026}}</ref>
+
+The reverse-grid race had [[Emma Felbermayr]] starting on pole, and she proceeded to lead the race from lights-to-flag, taking her second win of the season. [[Nina Gademan]] and [[Ella Lloyd]] completed the podium, also finishing in their respective starting positions of second and third. [[Rachel Robertson]] scored her first points of the season in fourth ahead of Palmowski, and Bättig recovered from a slow start to pick up the final point in eighth, as well as an additional point for getting the fastest lap out of the top eight finishers.<ref>{{cite web |url=https://www.formula1.com/en/latest/article/f1-academy-felbermayr-in-full-control-on-way-to-reverse-grid-race-victory-at-silverstone.4RljBvHcQN7AJ3bWvW623R |title=F1 ACADEMY: Felbermayr in full control on way to Reverse Grid Race victory at Silverstone |website=formula1.com |date=4 July 2026 |access-date=6 August 2026}}</ref>
+
+The feature race started under cooler morning conditions. Multiple drivers struggled off the grid at the start; Bättig was slow and Palmowski managed to seize the lead by the apex of Turn 1. Second row starters [[Lisa Billard]] and [[Ava Dobson]] had an even tougher time of things; Billard stalling and dropping all the way to the back while Dobson lost multiple positions off the line. Lloyd and Felbermayr were the biggest beneficiaries as a result, moving through to third and fourth respectively. Contact between [[Rafaela Ferreira]] and [[Ella Stevens (racing driver)|Ella Stevens]] on the start-finish straight at the beginning of lap 2 resulted in the deployment of the safety car; both drivers retired with damage. On the resulting restart, Felbermayr continued her charge through the order and passed Lloyd for third, with Gademan following her through as well. Her charge ended there as she was unable to keep up with Palmowski and Bättig, as they set about pulling clear of the field. Bättig stayed close to her [[Red Bull Racing|Red Bull]] stablemate Palmowski throughout the race and never let the gap extend to a second at any stage, however she could never get close enough to threaten an overtaking move either. Palmowski went on to win her home race by six tenths ahead of Bättig, with Felbermayr finishing a distant third to take her second consecutive podium of the weekend. With this win, Palmowski extended her championship advantage over Felbermayr to 30 points heading into the summer break.<ref>{{cite web |url=https://www.formula1.com/en/latest/article/f1-academy-palmowski-reigns-triumphant-on-home-soil-in-silverstone-feature-race.4lB32hImGRqSGG75ye5MYH |title=F1 ACADEMY: Palmowski reigns triumphant on home soil in Silverstone Feature Race |website=formula1.com |date=5 July 2026 |access-date=6 August 2026}}</ref>
+
+=== Round 4: Zandvoort ===
+The series resumed at [[Circuit Zandvoort|Zandvoort]] after the summer break, and a chaotic wet-to-dry qualifying session contained two red flags. [[Alisha Palmowski]] achieved pole for the feature race, with [[Alba Larsen]] setting the second fastest time, eight tenths of a second slower than Palmowski. [[Natalia Granada]] was a career-best third, ahead of championship conteder [[Emma Felbermayr]].<ref>{{cite web |title=QUALIFYING: Palmowski overcomes wet-to-dry drama in Zandvoort to take fourth pole of the season |url=https://www.f1academy.com/Latest/1Q5Ma4QTf7fcexeddmu5Y6/qualifying-palmowski-overcomes-wet-to-dry-drama-in-zandvoort-to-take-fourth-pole-of-the-season |website=f1academy.com |access-date=30 August 2026}}</ref> Wildcard driver [[Zoe Florescu]] initially qualified seventh, only to be disqualified from qualifying for a technical infringement; this promoted [[Payton Westcott]] to eighth and pole for the reverse-grid race.<ref>{{cite web |title=Florescu disqualified from Zandvoort Qualifying, Westcott promoted to Reverse Grid Race pole |url=https://www.f1academy.com/Latest/6wbCo3MITh0MKNuOz5Hq6W/florescu-disqualified-from-zandvoort-qualifying-westcott-promoted-to-reverse-grid-race-pole |website=f1academy.com |access-date=31 August 2026}}</ref>
+
+Westcott proceeded to dominate the reverse-grid race, navigating two safety car periods to lead from start to finish, and win her first F1 Academy race.<ref>{{cite web |title='A big weight off my shoulders' - Westcott relieved to have proven herself with a maiden F1 ACADEMY win |url=https://www.f1academy.com/Latest/56AKpIrC5ppIq7YDO8B23L/a-big-weight-off-my-shoulders-westcott-relieved-to-have-proven-herself-with-a-maiden-f1-academy-win |website=f1academy.com |access-date=31 August 2026}}</ref> Larsen charged from seventh to second to achieve her first F1 Academy podium, while [[Nina Gademan]] completed the podium in third at her home race. [[Esmee Kosterman]] claimed her first points of the year with fourth, while both Palmowski and Felbermayr finished outside the points; the former due to stalling on the grid and latter due to a five-second time penalty for contact with [[Rachel Robertson]].<ref>{{cite web |title=REVERSE GRID RACE: Westcott dominates from start to finish to take maiden win in Zandvoort |url=https://www.f1academy.com/Latest/7rtzKsRO4O9Z1NBU4zbCkW/reverse-grid-race-westcott-dominates-from-start-to-finish-to-take-maiden-win-in-zandvoort |website=f1academy.com |access-date=31 August 2026}}</ref>
+
+Palmowski held on to the lead at the start the feature race, and came under intense pressure from Larsen in the first half of the race before eventually managing to pull clear and win by 2.7 seconds. Larsen and Gademan repeated their reverse-grid results of second and third respectively, with Granada holding off Felbermayr to finish fourth. This result increased Palmowski's championship advantage to 48 points over Felbermayr, while Gademan and Larsen moved up to third and fourth in the standings after their double podiums.<ref>{{cite web |url=https://www.f1academy.com/Latest/5jVt6GXtJv2KJ3Ay1eI5el/feature-race-palmowski-secures-her-fourth-win-of-the-season-in-zandvoort-with-another-commanding-performance |title=FEATURE RACE: Palmowski secures her fourth win of the season in Zandvoort with another commanding performance |website=f1academy.com |date=23 August 2026 |access-date=31 August 2026}}</ref>
+
+=== Round 5: Circuit of the Americas ===
+Like the round in Canada earlier in the season, three races were held across the [[Circuit of the Americas]] (COTA) weekend because of the cancellation of the round at Jeddah.<ref name="NewFormat"/> Championship leader [[Alisha Palmowski]] beat local driver [[Payton Westcott]] to pole for both the opening race and the feature race, after her best lap time, initially deleted for track limits, was reinstated.<ref>{{cite web|url=https://www.f1academy.com/Latest/1lqflqcEzTkkW46sHmHwG2/qualifying-palmowski-pips-westcott-at-the-chequered-flag-to-sweep-both-pole-positions-in-austin|title=QUALIFYING: Palmowski pips Westcott at the chequered flag to sweep both pole positions in Austin|website=F1 ACADEMY|date=22 October 2026|access-date=25 October 2026}}</ref>
+
+In the opening race, Westcott got a better launch than Palmowski at the start, but Palmowski fought back and reclaimed the lead through turns 7 and 8. Westcott dropped down to eighth after an off-track excursion later in the opening lap, and contact between [[Megan Bruce]], [[Rafaela Ferreira]] and [[Rachel Robertson]] which resulted in the latter having to retire led to the safety car being called. At the resulting restart, [[Alba Larsen]] passed [[Nina Gademan]] to move into second, but the move soon came under investigation by the stewards after she went off track during the overtake; Larsen eventually returned the position on the final lap. Palmowski claimed her fifth win of the season ahead of Gademan, who fended off a last-ditch attempt by Larsen to hold on to second. [[Emma Felbermayr]] finished fifth after starting 11th on the grid, but she dropped to 63 points behind Palmowski in the standings; with Palmowski needing to outscore Felbermayr by two points in the reverse-grid race to win the championship.<ref>{{cite web|url=https://www.f1academy.com/Latest/4HCeKMX6IeeINbnBbuyjzH/opening-race-palmowski-claims-her-fifth-victory-of-the-season-in-commanding-austin-drive|title=OPENING RACE: Palmowski claims her fifth victory of the season in commanding Austin drive|website=F1 ACADEMY|date=24 October 2026|access-date=12 November 2026}}</ref>
+
+The reverse-grid race saw front-row starters Ferreira and [[Jade Jacquet]] clash at turn 16 while battling for the lead. Ferreira suffered front wing damage while Jacquet was spun around and collected by wildcard [[Alexia Danielsson]]. This brought out the safety car, and Danielsson would later be ruled unfit for the feature race with a wrist injury sustained in the crash. Larsen took advantage of the incident up ahead to move into the lead. When the safety car period ended, she quickly pulled clear at the front, and remained unchallenged for the rest of the race and took her maiden F1 Academy victory. Palmowski battled Felbermayr early on and steadily worked her way up the order, passing [[Lisa Billard]] for second on lap 8. This, along with the point for fastest lap, was enough to crown Palmowski the 2026 F1 Academy Drivers' champion, becoming the first Briton and [[Campos Racing|Campos]] driver to do so.<ref>{{cite web|url=https://www.f1academy.com/Latest/3ELCoiKA2plMDw1KADg6bi/reverse-grid-race-palmowski-seals-2026-f1-academy-title-as-larsen-claims-maiden-victory-in-austin|title=REVERSE GRID RACE: Palmowski seals 2026 F1 ACADEMY title as Larsen claims maiden victory in Austin
+|website=F1 ACADEMY|date=25 October 2026|access-date=12 November 2026}}</ref>
+
+Westcott again got the jump on newly-crowned champion Palmowski off the line in the feature race, but it was Gademan who led out of turn 1 after going around the outside of both front-row starters. Palmowski and Larsen both passed Westcott on lap 2 and proceeded to battle each other for second. This continued on till lap 10 when they collided exiting turn 12, after Larsen's left front made contact with the right rear of Palmowski's car; both drivers retired with suspension damage and the safety car was called. Gademan managed the resulting restart to take her third career win, and first feature race win. Westcott finished second on home soil with [[Natalia Granada]] completing the podium, and Jacquet took a career-best result of fourth. This win moved Gademan to second in the standings, 6 points ahead of Felbermayr.<ref>{{cite web|url=https://www.f1academy.com/Latest/5ceijMAbzU7hPCPmPvuez8/feature-race-gademan-seizes-second-victory-of-the-season-with-assured-austin-drive|title=FEATURE RACE: Gademan seizes second victory of the season with assured Austin drive
+|website=F1 ACADEMY|date=25 October 2026|access-date=12 November 2026}}</ref>
+=== Round 6:Las Vegas Strip Circuit ===
+{{empty section|date=November 2026}}
+
+=== Rookie Test ===
+For the second year running, a rookie test was held to develop and evaluate potential new drivers for future seasons of F1 Academy. The initiative was expanded to include a training camp at [[Loughborough University]] on 25–27 August, before the on-track testing at [[Circuito de Navarra]] on 9–11 September. Eighteen drivers were selected.<ref>{{cite web|url=https://www.motorsport.com/f1-academy/news/f1-academy-announces-rookie-test-expansion-with-loughborough-university-training-camp/10849060/|title=F1 Academy announces rookie test expansion with Loughborough University training camp|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Mee|first=Lydia|date=24 August 2026|access-date=25 August 2026}}</ref>
+
+{{div col|colwidth=25em}}
+* {{flagicon|SWE}} [[Alexia Danielsson]]
+* {{flagicon|NLD}} Eva Dorrestijn
+* {{flagicon|NLD}} Rosanne den Drijver
+* {{flagicon|BRA}} [[Vicky Farfus]]
+* {{flagicon|CAN}} Autumn Fisher
+* {{flagicon|ROU}} [[Zoe Florescu Potolea|Zoe Florescu]]
+* {{flagicon|ESP}} [[Luna Fluxá]]
+* {{flagicon|USA}} Yana Kapoor
+* {{flagicon|SGP}} Kareen Kaur
+* {{flagicon|EST}} Carmen Kraav
+* {{flagicon|FIN}} Ella Lähdemaa
+* {{flagicon|USA}} Jordyn Martin
+* {{flagicon|JPN}} Sara Matsui
+* {{flagicon|ITA}} [[Ginevra Panzeri]]
+* {{flagicon|JPN}} [[Kokoro Sato]]
+* {{flagicon|SWE}} Milla Sjöstrand
+* {{flagicon|AUT}} Clara Stiebleichinger
+* {{flagicon|MAR}} Sofia Zanfari
+{{div col end}}
+
+== Results and standings ==
+{|class="wikitable nowrap" style="font-size: 85%;"
+!colspan=2| Round
+! Circuit
+! [[Pole position]]
+! [[Fastest lap]]
+! Winning driver
+! Winning team
+|-
+!rowspan="2"| 1
+!{{tooltip|RG|Reverse-grid race}}
+|rowspan="2"| {{flagicon|CHN}} [[Shanghai International Circuit]]
+|
+| {{flagicon|DNK}} [[Alba Larsen]]{{efn|[[Alba Larsen]] set the fastest lap but did not finish in the top 8, so she was ineligible to score the point for it. [[Ella Lloyd]] scored the point for setting the fastest lap amongst the top 8.}}
+| {{flagicon|NLD}} [[Nina Gademan]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+|-
+!{{tooltip|FR|Feature race}}
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|AUT}} [[Emma Felbermayr]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+|-
+! rowspan="3" | 2
+!{{tooltip|OR|Opening race}}
+| rowspan="3" | {{flagicon|CAN}} [[Circuit Gilles Villeneuve]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|USA}} [[Payton Westcott]]{{efn|[[Payton Westcott]] set the fastest lap but did not finish in the top 10, so she was ineligible to score the point for it. [[Alisha Palmowski]] scored the point for setting the fastest lap amongst the top 10.}}
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+!RG
+|
+| {{flagicon|GBR}} [[Ella Lloyd]]{{efn|[[Ella Lloyd]] set the fastest lap but did not finish in the top 8, so she was ineligible to score the point for it. [[Lisa Billard]] scored the point for setting the fastest lap amongst the top 8.}}
+| {{flagicon|DEU}} [[Mathilda Paatz]]
+| {{flagicon|ITA}} [[Prema Racing]]
+|-
+!FR
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|DNK}} [[Alba Larsen]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="2" | 3
+!RG
+| rowspan="2" | {{flagicon|GBR}} [[Silverstone Circuit]]
+|
+| {{flagicon|NLD}} [[Esmee Kosterman]]{{efn|[[Esmee Kosterman]] set the fastest lap but did not finish in the top 8, so she was ineligible to score the point for it. [[Chiara Bättig]] scored the point for setting the fastest lap amongst the top 8.}}
+| {{flagicon|AUT}} [[Emma Felbermayr]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+|-
+!FR
+| {{flagicon|CHE}} [[Chiara Bättig]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="2" | 4
+!RG
+| rowspan="2" | {{flagicon|NED}} [[Circuit Zandvoort]]
+|
+| {{flagicon|USA}} [[Payton Westcott]]
+| {{flagicon|USA}} [[Payton Westcott]]
+| {{flagicon|ITA}} [[Prema Racing]]
+|-
+!FR
+|  {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="3" | 5
+!OR
+| rowspan="3" | {{flagicon|USA}} [[Circuit of the Americas]]
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|DNK}} [[Alba Larsen]]
+|{{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|ESP}} [[Campos Racing]]
+|-
+!RG
+|
+|{{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|DNK}} [[Alba Larsen]]
+|{{flagicon|NLD}} [[MP Motorsport]]
+|-
+!FR
+| {{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|DNK}} [[Alba Larsen]]{{efn|[[Alba Larsen]] set the fastest lap but did not finish in the top 10, so she was ineligible to score the point for it. [[Nina Gademan]] scored the point for setting the fastest lap amongst the top 10.}}
+|{{flagicon|NLD}} [[Nina Gademan]]
+|{{flagicon|NLD}} [[MP Motorsport]]
+|-
+! rowspan="2" | 6
+!RG
+| rowspan="2" | {{flagicon|USA}} [[Las Vegas Strip Circuit]]
+|
+|{{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|DNK}} [[Alba Larsen]]
+|{{flagicon|NLD}} [[MP Motorsport]]
+|-
+!FR
+|{{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|GBR}} [[Alisha Palmowski]]
+|{{flagicon|ESP}} [[Campos Racing]]
+|-
+|}
+
+=== Qualifying ===
+The fastest laps from qualifying set the grid for the feature race. The top 8 from qualifying is inverted for the reverse-grid race, with the driver that qualified P8 starting from pole position. The second-fastest laps from qualifying set the grid for the opening race.<ref name="rules and regs">{{cite web |title=F1 Academy - Rules and Regulations |url=https://www.f1academy.com/About/5tFG4jMNrPG2LzxYgk5mxU/rules-and-regulations |website=F1 Academy |access-date=8 October 2024 }}</ref><ref name="NewFormat"/>
+
+=== Scoring system ===
+Two points are awarded to the driver who starts the feature race from pole position. Fastest lap points are also handed out in each race to the driver and team who achieved the fastest valid lap time and classified inside the top 8 for the reverse-grid race, and top 10 for the opening and feature races. No points are given to the driver who clocked the fastest lap time but finished outside the points.<ref name="rules and regs" /><ref>{{cite web |title=F1 ACADEMY announces the return of reverse grids from 2025 |url=https://www.f1academy.com/Latest/5NnqjPj0aFr7ACqXAmJXIf/f1-academy-announces-the-return-of-reverse-grids-from-2025 |website=F1 Academy |access-date=26 February 2025 |date=25 February 2025}}</ref>
+; Reverse-grid race points
+Points are awarded to the top eight classified finishers. A bonus point is awarded to the driver who set the fastest lap and finished in the top eight.<ref name="rules and regs" />
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#ffffbf;" |&nbsp;'''1st'''&nbsp;
+| style="background:#dfdfdf;" |&nbsp;'''2nd'''&nbsp;
+| style="background:#ffdf9f;" |&nbsp;'''3rd'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''4th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''5th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''6th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''7th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''8th'''&nbsp;
+|&nbsp;'''[[Fastest lap|FL]]'''&nbsp;
+|-
+!Points
+| style="background:#ffffbf;" |10
+| style="background:#dfdfdf;" |8
+| style="background:#ffdf9f;" |6
+| style="background:#dfffdf;" |5
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |3
+| style="background:#dfffdf;" |2
+| style="background:#dfffdf;" |1
+|1
+|}
+; Feature race and opening race points
+Points are awarded to the top ten classified finishers. Bonus points are awarded to only the feature race pole-sitter and to the driver who set the fastest lap and finished in the top ten.<ref name="rules and regs" />
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#ffffbf;" |&nbsp;'''1st'''&nbsp;
+| style="background:#dfdfdf;" |&nbsp;'''2nd'''&nbsp;
+| style="background:#ffdf9f;" |&nbsp;'''3rd'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''4th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''5th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''6th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''7th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''8th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''9th'''&nbsp;
+| style="background:#dfffdf;" |&nbsp;'''10th'''&nbsp;
+|&nbsp;'''[[Pole position|Pole]]'''&nbsp;
+|&nbsp;'''[[Fastest lap|FL]]'''&nbsp;
+|-
+!Points
+| style="background:#ffffbf;" |25
+| style="background:#dfdfdf;" |18
+| style="background:#ffdf9f;" |15
+| style="background:#dfffdf;" |12
+| style="background:#dfffdf;" |10
+| style="background:#dfffdf;" |8
+| style="background:#dfffdf;" |6
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |2
+| style="background:#dfffdf;" |1
+|2{{efn|Only in the feature race.|name=polepoints}}
+|1
+|}
+
+===Drivers' championship===
+
+{|
+| style="vertical-align:top; text-align:center" |
+{| class="wikitable" style="font-size: 85%;"
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Driver
+! colspan="2" |[[Shanghai International Circuit|SHA]]<br>{{flagicon|CHN}} 
+! colspan="3" |[[Circuit Gilles Villeneuve|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan="3" |[[Circuit of the Americas|COA]]<br>{{flagicon|USA}}
+! colspan="2" |[[Las Vegas Strip Circuit|LVG]]<br>{{flagicon|USA}}
+! rowspan="2" |Points
+|-
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+|-
+! 1
+| style="text-align:left" | {{flagicon|GBR}} [[Alisha Palmowski]]
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | {{F1 race position|2|p|f}}
+| style="background:#FFFFBF" | {{F1 race position|1|p|f}}
+| style="background:#CFCFFF" | 10
+| style="background:#FFFFBF" | {{F1 race position|1|p}}
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | {{F1 race position|1|f}}
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFBF" | {{F1 race position|1|p|f}}
+| style="background:#FFFFBF" | {{F1 race position|1|p}}
+| style="background:#DFDFDF" | {{F1 race position|2|f}}
+| style="background:#EFCFFF" | {{F1 race position|Ret|p}}
+| style="background:#DFDFDF" | {{F1 race position|2|f}}
+| style="background:#FFFFBF" | {{F1 race position|1|p|f}}
+! 209
+|-
+! 2
+| style="text-align:left" | {{flagicon|NLD}} [[Nina Gademan]]
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | {{F1 race position|1|f}}
+| style="background:#CFCFFF" | 14†	
+| style="background:#FFDF9F" | 3
+! 134
+|-
+! 3
+| style="text-align:left" | {{flagicon|AUT}} [[Emma Felbermayr]]
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+! 125
+|-
+! 4
+| style="text-align:left" | {{flagicon|DNK}} [[Alba Larsen]]
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | {{F1 race position|6|f}}
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | {{F1 race position|3|f}}
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! 104
+|-
+! 5
+| style="text-align:left" | {{flagicon|USA}} [[Payton Westcott]]
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 16
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFBF" | {{F1 race position|1|f}}
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+! 82
+|-
+! 6
+| style="text-align:left" | {{flagicon|GBR}} [[Megan Bruce]]
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 10
+! 59
+|-
+! 7
+| style="text-align:left" | {{flagicon|ESP}} [[Natalia Granada]]
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 14
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+! 59
+|-
+! 8
+| style="text-align:left" | {{flagicon|GBR}} [[Ella Lloyd]]
+| style="background:#DFFFDF" | {{F1 race position|7|f}}
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#EFCFFF" | Ret
+! 52
+|-
+! 9
+| style="text-align:left" | {{flagicon|FRA}} [[Lisa Billard]]
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | {{F1 race position|5|f}}
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+! 41
+|-
+! 10
+| style="text-align:left" | {{flagicon|GER}} [[Mathilda Paatz]]
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17 
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+! 37
+|-
+! 11
+| style="text-align:left" | {{flagicon|BRA}} [[Rafaela Ferreira]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+! 30
+|-
+! 12
+| style="text-align:left" | {{flagicon|GBR}} [[Rachel Robertson]]
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 15{{dagger}}
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+! 28
+|-
+! 13
+| style="text-align:left" | {{flagicon|FRA}} [[Jade Jacquet]]
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+! 26
+|-
+! 14
+| style="text-align: left;" |{{flagicon|CHE}} [[Chiara Bättig]]
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | {{F1 race position|8|f}}
+| style="background:#DFDFDF" | {{F1 race position|2|p}}
+|
+|
+|
+|
+|
+|
+|
+! 22
+|-
+! 15
+| style="text-align:left" nowrap="" | {{flagicon|USA}} [[Kaylee Countryman]]
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 14
+! 14
+|-
+! 16
+| style="text-align:left" | {{flagicon|USA}} [[Ava Dobson]]
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 13 
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+! 14
+|-
+! 17
+| style="text-align:left" | {{flagicon|NLD}} [[Esmee Kosterman]]
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 15
+! 12
+|-
+! 18
+| style="text-align:left" | {{flagicon|GBR}} [[Ella Stevens (racing driver)|Ella Stevens]]
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 11
+! 10
+|-
+! 19
+| style="text-align:left" | {{flagicon|ESP}} [[Luna Fluxá]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| 
+| 
+| 
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+! 10
+|-
+! 20
+| style="text-align:left" | {{flagicon|CAN}} Autumn Fisher
+| 
+| 
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 18
+| 
+| 
+| 
+| 
+|
+|
+|
+|
+|
+! 0
+|-
+! 21
+| style="text-align:left" | {{flagicon|ROU}} [[Zoe Florescu Potolea|Zoe Florescu]]
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 18
+|
+|
+|
+|
+|
+! 0
+|-
+! 22
+| style="text-align:left" | {{flagicon|SWE}} [[Alexia Danielsson]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| WD
+|
+|
+! 0
+|-
+! 23
+| style="text-align:left" | {{flagicon|CHN}} Shi Wei
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Driver
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+! rowspan="2" |Points
+|-
+! colspan="2" |[[Shanghai International Circuit|SHA]]<br>{{flagicon|CHN}} 
+! colspan="3" |[[Circuit Gilles Villeneuve|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan="3" |[[Circuit of the Americas|COA]]<br>{{flagicon|USA}}
+! colspan="2" |[[Las Vegas Strip Circuit|LVG]]<br>{{flagicon|USA}}
+|-
+! colspan="18" |Source:<ref name=":0">{{Cite web |title=Standings - F1 Academy™ Racing Series |url=https://www.f1academy.com/Racing-Series/Standings/Driver?seasonId=4 |access-date=2026-03-17 |website=F1 Academy™ |language=en}}</ref>
+|}
+| style="vertical-align:top;" |{{F1 driver results legend 9}}
+†&nbsp;— Did not finish, but classified
+|}
+
+=== Teams' championship ===
+{|
+| style="vertical-align:top; text-align:center" |
+{| class="wikitable" style="font-size: 85%;"
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Team
+! colspan="2" |[[Shanghai International Circuit|SHA]]<br>{{flagicon|CHN}} 
+! colspan="3" |[[Circuit Gilles Villeneuve|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan="3" |[[Circuit of the Americas|COA]]<br>{{flagicon|USA}}
+! colspan="2" |[[Las Vegas Strip Circuit|LVG]]<br>{{flagicon|USA}}
+! rowspan="2" |Points
+|-
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+|-
+! rowspan="3" | 1
+| rowspan="3" style="text-align:left" | {{flagicon|ESP}} [[Campos Racing]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | {{F1 race position|2|p|f}}
+| style="background:#FFFFBF" | {{F1 race position|1|p|f}}
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | {{F1 race position|1|p}}
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | {{F1 race position|1|f}}
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | {{F1 race position|1|p|f}}
+| style="background:#FFFFBF" | {{F1 race position|1|p}}
+| style="background:#DFDFDF" | {{F1 race position|2|f}}
+| style="background:#EFCFFF" | {{F1 race position|Ret|p}}
+|style="background:#DFDFDF" | {{F1 race position|2|f}}
+|style="background:#FFFFBF" | {{F1 race position|1|p|f}}
+! rowspan="3" | 298
+|-
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 10
+|-
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+|-
+
+! rowspan="3" | 2
+| rowspan="3" style="text-align:left" | {{flagicon|NLD}} [[MP Motorsport]]
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | {{F1 race position|6|f}}
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" |  {{F1 race position|1|f}}
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! rowspan="3" | 250
+|-
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" |  {{F1 race position|3|f}}
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#FFDF9F" | 3
+|-
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14†
+| style="background:#CFCFFF" | 15
+|-
+! rowspan="3" | 3
+| rowspan="3" style="text-align:left" | {{flagicon|NZL}} [[Rodin Motorsport]]
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+! rowspan="3" | 187
+|-
+| style="background:#DFFFDF" | {{F1 race position|7|f}}
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 11
+|-
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan="3" | 4
+| rowspan="3" style="text-align:left" | {{flagicon|ITA}} [[Prema Racing]]
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | {{F1 race position|1|f}}
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+! rowspan="3" | 178
+|-
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 14
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+|-
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan="3" | 5
+| rowspan="3" style="text-align:left" | {{flagicon|FRA}} [[ART Grand Prix]]
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+! rowspan="3" | 81
+|-
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | {{F1 race position|5|f}}
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 14
+|-
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan="3" | 6
+| rowspan="3" style="text-align:left" | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | {{F1 race position|2|p}}
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+! rowspan="3" | 74
+|-
+| style="background:#CFCFFF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+|-
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | {{F1 race position|8|f}}
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| WD
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+|-
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Team
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+!R1
+!R2
+!R1
+!R2
+!R3
+!R1
+!R2
+! rowspan="2" |Points
+|-
+! colspan="2" |[[Shanghai International Circuit|SHA]]<br>{{flagicon|CHN}} 
+! colspan="3" |[[Circuit Gilles Villeneuve|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan="3" |[[Circuit of the Americas|COA]]<br>{{flagicon|USA}}
+! colspan="2" |[[Las Vegas Strip Circuit|LVG]]<br>{{flagicon|USA}}
+|-
+! colspan="17" |Source:<ref>{{Cite web |title=Standings - F1 Academy™ Racing Series |url=https://www.f1academy.com/ |access-date=2026-04-01 |website=F1 Academy™ |language=en}}</ref>
+|}
+| style="vertical-align:top;" |{{F1 driver results legend 9}}
+†&nbsp;— Did not finish, but classified
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{official website|https://www.f1academy.com/}}
+
+{{F1 Academy}}
+{{FIA F4 Championships}}
+{{Female motorsport series}}
+
+[[Category:F1 Academy seasons]]
+[[Category:2026 in women's sport|F1 Academy]]
+[[Category:2026 in Formula 4|F1 Academy]]

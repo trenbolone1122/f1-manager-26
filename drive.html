@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="drive-page">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0f">
+<title>F1 Manager 26: Drive</title>
+<meta name="description" content="Drive the 2026 cars of F1 Manager 26: races and time trials on 25 circuits, from the cockpit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23e10600'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Arial,sans-serif' font-size='34' font-weight='900' font-style='italic' fill='%23fff'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="./css/tokens.css">
+<link rel="stylesheet" href="./css/drive.css">
+<script type="importmap">
+{ "imports": { "three": "./js/vendor/three/three.module.js", "three/addons/": "./js/vendor/three/addons/" } }
+</script>
+</head>
+<body class="drive-page">
+<div id="drive"></div>
+<script type="module" src="./js/drive/main.js" id="boot-main"></script>
+<script>
+// If a file of the game itself fails to download, try again a few times, then offer a reload instead of an empty page.
+(function () {
+  var el = document.getElementById('boot-main'), n = 0, waits = [400, 1200, 3000, 3000, 3000];
+  function giveUp() {
+    var box = document.getElementById('drive'); if (!box || box.firstChild) return;
+    var p = document.createElement('p'), b = document.createElement('button');
+    p.textContent = 'The game did not finish downloading. Check the connection and try again.'; p.style.cssText = 'margin:20vh auto 16px;max-width:520px;padding:0 24px;text-align:center;color:#c9c9d1;font:16px Arial,sans-serif';
+    b.type = 'button'; b.textContent = 'Reload'; b.style.cssText = 'display:block;margin:0 auto;height:40px;padding:0 20px;border:0;border-radius:4px;background:#e10600;color:#fff;font:700 15px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase'; b.onclick = function () { location.reload(); };
+    box.appendChild(p); box.appendChild(b);
+  }
+  function again(err) {
+    var msg = String((err && err.message) || '');
+    if (err && err.type !== 'error' && !/dynamically imported module|Importing a module script failed|Failed to fetch|Load failed/i.test(msg)) return;
+    if (n >= waits.length) return giveUp();
+    var wait = waits[n++];
+    setTimeout(function () { import('./js/drive/main.js' + (n > 1 ? '?_b=' + n : '')).catch(again); }, wait);
+  }
+  el.addEventListener('error', again);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1398 @@
+{{Short description|Japanese open-wheel motor racing event}}
+
+{{Motorsport season
+|series=Super Formula Championship
+|link = Super Formula Championship
+|year=2026
+|footer=<small>Support series:</small><br>[[2026 Super Formula Lights|Super Formula Lights]]<br>[[2026 Formula Regional Japanese Championship|Formula Regional Japanese Championship]]<br>[[2026 Porsche Carrera Cup Japan|Porsche Carrera Cup Japan]]<br>[[2026 Kyojo Cup season|Kyojo Cup]]
+|subheader=<small>Drivers' Champion: </small><br>[[Kakunoshin Ohta]]<br><small>Teams' Champion: </small><br>[[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]]<br><small>Rookie of the Year: </small><br>[[Luke Browning]]}}
+
+The '''2026 Japanese Super Formula Championship''' was the fifty-fourth season of premier Japanese [[Open-wheel car|single-seater]] [[motor racing]], and the fourteenth under the moniker of [[Super Formula]]. The season started in April at [[Motegi Circuit|Mobility Resort Motegi]] and was contested over 12 rounds in seven race weekends, ending in November at [[Suzuka Circuit|Suzuka International Racing Course]]. 
+
+[[Kakunoshin Ohta]], driving for [[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]], won his first Super Formula Drivers' Championship at the penultimate race of the season, and in doing so also helped his team win their third Teams' Championship title in a row. [[Luke Browning]], who came 13th overall driving for Realize Kondo Racing, won the Rookie of the Year title.
+
+{{Multiple image
+| perrow            = 3/2
+| total_width       = 400
+| image1            = Kakunoshin Ohta 2024 SF Suzuka (Nov).jpg
+| image2            = Kakunoshin Ohta 2024 SF Motegi FP1.jpg
+| footer            = [[Kakunoshin Ohta]] (left) and [[Dandelion Racing]] (right) won the Drivers' and Teams' Championships, respectively.
+}}
+
+== Teams and drivers ==
+All teams used identical Dallara-built [[Dallara SF23|SF23]] chassis with either [[Honda in motorsport|Honda]] or [[Toyota in motorsport|Toyota]] engines. Every Honda-powered car used a [[Honda HR-414E/HR-417E/HR-420E engine|Honda HR-417E]] engine and every Toyota-powered car used a [[Toyota RI engine|Toyota TRD-01F]] engine. All teams competed with tyres supplied by [[Yokohama Rubber Company|Yokohama]].
+
+{| class="wikitable" style="font-size: 85%"
+! Entrant
+! Engine
+! No.
+! Driver name
+! Rounds
+! {{Abbr|Ref.|References}}
+|-
+|rowspan="2" | {{flagicon|JPN}} [[Team Mugen]] [[Autobacs]]
+!rowspan="2" | [[Honda Racing Corporation|Honda]]
+|align="center" | 1
+|{{flagicon|JPN}} [[Ayumu Iwasa]]
+|All
+|align="center" | <ref name="HRC26">{{Cite web|url=https://www.mugen-power.com/motorsports/news/deital/id=1700|title=Honda 2026 Motorsports Program Overview|date=9 January 2026|access-date=9 January 2026|work=Honda}}</ref><ref name="Mugen">{{Cite web|url=https://global.honda/en/newsroom/news/2026/c260109beng.html|title=2026年 M-TECモータースポーツ活動概要|date=25 February 2026|access-date=25 February 2026|work=[[Team Mugen]]}}</ref>
+|-
+|align="center" | 16
+|{{flagicon|JPN}} [[Tomoki Nojiri]]
+|All
+|align="center" | <ref name="HRC26"/>
+|-
+|rowspan="2" | {{flagicon|JPN}} Realize [[Kondo Racing]]
+!rowspan="3" | [[Toyota Gazoo Racing|Toyota]]
+|align="center" | 3
+|{{flagicon|GBR}} [[Luke Browning]]
+|All
+|align="center" | <ref name="Browning">{{Cite web|url=https://www.williamsf1.com/articles/e585a9bc-289d-440e-9553-7dac715b4e73/luke-browning-atlassian-williams-f1-team-reserve-role-full-driver-academy-2026?cid=sm_twx_|title=Luke Browning secures Atlassian Williams F1 Team Reserve role as full Driver Academy line-up is announced|date=16 January 2026|access-date=16 January 2026|website=[[Williams F1 Team]]}}</ref>
+|-
+|align="center" | 4
+|{{flagicon|JPN}} [[Ukyo Sasahara]]
+|All
+|align="center" | <ref name="Sasahara">{{Cite news|url=https://www.autosport.com/super-formula/news/doohans-super-formula-plans-fall-through-at-the-last-minute/10793964/|title=Doohan's Super Formula plans fall through at the last minute|work=[[Autosport]]|last=Klein|first=Jamie|date=30 January 2026|access-date=30 January 2026}}</ref>
+|-
+|{{flagicon|JPN}} Navikuru Buzz [[Kondo Racing|MK Racing]]
+|align="center" | 97
+|{{flagicon|CZE}} [[Roman Staněk]]
+|All
+|align="center" | <ref name="Staněk">{{Cite news|url=https://www.autosport.com/super-formula/news/f2-race-winner-stanek-makes-super-formula-switch-with-kondo-racing/10799383/|title=F2 race winner Stanek makes Super Formula switch with Kondo Racing|date=21 February 2026|access-date=21 February 2026|work=[[Autosport]]|last=Klein|first=Jamie}}</ref>
+|-
+|rowspan="2" |{{flagicon|JPN}} [[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]]
+!rowspan="2" |[[Honda Racing Corporation|Honda]]
+|align="center" |5
+|{{flagicon|JPN}} [[Tadasuke Makino]]
+|All
+|align="center" | <ref name="HRC26"/>
+|-
+|align="center" |6
+|{{flagicon|JPN}} [[Kakunoshin Ohta]]
+|All
+|align="center" | <ref name="HRC26"/>
+|-
+|rowspan="2" | {{flagicon|JPN}} [[KDDI]] [[TGMGP]] [[TGR-DC]]
+!rowspan="3" | [[Toyota Gazoo Racing|Toyota]]
+|align="center" | 7
+|{{flagicon|JPN}} [[Kamui Kobayashi]]
+|All
+|align="center" | <ref name="TGR2026">{{cite news|title=TOYOTA GAZOO Racing Presents its 2026 motorsport team setups in Japan|url=https://toyotagazooracing.com/pressrelease/2025/1219-01/|date=19 December 2025|access-date=19 December 2025|work=[[Toyota Gazoo Racing]]}}</ref>
+|-
+|align="center" | 28
+|{{flagicon|JPN}} [[Rikuto Kobayashi]]
+|All
+|align="center" | <ref name="TGR2026"/>
+|-
+|{{flagicon|JPN}} [[Team Goh]]
+|align="center" | 53
+|{{flagicon|AUT}} [[Charlie Wurz]]
+|All
+|align="center" nowrap| <ref name="TGR2026"/><ref>{{cite web|title=TEAM GOH to Field Single-Car Entry in 2026 SUPER FORMULA with Toyota Engine|url=https://teamgoh.com/wp-content/uploads/2025/12/TG_20261205_SNS_Eng-727x1024.jpg|date=5 December 2025 |access-date=5 December 2025 |website=[[Team Goh]]}}</ref>
+|-
+|rowspan="3" | {{flagicon|HKG}} [[KC Motorgroup|KCMG]]
+!rowspan="3" | [[Toyota Gazoo Racing|Toyota]]
+|align="center" | 8
+|{{flagicon|JPN}} [[Kenta Yamashita]]
+|All
+|align="center" | <ref name="TGR2026"/>
+|-
+|align="center" rowspan="2" | 9
+|{{flagicon|JPN}} [[Seita Nonaka]]
+|1–5
+|align="center" rowspan="2" | <ref name="Nonaka">{{Cite news|title=Kalle Rovanpera’s Super Formula programme suspended after medical evaluation |url=https://www.motorsport.com/super-formula/news/kalle-rovanpera-super-formula-programme-paused-after-medical-evaluation/10806903/|date=21 March 2026|access-date=21 March 2026|website=Motorsport.com|publisher=[[Motorsport Network]]|last=Howard|first=Tom}}</ref><ref name="Alesi">{{Cite news|title=Giuliano Alesi to return to Super Formula in Fuji car-sharing deal |url=https://www.motorsport.com/super-formula/news/giuliano-alesi-returns-to-super-formula-with-kcmg-in-fuji-car-sharing-deal/10837475/|date=9 July 2026|access-date=9 July 2026|website=Motorsport.com|publisher=[[Motorsport Network]]|last=Klein|first=Jamie}}</ref>
+|-
+|{{flagicon|FRA}} [[Giuliano Alesi]]
+|6–12
+|-
+|{{flagicon|JPN}} [[Hazama Ando]] [[Hideki Noda|Triple Tree Racing]]
+![[Honda Racing Corporation|Honda]]
+|align="center" | 10
+|{{flagicon|JPN}} [[Juju Noda|"Juju"]]
+|All
+|align="center" | <ref name="HRC26"/>
+|-
+|{{flagicon|JPN}} [[ThreeBond Racing]]
+![[Honda Racing Corporation|Honda]]
+|align="center" | 12
+|{{flagicon|JPN}} [[Syun Koide]]
+|All
+|align="center" | <ref name="HRC26"/><ref name="ThreeBond">{{Cite news|url=https://japanracinginsider.substack.com/p/b-max-outcast-koide-gets-his-second|title=B-Max outcast Koide gets his second chance with ThreeBond Racing|work=Japan Racing Insider|last=Klein|first=Jamie|date=8 January 2026|access-date=8 January 2026}}</ref>
+|-
+|{{flagicon|JPN}} [[NTT Docomo Business]] [[ROOKIE Racing|Rookie]]
+![[Toyota Gazoo Racing|Toyota]]
+|align="center" | 14
+|{{flagicon|JPN}} [[Nirei Fukuzumi]]
+|All
+|align="center" | <ref name="TGR2026"/>
+|-
+|rowspan="2" |{{flagicon|JPN}} [[Team Impul]]
+!rowspan="2" |[[Toyota Gazoo Racing|Toyota]]
+|rowspan="2" align="center" | 19
+|{{flagicon|GBR}} [[Zak O'Sullivan]]
+|1–10
+|align="center" rowspan="2" | <ref name="TGR2026"/><ref name="SuzukiImpul">{{Cite web |last=Klein |first=Jamie |date=2026-10-12 |title=Tokiya Suzuki to make Super Formula debut at Suzuka in place of O’Sullivan |url=https://japanracinginsider.substack.com/p/tokiya-suzuki-to-make-super-formula |access-date=2026-10-12 |website=Japan Racing Insider}}</ref>
+|-
+|{{flagicon|JPN}} [[Tokiya Suzuki]]
+|11–12
+|-
+|nowrap|{{flagicon|JPN}} [[Delightworks Racing]]
+![[Honda Racing Corporation|Honda]]
+|align="center" | 22
+|nowrap|{{flagicon|JPN}} [[Nobuharu Matsushita]]
+|All
+|align="center"| <ref name="Delightworks">{{Cite news|url=https://japanracinginsider.substack.com/p/delightworks-racing-reveals-2026|title=Delightworks Racing reveals 2026 Super Formula plans + more news|work=Japan Racing Insider|last=Klein|first=Jamie|date=9 August 2025|access-date=9 August 2025}}</ref>
+|-
+|rowspan="2" |{{flagicon|JPN}} [[Kowa (company)|Vantelin]] [[TOM'S|Team TOM'S]]
+!rowspan="2" |[[Toyota Gazoo Racing|Toyota]]
+|align="center" | 36
+|{{flagicon|JPN}} [[Sho Tsuboi]]
+|All
+|align="center" | <ref name="TGR2026"/>
+|-
+|align="center" |37
+|{{flagicon|ARG}} [[Sacha Fenestraz]]
+|All
+|align="center" | <ref name="TGR2026"/>
+|-
+|nowrap rowspan="3" | {{flagicon|JPN}} Sanki Vertex Partners [[Cerumo]]・[[Inging Motorsport|Inging]]
+!rowspan="3" | [[Toyota Gazoo Racing|Toyota]]
+|align="center" rowspan="2" | 38
+|{{flagicon|JPN}} [[Sena Sakaguchi]]
+|All
+|align="center" rowspan="2" | <ref name="TGR2026"/><ref name="Urabe">{{Cite news |title=Kazuhisa Urabe gets late call-up for Super Formula debut at Fuji|url=https://japanracinginsider.substack.com/p/kazuhisa-urabe-gets-late-call-up|last=Klein |first=Jamie |date=9 October 2026|access-date=9 October 2026|work=Japan Racing Insider}}</ref>
+|-
+|{{flagicon|JPN}} [[Kazuhisa Urabe]]
+|9–10
+|-
+|align="center" | 39
+|{{flagicon|JPN}} [[Toshiki Oyu]]
+|All
+|align="center" | <ref name="TGR2026"/>
+|-
+|{{flagicon|JPN}} San-Ei Gen with [[B-Max Racing Team|B-Max]]
+![[Honda Racing Corporation|Honda]]
+|align="center" | 50
+|{{flagicon|JPN}} [[Yuto Nomura]]
+|All
+|align="center" | <ref name="HRC26"/>
+|-
+|rowspan="2" |{{flagicon|JPN}} [[PONOS|Ponos]] [[Nakajima Racing]]
+!rowspan="2" |[[Honda Racing Corporation|Honda]]
+|align="center" | 64
+|{{flagicon|JPN}} [[Ren Sato (racing driver)|Ren Sato]]
+|All
+|align="center" | <ref name="HRC26"/>
+|-
+|align="center" | 65
+|{{Flagicon|BRA}} [[Igor Omura Fraga]]
+|All
+|align="center" | <ref name="HRC26"/>
+|}
+
+=== Team changes ===
+* [[Super Formula Lights]] team [[Delightworks Racing]] joined the series. The team used Honda engines and received operational support from [[Toda Racing]].<ref name="Delightworks"/><ref>{{cite news |title=DELiGHTWORKS RACINGが2026年から1台体制で全日本スーパーフォーミュラ選手権に挑戦へ！松下信治を起用|url=https://www.as-web.jp/super-formula/1239926?all|last=Hirano |first=Ryuji |date=9 August 2025 |access-date=9 August 2025 |website=AutoSport Web}}</ref>
+
+* [[TGM Grand Prix]] expanded to three Toyota-powered cars, adding a single car entered under the [[Team Goh]] name, which returned to Super Formula after a three-year absence.<ref>{{cite news |title=Team Goh returns to Super Formula for 2026 |url=https://www.autosport.com/super-formula/news/team-goh-returns-to-super-formula-for-2026/10782434/|last=Klein|first=Jamie|date=5 December 2025 |access-date=5 December 2025 |website=[[Autosport]]}}</ref>
+
+* Transport and logistics company Realize Corporation, a longtime sponsor of [[Kondo Racing]], officially became the team's title sponsor, with the team entering as ''Realize Kondo Racing''.<ref name="TGR2026"/> Kondo Racing also expanded to three Toyota-powered cars, adding a single car sponsored by used vehicle marketplace Navikuru running under the name ''Navikuru Buzz MK Racing''.<ref name="Staněk" /><ref>{{Cite web|title=車買取一括査定サイト「ナビクル」が「SUPER FORMULA」参戦チームのメインスポンサーに就任|url=https://prtimes.jp/main/html/rd/p/000002722.000001348.html|work=PR Times|date=27 March 2026|access-date=27 March 2026}}</ref>
+
+* Automotive parts and accessories retailer [[Autobacs Seven]] officially became [[Team Mugen]]'s title sponsor, with the team entering as ''Team Mugen Autobacs''.<ref name="Mugen"/>
+
+=== Driver changes ===
+* [[Nobuharu Matsushita]] returned to Super Formula for the first time since 2024 with the new [[Delightworks Racing]] team after a year on the sidelines where he competed in [[2025 Super GT Series|Super GT GT500]] with [[Autobacs Racing Team Aguri|ARTA]].<ref name="Delightworks" />
+
+* Two-time [[World Rally Championship|FIA World Rally Champion]] [[Kalle Rovanperä]] announced he would switch to single-seater racing and debut in Super Formula in 2026, before being confirmed to drive for [[KC Motorgroup|KCMG]].<ref name="TGR2026" /><ref>{{cite web |date=9 October 2025 |title=Kalle Rovanperä takes on exciting new challenge with TOYOTA GAZOO Racing in 2026 |url=https://toyotagazooracing.com/wrc/release/2025/1009-01/ |accessdate=25 December 2024 |work=[[Toyota Gazoo Racing]]}}</ref> Ahead of the season, the team announced his withdrawal from the campaign after he was diagnosed with benign paroxysmal positional vertigo. KCMG's reserve driver [[Seita Nonaka]] replaced him for the first five rounds.<ref name="Nonaka"/> The other KCMG car was piloted by [[Kenta Yamashita]], who departed [[Kondo Racing]] after nine seasons. These drivers replaced [[Kamui Kobayashi]] and [[Nirei Fukuzumi]], who moved to [[TGMGP]] [[TGR Driver Challenge Program|TGR-DC]] and [[Rookie Racing]] respectively.<ref name="TGR2026" />
+
+* Following Yamashita's departure to KCMG, [[Zak O'Sullivan]] also left Kondo Racing after his rookie season to join [[Team Impul]].<ref name="TGR2026" /> That saw Kondo take on two new drivers in [[Williams F1 Team Driver Academy|Williams F1 Junior]] Driver [[Luke Browning]], who made his series debut after one and a half seasons in the [[FIA Formula 2 Championship]], and [[Ukyo Sasahara]], who returned to Super Formula after a year away from the series where he competed in Super GT GT500 with [[Deloitte]] [[TOM'S]].<ref name="Browning" /><ref name="Sasahara" />
+
+*[[Rookie Racing]] signed [[Nirei Fukuzumi]] from KCMG to replace [[Kazuya Oshima]], who retired from the series after 13 seasons of competition.<ref>{{Cite news |last=Klein |first=Jamie |date=19 July 2025 |title=Kazuya Oshima announces Super Formula retirement |url=https://japanracinginsider.substack.com/p/kazuya-oshima-announces-super-formula |access-date=19 July 2025 |work=Japan Racing Insider}}</ref><ref name="TGR2026"/>
+
+* Both [[Oliver Rasmussen]] and [[Mitsunori Takaboshi]] left [[Team Impul]] after one season, with Takaboshi focusing on his [[2026 Super GT Series|Super GT GT500]] efforts with [[NISMO]].<ref name="NISMO">{{Cite news |date=9 December 2025 |title=Nissan/NMC announces 2026 Super GT GT500 team lineups |url=https://www.nismo.co.jp/en/news_list/2025/motorsports_news/25029.html |access-date=9 December 2025 |website=[[Nismo]]}}</ref><ref>{{Cite news |last=Klein |first=Jamie |date=27 November 2025 |title=Oliver Rasmussen has "no regrets" as he bids Super Formula farewell |url=https://japanracinginsider.substack.com/p/oliver-rasmussen-has-no-regrets-as |access-date=27 November 2025 |work=Japan Racing Insider}}</ref> The Team recruited former [[Kondo Racing]] driver [[Zak O'Sullivan]] for his sophomore season.<ref name="TGR2026"/>
+
+* [[TGMGP]] also renewed their lineup as [[Kazuto Kotaka]], [[Hibiki Taira]], and [[Seita Nonaka]] all left the team, with Kotaka and Taira focusing on their Super GT GT300 campaigns and Nonaka moving to KCMG. [[Kamui Kobayashi]] left KCMG after nine seasons to drive for [[TGM Grand Prix|TGMGP]] [[TGR Driver Challenge Program|TGR-DC]], using the number 7 he had used at KCMG, and [[Rikuto Kobayashi]] made his full-time Super Formula debut with the team after two seasons in [[Super Formula Lights]] and two one-off Super Formula entries for Team Impul in 2025.<ref name="TGR2026" />
+
+* Second-generation driver [[Charlie Wurz]] made his series debut with [[Team Goh]] after two seasons in the [[FIA Formula 3 Championship]].<ref name="TGR2026" />
+
+* Reigning [[2025 Super Formula Lights|Super Formula Lights]] champion and [[Honda Formula Dream Project]] graduate [[Yuto Nomura]] made his series debut with [[B-Max Racing Team]].<ref name="HRC26" /> He replaced [[Syun Koide]], who joined [[ThreeBond Racing]] to replace [[Atsushi Miyake]], who departed after two seasons to focus on his Super GT GT500 efforts with Kondo Racing.<ref name="ThreeBond" /><ref name="NISMO"/>
+
+* After 3 seasons in [[FIA Formula 2 Championship]], [[Roman Staněk]] made his series debut for Kondo's Buzz [[Kondo Racing|MK Racing]] outfit.<ref name="Staněk"/>
+
+==== Mid-season ====
+* [[Giuliano Alesi]] returned to the series for the first time since he was dropped mid-way through the 2023 season, joining [[KC Motorgroup|KCMG]] from round six onwards. Nonaka was demoted back to a reserve driver role, but made his final appearance in the postponed race three, which he qualified for in Autopolis.<ref name="Alesi" />
+
+* [[Sena Sakaguchi]] was forced to withdraw from rounds 9 and 10 at Fuji after suffering an eye injury. He was replaced by [[Kazuhisa Urabe]], who debuted in Super Formula after finishing 7th in [[2025 Super Formula Lights|Super Formula Lights]] with Delightworks Racing.<ref name="Urabe"/>
+
+* [[Zak O'Sullivan]] was absent from the final two rounds at Suzuka as he prioritized the Formula E pre-season test held in the same week. To replace him, [[Team Impul]] appointed [[2025 F4 Japanese Championship|2025 F4 Japanese]] champion [[Tokiya Suzuki]], who made his debut in the series after finishing 4th in Super Formula Lights with TOM'S.<ref name="SuzukiImpul"/>
+
+== Race calendar ==
+The calendar was announced on 5 August 2025, with 12 races held across seven weekends at five venues.<ref>{{Cite news|url=https://www.motorsport.com/super-formula/news/super-formula-reveals-2026-season-calendar-with-new-opener/10748649/|title=Super Formula reveals 2026 season calendar with new opener|work=Motorsport.com|last=Klein|first=Jamie|date=5 August 2025|access-date=5 August 2025}}</ref>
+
+{| class="wikitable" style="font-size:85%"
+!Round
+! Circuit
+! Location
+! Date
+! Support bill
+! Map of circuit locations
+|-
+! 1
+| rowspan="2" | [[Motegi Circuit|Mobility Resort Motegi]]
+| rowspan="2" | [[Motegi, Tochigi|Motegi]], [[Tochigi Prefecture|Tochigi]]
+| 4 April
+| rowspan="2" | ''Honda N-One Owner's Cup''<br>''[[2026 All Japan Road Race Championship|All Japan Road Race Championship]]''
+| rowspan="13" |{{location map+|Japan|float=right|width=400|caption=|places=
+{{location map~ |Japan |lat=35.37 |long=138.92 |label='''[[Fuji Speedway|Fuji]]''' |position=right }}
+{{location map~ |Japan |lat=34.84 |long=136.54 |label='''[[Suzuka Circuit|Suzuka]]''' |position=bottom }}
+{{location map~ |Japan |lat=38.13 |long=140.77 |label='''[[Sportsland Sugo|Sugo]]''' |position=right }}
+{{location map~ |Japan |lat=33.03 |long=130.97 |label='''[[Autopolis]]''' |position=bottom }}
+{{location map~ |Japan |lat=36.53 |long=140.22 |label='''[[Mobility Resort Motegi|Motegi]]''' |position=right }}}}
+|-
+! 2
+| 5 April
+|-
+! –{{Efn|Race postponed and moved to the first Fuji weekend due to adverse weather conditions.}}
+| [[Autopolis]]
+| [[Hita, Oita|Hita]], [[Oita Prefecture|Oita]]
+| 25 April
+| ''[[2026 Super Formula Lights|Super Formula Lights]]''<br>''Honda N-One Owner's Cup''
+|-
+! 4
+| rowspan="2" | [[Suzuka Circuit|Suzuka International Racing Course]]
+| rowspan="2" | [[Suzuka, Mie|Suzuka]], [[Mie Prefecture|Mie]]
+| 23 May
+| rowspan="2" | ''[[2026 Super Formula Lights|Super Formula Lights]]''<br>''[[2026 Formula Regional Japanese Championship|Formula Regional Japanese Championship]]''
+|-
+! 5
+| 24 May
+|-
+! 6
+| rowspan="3" | [[Fuji Speedway]]
+| rowspan="3" | [[Oyama, Shizuoka|Oyama]], [[Shizuoka Prefecture|Shizuoka]]
+| 18 July
+| rowspan="3" | ''[[2026 Porsche Carrera Cup Japan|Porsche Carrera Cup Japan]]''<br>''[[2026 Kyojo Cup season|Kyojo Cup]]''
+|-
+! 3{{Efn|Rescheduled Autopolis race|name=AutopolisRescheduled}}
+| rowspan="2" |19 July
+|-
+! 7
+|-
+! 8
+| [[Sportsland SUGO]]
+| [[Shibata, Miyagi|Shibata]], [[Miyagi Prefecture|Miyagi]]
+| 9 August
+| ''[[2026 Porsche Carrera Cup Japan|Porsche Carrera Cup Japan]]''<br>''Honda N-One Owner's Cup''
+|-
+! 9
+| rowspan="2" | [[Fuji Speedway]]
+| rowspan="2" | [[Oyama, Shizuoka|Oyama]], [[Shizuoka Prefecture|Shizuoka]]
+| 10 October
+| rowspan="2" | ''[[2026 Formula Regional Japanese Championship|Formula Regional Japanese Championship]]''<br>''[[2026 Kyojo Cup season|Kyojo Cup]]''
+|-
+! 10
+| 11 October
+|-
+! 11
+| rowspan="2" | [[Suzuka Circuit|Suzuka International Racing Course]]
+| rowspan="2" | [[Suzuka, Mie|Suzuka]], [[Mie Prefecture|Mie]]
+| 21 November
+| rowspan="2" | ''Toyota Gazoo Racing Yaris Cup - Kansai''
+|-
+! 12
+| 22 November
+|}
+
+===Calendar changes===
+* The first Suzuka race moved from March to May, with Motegi holding the season opener instead.<ref>{{Cite web |title=2026 年全日本レース選手権カレンダー一覧|url=https://motorsports.jaf.or.jp/-/media/1/3375/3379/3402/3404/4350/20251114_01.pdf|website=[[Japan Automobile Federation]]}}</ref>
+* Race three, originally scheduled to be held at Autopolis, was postponed to the first Fuji weekend after being called off due to adverse weather conditions.<ref>{{Cite web |title=2026年 第3戦九州大会 決勝 天候悪化により決勝レースは中止に｜SUPER FORMULA 公式WEBサイト |url=https://superformula.net/sf3/release/26754/ |access-date=2026-05-06 |website=スーパーフォーミュラ｜SUPER FORMULA 公式WEBサイト |language=ja}}</ref>
+
+== Race results ==
+{| class="wikitable" style="font-size:85%"
+!Round
+! Circuit
+! Pole Position
+! Fastest Lap
+! Winning Driver
+! Winning Team
+|-
+! 1
+| rowspan="2" | [[Motegi Circuit|Mobility Resort Motegi]]
+| {{flagicon|JPN}} [[Ayumu Iwasa]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]]
+|-
+! 2
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[Sena Sakaguchi]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]]
+|-
+! 4
+| rowspan="2" | [[Suzuka Circuit|Suzuka International Racing Course]]
+| {{flagicon|JPN}} [[Ayumu Iwasa]]
+| {{flagicon|JPN}} [[Sho Tsuboi]]
+| {{flagicon|ARG}} [[Sacha Fenestraz]]
+| {{flagicon|JPN}} [[Kowa (company)|Vantelin]] [[TOM'S|Team TOM'S]]
+|-
+! 5
+| {{flagicon|JPN}} [[Nirei Fukuzumi]]
+| {{flagicon|JPN}} [[Kamui Kobayashi]]
+| {{flagicon|JPN}} [[Nirei Fukuzumi]]
+| {{flagicon|JPN}} [[NTT Docomo Business]] [[ROOKIE Racing|Rookie]]
+|-
+! 6
+| rowspan="3" | [[Fuji Speedway]]
+| {{flagicon|GBR}} [[Zak O'Sullivan]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]]
+|-
+! 3{{Efn|name=AutopolisRescheduled}}
+| {{flagicon|JPN}} [[Ayumu Iwasa]]{{Efn|Race three, postponed to the first Fuji round in July, had its grid formed according to the results of the qualifying session held at Autopolis on race three's original date. [[Ayumu Iwasa]] will start the race from pole position.}}
+| {{Flagicon|BRA}} [[Igor Omura Fraga]]
+| {{Flagicon|BRA}} [[Igor Omura Fraga]]
+| {{flagicon|JPN}} [[PONOS|Ponos]] [[Nakajima Racing]]
+|-
+! 7
+| {{flagicon|JPN}} [[Tomoki Nojiri]]
+| {{flagicon|JPN}} [[Tadasuke Makino]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]]
+|-
+! 8
+| [[Sportsland SUGO]]
+| {{flagicon|JPN}} [[Tomoki Nojiri]]
+| {{Flagicon|BRA}} [[Igor Omura Fraga]]
+| {{flagicon|JPN}} [[Nirei Fukuzumi]]
+| {{flagicon|JPN}} [[NTT Docomo Business]] [[ROOKIE Racing|Rookie]]
+|-
+! 9
+| rowspan="2" | [[Fuji Speedway]]
+| {{Flagicon|BRA}} [[Igor Omura Fraga]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{Flagicon|BRA}} [[Igor Omura Fraga]]
+| {{flagicon|JPN}} [[PONOS|Ponos]] [[Nakajima Racing]]
+|-
+! 10
+| {{Flagicon|BRA}} [[Igor Omura Fraga]]
+| {{flagicon|JPN}} [[Kamui Kobayashi]]
+| {{flagicon|JPN}} [[Ayumu Iwasa]]
+| {{flagicon|JPN}} [[Autobacs]] [[Team Mugen]]
+|-
+! 11
+| rowspan="2" | [[Suzuka Circuit|Suzuka International Racing Course]]
+| {{flagicon|JPN}} [[Ayumu Iwasa]]
+| {{flagicon|JPN}} [[Ukyo Sasahara]]
+| {{flagicon|JPN}} [[Ayumu Iwasa]]
+| {{flagicon|JPN}} [[Autobacs]] [[Team Mugen]]
+|-
+! 12
+| {{flagicon|JPN}} [[Tomoki Nojiri]]
+| {{flagicon|JPN}} [[Kakunoshin Ohta]]
+| {{flagicon|JPN}} [[Tomoki Nojiri]]
+| {{flagicon|JPN}} [[Autobacs]] [[Team Mugen]]
+|}
+
+== Season report ==
+
+=== First half ===
+For the first time since 2020, the season opener was held at [[Motegi Circuit|Mobility Resort Motegi]], and reigning champion [[Ayumu Iwasa]] took pole position for [[Team Mugen]] ahead of [[Dandelion Racing|Team Dandelion]]'s [[Kakunoshin Ohta]].<ref>{{Cite web |last=du Manoir |first=Louise |date=2026-04-04 |title=Qualifying – Motegi: Ayumu Iwasa sets the pace from the start |url=https://www.autohebdof1.com/actualites/monoplace/autres-monoplace/super-formula/qualifications-motegi-ayumu-iwasa-en-patron.html |access-date=2026-04-10 |website=AutoHebdo}}</ref> The first race of the season, held in very wet conditions, was red-flagged because of rain after three laps under the safety car. An hour later, it was restarted with twelve more laps under the safety car. The race went green on lap 16, before a crash forced another safety car right away. That was withdrawn on lap 20, and Ohta made a crucial move past Iwasa to take the lead before the race's time window ended after 23 laps were completed. Ohta thereby secured victory, albeit with only half points awarded, with Iwasa second and [[Ren Sato (racing driver)|Ren Sato]] heading a [[Nakajima Racing]] 3–4 after his teammate [[Igor Fraga]] overtook [[Yuto Nomura]] of [[B-Max Racing Team|B-Max]] during the brief green flag period.<ref>{{Cite web |last= |date=2026-04-04 |title=Motegi Super Formula kicks off with Kakunoshin Ohta's victory |url=https://formularapida.net/en/motegi-super-formula-kicks-off-with-kakunoshin-ohtas-victory/ |access-date=2026-04-10 |website=FormulaRapida.net |language=en-US}}</ref><ref>{{Cite web |last=Klein |first=Jamie |date=2026-04-06 |title=Super Formula Motegi: Kakunoshin Ohta wins wet season opener |url=https://www.motorsport.com/super-formula/news/super-formula-motegi-kakunoshin-ohta-wins-wet-season-opener/10810816/ |access-date=2026-04-10 |website=[[motorsport.com]]}}</ref>
+
+Ohta continued his strong form in qualifying for the second race by taking pole position, while [[Toshiki Oyu]] of [[Inging Motorsport|Inging]] took second.<ref>{{Cite web |last=du Manoir |first=Louise |date=2026-04-05 |title=Qualifying Race 2 – Motegi: Kakunoshin Ohta confirms his form, rookies struggle |url=https://www.autohebdof1.com/news/car/other-single-seaters/great-formula/Qualifying-Race-2%3A-Motegi-Kakunoshin-Ohta-confirms-his-dominance%3B-rookies-struggle.html |access-date=2026-04-13 |website=AutoHebdo}}</ref> Oyu's teammate [[Sena Sakaguchi]] jumped from fifth to third at the start of the race, before an early safety car was called after an off for [[TGMGP]]'s [[Rikuto Kobayashi]]. Oyu pitted on lap ten, with Sakaguchi and Ohta staying out for longer to capitalize on clean air. Both drivers were able to overcut Oyu, with Sakaguchi waiting until lap 25 to make his stop. He used his fresher tyres to close up to Ohta, but was unable to make a move for the lead. Ohta won the race to start the season with a double victory, while Oyu lost out even more when his tyres degraded. [[Nirei Fukuzumi]], who stopped on lap 29, also overcut him to secure his [[ROOKIE Racing|Rookie Racing]] team's first-ever Super Formula podium in the team's seven-year competition history in third place.<ref>{{Cite web |last=Klein |first=Jamie |date=2026-04-05 |title=Super Formula Motegi: Ohta scores back-to-back wins |url=https://www.msn.com/en-my/news/other/super-formula-motegi-ohta-scores-back-to-back-wins/ar-AA20aNfM |access-date=2026-04-13 |website=[[MSN]]}}</ref><ref>{{Cite web |last=du Manoir |first=Louise |date=2026-04-05 |title=Race 2 – Motegi: Kakunoshin Ohta scores a double, Luke Browning impresses |url=https://www.autohebdof1.com/news/car/other-single-seaters/great-formula/Race-2%3A-Motegi-Kakunoshin-Ohta-scores-a-double-victory%3B-Luke-Browning-impresses.html |access-date=2026-04-13 |website=AutoHebdo}}</ref>
+
+The round at [[Autopolis]] was called off and postponed due to heavy rain, so the next pair of races was held at [[Suzuka Circuit|Suzuka]].<ref>{{Cite web |last=Suresh |first=Tarun |date=2026-04-26 |title=Super Formula's Autopolis round cancelled due to heavy rain and fog |url=https://www.dive-bomb.com/article/super-formula-s-autopolis-round-cancelled-due-to-heavy-rain-and-fog |access-date=2026-06-15 |website=DIVEBOMB Motorsport |language=en}}</ref> Iwasa claimed pole position for the first race ahead of his teammate [[Tomoki Nojiri]].<ref>{{Cite web |date=2026-05-24 |title=Iwasa takes second straight pole, with Nojiri and Nomura in top three |url=https://honda.racing/super-formula/post/sf-2026-rd04-qualifying |access-date=2026-06-15 |website=[[Honda Racing Corporation|Honda Racing]] |language=en-US}}</ref> He led the opening part until a heavy crash for [[KCMG (auto racing team)|KCMG]]'s [[Seita Nonaka]] caused a safety car on lap 18. Pitting under yellow saw Iwasa retain the lead ahead of Ohta, but the latter passed him at the restart. Rain then began to fall, and incidents for Fraga and Nojiri caused a second interruption. Many elected to take on wet tires, promoting [[TOM'S]] driver [[Sacha Fenestraz]], who stayed out on slicks, into the lead. That decision would turn out to be the right one as the rain did not intensify. Fenestraz headed [[Delightworks Racing]]'s [[Nobuharu Matsushita]] and teammate [[Sho Tsuboi]] on dry tires as Ohta, the highest finisher on wet tires, took seventh to keep a 20.5-point lead over Iwasa.<ref>{{Cite web |last=Klein |first=Jamie |date=2026-05-23 |title=Super Formula Suzuka: Sacha Fenestraz wins hectic opening race |url=https://www.motorsport.com/super-formula/news/super-formula-suzuka-sacha-fenestraz-wins-hectic-opening-race/10823278/ |access-date=2026-06-15 |website=[[motorsport.com]] |language=en}}</ref>
+
+Fukuzumi claimed his team's maiden series pole position, and his first since 2024, in qualifying for the second race.<ref>{{Cite web |date=2026-05-24 |title=Iwasa qualifies P2 as Makino and rookie Nomur... |url=https://honda.racing/super-formula/post/sf-2026-rd05-qualifying |access-date=2026-07-06 |website=[[Honda Racing Corporation|Honda Racing]] |language=en-US}}</ref> Iwasa qualified second, but initially dropped behind multiple other cars. Fukuzumi controlled the opening stint until Iwasa made his pit stop on lap 21. Fukuzumi and Ohta followed on lap 22, before Iwasa was able to move back into second place past Ohta as the latter exited the pits. Iwasa then challenged Fukuzumi and passed him for the lead on lap 27, before Fukuzumi got back past him one lap later. Iwasa tried once again two laps later, but Fukuzumi was able to fend him off. That brought Ohta into the fight, and Iwasa had to defend his second place. With Ohta unable to make his way past Iwasa, the top three remained static. Fukuzumi took his and his team's maiden victory by 0.2 seconds as Iwasa shortened Ohta's championship advantage to 14.5 points.<ref>{{Cite web |last=Klein |first=Jamie |date=2026-05-24 |title=Super Formula Suzuka: Nirei Fukuzumi beats Ayumu Iwasa for first win for Rookie Racing |url=https://www.motorsport.com/super-formula/news/super-formula-suzuka-nirei-fukuzumi-beats-ayumu-iwasa-for-first-win-for-rookie-racing/10823743/ |access-date=2026-07-06 |website=[[motorsport.com]] |language=en}}</ref>
+
+Next up was the season's first weekend at [[Fuji Speedway]], where [[Team Impul|Impul]]'s [[Zak O'Sullivan]] mastered the wet conditions in qualifying to take his maiden pole position for the first race.<ref name=":0">{{Cite web |last=Suresh |first=Tarun |date=2026-07-18 |title=Zak O'Sullivan grabs maiden Super Formula pole at Fuji; Nojiri extends pole record for Round 7 |url=https://www.dive-bomb.com/article/zak-o-sullivan-grabs-maiden-super-formula-pole-at-fuji-nojiri-extends-pole-record-for-round-7 |access-date=2026-08-05 |website=DIVEBOMB Motorsport |language=en}}</ref> He led Oyu and [[Kondo Racing|Kondo]]'s [[Luke Browning]] through the first stint, while [[Dandelion Racing|Dandelion]]'s [[Tadasuke Makino]] and Ohta rose up from their lowly qualifying positions. Ohta pitted on lap 20, already in fourth place at that point, and when O'Sullivan pitted on lap 23, Ohta was able to use his warmed up tires to get past him into the lead. O'Sullivan was initially able to stay close to the leader, but then dropped to 1.5 seconds behind as he managed the rest of his race. Ohta took victory after starting 13th, growing his lead over Iwasa to 34.5 points after the latter qualified 22nd and was only able to score one point. Makino stopped on lap 29, but was unable to challenge the top two afterwards and finished third.<ref>{{Cite web |last=Klein |first=Jamie |date=2026-07-21 |title=Super Formula Fuji: Ohta charge denies O’Sullivan maiden win |url=https://www.autosport.com/super-formula/news/super-formula-fuji-kakunoshin-ohta-charge-denies-zak-osullivan-maiden-win/10839704/ |access-date=2026-08-05 |website=www.autosport.com |language=en}}</ref>
+
+Fuji then hosted a shortened race to make up for the cancelled Autopolis round. That race used the qualifying results from Autopolis, placing Iwasa on pole position ahead of Ohta. Iwasa had a bad start and was caught up in a four-car incident that led to his retirement at the opening corner. Ohta took over in the lead as Fraga had a great getaway and moved from ninth on the grid to fourth. When the circuit was cleaned up and the race restarted, Ohta was attacked by Sakaguchi and both ran wide in turn one. Fraga capitalized to take the lead and Nojiri moved into second. Sakaguchi then retired with gearbox problems, while Ohta dropped out of contention as he was hit with a ten-second penalty after a mechanic illegally dryed his grid spot ahead of the race. Fraga took victory ahead of Nojiri and Tsuboi, with Ohta taking eight place to slightly grow his points lead again.<ref name=":1">{{Cite web |last=Klein |first=Jamie |date=2026-07-19 |title=Super Formula: Kakunoshin Ohta closes in on title, Igor Fraga takes sprint win |url=https://www.motorsport.com/super-formula/news/super-formula-kakunoshin-ohta-closes-in-on-title-igor-fraga-takes-sprint-win/10840064/ |access-date=2026-08-06 |website=[[motorsport.com]]}}</ref><ref>{{Cite web |last=Greer |first=Jordan |date=2026-07-19 |title=Igor Fraga Wins Again in Super Formula Race at Fuji |url=https://www.gtplanet.net/igor-fraga-wins-second-super-formula-race-at-fuji-20260719/ |access-date=2026-08-06 |website=gtplanet}}</ref>
+
+=== Second half ===
+The weekend at Fuji concluded with round seven of the championship, started on pole position by Nojiri ahead of Makino.<ref name=":0" /> A 45-minute delay and a safety car period preceded the race after Sato's broken gearbox spilled oil on the track. Ohta started third and took the lead in the first four green-flag laps, before Nojiri was the first to pit on lap eleven. Iwasa followed on lap 14 from fourth, which saw the pair cycle to the front once the stops were completed. Ohta waited until lap 26 to make his stop, after which he resumed in third. His much fresher tyres saw him able to close back up to Iwasa, taking second on lap 29 before moving into the lead on lap 30. Nojiri and Iwasa then also dropped off the podium behind Fraga, Makino and Tsuboi. Ohta took his fourth win of the year, which saw him leave Fuji with more than double the points of his nearest challenger Iwasa.<ref name=":1" />
+
+Nojiri doubled up in qualifying at [[Sportsland SUGO]] as he took another pole position, this time ahead of Ohta and Fraga.<ref>{{Cite web |date=2026-08-09 |title=Nojiri takes pole as Honda drivers lock out the top four |url=https://honda.racing/super-formula/post/sf-2026-rd8-qualifying |access-date=2026-09-16 |website=[[Honda Racing Corporation]] |language=en-US}}</ref> Nojiri led Ohta until both made their pitstops, with Fraga electing to extend his stint. On lap 27, just as Fraga had entered the pitlane, two separate incidents caused a safety car interruption. He was able to beat Nojiri and Ohta when exiting the pits as most other drivers took their stops, but Fukuzumi and Iwasa were able to quickly pass the pitlane before the safety car emerged. That handed them a free stop as the field was held up, so Fukuzumi took the lead and Iwasa slotted into second. The top three remained static after the resumption on lap 36, handing Fukuzumi his second win of the year as Fraga, who heavily criticized the race direction afterwards, took third. Ohta took fourth, minimizing the damage to his lead which now stood at 45.5 points.<ref>{{Cite web |last=Klein |first=Jamie |date=2026-08-10 |title=Super Formula Sugo: Igor Fraga livid as safety car gifts Nirei Fukuzumi victory |url=https://www.motorsport.com/super-formula/news/super-formula-sugo-igor-fraga-livid-as-safety-car-gifts-nirei-fukuzumi-victory/10845149/ |access-date=2026-09-16 |website=[[motorsport.com]] |language=en}}</ref>
+
+Fuji hosted another double-header for rounds nine and ten, and Fraga led Ohta and Nomura in qualifying for the first race. He made a clean start from pole position as Nomura dropped to fifth behind O'Sullivan and Nojiri. The pitstop window opened on lap eleven, but the top three stayed out. Ohta was the first to make his stop on lap 20, with Fraga following right behind on lap 21. Ohta had warmed up tires and threatened Fraga's lead, but the Brazilian managed to stay ahead. He then built a two-second gap before Ohta began closing back in during the final stages. The championship leader then suffered a problem with his steering that saw him drop away from contention and allowed O'Sullivan to come through and take second place. Fraga took his first non-sprint race victory to move past Iwasa and up to second in the standings, 48 points behind leader Ohta.<ref>{{Cite web |last=Greer |first=Jordan |date=2026-10-10 |title=Igor Fraga Scores First Super Formula Pole and Full-Race Win at Fuji |url=https://www.gtplanet.net/igor-fraga-scores-first-super-formula-pole-and-full-race-win-at-fuji-20261010/ |access-date=2026-11-05 |website=GTPlanet |language=en-US}}</ref><ref>{{Cite web |last=Duforest |first=Michaël |date=2026-10-10 |title=Fuji - Race 1: Fraga takes the win, Ohta moves closer to the title |url=https://www.autohebdof1.com/news/car/Fuji-Race-1%3A-Fraga-wins--Ohta-closes-in-on-the-title.html |access-date=2026-11-05 |website=AutoHebdo |language=en}}</ref>
+
+Fraga also took pole position for the second race of the weekend, this time ahead of Iwasa and O'Sullivan. He lost out to Iwasa at the start before Ohta also got by him on lap four. Ohta stopped on lap 17, but collided with Oyu, who had stopped earlier and tried undercutting him. That allowed Fraga to get back past him when he stopped a lap later. Ohta aggressively attacked Fraga and caused another collision, this time forcing him into retirement and heavily damaging Fraga's car. Under the ensuing safety car, four cars collided in the pit lane when Fukuzumi was sent out in the path of Browning and the latter had to brake and was rear-ended by two cars. Iwasa retained his lead, while Matsushita and O'Sullivan rose up the order to second and third. O'Sullivan managed to take second late on as Iwasa won to remain in championship contention, 32.5 points behind Ohta.<ref>{{Cite web |last=Klein |first=Jamie |date=2026-10-11 |title=Super Formula Fuji: Ayumu Iwasa wins as Kakunoshin Ohta misses chance to seal title |url=https://www.motorsport.com/super-formula/news/super-formula-fuji-ayumu-iwasa-wins-as-kakunoshin-ohta-misses-chance-to-seal-title/10864177/ |access-date=2026-11-09 |website=[[motorsport.com]] |language=en}}</ref><ref>{{Cite web |last=Suresh |first=Tarun |date=2026-10-11 |title=Iwasa ends Super Formula winless streak after a chaotic race at Fuji |url=https://www.dive-bomb.com/article/iwasa-ends-super-formula-winless-streak-after-a-chaotic-race-at-fuji |access-date=2026-11-09 |website=DIVEBOMB Motorsport |language=en}}</ref>
+
+== Championship standings==
+=== Scoring system ===
+; Race points
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#FFFFBF;" | '''1st''' 
+| style="background:#DFDFDF;" | '''2nd''' 
+| style="background:#FFDF9F;" | '''3rd''' 
+| style="background:#DFFFDF;" | '''4th''' 
+| style="background:#DFFFDF;" | '''5th''' 
+| style="background:#DFFFDF;" | '''6th''' 
+| style="background:#DFFFDF;" | '''7th''' 
+| style="background:#DFFFDF;" | '''8th''' 
+| style="background:#DFFFDF;" | '''9th''' 
+| style="background:#DFFFDF;" | '''10th''' 
+|-
+!Points
+| style="background:#FFFFBF;" |20
+| style="background:#DFDFDF;" |15
+| style="background:#FFDF9F;" |11
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |3
+| style="background:#DFFFDF;" |2
+| style="background:#DFFFDF;" |1
+|}
+The race at Autopolis was postponed to the first Fuji race weekend due to adverse weather conditions. This race, shortened to 25 laps, awarded reduced points:<ref>{{Cite web |date=2026-05-22 |title=2026年 全⽇本スーパーフォーミュラ選⼿権 第3戦 代替開催について |trans-title=Regarding the rescheduled date for Round 3 of the 2026 All Japan Super Formula Championship |url=https://superformula.net/sf3/release/27021/ |access-date=2026-05-22 |website=[[Super Formula]] |language=ja}}</ref>
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#FFFFBF;" | '''1st''' 
+| style="background:#DFDFDF;" | '''2nd''' 
+| style="background:#FFDF9F;" | '''3rd''' 
+| style="background:#DFFFDF;" | '''4th''' 
+| style="background:#DFFFDF;" | '''5th''' 
+| style="background:#DFFFDF;" | '''6th''' 
+| style="background:#DFFFDF;" | '''7th''' 
+| style="background:#DFFFDF;" | '''8th''' 
+| style="background:#DFFFDF;" | '''9th''' 
+|-
+!Points
+| style="background:#FFFFBF;" |12
+| style="background:#DFDFDF;" |9
+| style="background:#FFDF9F;" |7
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |3
+| style="background:#DFFFDF;" |2
+| style="background:#DFFFDF;" |1
+|}
+
+; Qualifying points
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#FFFFBF;" | '''1st''' 
+| style="background:#DFDFDF;" | '''2nd''' 
+| style="background:#FFDF9F;" | '''3rd''' 
+|-
+!Points
+| style="background:#FFFFBF;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#FFDF9F;" |1
+|}
+
+=== Drivers' championship ===
+{|
+| style="vertical-align:top; text-align:center" |
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan="2"| Pos
+! rowspan="2"| Driver
+! colspan="2" | [[Motegi Circuit|MOT]]
+! colspan="2" | [[Suzuka Circuit|SUZ1]]
+! colspan="3" | [[Fuji Speedway|FUJ1]]
+! colspan="1" | [[Sportsland SUGO|SUG]]
+! colspan="2" | [[Fuji Speedway|FUJ2]]
+! colspan="2" | [[Suzuka Circuit|SUZ2]]
+! rowspan="2"| Pts
+|-
+! R1{{Efn|name=Motegi Race1|Less than 75% of the scheduled race distance was completed due to disruptions caused by rain. Therefore, half points were awarded.}}
+! R2
+! R4
+! R5
+! R6
+!R3{{Efn|name=AutopolisRescheduled}}
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+|-
+!1
+|align="left" |{{flagicon|JPN}} [[Kakunoshin Ohta]]
+|style="background:#FFFFBF;" | ''1''<sup>2</sup>
+|style="background:#FFFFBF;" | '''1'''<sup>1</sup>
+|style="background:#DFFFDF;" | 7
+|style="background:#FFDF9F;" | 3
+|style="background:#FFFFBF;" | ''1''
+|style="background:#DFFFDF;" | 8<sup>2</sup>
+|style="background:#FFFFBF;" | 1<sup>3</sup>
+|style="background:#DFFFDF;" | 4<sup>2</sup>
+|style="background:#DFDFDF;" | ''2''<sup>2</sup>
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFDFDF;" | 2<sup>3</sup>
+|style="background:#DFDFDF;" | ''2''
+!153
+|-
+!2
+|align="left" |{{flagicon|JPN}} [[Ayumu Iwasa]]
+|style="background:#DFDFDF;" | '''2'''<sup>1</sup>
+|style="background:#DFFFDF;" | 8<sup>3</sup>
+|style="background:#CFCFFF;" | '''13'''<sup>1</sup>
+|style="background:#DFDFDF;" | 2<sup>2</sup>
+|style="background:#DFFFDF;" | 10
+|style="background:#EFCFFF;" | '''Ret'''<sup>1</sup>
+|style="background:#DFFFDF;" | 5
+|style="background:#DFDFDF;" | 2
+|style="background:#DFFFDF;" | 4
+|style="background:#FFFFBF;" | 1<sup>2</sup>
+|style="background:#FFFFBF;" | '''1'''<sup>1</sup>
+|style="background:#FFDF9F;" | 3<sup>3</sup>
+!124.5
+|-
+!3
+|align="left" |{{flagicon|BRA}} [[Igor Omura Fraga]]
+|style="background:#DFFFDF;" | 4
+|style="background:#CFCFFF;" | 16
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 8
+|style="background:#DFFFDF;" | 6
+|style="background:#FFFFBF;" | ''1''
+|style="background:#DFDFDF;" | 2
+|style="background:#FFDF9F;" | ''3''<sup>3</sup>
+|style="background:#FFFFBF;" | '''1'''<sup>1</sup>
+|style="background:#CFCFFF;" | '''15'''<sup>1</sup>
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 14
+!79
+|-
+!4
+|align="left" |{{flagicon|JPN}} [[Nirei Fukuzumi]]
+|style="background:#CFCFFF;" | 19
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 10
+|style="background:#FFFFBF;" | '''1'''<sup>1</sup>
+|style="background:#CFCFFF;" | 23
+|style="background:#CFCFFF;" | 19
+|style="background:#DFFFDF;" | 8
+|style="background:#FFFFBF;" | 1
+|style="background:#DFFFDF;" | 6
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 4<sup>2</sup>
+!73
+|-
+!5
+|align="left" |{{flagicon|JPN}} [[Tomoki Nojiri]]
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 18
+|style="background:#EFCFFF;" | Ret<sup>2</sup>
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 24
+|style="background:#DFDFDF;" | 2<sup>3</sup>
+|style="background:#DFFFDF;" | '''6'''<sup>1</sup>
+|style="background:#DFFFDF;" | '''5'''<sup>1</sup>
+|style="background:#CFCFFF;" | 15
+|style="background:#DFFFDF;" | 7
+|style="background:#FFDF9F;" | 3<sup>2</sup>
+|style="background:#FFFFBF;" | '''1'''<sup>1</sup>
+!70.5
+|-
+!6
+|align="left" |{{flagicon|JPN}} [[Tadasuke Makino]]
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 11
+|style="background:#DFFFDF;" | 6<sup>3</sup>
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 4
+|style="background:#FFDF9F;" | ''3''<sup>2</sup>
+|style="background:#DFFFDF;" | 6
+|style="background:#CFCFFF;" | 11
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 5
+!60
+|-
+!7
+|align="left" |{{flagicon|GBR}} [[Zak O'Sullivan]]
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 20
+|style="background:#DFDFDF;" | '''2'''<sup>1</sup>
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 15
+|style="background:#DFFFDF;" | 9
+|style="background:#FFDF9F;" | 3
+|style="background:#DFDFDF;" | 2<sup>3</sup>
+|
+|
+!54
+|-
+!8
+|align="left" |{{flagicon|JPN}} [[Toshiki Oyu]]
+|style="background:#CFCFFF;" | 14
+|style="background:#DFFFDF;" | 5<sup>2</sup>
+|style="background:#DFFFDF;" | 6
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 4<sup>2</sup>
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 7
+|style="background:#CFCFFF;" | 15
+|style="background:#DFFFDF;" | 7
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 9
+!50
+|-
+!9
+|align="left" |{{flagicon|ARG}} [[Sacha Fenestraz]]
+|style="background:#DFFFDF;" | 6
+|style="background:#EFCFFF;" | Ret
+|style="background:#FFFFBF;" | 1
+|style="background:#DFFFDF;" | 7
+|style="background:#CFCFFF;" | 11
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 5
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 20
+!43.5
+|-
+!10
+|align="left" |{{flagicon|JPN}} [[Sho Tsuboi]]
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 14
+|style="background:#FFDF9F;" | ''3''
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 15
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 7
+|style="background:#DFFFDF;" | 5
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 19
+!43
+|-
+!11
+|align="left" |{{flagicon|JPN}} [[Sena Sakaguchi]]
+|style="background:#CFCFFF;" | 12
+|style="background:#DFDFDF;" | ''2''
+|style="background:#CFCFFF;" | 12
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 7
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 11
+|style="background:#EFCFFF;" | Ret
+|style="background:#FFFFFF;" | WD
+|style="background:#FFFFFF;" | WD
+|style="background:#DFFFDF;" | 10
+|style="background:#DFFFDF;" | 8
+!31
+|-
+!12
+|align="left" nowrap|{{flagicon|JPN}} [[Nobuharu Matsushita]]
+|style="background:#CFCFFF;" | 16
+|style="background:#DFFFDF;" | 10
+|style="background:#DFDFDF;" | 2
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 19
+|style="background:#FFDF9F;" | 3
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+!27
+|-
+!13
+|align="left" |{{flagicon|GBR}} [[Luke Browning]]
+|style="background:#CFCFFF;" | 20
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 4
+|style="background:#CFCFFF;" | 14
+|style="background:#DFFFDF;" | 8<sup>3</sup>
+|style="background:#CFCFFF;" | 10
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 14
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 14
+|style="background:#DFFFDF;" | 7
+!24
+|-
+!14
+|align="left" |{{flagicon|JPN}} [[Kamui Kobayashi]]
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | ''10''
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 12
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 12
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | ''14''
+|style="background:#DFFFDF;" | 5
+|style="background:#DFFFDF;" | 6
+!16
+|-
+!15
+|align="left" |{{flagicon|JPN}} [[Syun Koide]]
+|style="background:#DFFFDF;" | 5
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 18
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 23
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 7
+|style="background:#EFCFFF;" | Ret
+!15
+|-
+!16
+|align="left" |{{flagicon|JPN}} [[Ren Sato (racing driver)|Ren Sato]]
+|style="background:#FFDF9F;" | 3<sup>3</sup>
+|style="background:#CFCFFF;" | 11
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 9
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 10
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 12
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 10
+!12.5
+|-
+!17
+|align="left" |{{flagicon|AUT}} [[Charlie Wurz]]
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 20
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 22
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 18
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 13
+!9
+|-
+!18
+|align="left" |{{flagicon|JPN}} [[Rikuto Kobayashi]]
+|style="background:#CFCFFF;" | 18
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 23
+|style="background:#CFCFFF;" | 19
+|style="background:#DFFFDF;" | 7
+|style="background:#CFCFFF;" | 20
+|style="background:#CFCFFF;" | 21
+|style="background:#DFFFDF;" | 8
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 17
+!6
+|-
+!19
+|align="left" |{{flagicon|JPN}} [[Yuto Nomura]]
+|style="background:#DFFFDF;" | 7
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 15<sup>3</sup>
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 20
+|style="background:#EFCFFF;" | Ret<sup>3</sup>
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 12
+!6
+|-
+!20
+|align="left" |{{flagicon|JPN}} [[Kenta Yamashita]]
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 7
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 12
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 11
+!5
+|-
+!21
+|align="left" |{{flagicon|CZE}} [[Roman Staněk]]
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 19
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 15
+!4.5
+|-
+!22
+|align="left" |{{flagicon|FRA}} [[Giuliano Alesi]]
+|
+|
+|
+|
+|style="background:#CFCFFF;" | 18
+|
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 19
+|style="background:#CFCFFF;" | 16
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 19
+|style="background:#CFCFFF;" | 16
+!2
+|-
+!23
+|align="left" |{{flagicon|JPN}} [[Juju Noda|"Juju"]]
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 22
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 22
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | NC
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 22
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 21
+!0
+|-
+!24
+|align="left" |{{flagicon|JPN}} [[Kazuhisa Urabe]]
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 16
+|
+|
+!0
+|-
+!25
+|align="left" |{{flagicon|JPN}} [[Seita Nonaka]]
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 19
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 19
+|
+|style="background:#CFCFFF;" | 18
+|
+|
+|
+|
+|
+|
+!0
+|-
+!26
+|align="left" |{{flagicon|JPN}} [[Ukyo Sasahara]]
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 21
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 20
+|style="background:#CFCFFF;" | 20
+|style="background:#CFCFFF;" | 21
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 20
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | ''20''
+|style="background:#CFCFFF;" | 18
+!0
+|-
+!—
+| align="left" |{{flagicon|JPN}} [[Tokiya Suzuki]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+!0
+|-
+! rowspan="2"| Pos
+! rowspan="2"| Driver
+! R1{{Efn|name=Motegi Race1|Less than 75% of the scheduled race distance was completed due to disruptions caused by rain. Therefore, half points were awarded.}}
+! R2
+! R4
+! R5
+! R6
+!R3{{Efn|name=AutopolisRescheduled}}
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! rowspan="2"| Pts
+|-
+! colspan="2" | [[Mobility Resort Motegi|MOT]]
+! colspan="2" | [[Suzuka International Racing Course|SUZ1]]
+! colspan="3" | [[Fuji Speedway|FUJ1]]
+! colspan="1" | [[Sportsland SUGO|SUG]]
+! colspan="2" | [[Fuji Speedway|FUJ2]]
+! colspan="2" | [[Suzuka International Racing Course|SUZ2]]
+|-
+|}
+| style="vertical-align:top;" |{{F1 driver results legend 4}}
+|}
+
+=== Teams' championship ===
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan="2"| Pos
+! rowspan="2"| Driver
+! colspan="2" | [[Mobility Resort Motegi|MOT]]
+! colspan="2" | [[Suzuka International Racing Course|SUZ1]]
+! colspan="3" | [[Fuji Speedway|FUJ1]]
+! colspan="1" | [[Sportsland SUGO|SUG]]
+! colspan="2" | [[Fuji Speedway|FUJ2]]
+! colspan="2" | [[Suzuka International Racing Course|SUZ2]]
+! rowspan="2"| Pts
+|-
+! R1{{Efn|name=Motegi Race1|Less than 75% of the scheduled race distance was completed due to disruptions caused by rain. Therefore, half points were awarded.}}
+! R2
+! R4
+! R5
+! R6
+!R3{{Efn|name=AutopolisRescheduled}}
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+|-
+!rowspan="2" | 1
+|align="left" rowspan="2" |{{flagicon|JPN}} [[NTT Docomo|Docomo]] [[Dandelion Racing|Team Dandelion Racing]]
+|style="background:#FFFFBF;" | 1
+|style="background:#FFFFBF;" | 1
+|style="background:#DFFFDF;" | 7
+|style="background:#FFDF9F;" | 3
+|style="background:#FFFFBF;" | 1
+|style="background:#DFFFDF;" | 4
+|style="background:#FFFFBF;" | 1
+|style="background:#DFFFDF;" | 4
+|style="background:#DFDFDF;" | 2
+|style="background:#DFFFDF;" | 6
+|style="background:#DFDFDF;" | 2
+|style="background:#DFDFDF;" | 2
+!rowspan="2" | 197
+|-
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 11
+|style="background:#DFFFDF;" | 6
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 8
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 6
+|style="background:#CFCFFF;" | 11
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 5
+|-
+!rowspan="2"| 2
+|align="left" rowspan="2"|{{flagicon|JPN}} [[Team Mugen]] [[Autobacs]]
+|style="background:#DFDFDF;" | 2
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 13
+|style="background:#DFDFDF;" | 2
+|style="background:#DFFFDF;" | 10
+|style="background:#DFDFDF;" | 2
+|style="background:#DFFFDF;" | 5
+|style="background:#DFDFDF;" | 2
+|style="background:#DFFFDF;" | 4
+|style="background:#FFFFBF;" | 1
+|style="background:#FFFFBF;" | 1
+|style="background:#FFFFBF;" | 1
+!rowspan="2"| 163
+|-
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 18
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 24
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 15
+|style="background:#DFFFDF;" | 7
+|style="background:#FFDF9F;" | 3
+|style="background:#FFDF9F;" | 3
+|-
+!rowspan="2" | 3
+|align="left" rowspan="2" |{{flagicon|JPN}} [[Kowa (company)|Vantelin]] [[TOM'S|Team TOM'S]]
+|style="background:#DFFFDF;" | 6
+|style="background:#CFCFFF;" | 14
+|style="background:#FFFFBF;" | 1
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 11
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 7
+|style="background:#DFFFDF;" | 5
+|style="background:#DFFFDF;" | 5
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 19
+!rowspan="2" | 86.5
+|-
+|style="background:#DFFFDF;" | 9
+|style="background:#EFCFFF;" | Ret
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 7
+|style="background:#CFCFFF;" | 15
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 13
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 20
+|-
+!rowspan="2" | 4
+|align="left" rowspan="2" |{{flagicon|JPN}} [[PONOS|Ponos]] [[Nakajima Racing]]
+|style="background:#FFDF9F;" | 3
+|style="background:#CFCFFF;" | 11
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 8
+|style="background:#DFFFDF;" | 6
+|style="background:#FFFFBF;" | 1
+|style="background:#DFDFDF;" | 2
+|style="background:#FFDF9F;" | 3
+|style="background:#FFFFBF;" | 1
+|style="background:#CFCFFF;" | 12
+|style="background:#DFFFDF;" | 9
+|style="background:#DFFFDF;" | 10
+!rowspan="2" | 83.5
+|-
+|style="background:#DFFFDF;" | 4
+|style="background:#CFCFFF;" | 16
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 9
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 10
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 15
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 14
+|-
+!rowspan="2" | 5
+|align="left" rowspan="2" |{{flagicon|JPN}} Sanki Vertex Partners [[Cerumo]]・[[Inging Motorsport|Inging]]
+|style="background:#CFCFFF;" | 12
+|style="background:#DFDFDF;" | 2
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 7
+|style="background:#CFCFFF;" | 15
+|style="background:#DFFFDF;" | 7
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 8
+!rowspan="2" | 77
+|-
+|style="background:#CFCFFF;" | 14
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 7
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 11
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 16
+|style="background:#DFFFDF;" | 10
+|style="background:#DFFFDF;" | 9
+|-
+!6
+|align="left" |{{flagicon|JPN}} [[NTT Docomo Business]] [[ROOKIE Racing|Rookie]]
+|style="background:#CFCFFF;" | 19
+|style="background:#FFDF9F;" | 3
+|style="background:#DFFFDF;" | 10
+|style="background:#FFFFBF;" | 1
+|style="background:#CFCFFF;" | 23
+|style="background:#CFCFFF;" | 19
+|style="background:#DFFFDF;" | 8
+|style="background:#FFFFBF;" | 1
+|style="background:#DFFFDF;" | 6
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 4
+!68
+|-
+!7
+|align="left" |{{flagicon|JPN}} [[Team Impul]]
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 6
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 20
+|style="background:#DFDFDF;" | 2
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 15
+|style="background:#DFFFDF;" | 9
+|style="background:#FFDF9F;" | 3
+|style="background:#DFDFDF;" | 2
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+!50
+|-
+!8
+|align="left" |{{flagicon|JPN}} [[Delightworks Racing]]
+|style="background:#CFCFFF;" | 16
+|style="background:#DFFFDF;" | 10
+|style="background:#DFDFDF;" | 2
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 19
+|style="background:#FFDF9F;" | 3
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+!27
+|-
+!rowspan="2"| 9
+|align="left" rowspan="2"|{{flagicon|JPN}} Realize [[Kondo Racing]]
+|style="background:#CFCFFF;" | 20
+|style="background:#DFFFDF;" | 4
+|style="background:#DFFFDF;" | 4
+|style="background:#CFCFFF;" | 14
+|style="background:#DFFFDF;" | 8
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 14
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 14
+|style="background:#DFFFDF;" | 7
+!rowspan="2"| 23
+|-
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 21
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 20
+|style="background:#CFCFFF;" | 20
+|style="background:#CFCFFF;" | 21
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 20
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 20
+|style="background:#CFCFFF;" | 18
+|-
+!rowspan="2" | 10
+|align="left" rowspan="2" |{{flagicon|JPN}} [[KDDI]] [[TGMGP]] [[TGR-DC]]
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 16
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 12
+|style="background:#DFFFDF;" | 7
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 12
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 14
+|style="background:#DFFFDF;" | 5
+|style="background:#DFFFDF;" | 6
+!rowspan="2" | 22
+|-
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 23
+|style="background:#CFCFFF;" | 19
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 20
+|style="background:#CFCFFF;" | 21
+|style="background:#DFFFDF;" | 9
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 17
+|-
+!11
+|align="left" |{{flagicon|JPN}} [[ThreeBond Racing]]
+|style="background:#DFFFDF;" | 5
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 18
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 23
+|style="background:#EFCFFF;" | Ret
+|style="background:#DFFFDF;" | 7
+|style="background:#EFCFFF;" | Ret
+!15
+|-
+!12
+|align="left" |{{flagicon|JPN}} [[Team Goh]]
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 20
+|style="background:#DFFFDF;" | 5
+|style="background:#CFCFFF;" | 22
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 18
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 12
+|style="background:#CFCFFF;" | 13
+!9
+|-
+!rowspan="2" | 13
+|align="left" rowspan="2" |{{flagicon|HKG}} [[KC Motorgroup|KCMG]]
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 7
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 12
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 11
+|style="background:#CFCFFF;" | 11
+!rowspan="2" | 7
+|-
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 19
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 19
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 18
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 19
+|style="background:#CFCFFF;" | 16
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 19
+|style="background:#CFCFFF;" | 16
+|-
+!14
+|align="left" |{{flagicon|JPN}} Navikuru Buzz [[Kondo Racing|MK Racing]]
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 8
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 16
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 19
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 17
+|style="background:#DFFFDF;" | 10
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 16
+!4.5
+|-
+!15
+|align="left" |{{flagicon|JPN}} San-Ei Gen with [[B-Max Racing Team|B-Max]]
+|style="background:#DFFFDF;" | 7
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 15
+|style="background:#CFCFFF;" | 13
+|style="background:#DFFFDF;" | 9
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 20
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 12
+!4
+|-
+!16
+|align="left" |{{flagicon|JPN}} [[Hazama Ando]] [[Hideki Noda|Triple Tree Racing]]
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | 22
+|style="background:#CFCFFF;" | 14
+|style="background:#CFCFFF;" | 21
+|style="background:#CFCFFF;" | 22
+|style="background:#EFCFFF;" | Ret
+|style="background:#CFCFFF;" | NC
+|style="background:#CFCFFF;" | 17
+|style="background:#CFCFFF;" | 22
+|style="background:#CFCFFF;" | 13
+|style="background:#CFCFFF;" | 18
+|style="background:#CFCFFF;" | 21
+!0
+|-
+! rowspan="2"| Pos
+! rowspan="2"| Driver
+! R1{{Efn|name=Motegi Race1|Less than 75% of the scheduled race distance was completed due to disruptions caused by rain. Therefore, half points were awarded.}}
+! R2
+! R4
+! R5
+! R6
+!R3{{Efn|name=AutopolisRescheduled}}
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! rowspan="2"| Pts
+|-
+! colspan="2" | [[Motegi Circuit|MOT]]
+! colspan="2" | [[Suzuka Circuit|SUZ1]]
+! colspan="3" | [[Fuji Speedway|FUJ1]]
+! colspan="1" | [[Sportsland SUGO|SUG]]
+! colspan="2" | [[Fuji Speedway|FUJ2]]
+! colspan="2" | [[Suzuka Circuit|SUZ2]]
+|}
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://superformula.net/sf3/?lang=ja Super Formula official website] 
+
+{{Formula Nippon years}}
+
+[[Category:Super Formula|2026]]
+[[Category:2026 in formula racing|Super Formula]]
+[[Category:2026 in Japanese motorsport|Super Formula]]

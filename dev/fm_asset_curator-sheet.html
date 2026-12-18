@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand logo contact sheet</title>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<style>
+  html, body { margin: 0; background: #2a2b31; color: #e8e8ee; font: 11px/1.25 system-ui, sans-serif; }
+  #head { height: 26px; display: flex; align-items: center; gap: 14px; padding: 0 8px; background: #111; position: sticky; top: 0; z-index: 2; }
+  #head b { font-size: 12px; }
+  .row { height: 134px; box-sizing: border-box; display: grid; grid-template-columns: 128px 1fr; border-bottom: 1px solid #555; overflow: hidden; }
+  .lab { padding: 6px 6px; overflow: hidden; }
+  .lab b { font-size: 13px; display: block; word-break: break-all; }
+  .lab i { font-style: normal; color: #ffb454; display: block; }
+  .lab span { color: #a9abb8; display: block; }
+  .lines { display: grid; grid-template-rows: 54px 34px 44px; }
+  .line { display: flex; }
+  .cell { width: 126px; height: 100%; display: flex; align-items: center; justify-content: center; box-sizing: border-box; border-right: 1px solid rgba(128,128,128,.25); flex: none; position: relative; }
+  .cell img { display: block; }
+  .car img { max-width: 120px; max-height: 46px; width: auto; height: auto; }
+  .car img.fit { width: 120px; }
+  .ui img { height: 24px; width: auto; max-width: 120px; object-fit: contain; }
+  .pick { width: 126px; }
+  .pick img { max-width: 104px; max-height: 30px; }
+  .pick .plate { padding: 3px 6px; border-radius: 3px; display: flex; }
+  .pick small, .cell small { position: absolute; left: 2px; bottom: 0; font-size: 8px; opacity: .6; color: #888; mix-blend-mode: difference; }
+  .bg-dark { background: #15151e; } .bg-light { background: #ffffff; }
+</style>
+</head>
+<body>
+<div id="head"><b>Brand logo contact sheet</b><span id="info"></span><span>Line 1: car size (120 px wide). Line 2: UI size (24 px high). Columns: colour, white, black on dark, on light, on team colour. Line 3: brandLogo() on eight paints, then brandMark() on dark and light.</span></div>
+<div id="rows"></div>
+<script type="module">
+import { BRAND_LOGO, brandLogo, brandMark } from '../js/data/brand-assets.js';
+import { resolveAsset } from '../js/data/assets.js';
+const qs = new URLSearchParams(location.search);
+const MIDS = ['#e10600', '#ff8000', '#00a19b', '#1868db', '#229971', '#ff87bc', '#52e252', '#6692ff', '#3671c6'];
+const PAINTS = ['#15151e', '#ffffff', '#e10600', '#ff8000', '#00352f', '#1868db', '#c4c8cc', '#0b1f4b'];
+let ids = Object.keys(BRAND_LOGO);
+if (qs.get('ids')) ids = qs.get('ids').split(',').filter((i) => BRAND_LOGO[i]);
+const from = +(qs.get('from') || 0), n = +(qs.get('n') || ids.length);
+const meta = await fetch('./fm_asset_curator-manifest.json').then((r) => r.json()).catch(() => ({}));
+const rows = document.getElementById('rows');
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const img = (url, cls) => { const i = new Image(); i.decoding = 'sync'; i.src = resolveAsset(url); if (cls) i.className = cls; return i; };
+const pending = [];
+ids.slice(from, from + n).forEach((id, k) => {
+  const e = BRAND_LOGO[id]; const m = meta[id] || {};
+  const row = el('div', 'row'); row.dataset.id = id;
+  row.append(el('div', 'lab', `<b>${id}</b><span>aspect ${e.aspect} ${m.mode || ''}${m.raster ? ' raster' : ''}</span><span>dark ${e.onDark}${e.reversed ? '+rev' : ''}, light ${e.onLight}</span><i>${(m.flags || []).join(' ')}</i>`));
+  const lines = el('div', 'lines');
+  const mid = MIDS[(from + k) % MIDS.length];
+  for (const kind of ['car', 'ui']) {
+    const line = el('div', 'line ' + kind);
+    for (const bg of ['#15151e', '#ffffff', mid]) for (const v of ['color', 'white', 'black']) {
+      const c = el('div', 'cell'); c.style.background = bg;
+      const url = v === 'color' && bg === '#15151e' && e.reversed ? e.reversed : e[v];
+      const i = img(url, kind === 'car' && e.aspect >= 120 / 46 ? 'fit' : ''); c.append(i); pending.push(i);
+      line.append(c);
+    }
+    lines.append(line);
+  }
+  const line = el('div', 'line');
+  for (const p of PAINTS) {
+    const c = el('div', 'cell pick'); c.style.background = p;
+    const r = brandLogo(id, p);
+    const i = img(r.url); pending.push(i);
+    if (r.plate) { const pl = el('div', 'plate'); pl.style.background = r.plate; pl.append(i); c.append(pl); } else c.append(i);
+    line.append(c);
+  }
+  for (const p of ['#15151e', '#ffffff']) {
+    const c = el('div', 'cell pick'); c.style.background = p; c.style.width = '63px';
+    if (e.mark) { const r = brandMark(id, p); const i = img(r.url); i.style.maxWidth = '34px'; pending.push(i); c.append(i); }
+    line.append(c);
+  }
+  lines.append(line); row.append(lines); rows.append(row);
+});
+document.getElementById('info').textContent = `${Math.min(n, ids.length - from)} of ${ids.length} brands, from ${from}`;
+const res = await Promise.all(pending.map((i) => (i.complete && i.naturalWidth ? Promise.resolve(true) : new Promise((r) => { i.onload = () => r(true); i.onerror = () => r(false); }))));
+window.__sheet = { done: true, rows: rows.children.length, images: pending.length, failed: pending.filter((i, k) => !res[k]).map((i) => i.src) };
+</script>
+</body>
+</html>

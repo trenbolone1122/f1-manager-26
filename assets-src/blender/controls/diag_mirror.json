@@ -1,0 +1,16 @@
+[
+  {
+    "name": "tcam",
+    "t": 0.6,
+    "cam": "tcam",
+    "wait": 250,
+    "js": "const d=window.__drive; const m=d.view.cockpit&&d.view.cockpit.tub&&d.view.cockpit.tub.mirrorDebug?d.view.cockpit.tub.mirrorDebug():null; console.log('[MIRROR_TCAM]', JSON.stringify(m));"
+  },
+  {
+    "name": "cockpit",
+    "t": 2.4,
+    "cam": "cockpit",
+    "wait": 450,
+    "js": "const d=window.__drive; const tub=d.view.cockpit&&d.view.cockpit.tub; const m=tub&&tub.mirrorDebug?tub.mirrorDebug():null; const car=d.view.player.car; const ms=['MirrorGlass_L','MirrorGlass_R'].map(nm=>{ const o=car.group.getObjectByName(nm); const mat=o&&o.material; return {nm, vis:o&&o.visible, layers:o&&o.layers.mask, mat:mat&&mat.name, hasMap:!!(mat&&mat.map), side:mat&&mat.side, color:mat&&mat.color&&mat.color.getHexString(), mapW:mat&&mat.map&&mat.map.image&&mat.map.image.width, mapH:mat&&mat.map&&mat.map.image&&mat.map.image.height, rep:mat&&mat.map&&[mat.map.repeat.x,mat.map.repeat.y], off:mat&&mat.map&&[mat.map.offset.x,mat.map.offset.y]}; }); console.log('[MIRROR_COCKPIT]', JSON.stringify({m, ms, cam:d.view.camera, shed:d.view.stats().shed}));"
+  }
+]

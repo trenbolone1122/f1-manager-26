@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0f">
+<title>F1 Manager 26: live session (dev)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/race.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0b0f; overflow: hidden; }
+  #session { position: fixed; inset: 0; overflow: hidden; }
+  #done { position: fixed; inset: 0; display: grid; place-items: center; color: #e8eaee; font: 600 16px/1.5 system-ui, sans-serif; white-space: pre-wrap; text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+<div id="session"></div>
+<script type="module" src="./fm_race_engineer-session.js"></script>
+</body>
+</html>

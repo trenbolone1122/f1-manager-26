@@ -1,0 +1,1 @@
+three 0.160.0 (npm), module build and the addons the game imports with their own imports. Copied by tools/vendor_three.mjs.

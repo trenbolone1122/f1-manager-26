@@ -1,0 +1,3936 @@
+{{Short description|Formula 4 motor racing championship}}
+{{Use dmy dates|date=October 2025}}
+{{Motorsport season
+| series = F4 British Championship
+| year = 2026
+| footer = 2026 ToCA Support series:
+{{UBL| '''[[2026 British Touring Car Championship|2026 BTCC]]'''| [[2026 Mini Challenge UK]]| [[2026 Porsche Carrera Cup Great Britain|2026 Porsche Carrera Cup GB]]| [[2026 Porsche Sprint Challenge Great Britain|2026 Porsche Sprint Challenge GB]] }}
+}}
+
+The '''2026 Wera Tools F4 British Championship''' was a multi-event, [[Formula 4]], [[Open-wheel car|open-wheel, single-seater]], [[motor racing]] championship held across United Kingdom. The championship featured a mix of professional motor racing teams and privately funded drivers, competing in Formula 4 cars that conform to the technical regulations for the championship. This, the twelfth season, following on from the [[British Formula Ford Championship]], was the twelfth year that the cars conform to the FIA's Formula 4 regulations. Part of the [[TOCA]] tour, it formed part of the extensive program of support categories built up around the [[British Touring Car Championship|BTCC]] centrepiece.
+
+The season commenced on 18 April at [[Donington Park]], utilising the National circuit, and concluded on 11 October at [[Brands Hatch]], utilising the Grand Prix circuit, after thirty races to be held at ten meetings, eight of them in the support of the [[2026 British Touring Car Championship]].
+
+[[File:Dries Van Langendonck British F4 Race 2 Silverstone 2026.jpg|thumb|right|[[Dries Van Langendonck]] won the Drivers' championship]]
+
+== Teams and drivers ==
+{|
+|
+{| class="wikitable" style="font-size: 85%"
+! Team
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Class
+! Rounds
+|-
+| rowspan=5 | {{flagicon|GBR}} [[JHR Developments]]
+| 2
+| {{flagicon|GBR}} Timo Jüngling<ref>{{Cite web|title=Kart champion Timo Jüngling to make British F4 debut with JHR Developments|url=https://fiaformula4.com/kart-champion-timo-jungling-to-make-british-f4-debut-with-jhr-developments/|website=[[F4 British Championship]]|date=2026-02-19|access-date=2026-02-19|language=en}}</ref>{{efn|Jüngling was barred from competing in Round 8 at [[Croft Circuit|Croft]] due to accumulating 12 penalty points.}}
+| align="center" | {{motorsport class|Rookie}}
+| 1–7, 9
+|-
+| 10
+| {{flagicon|GBR}} [[Lewis Wherrell]]<ref>{{Cite web|title=Lewis Wherrell welcomed into JHR Developments fold|url=https://fiaformula4.com/2026-announcement-lewis-wherrell-welcomed-into-jhr-developments-fold/|website=[[F4 British Championship]]|date=2025-12-16|access-date=2025-12-16|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 12
+| {{flagicon|GBR}} Haarni Sadiq<ref>{{Cite web|title=Sadiq returns to JHR Developments for 2026 British F4 campaign|url=https://fiaformula4.com/sadiq-returns-to-jhr-developments-for-2026-british-f4-campaign/|website=[[F4 British Championship]]|date=12 February 2026|access-date=12 February 2026|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 22
+| {{flagicon|GBR}} Cameron Nelson<ref>{{Cite web|title=Cameron Nelson completes British F4 line up for JHR Developments|url=https://fiaformula4.com/cameron-nelson-completes-british-f4-line-up-for-jhr-developments/|website=[[F4 British Championship]]|date=4 March 2026|access-date=4 March 2026|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 42
+| {{flagicon|SGP}} Michael Koh
+| align="center" | {{motorsport class|Rookie}}
+| 10
+|-
+| rowspan=5 | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| 3
+| {{flagicon|ARE}} [[Adam Al Azhari]]<ref>{{Cite web|last=Wood|first=Ida|date=2026-03-11|title=Adam Al Azhari switches to Hitech for second British F4 season|url=https://formulascout.com/adam-al-azhari-switches-to-hitech-for-second-british-f4-season/138667|access-date=2026-03-11|website=Formula Scout|language=en-US}}</ref>
+|
+| All
+|-
+| 5
+| {{flagicon|SWE}} [[Scott Kin Lindblom]]<ref>{{Cite web |title=Red Bull Junior Scott Kin Lindblom joins Hitech for British F4 2026 |url=https://www.hitechgp.co.uk/red-bull-junior-scott-kin-lindblom-joins-hitech-for-british-f4-2026/ |website=[[Hitech GP]] |date=18 November 2025 |access-date=18 November 2025 |language=en}}</ref>{{efn|Lindblom was barred from competing in Round 9 at [[Silverstone Circuit|Silverstone]] due to accumulating 12 penalty points.}}
+|
+| 1–8, 10
+|-
+| 6
+| {{flagicon|CHE}} [[Chiara Bättig]]<ref>{{Cite web|title=Swiss karting champion Chiara Bättig joins Hitech for British F4 ’26|url=https://www.hitechgp.co.uk/swiss-karting-champion-chiara-battig-joins-hitech-for-british-f4-26/|website=[[Hitech GP]]|date=19 November 2025|access-date=19 November 2025|language=en}}</ref>
+|
+| All
+|-
+| 7
+| {{flagicon|ARE}} Theo Palmer<ref>{{Cite web|title=British-UAE talent Theo Palmer joins Hitech for British F4 2026|url=https://www.hitechgp.co.uk/british-uae-talent-theo-palmer-joins-hitech-for-british-f4-2026/|website=[[Hitech GP]]|date=20 November 2025|access-date=20 November 2025|language=en}}</ref>
+|
+| All
+|-
+| 45
+| {{flagicon|GBR}} Archie Owen
+| align="center" | {{motorsport class|Rookie}}
+| 9
+|-
+| rowspan=9 | {{flagicon|GBR}} Argenti Motorsport
+| 4
+| {{flagicon|SWE}} Leon Hedfors<ref>{{Cite web|title=Leon Hedfors locks in Argenti Motorsport line-up for 2026 British F4 season|url=https://fiaformula4.com/leon-hedfors-locks-in-argenti-motorsport-line-up-for-2026-british-f4-season/|website=[[F4 British Championship]]|date=2026-02-18|access-date=2026-02-18|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 23
+| {{flagicon|CAN}} Justin Di Lucia
+|
+| 7–10
+|-
+| 24
+| {{flagicon|CHN}} Sun Anzhe<ref>{{Cite web |title=Sun Anzhe joins Argenti Motorsport |url=https://fiaformula4.com/2026-announcement-sun-anzhe-joins-argenti-motorsport/ |website=[[F4 British Championship]] |date=2025-11-21 |access-date=2025-11-21 |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 25
+| {{flagicon|GBR}} [[Ethan Jeff-Hall]]<ref>{{Cite web|title=Ethan Jeff-Hall targets success with Argenti Motorsport in second season|url=https://fiaformula4.com/2026-announcement-ethan-jeff-hall-target-success-with-argenti-motorsport-in-second-season/|website=[[F4 British Championship]]|date=2026-01-20|access-date=2026-01-20|language=en}}</ref>
+|
+| 1–8
+|-
+| 29
+| {{flagicon|AUS}} James Anagnostiadis
+| align="center" | {{motorsport class|Rookie}}
+| 10
+|-
+| 62
+| {{flagicon|DEU}} [[Arjen Kräling]]
+|
+| 9
+|-
+| 77
+| {{flagicon|BGR}} Lyuboslav Ruykov
+| align="center" | {{motorsport class|Rookie}}
+| 5
+|-
+| 88
+| {{flagicon|NOR}} Vegard Klemetsen<ref>{{Cite web|title=Vegard Klemetsen joins Argenti Motorsport|url=https://fiaformula4.com/2026-announcement-vegard-klemetsen-joins-argenti-motorsport/|website=[[F4 British Championship]]|date=2025-12-12|access-date=2025-12-12|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1–4
+|-
+| rowspan=2 | 71
+| rowspan=2 | {{flagicon|IDN}} Qarrar Firhand<ref>{{Cite web|title=Qarrar Firhand siap jalani debut di Formula 4|url=https://antaranews.com/amp/berita/5342877/qarrar-firhand-siap-jalani-debut-di-formula-4|website=Antara News|date=9 January 2026|access-date=9 January 2026|language=id}}</ref><ref>{{Cite web |last=SHM |first=Alan |date=2026-04-06 |title=RSVP Clique - QARRAR FIRHAND ALI: INDONESIA’S YOUNG RACER SHINING ON THE INTERNATIONAL STAGE |url=https://rsvpclique.com/posts/qarrar-firhand-ali-indonesia-s-young-racer-shining-on-the-international-stage |access-date=2026-05-22 |website=RSVP Clique |language=en}}</ref>
+| rowspan=2 style="text-align:center" | {{motorsport class|Rookie}}
+| 6
+|-
+| rowspan=5 | {{flagicon|GBR}} [[Fortec Motorsport]]
+| 9–10
+|-
+| 9
+| {{flagicon|GBR}} Kit Belofsky<ref>{{Cite web |title=Kit Belofsky and Fortec unite for British F4 |url=https://fiaformula4.com/2026-announcement-kit-belofsky-and-fortec-unite-for-british-f4/ |website=[[F4 British Championship]] |date=2025-12-12 |access-date=2025-12-12 |language=en}}</ref>
+|
+| 1–6
+|-
+| 11
+| {{flagicon|USA}} Cash Felber<ref name=":0">{{Cite web|title=American Twins Target British F4 Success|url=https://fiaformula4.com/2026-announcement-american-twins-target-british-f4-success/|website=[[F4 British Championship]]|date=2025-12-09|access-date=2025-12-09|language=en}}</ref>
+|
+| All
+|-
+| 53
+| {{flagicon|USA}} Ethan Carney<ref>{{Cite web |title=Ethan Carney joins Fortec Motorsports |url=https://fiaformula4.com/2026-announcement-ethan-carney-joins-fortec-motorsports/ |website=[[F4 British Championship]] |date=27 October 2025 |access-date=27 October 2025}}</ref>
+|
+| All
+|-
+| 73
+| {{flagicon|USA}} Roman Felber<ref name=":0" />
+|
+| All
+|-
+| rowspan=6 | {{flagicon|GBR}} [[Virtuosi Racing]]
+| 8
+| nowrap| {{flagicon|AUS}} George Proudford-Nalder<ref>{{Cite web|title=George Proudford-Nalder teams up with Virtuosi Racing|url=https://fiaformula4.com/2026-announcement-george-proudford-nalder-teams-up-with-virtuosi-racing/|website=[[F4 British Championship]]|date=2025-12-10|access-date=2025-12-10|language=en}}</ref>
+|
+| All
+|-
+| 15
+| {{flagicon|GBR}} Joseph Smith<ref>{{Cite web|title=Joseph Smith switches to Virtuosi Racing|url=https://fiaformula4.com/2026-announcement-joseph-smith-switches-to-virtuosi-racing/|website=[[F4 British Championship]]|date=2025-10-29|access-date=2025-10-29|language=en}}</ref>{{efn|Van Langendonck and Smith were barred from competing in Round 7 at [[Donington Park]] due to accumulating 12 penalty points.}}
+|
+| nowrap| 1–6, 8–10
+|-
+| 55
+| {{flagicon|GBR}} Jarrett Clark<ref>{{Cite web |title=Jarrett Clark joins Virtuosi Racing |url=https://fiaformula4.com/2026-announcement-jarrett-clark-joins-virtuosi-racing/ |website=[[F4 British Championship]] |date=2025-11-03 |access-date=2025-11-03 |language=en}}</ref>
+|
+| All
+|-
+| 60
+| {{flagicon|AUT}} [[Emma Felbermayr]]<ref>{{Cite web |last=Racing |first=Virtuosi |date=2025-07-22 |title=Virtuosi Racing adds Emma Felbermayr to British F4 Line-Up for Zandvoort |url=https://www.virtuosiracing.com/post/virtuosi-racing-adds-emma-felbermayr-to-british-f4-line-up-for-zandvoort |access-date=2026-05-27 |website=Virtuosi Racing F4 |language=en}}</ref>
+|
+| 4–5
+|-
+| 78
+| {{flagicon|USA}} Charlie Smith
+| align="center" | {{motorsport class|Rookie}}
+| 9–10
+|-
+| 91
+| {{flagicon|GBR}} Fred Green
+|
+| 7
+|-
+| rowspan=7 nowrap| {{flagicon|GBR}} [[Chris Dittmann Racing]]
+| 13
+| {{flagicon|USA}} Henry Mercier<ref>{{Cite web |title=Henry Mercier joins Chris Dittmann Racing for second season |url=https://fiaformula4.com/2026-announcement-henry-mercier-joins-chris-dittmann-racing-for-second-season/ |website=[[F4 British Championship]] |date=2025-11-28 |access-date=2025-11-28 |language=en}}</ref>
+|
+| 1–9
+|-
+| 14
+| {{flagicon|DNK}} [[Alba Hurup Larsen]]<ref>{{Cite web |date=2026-05-04 |title=Ferrari Academy driver Larsen returns to Chris Dittmann Racing for British F4 Grand Prix venues|url=http://www.chrisdittmannracing.co.uk/ferrari-academy-driver-larsen-returns-to-chris-dittmann-racing-for-british-f4-grand-prix-venues|access-date=2026-05-04|website=[[Chris Dittmann Racing]]|language=en}}</ref>
+|
+| 4–5
+|-
+| 21
+| {{flagicon|GBR}} [[Tommy Harfield]]<ref>{{Cite web |title=Harfield targets British F4 title with return to Chris Dittmann Racing |url=http://www.chrisdittmannracing.co.uk/harfield-targets-british-f4-title-with-return-to-chris-dittmann-racing |website=[[Chris Dittmann Racing]] |date=4 February 2026 |access-date=4 February 2026 |language=en}}</ref>
+|
+| All
+|-
+| 40
+| {{flagicon|POL}} Piotr Orzechowski<ref>{{Cite web|title=Piotr Orzechowski targets second season success on return to Chris Dittmann Racing|url=https://fiaformula4.com/piotr-orzechowski-targets-sophomore-success-on-return-to-chris-dittmann-racing/|website=[[F4 British Championship]]|date=2025-12-17|access-date=2025-12-17|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| nowrap| 1, 3, 6–10
+|-
+| 43
+| {{flagicon|GBR}} Daniella Sutton<ref>{{Cite web|last=Redford|first=Liam|title=Daniella Sutton steps up to British F4 with Chris Dittmann Racing for 2026|url=https://www.racers-behindthehelmet.com/post/daniella-sutton-steps-up-to-british-f4-with-chris-dittmann-racing-for-2026|website=Racers - Behind the Helmet|date=28 October 2025|access-date=28 October 2025}}</ref>
+|
+| All
+|-
+| 57
+| {{flagicon|CAN}} Autumn Fisher<ref>{{Cite web |date=2026-05-04 |title=Autumn Fisher to make British F4 debut with Chris Dittmann Racing |url=http://www.chrisdittmannracing.co.uk/autumn-fisher-to-make-british-f4-debut-with-chris-dittmann-racing |access-date=2026-05-04 |website=[[Chris Dittmann Racing]]|language=en-GB}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 2
+|-
+| 66
+| {{flagicon|USA}} Alexander Vanchev<ref>{{Cite web |date=2026-10-06 |title=Another Bulgarian Driver in the British Formula 4 |url=https://ground.news/article/another-bulgarian-driver-in-the-british-formula-4 |access-date=2026-10-08 |website=Ground News |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 10
+|-
+| rowspan=6 | {{flagicon|NZL}} [[Rodin Motorsport]]
+| 20
+| {{flagicon|GBR}} [[Ella Lloyd]]<ref>{{Cite web |last= |date=14 April 2026 |title=We are pleased to announce that Ella Lloyd will return to the British F4 team for three select rounds throughout the 2026 season |url=https://www.instagram.com/p/DXGsZ7eFQaG/ |access-date=17 April 2026 |website=[[Rodin Motorsport]] on Instagram}}</ref>
+|
+| 1, 4–5
+|-
+| 26
+| {{flagicon|GBR}} Jesse Phillips
+| align="center" | {{motorsport class|Rookie}}
+| 10
+|-
+| 27
+| {{flagicon|GBR}} Alfie Slater<ref>{{Cite web|title=Alfie Slater joins Rodin Motorsport for 2026 British F4 Season|url=https://www.rodinmotorsport.com/news/alfie-slater-joins-rodin-motorsport-for-2026-british-f4-season|website=[[Rodin Motorsport]]|date=3 December 2025|access-date=3 December 2025|language=en}}</ref>
+|
+| All
+|-
+| 30
+| {{flagicon|IRL}} [[Alex O'Grady]]<ref>{{Cite news |date=2026-08-21 |title=Feeder Series (@feeder_series) on X |url=https://x.com/feeder_series/status/2090817863036604836 |access-date=2026-08-21 |work=X (formerly Twitter) |language=en-US}}</ref>
+|
+| 7
+|-
+| 32
+| {{flagicon|ZAF}} Ethan Lennon{{Efn|Lennon is a South African-born British-American driver competing under a South African license.}}<ref>{{Cite web|title=Ethan Lennon to join Rodin Motorsport for the 2026 British F4 season|url=https://www.rodinmotorsport.com/news/ethan-lennon-to-join-rodin-motorsport-for-the-2026-british-f4-season|date=12 January 2026|access-date=12 January 2026|website=[[Rodin Motorsport]]|language=en}}</ref>
+|
+| All
+|-
+| 51
+| nowrap| {{flagicon|BEL}} [[Dries Van Langendonck]]<ref>{{Cite web|title=McLAREN Racing announce McLAREN Mastercard Formula 1 Team Reserve Drivers and 2026 Driver Development Programme line up|url=https://www.mclaren.com/racing/formula-1/2026/reserve-drivers-and-driver-development-programme-line-up/|website=[[McLaren Racing]]|date=15 January 2026|access-date=15 January 2026|language=en}}</ref>{{efn|Van Langendonck and Smith were barred from competing in Round 7 at [[Donington Park]] due to accumulating 12 penalty points.}}
+| align="center" | {{motorsport class|Rookie}}
+| 1–6, 8–10
+|-
+| rowspan=4 | {{flagicon|ARE}} Xcel Motorsport
+| 33
+| {{flagicon|ZAF}} Cole Hewetson<ref>{{Cite web|title=Hewetson heads Xcel Motorsport line-up in series return|url=https://fiaformula4.com/hewetson-heads-xcel-motorsport-line-up-in-series-return/|website=[[F4 British Championship]]|date=2 February 2026|access-date=2 February 2026|language=en}}</ref>
+|
+| All
+|-
+| 44
+| {{flagicon|GEO}} Mate Kobakhidze<ref>{{Cite web|title=Mate Kobakhidze strengthens 2026 Xcel squad|url=https://fiaformula4.com/mate-kobakhidze-strengthens-2026-xcel-squad/|website=[[F4 British Championship]]|date=20 February 2026|access-date=20 February 2026|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 83
+| {{flagicon|KWT}} Jaber Al Sabah<ref>{{Cite web |title=Alsabah added to Xcel Motorsport line-up for rookie season |url=https://fiaformula4.com/alsabah-added-to-xcel-motorsport-line-up-for-rookie-season/ |website=[[F4 British Championship]] |date=6 February 2026 |access-date=6 February 2026 |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 96
+| {{flagicon|USA}} Jackson Wolny<ref>{{Cite web |title=Xcel and FAT Racing announce Jackson Wolny as 2026 British F4 driver |url=https://fiaformula4.com/xcel-and-fat-racing-announce-jackson-wolny-as-2026-british-f4-driver/ |website=[[F4 British Championship]] |date=2026-03-11 |access-date=2026-03-11 |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|}
+| valign="top" |
+{| class="wikitable" style="font-size: 85%"
+! Icon
+! Legend
+|-
+| align="center" | {{motorsport class|Rookie}}
+| Rookie
+|-
+|}
+|}
+
+== Race calendar ==
+<div class="overflowbugx" style="overflow-x:auto;">
+All but one round will be held in the United Kingdom. The schedule was revealed on 29 September 2025.<ref>{{Cite web|date=2025-09-29|title=British F4 reveals calendar for 2026 season|url=https://fiaformula4.com/british-f4-reveals-calendar-for-2026-season/|access-date=2025-10-27|website=F4 British Championship}}</ref><ref>{{Cite web|last=Wood|first=Ida|date=2025-09-30|title=British F4 to be without races in Scotland for first time in 2026|url=https://formulascout.com/british-f4-to-be-without-races-in-scotland-for-first-time-in-2026/134881|access-date=2025-10-27|website=Formula Scout}}</ref>
+
+{|class="wikitable" style="font-size: 85%"
+! colspan=2| Round
+! Circuit
+! Date
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+! {{Tooltip|Rookie winner|Winner of the Rookie class}}
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|GBR}} [[Donington Park]]<br>(National Circuit, [[Leicestershire]])
+| 18 April
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|GBR}} [[Ethan Jeff-Hall]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| nowrap| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! R2
+| rowspan=2 | 19 April
+|
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|ZAF}} Ethan Lennon
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! R3
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|ARE}} Theo Palmer{{efn|Theo Palmer set the fastest lap but was not classified, so he was ineligible to score the point for it. No bonus point was awarded.}}
+| {{flagicon|GBR}} Joseph Smith{{efn|[[Dries Van Langendonck]] originally won the race, but later received a 5-second time penalty for causing a collision. Joseph Smith, initially classified second, thus inherited the win.}}
+| {{flagicon|GBR}} [[Virtuosi Racing]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | {{flagicon|GBR}} [[Brands Hatch]]<br>(Indy Circuit, [[Kent]])
+| 9 May
+| {{flagicon|ARE}} [[Adam Al Azhari]]
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|GBR}} [[Ethan Jeff-Hall]]
+| {{flagicon|GBR}} Argenti Motorsport
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! R5
+| rowspan=2 | 10 May
+|
+| {{flagicon|GBR}} Jarrett Clark
+| {{flagicon|GBR}} Jarrett Clark
+| {{flagicon|GBR}} [[Virtuosi Racing]]
+| {{flagicon|KWT}} Jaber Al Sabah
+|-
+! R6
+| {{flagicon|ARE}} [[Adam Al Azhari]]
+| {{flagicon|GBR}} Alfie Slater
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! rowspan=3 | 3
+! R7
+| rowspan=3 | {{flagicon|GBR}} [[Snetterton Motor Racing Circuit]]<br>(300 Circuit, [[Norfolk]])
+| 23 May
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|GBR}} [[JHR Developments]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! R8
+| rowspan=2 | 24 May
+|
+| {{flagicon|GBR}} [[Tommy Harfield]]
+| {{flagicon|GBR}} Timo Jüngling
+| {{flagicon|GBR}} [[JHR Developments]]
+| {{flagicon|GBR}} Timo Jüngling
+|-
+! R9
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|SWE}} [[Scott Kin Lindblom]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|GBR}} [[JHR Developments]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! rowspan=3 | 4
+! R10
+| rowspan=3 nowrap| {{flagicon|GBR}} [[Silverstone Circuit]]<br>(Grand Prix Circuit, [[Northamptonshire]])
+| 30 May
+| nowrap| {{flagicon|AUS}} George Proudford-Nalder
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|GBR}} [[JHR Developments]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! R11
+| rowspan=2 | 31 May
+|
+| {{flagicon|CHE}} [[Chiara Bättig]] 
+| {{flagicon|GBR}} Joseph Smith
+| {{flagicon|GBR}} [[Virtuosi Racing]]
+| {{flagicon|GBR}} Timo Jüngling
+|-
+! R12
+| {{flagicon|AUS}} George Proudford-Nalder
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| nowrap| {{flagicon|AUS}} George Proudford-Nalder
+| {{flagicon|GBR}} [[Virtuosi Racing]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! rowspan=3 | 5
+! R13
+| rowspan=3 | {{flagicon|NLD}} [[Circuit Zandvoort]]<br>([[Zandvoort]])
+| 11 July
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|GBR}} [[Tommy Harfield]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! R14
+| rowspan=2 | 12 July
+|
+| {{flagicon|ZAF}} Ethan Lennon
+| {{flagicon|ZAF}} Ethan Lennon
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|GBR}} Cameron Nelson
+|-
+! R15
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| nowrap| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! rowspan=3 | 6
+! R16
+| rowspan=3 | {{flagicon|GBR}} [[Thruxton Circuit]]<br>([[Hampshire]])
+| 25 July
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|GBR}} Joseph Smith
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! R17
+| rowspan=2 | 26 July
+|
+| {{flagicon|ARE}} [[Adam Al Azhari]]
+| {{flagicon|ARE}} [[Adam Al Azhari]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|KWT}} Jaber Al Sabah
+|-
+! R18
+| {{flagicon|KWT}} Jaber Al Sabah
+| {{flagicon|GBR}} Joseph Smith
+| {{flagicon|KWT}} Jaber Al Sabah
+| {{flagicon|ARE}} Xcel Motorsport
+| {{flagicon|KWT}} Jaber Al Sabah
+|-
+! rowspan=3 | 7
+! R19
+| rowspan=3 | {{flagicon|GBR}} [[Donington Park]]<br>(Grand Prix Circuit, [[Leicestershire]])
+| 22 August
+| {{flagicon|GBR}} [[Tommy Harfield]]
+| {{flagicon|KWT}} Jaber Al Sabah
+| {{flagicon|KWT}} Jaber Al Sabah
+| {{flagicon|ARE}} Xcel Motorsport
+| {{flagicon|KWT}} Jaber Al Sabah
+|-
+! R20
+| rowspan=2 | 23 August
+|
+| {{flagicon|SWE}} [[Scott Kin Lindblom]]
+| {{flagicon|SWE}} [[Scott Kin Lindblom]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|-
+! R21
+| {{flagicon|GBR}} [[Tommy Harfield]]
+| {{flagicon|GBR}} Haarni Sadiq{{efn|Haarni Sadiq set the fastest lap but was not classified, so he was ineligible to score the point for it. No bonus point was awarded.}}
+| {{flagicon|AUS}} George Proudford-Nalder
+| {{flagicon|GBR}} [[Virtuosi Racing]]
+| {{flagicon|GBR}} [[Lewis Wherrell]] 
+|-
+! rowspan=3 | 8
+! R22
+| rowspan=3 | {{flagicon|GBR}} [[Croft Circuit]]<br>([[North Yorkshire]])
+| 5 September
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! R23
+| rowspan=2 | 6 September
+|
+| {{flagicon|SWE}} [[Scott Kin Lindblom]]
+| {{flagicon|AUS}} George Proudford-Nalder
+| {{flagicon|GBR}} [[Virtuosi Racing]]
+| {{flagicon|KWT}} Jaber Al Sabah
+|-
+! R24
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! rowspan=3 | 9
+! R25
+| rowspan=3 | {{flagicon|GBR}} [[Silverstone Circuit]]<br>(National Circuit, [[Northamptonshire]])
+| nowrap| 26 September
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! R26
+| rowspan=2 nowrap| 27 September
+|
+| {{flagicon|GBR}} Haarni Sadiq
+| {{flagicon|GBR}} [[Tommy Harfield]]
+| nowrap| {{flagicon|GBR}} [[Chris Dittmann Racing]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! R27
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! rowspan=3 | 10
+! R28
+| rowspan=3 | {{flagicon|GBR}} [[Brands Hatch]]<br>(Grand Prix Circuit, [[Kent]])
+| 10 October
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|BEL}} [[Dries Van Langendonck]]
+|-
+! R29
+| rowspan=2 | 11 October
+|
+| {{flagicon|GBR}} Joseph Smith
+| {{flagicon|GBR}} Joseph Smith
+| {{flagicon|GBR}} [[Virtuosi Racing]]
+| {{flagicon|KWT}} Jaber Al Sabah
+|-
+! R30
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|ARE}} Theo Palmer
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+|}
+</div>
+
+== Championship standings ==
+Points are awarded to the top ten classified finishers in races 1 and 3 and for the top eight classified finishers in race 2. Race 2, which has its grid formed by reversing the top twelve from the qualifying order, awards extra points, up until a maximum of ten, for positions gained from the drivers' respective starting positions. Two points are awarded for the fastest lap set in the qualifying session. Bonus points count towards only the drivers' standings.
+
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | Races
+! colspan=10 | Position
+! colspan=2 | Bonus
+|-
+! &nbsp;1st&nbsp;
+! &nbsp;2nd&nbsp;
+! &nbsp;3rd&nbsp;
+! &nbsp;4th&nbsp;
+! &nbsp;5th&nbsp;
+! &nbsp;6th&nbsp;
+! &nbsp;7th&nbsp;
+! &nbsp;8th&nbsp;
+! &nbsp;9th&nbsp;
+! 10th
+! [[Pole position|Pole]]
+! [[Fastest lap|FL]]
+|-
+! Race 1
+| style="background:#FFFFBF" | 25
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| '''0'''
+| ''1''
+|-
+! Race 2
+| style="background:#FFFFBF" | 10
+| style="background:#DFDFDF" | 8
+| style="background:#FFDF9F" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| colspan="2" |
+| '''0'''
+| ''1''
+|-
+! Race 3
+| style="background:#FFFFBF" | 25
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| '''2'''
+| ''1''
+|-
+|}
+
+=== Drivers' Championship ===
+{|
+|
+{| class="wikitable" style="font-size:85%; text-align:center"
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=3 | [[Donington Park|DPN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHI]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Snetterton Motor Racing Circuit|SNE]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan=3 | [[Thruxton Circuit|THR]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DPGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Croft Circuit|CRO]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHGP]]<br>{{flagicon|GBR}}
+! rowspan=2 | {{Tooltip|Pen|Penalties}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+! R19
+! R20
+! R21
+! R22
+! R23
+! R24
+! R25
+! R26
+! R27
+! R28
+! R29
+! R30
+|-
+! 1
+| align="left" | {{flagicon|BEL}} [[Dries Van Langendonck]]
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFFFDF" | 4<sup>8</sup>
+| style="background:#DFFFDF" | '''4'''
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3<sup>4</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | '''1'''
+| style="background:#CFCFFF" | 9<sup>3</sup>
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | NC
+| style="background:#FFDF9F" | 3
+|
+|
+|
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 6<sup>6</sup>
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 6<sup>6</sup>
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| 3
+! 344
+|-
+! 2
+| align="left" | {{flagicon|ARE}} Theo Palmer
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | ''5''<sup>6</sup>
+| style="background:#EFCFFF" | ''Ret''
+| style="background:#DFFFDF" | ''4''
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8<sup>3</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6<sup>3</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | '''1'''
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6<sup>1</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5<sup>2</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4<sup>6</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#CFCFFF" | 10<sup>2</sup>
+| style="background:#FFFFBF" | '''''1'''''
+|
+! 295.5
+|-
+! 3
+| align="left" | {{flagicon|GBR}} [[Lewis Wherrell]]
+| style="background:#CFCFFF" | 30
+| style="background:#DFDFDF" | 2<sup>2</sup>
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6<sup>4</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 7<sup>5</sup>
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | ''1''
+| style="background:#CFCFFF" | 10
+| style="background:#DFDFDF" | ''2''
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 21
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2<sup>4</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 9<sup>1</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7<sup>4</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4<sup>2</sup>
+| style="background:#DFFFDF" | 4
+|
+! 267
+|-
+! 4
+| align="left" nowrap| {{flagicon|AUS}} George Proudford-Nalder
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 13<sup>8</sup>
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | '''20'''
+| style="background:#DFFFDF" | 6<sup>6</sup>
+| style="background:#FFFFBF" | '''1'''
+| style="background:#CFCFFF" | 22
+| style="background:#DFDFDF" | 2<sup>4</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7<sup>4</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFBF" | 1<sup>1</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13<sup>3</sup>
+| style="background:#CFCFFF" | 23
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6<sup>4</sup>
+| style="background:#DFDFDF" | 2
+|
+! 199.5
+|-
+! 5
+| align="left" | {{flagicon|GBR}} [[Ethan Jeff-Hall]]
+| style="background:#DFDFDF" | ''2''
+| style="background:#CFCFFF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5<sup>1</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3<sup>6</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4<sup>2</sup>
+| style="background:#DFFFDF" | 6
+|
+|
+|
+|
+|
+|
+|
+! 181.5
+|-
+! 6
+| align="left" | {{flagicon|ZAF}} Ethan Lennon
+| style="background:#CFCFFF" | 29
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8<sup>2</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 9<sup>7</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#FFFFBF" | ''1''<sup>1</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5<sup>2</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5<sup>4</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 28
+| style="background:#FFDF9F" | 3
+|
+! 173
+|-
+! 7
+| align="left" | {{flagicon|SWE}} [[Scott Kin Lindblom]]
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3<sup>2</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11<sup>7</sup>
+| style="background:#CFCFFF" | 14
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6<sup>2</sup>
+| style="background:#DFFFDF" | ''4''
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 16<sup>5</sup>
+| style="background:#CFCFFF" | 22
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5<sup>6</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#FFFFBF" | ''1''<sup>1</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | ''2''<sup>1</sup>
+| style="background:#CFCFFF" | 22
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 5
+| 30
+! 151
+|-
+! 8
+| align="left" | {{flagicon|ARE}} [[Adam Al Azhari]]
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | '''2'''
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | '''8'''
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 9<sup>2</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7<sup>1</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 10<sup>7</sup>
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 14<sup>6</sup>
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| 9
+! 131
+|-
+! 9
+| align="left" | {{flagicon|GBR}} [[Tommy Harfield]]
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11<sup>{{Tooltip|10|Gained 14}}</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4<sup>4</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | ''26''
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | ''5''
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | '''2'''
+| style="background:#CFCFFF" | 11<sup>1</sup>
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 13
+|
+! 131
+|-
+! 10
+| align="left" | {{flagicon|GBR}} Jarrett Clark
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8<sup>2</sup>
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | ''1''
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5<sup>1</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7<sup>6</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3<sup>1</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12<sup>6</sup>
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2<sup>1</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2<sup>1</sup>
+| style="background:#DFFFDF" | 9
+| 18
+! 128
+|-
+! 11
+| align="left" | {{flagicon|KWT}} Jaber Al Sabah
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 14
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11<sup>5</sup>
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 11<sup>4</sup>
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4<sup>8</sup>
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 20
+|
+! 115
+|-
+! 12
+| align="left" | {{flagicon|GBR}} Joseph Smith
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 22
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | 1<sup>3</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 27
+| style="background:#DFDFDF" | ''2''
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | ''7''
+|
+|
+|
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 10<sup>6</sup>
+| style="background:#CFCFFF" | 11
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFBF" | ''1''<sup>1</sup>
+| style="background:#CFCFFF" | 30
+| 12
+! 111.5
+|-
+! 13
+| align="left" | {{flagicon|CHE}} [[Chiara Bättig]]
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 18<sup>4</sup>
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20<sup>10</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14<sup>5</sup>
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | ''3''
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15<sup>5</sup>
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8<sup>6</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3<sup>1</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+|
+! 102
+|-
+! 14
+| align="left" | {{flagicon|GBR}} Cameron Nelson
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13<sup>{{Tooltip|10|Gained 11}}</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 15<sup>1</sup>
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12<sup>1</sup>
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4<sup>3</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 6<sup>7</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15<sup>4</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12<sup>6</sup>
+| style="background:#CFCFFF" | 21
+| 6
+! 72
+|-
+! 15
+| align="left" | {{flagicon|GBR}} Kit Belofsky
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 12<sup>8</sup>
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16<sup>8</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 18<sup>9</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11<sup>9</sup>
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 58
+|-
+! 16
+| align="left" | {{flagicon|ZAF}} Cole Hewetson
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 7<sup>6</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 10<sup>5</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24<sup>3</sup>
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 9<sup>7</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13<sup>2</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 9<sup>9</sup>
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 9<sup>4</sup>
+| style="background:#DFFFDF" | 10
+| 12
+! 56
+|-
+! 17
+| align="left" | {{flagicon|USA}} Ethan Carney
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 16<sup>2</sup>
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 12
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 22<sup>1</sup>
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 12<sup>2</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15<sup>2</sup>
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 22<sup>4</sup>
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 15<sup>6</sup>
+| style="background:#CFCFFF" | 12
+|
+! 53
+|-
+! 18
+| align="left" | {{flagicon|USA}} Jackson Wolny
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 17<sup>9</sup>
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18<sup>7</sup>
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24<sup>6</sup>
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 17<sup>{{Tooltip|10|Gained 13}}</sup>
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 19<sup>5</sup>
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22<sup>2</sup>
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19<sup>4</sup>
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20<sup>9</sup>
+| style="background:#CFCFFF" | 23
+| 3
+! 49
+|-
+! 19
+| align="left" | {{flagicon|CHN}} Sun Anzhe
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22<sup>7</sup>
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 25<sup>3</sup>
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 25<sup>7</sup>
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22<sup>10</sup>
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17<sup>10</sup>
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 28
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 25<sup>3</sup>
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 24<sup>4</sup>
+| style="background:#CFCFFF" | 25
+|
+! 44
+|-
+! 20
+| align="left" | {{flagicon|USA}} Cash Felber
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 18
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 14<sup>3</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11<sup>4</sup>
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 30
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 11
+|
+! 39
+|-
+! 21
+| align="left" | {{flagicon|USA}} Henry Mercier
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14<sup>7</sup>
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25<sup>1</sup>
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13<sup>4</sup>
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 17<sup>7</sup>
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 13<sup>2</sup>
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 16<sup>8</sup>
+| style="background:#CFCFFF" | 15
+|
+|
+|
+|
+! 36
+|-
+! 22
+| align="left" | {{flagicon|GBR}} Daniella Sutton
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23<sup>7</sup>
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 24<sup>6</sup>
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 29
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 26<sup>5</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 20<sup>9</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 25<sup>2</sup>
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 24<sup>3</sup>
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 23<sup>4</sup>
+| style="background:#CFCFFF" | 27
+|
+! 36
+|-
+! 23
+| align="left" | {{flagicon|GBR}} Alfie Slater
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | ''22''
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20<sup>4</sup>
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 10<sup>{{Tooltip|10|Gained 16}}</sup>
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17<sup>8</sup>
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 17<sup>6</sup>
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 18<sup>2</sup>
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 28
+|
+! 34
+|-
+! 24
+| align="left" | {{flagicon|GBR}} [[Ella Lloyd]]
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 5
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 15<sup>10</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 16<sup>{{Tooltip|10|Gained 13}}</sup>
+| style="background:#CFCFFF" | 26
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 30
+|-
+! 25
+| align="left" | {{flagicon|GBR}} Timo Jüngling
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 5<sup>1</sup>
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 13
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14<sup>{{Tooltip|10|Gained 12}}</sup>
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 9<sup>10</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22<sup>2</sup>
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 23
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+| 30
+! 28
+|-
+! 26
+| align="left" | {{flagicon|SWE}} Leon Hedfors
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16<sup>{{Tooltip|10|Gained 15}}</sup>
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19<sup>8</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21<sup>1</sup>
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 20<sup>5</sup>
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19<sup>2</sup>
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 17
+|
+! 26
+|-
+! 27
+| align="left" | {{flagicon|NOR}} Vegard Klemetsen
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 17<sup>4</sup>
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 20<sup>9</sup>
+| style="background:#CFCFFF" | 18
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 19
+|-
+! 28
+| align="left" | {{flagicon|USA}} Roman Felber
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 20<sup>3</sup>
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 7<sup>10</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16<sup>6</sup>
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 14<sup>1</sup>
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| 12
+! 16
+|-
+! 29
+| align="left" | {{flagicon|POL}} Piotr Orzechowski
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21<sup>7</sup>
+| style="background:#CFCFFF" | 21
+|
+|
+|
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23<sup>3</sup>
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 14<sup>5</sup>
+| style="background:#CFCFFF" | 15
+|
+! 15
+|-
+! 30
+| align="left" | {{flagicon|CAN}} Justin Di Lucia
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 23<sup>5</sup>
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 26<sup>5</sup>
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 31
+| style="background:#CFCFFF" | 19<sup>6</sup>
+| style="background:#CFCFFF" | 29
+|3
+! 13
+|-
+! 31
+| align="left" | {{flagicon|AUT}} [[Emma Felbermayr]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 13<sup>10</sup>
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 10
+|-
+! 32
+| align="left" | {{flagicon|DNK}} [[Alba Hurup Larsen]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 21<sup>2</sup>
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 29
+| style="background:#FFDF9F" | 3<sup>1</sup>
+| style="background:#CFCFFF" | 15
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 9
+|-
+! 33
+| align="left" | {{flagicon|GEO}} Mate Kobakhidze
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 15<sup>4</sup>
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 14<sup>1</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22<sup>4</sup>
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19<sup>3</sup>
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11<sup>3</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 14
+| 9
+! 9
+|-
+! 34
+| align="left" | {{flagicon|GBR}} Jesse Phillips
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13<sup>7</sup>
+| style="background:#CFCFFF" | 16
+|
+! 7
+|-
+! 35
+| align="left" | {{flagicon|USA}} Alexander Vanchev
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 21<sup>7</sup>
+| style="background:#CFCFFF" | 18
+|
+! 7
+|-
+! 36
+| align="left" | {{flagicon|AUS}} James Anagnostiadis
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18<sup>6</sup>
+| style="background:#CFCFFF" | 22
+|
+! 6
+|-
+! 37
+| align="left" | {{flagicon|GBR}} Haarni Sadiq
+| style="background:#CFCFFF" | 28
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 29
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 21
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16<sup>{{Tooltip|10|Gained 12}}</sup>
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | ''Ret''
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | ''10''
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 16<sup>7</sup>
+| style="background:#CFCFFF" | 24
+| 21
+! 5
+|-
+! 38
+| align="left" | {{flagicon|DEU}} [[Arjen Kräling]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+|
+|
+|
+|
+! 5
+|-
+! 39
+| align="left" | {{flagicon|SGP}} Michael Koh
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 26<sup>5</sup>
+| style="background:#CFCFFF" | 19
+|
+! 5
+|-
+! 40
+| align="left" | {{flagicon|GBR}} Fred Green
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 18<sup>4</sup>
+| style="background:#CFCFFF" | 13
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 4
+|-
+! 41
+| align="left" | {{flagicon|IRL}} [[Alex O'Grady]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 20<sup>3</sup>
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 3
+|-
+! 42
+| align="left" | {{flagicon|CAN}} Autumn Fisher
+|
+|
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 26<sup>2</sup>
+| style="background:#CFCFFF" | 19
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 2
+|-
+! 43
+| align="left" | {{flagicon|IDN}} Qarrar Firhand
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 31
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 29<sup>1</sup>
+| style="background:#CFCFFF" | 26
+|
+! 1
+|-
+! 44
+| align="left" | {{flagicon|USA}} Charlie Smith
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+|
+! 0
+|-
+! 45
+| align="left" | {{flagicon|BGR}} Lyuboslav Ruykov
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 25
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 46
+| align="left" | {{flagicon|GBR}} Archie Owen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 14
+|
+|
+|
+|
+! 0
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=3 | [[Donington Park|DPN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHI]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Snetterton Motor Racing Circuit|SNE]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan=3 | [[Thruxton Circuit|THR]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DPGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Croft Circuit|CRO]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHGP]]<br>{{flagicon|GBR}}
+! {{Tooltip|Pen|Penalties}}
+! {{Tooltip|Pts|Points}}
+|}
+| valign="top" |
+{{Motorsport driver results legend}}
+'''Bold'''&nbsp;– Pole<br>''Italics''&nbsp;– Fastest Lap<br><sup>x</sup>&nbsp;– Positions Gained
+|}
+
+=== Rookie Cup ===
+<div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="font-size:85%; text-align:center"
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=3 | [[Donington Park|DPN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHI]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Snetterton Motor Racing Circuit|SNE]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan=3 | [[Thruxton Circuit|THR]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DPGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Croft Circuit|CRO]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHGP]]<br>{{flagicon|GBR}}
+! rowspan=2 | {{Tooltip|Pen|Penalties}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+! R19
+! R20
+! R21
+! R22
+! R23
+! R24
+! R25
+! R26
+! R27
+! R28
+! R29
+! R30
+|-
+! 1
+| align="left" nowrap| {{flagicon|BEL}} [[Dries Van Langendonck]]
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+|
+|
+|
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| 3
+! 415
+|-
+! 2
+| align="left" | {{flagicon|GBR}} [[Lewis Wherrell]]
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+|
+! 390.5
+|-
+! 3
+| align="left" | {{flagicon|KWT}} Jaber Al Sabah
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 11
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | '''2'''
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 9
+|
+! 278
+|-
+! 4
+| align="left" | {{flagicon|GBR}} Cameron Nelson
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 10
+|
+! 233.5
+|-
+! 5
+| align="left" | {{flagicon|GEO}} Mate Kobakhidze
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 15
+| style="background:#FFDF9F" | 3
+| 9
+! 184
+|-
+! 6
+| align="left" | {{flagicon|SWE}} Leon Hedfors
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 6
+|
+! 172
+|-
+! 7
+| align="left" | {{flagicon|USA}} Jackson Wolny
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 12
+| 3
+! 117
+|-
+! 8
+| align="left" | {{flagicon|GBR}} Timo Jüngling
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+| 30
+! 116
+|-
+! 9
+| align="left" | {{flagicon|POL}} Piotr Orzechowski
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+|
+|
+|
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+|
+! 94
+|-
+! 10
+| align="left" | {{flagicon|GBR}} Haarni Sadiq
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | ''Ret''
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 13
+| 21
+! 72
+|-
+! 11
+| align="left" | {{flagicon|NOR}} Vegard Klemetsen
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 47
+|-
+! 12
+| align="left" | {{flagicon|CHN}} Sun Anzhe
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+|
+! 43
+|-
+! 13
+| align="left" | {{flagicon|GBR}} Jesse Phillips
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+|
+! 26
+|-
+! 14
+| align="left" | {{flagicon|USA}} Charlie Smith
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+|
+! 25
+|-
+! 15
+| align="left" | {{flagicon|BGR}} Lyuboslav Ruykov
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 10
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 16
+|-
+! 16
+| align="left" | {{flagicon|GBR}} Archie Owen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 4
+|
+|
+|
+|
+! 12
+|-
+! 17
+| align="left" | {{flagicon|AUS}} James Anagnostiadis
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11
+|
+! 9
+|-
+! 18
+| align="left" | {{flagicon|USA}} Alexander Vanchev
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 7
+|
+! 6
+|-
+! 19
+| align="left" | {{flagicon|CAN}} Autumn Fisher
+|
+|
+|
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 6
+|-
+! 20
+| align="left" | {{flagicon|SGP}} Michael Koh
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 8
+|
+! 4
+|-
+! 21
+| align="left" | {{flagicon|IDN}} Qarrar Firhand
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 15
+|
+! 2
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=3 | [[Donington Park|DPN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHI]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Snetterton Motor Racing Circuit|SNE]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan=3 | [[Thruxton Circuit|THR]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DPGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Croft Circuit|CRO]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHGP]]<br>{{flagicon|GBR}}
+! {{Tooltip|Pen|Penalties}}
+! {{Tooltip|Pts|Points}}
+|}
+</div>
+
+=== Teams' Cup ===
+<div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="font-size: 85%; text-align:center"
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! colspan=3 | [[Donington Park|DPN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHI]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Snetterton Motor Racing Circuit|SNE]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan=3 | [[Thruxton Circuit|THR]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DPGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Croft Circuit|CRO]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHGP]]<br>{{flagicon|GBR}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+! R19
+! R20
+! R21
+! R22
+! R23
+! R24
+! R25
+! R26
+! R27
+! R28
+! R29
+! R30
+|-
+! rowspan=3 | 1
+| rowspan=3 align="left" | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+! rowspan=3 | 601.5
+|-
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+|-
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 6
+|-
+! rowspan=3 | 2
+| rowspan=3 align="left" | {{flagicon|NZL}} [[Rodin Motorsport]]
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+! rowspan=3 | 476
+|-
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+|-
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | NC
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 16
+|-
+! rowspan=3 | 3
+| rowspan=3 align="left" | {{flagicon|GBR}} [[Virtuosi Racing]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 11
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! rowspan=3 | 409.5
+|-
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 27
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+|-
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 30
+|-
+! rowspan=3 | 4
+| rowspan=3 align="left" | {{flagicon|GBR}} [[JHR Developments]]
+| style="background:#CFCFFF" | 21
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+! rowspan=3 | 331
+|-
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 19
+|-
+| style="background:#CFCFFF" | 28
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+|-
+! rowspan=3 | 5
+| rowspan=3 align="left" | {{flagicon|GBR}} Argenti Motorsport
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 15
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 4
+| style="background:#CFCFFF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+! rowspan=3 | 182.5
+|-
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+|-
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 25
+|-
+! rowspan=3 | 6
+| rowspan=3 align="left" | {{flagicon|ARE}} Xcel Motorsport
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 10
+! rowspan=3 | 131
+|-
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 14
+|-
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 20
+|-
+! rowspan=3 | 7
+| rowspan=3 style="text-align:left" nowrap| {{flagicon|GBR}} [[Chris Dittmann Racing]]
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+! rowspan=3 | 127
+|-
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 29
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 15
+|-
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 18
+|-
+! rowspan=3 | 8
+| rowspan=3 align="left" | {{flagicon|GBR}} [[Fortec Motorsport]]
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 14
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 11
+! rowspan=3 | 101
+|-
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 12
+|-
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 26
+|-
+! {{Tooltip|Pos|Position}}
+! Team
+! colspan=3 | [[Donington Park|DPN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHI]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Snetterton Motor Racing Circuit|SNE]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit Zandvoort|ZAN]]<br>{{flagicon|NLD}}
+! colspan=3 | [[Thruxton Circuit|THR]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DPGP]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Croft Circuit|CRO]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Silverstone Circuit|SILN]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BHGP]]<br>{{flagicon|GBR}}
+! {{Tooltip|Pts|Points}}
+|}
+</div>
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist|30em}}
+
+== External links ==
+* {{Official website|http://fiaformula4.com/}}
+
+{{FIA F4 Championships}}
+
+[[Category:F4 British Championship seasons]]
+[[Category:2026 in Formula 4|British]]
+[[Category:2026 in British motorsport|F4]]

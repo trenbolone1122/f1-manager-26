@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- Compact marks for brand-named teams (update 14b). Owner: fm_asset_curator.
+     Row 1: the badge of a team named after each maker, as identityLogo() of js/livery-slots.js picks it, in 3:2 badge boxes
+            from 26 x 18 px up, on the dark UI and on white.
+     Row 2: the PNG twins drawn to a canvas the way the car painter draws them, on six paints, as brandMark() picks them.
+     http://localhost:8814/dev/fm_asset_curator-u14-marks.html -->
+<html lang="en"><head><meta charset="utf-8"><title>Compact marks</title>
+<style>
+  body { margin: 0; background: #2a2a31; color: #cfd0d6; font: 12px system-ui, sans-serif; width: 1440px; }
+  h2 { font: 600 12px system-ui, sans-serif; margin: 10px 12px 6px; letter-spacing: .04em; text-transform: uppercase; color: #9a9ba6; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; padding: 0 12px; }
+  .strip { display: flex; align-items: center; gap: 12px; padding: 8px 10px; height: 132px; box-sizing: border-box; }
+  .strip small { width: 92px; font-size: 11px; line-height: 1.3; }
+  .box { display: flex; align-items: center; justify-content: center; flex: none; outline: 1px dashed rgba(128,128,128,.35); }
+  .box img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+  canvas { display: block; margin: 0 12px 12px; }
+</style></head><body>
+<h2>Team badge: identityLogo(), small = true, in 3:2 boxes (26x18, 39x26, 60x40, 96x64, 168x112)</h2>
+<div class="grid" id="badges"></div>
+<h2>PNG twins on a canvas, as brandMark() picks them for each paint</h2>
+<canvas id="c" width="1416" height="560"></canvas>
+<script type="module">
+import { identityLogo } from '../js/livery-slots.js';
+import { brandMark, BRAND_LOGO } from '../js/data/brand-assets.js';
+const q = new URLSearchParams(location.search);
+const IDS = (q.get('ids') || 'porsche,hyundai,lamborghini,rivian,toyota,renault,byd').split(',');
+const BOXES = [[26, 18], [39, 26], [60, 40], [96, 64], [168, 112]];
+const report = { badges: [], twins: [] }; const waits = [];
+const host = document.getElementById('badges');
+for (const id of IDS) for (const on of ['dark', 'light']) {
+  const l = identityLogo({ identity: id }, { on, small: true });
+  const s = document.createElement('div'); s.className = 'strip'; s.style.background = on === 'dark' ? '#15151e' : '#ffffff'; s.style.color = on === 'dark' ? '#cfd0d6' : '#333';
+  const cap = document.createElement('small'); cap.textContent = id + (l ? `: ${l.mark ? 'mark' : 'logo'}, ${l.variant}, ${l.aspect}` : ': no real badge (drawn plate stays)'); s.append(cap);
+  report.badges.push({ id, on, has: !!l, mark: !!(l && l.mark), variant: l && l.variant, url: l && l.url, png: l && l.png, aspect: l && l.aspect });
+  if (l) for (const [w, h] of BOXES) {
+    const b = document.createElement('div'); b.className = 'box'; b.style.width = w + 'px'; b.style.height = h + 'px';
+    const img = new Image(); img.alt = id;
+    waits.push(new Promise((res) => { img.onload = () => res(); img.onerror = () => { report.badges.push({ id, on, failed: l.url }); res(); }; }));
+    img.src = '../' + l.url.replace(/^\.\//, ''); b.append(img); s.append(b);
+  }
+  host.append(s);
+}
+const PAINTS = ['#0A0A0C', '#15151e', '#C4202C', '#1E5E45', '#8A8D8F', '#ffffff'];
+const c = document.getElementById('c'); const g = c.getContext('2d');
+const marks = IDS.filter((id) => BRAND_LOGO[id] && BRAND_LOGO[id].mark);
+const cw = c.width / PAINTS.length, rh = c.height / Math.max(1, marks.length);
+PAINTS.forEach((p, i) => { g.fillStyle = p; g.fillRect(i * cw, 0, cw, c.height); });
+marks.forEach((id, r) => PAINTS.forEach((p, i) => {
+  const m = brandMark(id, p);
+  const img = new Image();
+  waits.push(new Promise((res) => {
+    img.onload = () => {
+      const bh = rh - 24, bw = cw - 60, k = Math.min(bw / img.naturalWidth, bh / img.naturalHeight), w = img.naturalWidth * k, h = img.naturalHeight * k;
+      if (m.plate) { g.fillStyle = m.plate; g.fillRect(i * cw + (cw - w) / 2 - 8, r * rh + (rh - h) / 2 - 6, w + 16, h + 12); }
+      g.drawImage(img, i * cw + (cw - w) / 2, r * rh + (rh - h) / 2, w, h);
+      report.twins.push({ id, paint: p, variant: m.variant, png: m.png, w: img.naturalWidth, h: img.naturalHeight, plate: m.plate || null, ok: true }); res();
+    };
+    img.onerror = () => { report.twins.push({ id, paint: p, png: m.png, ok: false }); res(); };
+  }));
+  img.src = '../' + m.png.replace(/^\.\//, '');
+}));
+await Promise.all(waits);
+window.__report = report; window.__ready = true;
+</script></body></html>

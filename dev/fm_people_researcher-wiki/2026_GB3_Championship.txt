@@ -1,0 +1,2367 @@
+{{Short description|Motor racing championship}}
+{{Use dmy dates|date=September 2025}}
+{{Motorsport season|series=GB3 Championship|year=2026|footer=<small>Feeder series:<br />[[2026 GB4 Championship|GB4 Championship]]</small>|subheader=<small>Drivers' Champion: </small>[[Nikita Bedrin]]<br><small>Teams' Champion: </small>[[VRD Racing]]}}
+
+The '''2026 GB3 Championship''' was a [[Motorsport#Motor racing|motor racing]] championship for [[Open-wheel car|open wheel]], [[Formula racing|formula racing cars]] held across Europe. The 2026 season was the eleventh organised by the [[British Racing Drivers' Club]] in the United Kingdom, and the sixth season under the GB3 moniker after rebranding from the BRDC British Formula 3 Championship in mid-2021. The championship featured a mix of professional motor racing teams and privately funded drivers. The season was run over eight triple-header rounds. It started in April and ended in November.<ref name=":0">{{Cite web |date=25 September 2025 |title=GB3 Championship reveals provisional 2026 calendar with Red Bull Ring and Barcelona additions |url=https://www.gb-3.net/news/2025/sept/25/gb3-championship-reveals-provisional-2026-calendar-with-red-bull-ring-and-barcelona-additions- |access-date=26 September 2025 |website=[[GB3 Championship]]}}</ref>
+
+[[Velocity Racing Development|VRD Racing]] driver [[Nikita Bedrin]] won the Drivers' Championship title with two races to spare, and in doing so also helped his team win their maiden Teams' Championship title.
+
+{{Multiple image
+| image1            = Nikita Bedrin Spa 2025.png
+| caption1          = 
+| image2            = GB3 2025 Mogyoród Nr. 33 Schwarze.jpg
+| caption2          = 
+| direction         = vertical
+| total_width       = 275
+| footer            = [[Nikita Bedrin]] won the Drivers' Championship title, while his [[VRD Racing]] team won the Teams' Championship.
+}}
+
+== Teams and drivers ==
+After the introduction of the [[Tatuus]] MSV GB3-025 in 2025, 2026 saw another aerodynamic upgrade to the chassis package.<ref>{{Cite web |last=Whitfield |first=Steve |date=11 September 2025 |title=GB3 announces upgrades to its new Tatuus MSV GB3-025 car for 2026 |url=https://formulascout.com/gb3-announces-upgrades-to-its-new-tatuus-msv-gb3-025-car-for-2026/134507 |access-date=26 September 2025 |website=Formula Scout |language=en}}</ref> The [[Mountune Racing|Mountune]] engine, previously a two-litre unit, was upgraded to a 2.4-litre engine, thereby providing a 25% torque increase. All cars ran on [[Pirelli]] tyres.<ref>{{Cite web |date=11 September 2025 |title=Major upgrade package for 2026 GB3 Championship |url=https://www.gb-3.net/news/2025/sept/11/major-upgrade-package-for-2026-gb3-championship |access-date=26 September 2025 |website=[[GB3 Championship]]}}</ref>
+{|
+|
+{| class="wikitable" style="font-size: 85%"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Status
+! Rounds
+|-
+| rowspan=3 | {{flagicon|NZL}} [[Rodin Motorsport]]
+| 1
+| {{flagicon|DEU}} [[Maxim Rehm]]
+|
+| All
+|-
+| 2
+| {{flagicon|HUN}} [[Martin Molnár]]
+|
+| All
+|-
+| 3
+| {{flagicon|GBR}} [[Abbi Pulling]]<ref>{{Cite web |date=2026-01-19 |title=Abbi Pulling to remain with Rodin Motorsport's GB3 team for 2026 season |url=https://www.gb-3.net/news/2026/jan/18/abbi-pulling-to-remain-with-rodin-motorsports-gb3-team-for-2026-season |access-date=2026-01-19 |website=[[GB3 Championship]]}}</ref>
+|
+| All
+|-
+| rowspan=6 | {{flagicon|GBR}} [[Hitech GP|Hitech]]
+| rowspan=4 | 4
+| {{flagicon|JPN}} [[Jin Nakamura]]
+|
+| 1–2
+|-
+| {{flagicon|MLT}} [[Jacob Micallef]]
+|
+| 3–6
+|-
+| {{flagicon|JPN}} [[Kanato Le]]
+|
+| 7
+|-
+| {{flagicon|ARE}} Theo Palmer
+| align="center" | {{motorsport class|Guest}}
+| 8
+|-
+| 5
+| {{flagicon|CHN}} Yuhao Fu
+|
+| All
+|-
+| 6
+| {{flagicon|GBR}} [[Deagen Fairclough]]<ref>{{Cite web |date=2026-02-11|title=Deagen Fairclough completes Hitech’s 2026 GB3 line-up|url=https://www.hitechgp.co.uk/deagen-fairclough-completes-hitechs-2026-gb3-line-up/|access-date=2026-02-11|website=[[Hitech Grand Prix]]}}</ref>
+|
+| All
+|-
+| rowspan=3 | {{flagicon|ARE}} Xcel Motorsport
+| 7
+| {{flagicon|ESP}} [[Lucas Fluxá]]
+|
+| All
+|-
+| 8
+| nowrap| {{flagicon|GBR}} [[Rowan Campbell-Pilling]]
+|
+| All
+|-
+| 9
+| {{flagicon|BRA}} Ricardo Baptista
+|
+| All
+|-
+| rowspan=3 | {{flagicon|GBR}} [[Hillspeed]]
+| 10
+| {{flagicon|AUS}} Dante Vinci
+|
+| All
+|-
+| 11
+| {{flagicon|AUS}} Peter Bouzinelos
+|
+| All
+|-
+| 12
+| {{flagicon|BRA}} [[Aurelia Nobels]]
+|
+| All
+|-
+| rowspan=2 | {{flagicon|GBR}} [[JHR Developments]]
+| 14
+| {{flagicon|GBR}} Thomas Ingram Hill
+| align="center" | {{motorsport class|Guest}}
+| 8
+|-
+| 15
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| align="center" | {{motorsport class|Guest}}
+| 8
+|-
+| rowspan=5 | {{flagicon|GBR}} [[Elite Motorsport]]
+| rowspan=3 | 17
+| {{flagicon|KAZ}} [[Kirill Kutskov]]{{Efn|Kutskov is Russian, but competed under a Kazakh licence as Russian national emblems were banned by the [[FIA]] following the [[Russian invasion of Ukraine]].}}
+|
+| 1–2
+|-
+| align="left" | {{flagicon|ESP}} [[Edu Robinson]]
+|
+| 5, 7
+|-
+| {{flagicon|GBR}} Fred Green
+| align="center" | {{motorsport class|Guest}}
+| 8
+|-
+| 18
+| {{flagicon|PHL}} [[Flynn Jackes]]{{Efn|Jackes is a Filipino-Australian racing driver who competed under a Filipino licence in rounds 1–4 and an Australian licence in round 5.}}
+|
+| All
+|-
+| 19
+| {{flagicon|KOR}} [[Kyuho Lee]]
+|
+| All
+|-
+| rowspan=3 | {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+| 20
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+|
+| All
+|-
+| 21
+| {{flagicon|MEX}} [[Patricio González (racing driver)|Patricio González]]
+|
+| All
+|-
+| 22
+| {{flagicon|MEX}} Rodrigo González
+|
+| All
+|-
+| rowspan=2 | {{flagicon|GBR}} [[Fortec Motorsports]]
+| 23
+| {{flagicon|JPN}} [[Alexandros Kattoulas]]
+|
+| 1–2
+|-
+| 24
+| {{flagicon|AUS}} Jack Taylor
+|
+| nowrap|1–2, 5–6
+|-
+| rowspan=3 | {{flagicon|GBR}} [[Arden Motorsport]]
+| rowspan=2 |26
+| {{flagicon|GBR}} [[Lewis Gilbert (racing driver)|Lewis Gilbert]]
+|
+| 1–4
+|-
+| {{flagicon|ISR}} Matan Achituv
+| align="center" | {{motorsport class|Guest}}
+| 8
+|-
+| 27
+| {{flagicon|GBR}} Leon Wilson
+|
+| All
+|-
+| nowrap| {{flagicon|GBR}} Nitrous Competitions ADM Racing
+| 31
+| {{flagicon|USA}} Jason Pribyl
+|
+| nowrap| 1–2, 5, 8
+|-
+| {{flagicon|ARE}} AKCEL GP
+| 32
+| {{flagicon|IND}} Aditya Kulkarni
+|
+| 7
+|-
+| rowspan=2 | {{flagicon|USA}} TJ Speed Motorsports
+| 35
+| {{flagicon|IND}} [[Ary Bansal]]
+| align="center" | {{motorsport class|Guest}}
+| 8
+|-
+| 36
+| {{flagicon|DEU}} [[Arjen Kräling]]
+| align="center" | {{motorsport class|Guest}}
+| 8
+|}
+| valign=top |
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! Class
+|-
+| align="center" | {{motorsport class|Guest}}
+| Guest driver
+|}
+|}
+
+=== Team changes ===
+[[Arden International|Arden Motorsport]] returned to GB3 after a one-year absence, while Nitrous Competitions ADM Racing, a cooperation between [[British Superbike Championship]] team Nitrous Competitions and [[GB4 Championship|GB4]] team ADM Racing, entered a single-car at four of the season's events.<ref>{{Cite web |last=Whitfield |first=Steve |date=27 August 2025 |title=ADM joins forces with Nitrous Competitions for 2026 GB3 entry |url=https://formulascout.com/adm-joins-forces-with-nitrous-competitions-for-2026-gb3-entry/134098 |access-date=26 September 2025 |website=Formula Scout |language=en}}</ref><ref name=":1">{{Cite web |date=2025-11-10 |title=Leon Wilson to spearhead Arden Motorsport’s GB3 return in 2026 |url=https://www.gb-3.net/news/2025/nov/10/leon-wilson-to-spearhead-arden-motorsports-gb3-return-in-2026 |access-date=2025-11-10 |website=[[GB3 Championship]]}}</ref>
+
+[[Chris Dittmann Racing]], who had entered every season since 2013, and Argenti with [[Prema Racing|Prema]], who had joined the series in 2025, both left the championship before the beginning of the season.
+
+==== Mid-season ====
+American-Australian team TJ Speed Motorsports made their debut in European junior racing in the final round of the season, fielding two cars to prepare for a potential full-time entry in 2027.<ref name="Website-1">{{Cite web |date=2026-10-22 |title=TJ Speed Motorsports joins GB3 Championship with Arjen Kräling heading two car line-up at Barcelona |url=https://www.gb-3.net/news/2026/oct/22/tj-speed-motorsports-joins-gb3-championship-with-arjen-krling-heading-two-car-lineup-at-barcelona |access-date=2026-10-23 |website=[[GB3 Championship]]}}</ref>
+
+=== Driver changes ===
+[[Rodin Motorsport]] signed two new drivers after they promoted reigning champion [[Alex Ninovic]] to their newly formed [[Formula Regional European Championship]] outfit and [[Gianmarco Pradel]] joined [[MP Motorsport]] in [[2026 Eurocup-3 season|Eurocup-3]].<ref>{{Cite web |date=23 October 2025 |title=Alex Ninovic to continue with Rodin Motorsport in 2026, joining their FREC team |url=https://www.rodinmotorsport.com/news/alex-ninovic-to-continue-with-rodin-motorsport-in-2026-joining-their-frec-team |access-date=23 October 2025 |website=[[Rodin Motorsport]] |language=en}}</ref><ref>{{Cite web |date=2026-01-27 |title=Pradel teams up with MP Motorsport for 2026 Eurocup-3 campaign {{!}} Accelerating News |url=https://www.mpmotorsport.com/news/gianmarco-pradel-joins-mp-motorsport-for-2026-eurocup-3-season |access-date=2026-01-27 |website=[[MP Motorsport]] |language=en}}</ref> [[Maxim Rehm]] joined the team for his full-season debut after a race-winning guest drive for Hillspeed in the final round of 2025, together with [[Martin Molnár]], who stepped up from [[2025 F4 British Championship|British F4]] after coming third in 2025 with [[Virtuosi Racing]].<ref>{{Cite web |last=Wood |first=Ida |date=2025-12-12 |title=Rehm joins Rodin for full-time GB3 move in 2026 after starring cameo |url=https://formulascout.com/rehm-joins-rodin-for-full-time-gb3-move-in-2026-after-starring-cameo/136773 |access-date=2025-12-12 |website=Formula Scout |language=en-US}}</ref><ref>{{Cite web |date=22 January 2026|title=Martin Molnar completes Rodin Motorsport's GB3 Championship lineup for 2026|url=https://www.rodinmotorsport.com/news/martin-molnar-completes-rodin-motorsports-gb3-championship-lineup-for-2026|access-date=22 January 2026|website=[[Rodin Motorsport]] |language=en}}</ref>
+
+[[Nikita Johnson]] and [[Keanu Al Azhari]] left [[Hitech GP|Hitech]] as Johnson competed in [[2026 Indy NXT|Indy NXT]] with [[Cape Motorsports]] Powered by [[Ed Carpenter Racing|ECR]] and Al Azhari joined Hitech's Eurocup-3 outfit.<ref>{{Cite web |title=Nikita Johnson To Drive for Cape Motorsports in 2026 Season |url=https://www.indynxt.com/news/2025/09/09-23-johnson-cape-nxt |access-date=2025-10-24 |website=IndyCar.com |language=en}}</ref><ref>{{Cite web |last=Novak|first=Tracy|date=30 January 2026|title=Hitech confirms Keanu Al Azhari for its Eurocup-3 programme|url=https://www.hitechgp.co.uk/hitech-confirms-keanu-al-azhari-for-its-eurocup-3-programme/|access-date=30 January 2026|website=[[Hitech Grand Prix]]|language=en-US}}</ref> The team signed [[F4 British Championship|British F4]] graduate Yuhao Fu, who came 25th in 2025 driving for Xcel Motorsport. [[Noah Lisle]] was originally signed to be the third driver for [[Hitech Grand Prix|Hitech]] after coming 7th in [[2025 GB3 Championship|2025]], but later withdrew for personal reasons.<ref>{{Cite web |date=2026-02-10 |title=Felix Fu revealed as second Hitech driver for 2026 GB3 Championship campaign |url=https://www.gb-3.net/news/2026/feb/10/felix-fu-revealed-as-second-hitech-driver-for-2026-gb3-championship-campaign |access-date=2026-02-10 |website=[[GB3 Championship]]}}</ref><ref name="Lisle">{{Cite web |last=Novak|first=Tracy|date=9 February 2026|title=Noah Lisle confirmed as first Hitech driver for 2026 GB3 line-up|url=https://www.hitechgp.co.uk/noah-lisle-confirmed-as-first-hitech-driver-for-2026-gb3-line-up/|access-date=9 February 2026|website=[[Hitech Grand Prix]]|language=en-US}}</ref> His replacement was announced to be [[Jin Nakamura]], who embarked on a part-time campaign alongside his main [[2026 FIA Formula 3 Championship|FIA Formula 3]] campaign with the team.<ref>{{Cite web |date=2026-04-17 |title=Hitech confirms Jin Nakamura in GB3 as part of dual campaign |url=https://www.gb-3.net/news/2026/apr/17/hitech-confirms-jin-nakamura-in-gb3-as-part-of-dual-campaign |access-date=2026-04-17 |website=[[GB3 Championship]]}}</ref> Nakamura would ultimately compete for the team in the opening two rounds.
+
+Xcel Motorsport entered 2026 with an all-new driver lineup after 2025 runner-up [[Patrick Heuzenroeder]] departed the series to join [[Campos Racing]] in [[Eurocup-3]] and neither [[Jack Sherwood (racing driver)|Jack Sherwood]] nor any of the team's three part-time drivers returned.<ref>{{Cite web |date=2026-01-14 |title=Patrick Heuzenroeder signs with GriffinCore Campos Racing to compete in Eurocup-3 |url=https://www.camposracing.com/en/noticias/eurocup3/patrick-heuzenroeder-signs-with-griffincore-campos-racing-to-compete-in-eurocup-3 |access-date=2026-01-14 |website=[[Campos Racing]]}}</ref> Xcel signed [[Rowan Campbell-Pilling]], who stepped up from British F4 after coming tenth in 2025 driving for [[JHR Developments]], hired Ricardo Baptista, who graduated to GB3 from [[2025 F4 Brazilian Championship|Brazilian Formula 4]], where he finished the 2025 season in tenth, and saw [[Lucas Fluxá]] move over from Hillspeed after finishing the 2025 GB3 season in eighth.<ref>{{Cite web |date=2026-02-04 |title=Rowan Campbell-Pilling joins Xcel Motorsport for GB3 graduation |url=https://www.gb-3.net/news/2026/feb/4/rowan-campbellpilling-joins-xcel-motorsport-for-gb3-graduation- |access-date=2026-02-04 |website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=2026-03-10 |title=Ricardo Baptista graduates to GB3 with Xcel Motorsport |url=https://www.gb-3.net/news/2026/mar/10/ricardo-baptista-graduates-to-gb3-with-xcel-motorsport |access-date=2026-03-10 |website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=2026-03-20 |title=Race winner Lucas Fluxa joins Xcel Motorsport for second GB3 campaign |url=https://www.gb-3.net/news/2026/mar/20/race-winner-lucas-fluxa-joins-xcel-motorsport-for-second-gb3-campaign- |access-date=2026-03-20 |website=[[GB3 Championship]]}}</ref>
+
+[[Hillspeed]] also had an all-new, all-rookie lineup after none of their eight part-time competitors returned to the team. All three of its drivers stepped up from Formula 4, with [[Aurelia Nobels]] departing [[F1 Academy 2025|F1 Academy]] after coming 13th in 2025 with [[ART Grand Prix]], Dante Vinci graduating from [[2025 Italian F4 Championship|Italian F4]] after finishing the 2025 season in 21st driving for [[Van Amersfoort Racing]], and Peter Bouzinelos returning to racing after a year on the sidelines following a bicycling accident.<ref>{{Cite web |date=2025-12-04 |title=Australian Dante Vinci announced as Hillspeed’s first 2026 GB3 signing |url=https://www.gb-3.net/news/2025/dec/3/australian-dante-vinci-announced-as-hillspeeds-first-2026-gb3-signing |access-date=2025-12-04 |website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=2026-03-09 |title=F1 Academy podium finisher Aurelia Nobels signs with Hillspeed for GB3 move |url=https://www.gb-3.net/news/2026/mar/9/f1-academy-podium-finisher-aurelia-nobels-signs-with-hillspeed-for-gb3-move |access-date=2026-03-09 |website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=2026-03-12 |title=Peter Bouzinelos signs with Hillspeed’s GB3 team to re-launch racing career |url=https://www.gb-3.net/news/2026/mar/12/peter-bouzinelos-signs-with-hillspeeds-gb3-team-to-relaunch-racing-career |access-date=2026-03-12 |website=[[GB3 Championship]]}}</ref>
+
+[[Noah Lisle]] and [[Kai Daryanani]] both left [[JHR Developments]], with Lisle initially joining [[Hitech GP|Hitech]] before leaving due to personal reasons and Daryanani moving to FREC with [[Trident Motorsport|Trident]].<ref name="Lisle"/><ref>{{Cite web |date=9 January 2026|title=Trident with Daryanani in the Middle East and European Regional series|url=https://www.tridentmotorsport.com/en/news/trident-with-daryanani-in-the-middle-east-and-european-regional-series.html|access-date=9 January 2026|website=[[Trident Racing]]}}</ref> None of the teams' other part-time drivers returned to GB3.
+
+[[Reza Seewooruthun]] departed Argenti with [[Prema Racing|Prema]], as he competed in FREC with Rodin Motorsport.<ref>{{Cite web |date=16 December 2025 |title=Reza Seewooruthun to join Rodin Motorsport's FREC lineup in 2026|url=https://www.rodinmotorsport.com/news/reza-seewooruthun-to-join-rodin-motorsports-frec-lineup-in-2026|access-date=16 December 2025|website=[[Rodin Motorsport]]}}</ref> None of the teams' other part-time drivers returned to GB3.
+
+[[Bianca Bustamante]] left [[Elite Motorsport]] to join [[Alex Palou|Palou Motorsport]] in [[2026 Eurocup-3 season|Eurocup-3]], while [[William Macintyre|Will Macintyre]] stepped away from racing to focus on his cancer recovery.<ref>{{Cite web|title=Bianca Bustamante signs with Palou Motorsport for 2026 Season|url=https://www.biancabustamante.com/post/bianca-bustamante-signs-with-palou-motorsport-for-2026-season|website=[[Bianca Bustamante]]|date=1 December 2025|access-date=1 December 2025|first=Xue|last=Leone|language=en-US}}</ref><ref>{{Cite web |last=Wood |first=Ida |date=17 September 2025 |title=GB3 race-winner Will Macintyre diagnosed with cancer |url=https://formulascout.com/gb3-race-winner-will-macintyre-diagnosed-with-cancer/134645 |access-date=17 September 2025 |website=Formula Scout}}</ref> The team signed [[Genesis Magma Racing|Genesis Magma Racing's Trajectory Program]] driver [[Kyuho Lee]], who finished 22nd with Rodin Motorsport in [[2025 F4 Spanish Championship|Spanish F4]] in 2025.<ref>{{Cite web |date=2 February 2026|title=Genesis Magma Racing Trajectory Programme expands with inclusion of Korean drivers|url=https://motorsport.hyundai.com/media-center/news/2026/wec/genesis-magma-racing-trajectory-programme-expands-with-inclusion-of-korean-drivers|access-date=2 February 2026|website=[[Hyundai Motors]]}}</ref> [[Kirill Kutskov]] completed the team's lineup for the first two rounds of the season on his step up from Formula 4.<ref>{{Cite web |date=2026-04-21 |title=Kirill Kutskov steps up to GB3 with Elite Motorsport |url=https://www.gb-3.net/news/2026/apr/21/kirill-kutskov-steps-up-to-gb3-with-elite-motorsport- |access-date=2026-04-21 |website=[[GB3 Championship]]}}</ref>
+
+[[VRD Racing]] had an all-new line up, with [[Hugo Schwarze]] leaving midway through 2025 to compete in the [[2026 European Le Mans Series|European Le Mans Series]] in the [[LMP3]] class with [[R-ace GP]] and [[Enzo Tarnvanichkul]] focusing on his Eurocup-3 campaign with [[Campos Racing]].<ref>{{cite web|url=https://www.dailysportscar.com/2025/12/17/elms-reveals-capacity-47-car-grid-for-2026.html|title=ELMS Reveals Capacity 47-Car Grid For 2026|website=Dailysportscar|last=Wane|first=Ewan|last2=Goodwin|first2=Graham|last3=Kilbey|first3=Stephen|date=17 December 2025|access-date=17 December 2025}}</ref><ref>{{Cite web |date=26 January 2026 |title=Enzo Tarnvanichkul completes GriffinCore Campos Racing line-up in Eurocup-3|url=https://www.camposracing.com/en/noticias/eurocup3/enzo-tarnvanichkul-completes-griffincore-campos-racing-line-up-in-eurocup-3|access-date=26 January 2026|website=[[Campos Racing]]}}</ref> After joining the team for the second half of 2025, siblings Patricio and Rodrigo González rejoined the team for the full 2026 season, and former FIA F3 driver [[Nikita Bedrin]] joined the team for his GB3 debut after finishing the [[2025 Formula Regional European Championship|2025 FRECA season]] in eleventh with [[Saintéloc Racing]].<ref>{{Cite web |date=22 December 2025|title=VRD Racing confirms GB3 comeback for Patricio Gonzalez |url=https://www.gb-3.net/news/2025/dec/22/vrd-racing-confirms-gb3-comeback-for-patricio-gonzalez |access-date=22 December 2025|website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=22 December 2025|title=Rodrigo Gonzalez returns to GB3 with VRD Racing |url=https://www.gb-3.net/news/2025/dec/22/rodrigo-returns-to-gb3-with-vrd-racing |access-date=22 December 2025|website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=24 December 2025|title=F3 race-winner Nikita Bedrin joins VRD Racing for GB3 title challenge|url=https://www.gb-3.net/news/2025/dec/24/f3-racewinner-nikita-bedrin-joins-vrd-racing-for-gb3-title-challenge|access-date=24 December 2025|website=[[GB3 Championship]]}}</ref>
+
+[[Fortec Motorsport]] saw [[Stefan Bostandjiev]] join [[Hitech Grand Prix|Hitech]] in Eurocup-3.<ref>{{Cite web |last=Novak |first=Tracy |date=2026-01-28 |title=Hitech welcomes Stefan Bostandjiev to its Eurocup-3 roster |url=https://www.hitechgp.co.uk/hitech-welcomes-stefan-bostandjiev-to-its-eurocup-3-roster/ |access-date=2026-01-28 |website=[[Hitech Grand Prix]] |language=en-US}}</ref> To replace him, the team signed [[Alex Kattoulas|Alexandros Kattoulas]], who graduated from GB4 after finishing the 2025 season fourth driving for [[Elite Motorsport]].<ref>{{Cite web |date=2026-02-26 |title=GB4 star Alex Kattoulas rejoins Fortec Motorsports for 2026 GB3 campaign |url=https://www.gb-3.net/news/2026/feb/26/gb4-star-alex-kattoulas-rejoins-fortec-motorsports-for-2026-gb3-campaign |access-date=2026-02-26 |website=[[GB3 Championship]]}}</ref> The team also promoted Jack Taylor from their GB4 outfit, with whom he came tenth in 2025.<ref>{{Cite web |date=2026-03-05 |title=Double GB4 race-winner Jack Taylor steps up to GB3 with Fortec Motorsports |url=https://www.gb-3.net/news/2026/mar/4/double-gb4-racewinner-jack-taylor-steps-up-to-gb3-with-fortec-motorsports |access-date=2026-03-05 |website=[[GB3 Championship]]}}</ref>
+
+Returning team [[Arden Motorsport]] fielded karting champion [[Lewis Gilbert (racing driver)|Lewis Gilbert]] on his jump up to GB3 and promoted Leon Wilson from their [[2025 GB4 Championship|GB4]] outfit, with whom he came seventh in 2025.<ref>{{Cite web |date=2026-03-23 |title=Karting champion Lewis Gilbert jumps up to GB3 with Arden Motorsport |url=https://www.gb-3.net/news/2026/mar/23/karting-champion-lewis-gilbert-jumps-up-to-gb3-with-arden-motorsport |access-date=2026-03-23 |website=[[GB3 Championship]]}}</ref><ref name=":1" />
+
+New team Nitrous Competitions ADM Racing promoted Jason Pribyl from their GB4 outfit, with whom he came 17th in 2025.<ref>{{Cite web |date=7 January 2026|title=Jason Pribyl graduates to GB3 with Nitrous Competitions ADM Racing |url=https://www.gb-3.net/news/2026/jan/6/jason-pribyl-graduates-to-gb3-with-nitrous-competitions-adm-racing-|access-date=7 January 2026|website=[[GB3 Championship]]}}</ref> Pribyl joined the team for the rounds at Silverstone, Spa and Barcelona.
+
+=== Mid-season ===
+[[Hitech Grand Prix|Hitech]] announced ahead of round three that [[2026 F4 Spanish Championship|Spanish F4]] driver [[Jacob Micallef]] would make his [[GB3 Championship]] debut by joining the team on selected rounds in place of Nakamura.<ref>{{Cite web |date=2026-06-24|title=Jacob Micallef joins Hitech for selected GB3 Championship rounds|url=https://www.hitechgp.co.uk/jacob-micallef-joins-hitech-for-selected-gb3-championship-rounds/|access-date=2026-06-24|website=[[Hitech Grand Prix]]}}</ref>
+
+[[Fortec Motorsport|Fortec Motorsports]] and their drivers [[Alex Kattoulas|Alexandros Kattoulas]] and Jack Taylor did not enter the rounds at the [[Hungaroring]] nor the [[Red Bull Ring]].<ref name=":2">{{Cite web |date=2026-07-02 |title=Feeder Series on X: 'NEWS {{!}} 🇭🇺 Here is the entry list for this weekend's GB3 round at Budapest!' |url=https://x.com/feeder_series/status/2072775439416705199 |access-date=2026-07-03 |website=X}}</ref>
+
+Before the [[Silverstone Circuit|Silverstone]] 2nd round, [[Lewis Gilbert (racing driver)|Lewis Gilbert]] left the series to join [[West Surrey Racing|WSR]] in the [[British Touring Car Championship]] which left his seat at Arden vacant.<ref>{{Cite web |date=2026-07-13 |title=BTCC newcomer Lewis Gilbert to complete 2026 season with WSR {{!}} WSR - West Surrey Racing |url=https://www.wsr-racing.com/btcc-newcomer-lewis-gilbert-to-complete-2026-season-with-wsr/ |access-date=2026-07-13 |language=en-GB}}</ref> [[Elite Motorsport]] meanwhile fielded [[Edu Robinson]] on his GB3 debut in the car previously driven by [[Kirill Kutskov]].<ref>{{Cite Instagram |postid=DbasT4xDTek |user=elitemotorsport_ |title=@edu.robinson joins us in the @gb3championship this weekend. |author=[[Elite Motorsport]] |date=2026-07-30}}</ref> [[Fortec Motorsport]] rejoined the grid, albeit with Kattoulas still absent.
+
+[[Kanato Le]] replaced [[Jacob Micallef]] in the No. 4 Hitech at [[Brands Hatch]], returning to GB3 after driving for Hillspeed in three rounds in 2025.<ref>{{Cite web |date=2026-09-23 |title=GB3 race-winner Kanato Le set for series return with Hitech at Brands Hatch |url=https://www.gb-3.net/news/2026/sept/23/gb3-racewinner-kanato-le-set-for-series-return-with-hitech-this-weekend |access-date=2026-09-23 |website=[[GB3 Championship]]}}</ref> Jack Taylor and [[Fortec Motorsport]] missed the round, while [[Edu Robinson]] returned for another outing at Elite Motorsport. Brands Hatch also saw the debut of former FREC outfit AKCEL GP, who fielded a single car for series returnee Aditya Kulkarni on a one-off entry.<ref name=":3">{{Cite web |url=https://www.gb-3.net/news/2026/sept/24/akcelgp-to-make-gb3-championship-debut-at-brands-hatch-with-aditya-kulkarni |access-date=2026-09-24 |website=[[GB3 Championship]]|title=AKCEL GP to make GB3 Championship debut at Brands Hatch with Aditya Kulkarni|date=2026-09-24}}</ref>
+
+Multiple drivers made their debut in the final event of the year. [[2026 GB4 Championship|GB4 runner-up]] Fred Green joined Elite Motorsport in the car previously driven by Kutskov and Robinson, while Matan Achituv took over Gilbert's [[Arden International|Arden Motorsport]] machine and [[2026 F4 British Championship|British F4]] runner-up Theo Palmer filled Hitech's No. 4 car previously piloted by Nakamura, Micallef and Le.<ref>{{Cite web |date=2026-10-21 |title=GB4 Vice-Champion Fred Green to make GB3 debut in Barcelona |url=https://www.gb-3.net/news/2026/oct/21/gb4-vicechampion-fred-green-to-make-gb3-debut-in-barcelona |access-date=2026-10-21 |website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=2026-10-23 |title=Multiple GB4 podium finisher Matan Achituv set for GB3 debut at Barcelona with Arden Motorsport |url=https://www.gb-3.net/news/2026/oct/23/multiple-gb4-podium-finisher-matan-achituv-set-for-gb3-debut-at-barcelona-with-arden-motorsport |access-date=2026-10-23 |website=[[GB3 Championship]]}}</ref><ref>{{Cite web |date=2026-11-01 |title=British F4 runner-up Theo Palmer set for GB3 debut with Hitech at season finale |url=https://www.gb-3.net/news/2026/nov/1/british-f4-runnerup-theo-palmer-set-for-gb3-debut-with-hitech-at-season-finale |access-date=2026-11-02 |website=[[GB3 Championship]]}}</ref> Two teams also joined the grid for the final round in returnee [[JHR Developments]] and debutant TJ Speed Motorsports, fielding two cars each. JHR entered British F4 race winner [[Lewis Wherrell]] and GB4 race winner Thomas Ingram Hill, while TJ Speed enlisted reigning GB4 champion [[Ary Bansal]] and [[Arjen Kräling]].<ref name="www.gb-3.net-1">{{Cite web |title=JHR Developments confirms Lewis Wherrell and Thomas Ingram-Hill for GB3 return in Barcelona |url=https://www.gb-3.net/news/2026/oct/30/jhr-developments-confirms-lewis-wherrell-and-thomas-ingramhill-for-gb3-return-in-barcelona |access-date=2026-10-30 |website=www.gb-3.net}}</ref><ref name="Website-1" /><ref>{{Cite web |date=2026-11-03 |title=GB4 champion Ary Bansal steps up to GB3 with TJ Speed at Barcelona |url=https://www.gb-3.net/news/2026/nov/3/gb4-champion-ary-bansal-steps-up-to-gb3-with-tj-speed-at-barcelona |access-date=2026-11-04 |website=[[GB3 Championship]]}}</ref>
+
+== Calendar ==
+The calendar was announced on 25 September 2025.<ref name=":0" /> The series kept to its strategy of combining four British rounds with four rounds outside the UK, but swapped two overseas venues. The series did not return to [[Circuit Zandvoort]], where it had been racing since 2023, and [[Monza Circuit]] also did not return after its debut in 2025. Instead, GB3 debuted at the [[Red Bull Ring]] and at [[Circuit de Barcelona-Catalunya]].<ref>{{Cite web |last=Wood |first=Ida |date=25 September 2025 |title=GB3 to explore more international ground with races in Austria and Spain |url=https://formulascout.com/gb3-to-explore-more-international-ground-with-races-in-austria-and-spain/134814 |access-date=26 September 2025 |website=Formula Scout |language=en}}</ref>
+{| class="wikitable" style="font-size: 85%"
+!colspan=2| Round
+! Circuit
+! Date
+! Supporting
+! Map of circuit locations
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|GBR}} [[Silverstone Circuit]]<br /><small>(Grand Prix Circuit, [[Northamptonshire]])</small>
+| 25 April
+| rowspan=3 | ''[[2026 British GT Championship|British GT Championship]]<br>[[2026 GB4 Championship|GB4 Championship]]''
+| rowspan=24 | {{Location map+|Europe|caption=|width=350|float=right|places=
+
+{{location map~ |Europe|lat=52.078611 |long=-1.016944 |label='''[[Silverstone Circuit|Silverstone]]''' |position=left}}
+
+{{location map~ |Europe|lat=50.437222 |long=5.971389 |label='''[[Circuit de Spa-Francorchamps|Spa]]''' |position=right}}
+
+{{location map~ |Europe|lat=47.582222 |long=19.251111|label='''[[Hungaroring|Mogyoród]]''' |position=top}}
+
+{{location map~ |Europe|lat=47.219722 |long=14.764722 |label='''[[Red Bull Ring|Spielberg]]''' |position=left}}
+
+{{location map~ |Europe|lat=51.356667 |long=0.2625|label='''[[Brands Hatch]]''' |position=bottom}}
+
+{{location map~ |Europe|lat=52.829806 |long=-1.379556|label='''[[Donington Park|Donington]]''' |position=top}}
+
+{{location map~ |Europe|lat=41.57 |long=2.261111 |label='''[[Circuit de Barcelona-Catalunya|Barcelona]]''' |position=right}}
+
+}}
+|-
+! R2
+| rowspan=2 | 26 April
+|-
+! R3
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | {{flagicon|BEL}} [[Circuit de Spa-Francorchamps]]<br /><small>([[Spa, Belgium|Spa]], [[Belgium]])</small>
+| rowspan=2 | 30 May
+| rowspan=3 nowrap| ''Spa Euro Race<br>[[2026 Formula Regional European Championship|Formula Regional European Championship]]<br>[[2026 Supercar Challenge|Supercar Challenge]]<br>[[2026 Britcar Endurance Championship|Britcar Endurance Championship]]''
+|-
+! R5
+|-
+! R6
+| 31 May
+|-
+! rowspan=3 | 3
+! R7
+| rowspan=3 | {{flagicon|HUN}} [[Hungaroring]]<br /><small>([[Mogyoród]], [[Hungary]])</small>
+| 4 July
+| rowspan=3 | ''[[2026 International GT Open|International GT Open]]<br>[[2026 Euroformula Open Championship|Euroformula Open Championship]]<br>[[2026 Formula Regional European Championship|Formula Regional European Championship]]<br>[[2026 TCR Europe Touring Car Series|TCR Europe Touring Car Series]]''
+|-
+! R8
+| rowspan=2 |5 July
+|-
+! R9
+|-
+! rowspan=3 | 4
+! R10
+| rowspan=3 | {{flagicon|AUT}} [[Red Bull Ring]]<br /><small>([[Spielberg, Styria|Spielberg]], [[Austria]])</small>
+| 11 July
+| rowspan=3 | ''ADAC Racing Weekend Spielberg<br>[[2026 Porsche Sports Cup Deutschland|Porsche Sports Cup Deutschland]]<br>[[2026 Spezial Tourenwagen Trophy|Spezial Tourenwagen Trophy]]<br>[[2026 ADAC Tourenwagen Junior Cup|ADAC Tourenwagen Junior Cup]]''
+|-
+! R11
+| rowspan=2 | 12 July
+|-
+! R12
+|-
+! rowspan=3 | 5
+! R13
+| rowspan=3 | {{flagicon|GBR}} [[Silverstone Circuit]]<br /><small>(Grand Prix Circuit, [[Northamptonshire]])</small>
+| 1 August
+| rowspan=3 | ''[[2026 GT Cup Championship|GT Cup Championship]]<br>[[2026 GB4 Championship|GB4 Championship]]<br>[[2026 Radical Cup UK|Radical Cup UK]]''
+|-
+! R14
+| rowspan=2 | 2 August
+|-
+! R15
+|-
+! rowspan=3 | 6
+! R16
+| rowspan=3 | {{flagicon|GBR}} [[Donington Park]]<br /><small>(Grand Prix Circuit, [[Leicestershire]])</small>
+| 5 September
+| rowspan=3 | ''[[2026 British GT Championship|British GT Championship]]<br>[[2026 GB4 Championship|GB4 Championship]]<br>[[2026 TCR UK Touring Car Championship|TCR UK Touring Car Championship]]''
+|-
+! R17
+| rowspan=2 | 6 September
+|-
+! R18
+|-
+! rowspan=3 | 7
+! R19
+| rowspan=3 | {{flagicon|GBR}} [[Brands Hatch]]<br /><small>(Grand Prix Circuit, [[Kent]])</small>
+| nowrap| 26 September
+| rowspan=3 | ''[[2026 British GT Championship|British GT Championship]]<br>[[2026 GB4 Championship|GB4 Championship]]''
+|-
+! R20
+| rowspan=2 nowrap| 27 September
+|-
+! R21
+|-
+! rowspan=3 | 8
+! R22
+| rowspan=3 nowrap| {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]]<br /><small>([[Montmeló]], [[Spain]])</small>
+| 7 November
+| rowspan=3 | ''[[2026 Eurocup-3 season|Eurocup-3]]<br>[[2026 F4 Spanish Championship|F4 Spanish Championship]]<br>[[2026 TCR Spain Touring Car Championship|TCR Spain Touring Car Championship]]''
+|-
+! R23
+| rowspan=2 | 8 November
+|-
+! R24
+|}
+
+== Season report ==
+
+=== First half ===
+[[Silverstone Circuit|Silverstone]] hosted the opening round of the 2026 GB3 Championship, which began with a double pole position for [[Velocity Racing Development|VRD Racing]]'s [[Nikita Bedrin]] in qualifying.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-04-25 |title=Bedrin takes double-pole on debut at GB3’s Silverstone season-opener |url=https://formulascout.com/bedrin-takes-double-pole-on-debut-at-gb3s-silverstone-season-opener/139070 |access-date=2026-05-07 |website=Formula Scout |language=en-US}}</ref> He dropped behind the [[Rodin Motorsport|Rodin]] pair of [[Martin Molnár]] and [[Maxim Rehm]] after a slow start to the opening race, but quickly regained second place, closed up to Molnár and retook the lead on lap five. He led throughout a late-race safety car to secure victory.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-04-25 |title=Bedrin comes from behind to win GB3 season-opener at Silverstone |url=https://formulascout.com/bedrin-comes-from-behind-to-win-gb3-season-opener-at-silverstone/139089 |access-date=2026-05-07 |website=Formula Scout |language=en-US}}</ref> Bedrin's start to the second race was suboptimal again as he dropped behind [[Hitech GP|Hitech]]'s [[Deagen Fairclough]], but he moved back in front a few corners later. Fairclough kept close to Bedrin before retiring with a car issue. That left Bedrin to fend off Rehm before winning again, with Xcel's [[Lucas Fluxá]] taking third.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-04-26 |title=Bedrin wins again as his GB3 rivals hit trouble at Silverstone |url=https://formulascout.com/bedrin-wins-again-as-his-gb3-rivals-hit-trouble-at-silverstone/139123 |access-date=2026-05-07 |website=Formula Scout |language=en-US}}</ref> [[Elite Motorsport|Elite]]'s [[Flynn Jackes]] had reversed-grid pole position and led throughout the race, before a last-lap battle saw Hitech's [[Jin Nakamura]] snatch victory at the final corner. Elite's [[Kyuho Lee]] took second in the same battle, before a penalty dropped him off the podium. Fluxá inherited third as Bedrin assumed the top of the points standings.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-04-26 |title=Nakamura snatches last-gasp win in GB3’s reversed-grid race at Silverstone |url=https://formulascout.com/nakamura-snatches-last-gasp-win-in-gb3s-reversed-grid-race-at-silverstone/139142 |access-date=2026-05-07 |website=Formula Scout |language=en-US}}</ref>
+
+In qualifying for round two at [[Circuit de Spa-Francorchamps|Spa]], [[Rodin Motorsport|Rodin]]'s [[Abbi Pulling]] became the first woman to take a pole position in GB3, sharing the honors with Bedrin.<ref>{{Cite web |last= |first= |date=2026-05-29|url=https://www.gb-3.net/news/2026/may/29/abbi-poleing-pulling-makes-history-as-first-female-to-take-gb3-pole |access-date=2026-05-30 |website=[[GB3 Championship]]  |language=en-US|title=Abbi POLEing! Pulling makes history as first woman to take GB3 pole}}</ref> The first race of the weekend was postponed by multiple hours due to rain, which saw the reversed-grid race get cancelled. When the race got underway, Pulling held the lead ahead of Bedrin and Rehm before a mid-race safety car brought them back onto her tail. On the restart, Rehm attacked and passed Bedrin for second, allowing Pulling to escape up front. Bedrin reclaimed second one lap later as Rehm dropped down the order and Molnár claimed third. Bedrin set off after Pulling, but she held on, taking the first win for a female driver in GB3 history.<ref>{{Cite web |last=Mee|first=Lydia |date=2026-05-30|url=https://sports.yahoo.com/articles/2024-f1-academy-champion-abbi-162346165.html |access-date=2026-05-30 |website=Yahoo  |language=en-US|title=2024 F1 Academy champion Abbi Pulling makes history with first GB3 Championship race win}}</ref> The second race saw a clean start for Bedrin up front, who gapped the field as Pulling attacked Rehm for second. The latter fended her off, which saw Pulling drop behind Fairclough and Molnár on the Kemmel straight. Molnár then took third and the positions remained static afterwards, allowing Bedrin to win and extend his lead to 27 points over Rehm.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-05-31 |title=Bedrin dominates GB3 race two at Spa |url=https://formulascout.com/gb3/139456 |access-date=2026-06-22 |website=Formula Scout |language=en-US}}</ref>
+
+Home hero Molnár and Bedrin shared pole positions in qualifying at the [[Hungaroring]].<ref>{{Cite web |title=Molnar joins Pole Position Cup battle as Bedrin smashes lap record in Hungary |url=https://www.gb-3.net/news/2026/jul/7/molnar-joins-pole-position-cup-battle-as-bedrin-smashes-lap-record-in-hungary |access-date=2026-07-10 |website=[[GB3 Championship]]}}</ref> A better start from the front row for Fairclough saw him take the lead of the first race, with Molnár dropping to second ahead of Bedrin. He held the points leader off multiple times, but lost out to both Bedrin and Rehm after a safety car restart as Fairclough was free to gap the field and take victory.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-07-04 |title=Fairclough flies to second GB3 win at Hungaroring opener |url=https://formulascout.com/fairclough-flies-to-second-gb3-win-at-hungaroring-opener/139818 |access-date=2026-07-10 |website=Formula Scout |language=en-US}}</ref> Fairclough was once again the fastest starter in race two as he took the lead again, but Bedrin reclaimed the position directly after. Fairclough's car then stopped and he retired, handing a bigger lead to Bedrin as Molnár and Rehm disputed second place. Rehm then also retired with an issue, handing P3 to Fluxá.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-07-05 |title=Bedrin wins GB3 race two at Hungaroring as rivals hit trouble |url=https://formulascout.com/bedrin-wins-gb3-race-two-at-hungaroring-as-rivals-hit-trouble/139861 |access-date=2026-07-10 |website=Formula Scout |language=en-US}}</ref> Jackes started the reversed-grid race from pole position and led from lights to flag to secure his maiden GB3 win. [[Hillspeed]]'s front row starter Dante Vinci initially held second, before Fluxá and Xcel's [[Rowan Campbell-Pilling]] passed him and he dropped down. Bedrin came fifth, with his championship lead now at 68 points following Rehm's race 2 non-score.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-07-05 |title=Jackes takes maiden GB3 win in Hungaroring reversed-grid race |url=https://formulascout.com/jackes-takes-maiden-gb3-win-in-hungaroring-reversed-grid-race/139882 |access-date=2026-07-10 |website=Formula Scout |language=en-US}}</ref>
+
+The first half of the season concluded with GB3's debut at the [[Red Bull Ring]], where pole positions were once again shared between Molnár and Bedrin. The Hungarian lost the lead of the first race to Rehm into turn one, before Bedrin also moved past him. A safety car then followed, and Bedrin attacked Rehm for the lead. The pair battled for the rest of the race, before Bedrin took the lead with two laps to go. Rehm finished second, before penalties promoted Fluxá to second and Molnár to third.<ref>{{Cite web |date=2026-07-11 |title=Bedrin battles to GB3 victory in Red Bull Ring race one thriller |url=https://www.msv.com/news/2026/jul/11/race-one-report |access-date=2026-07-29 |website=www.msv.com}}</ref> Race two was trouble-free for Bedrin as he was able to convert his pole position into victory. Fluxá and Campbell-Pilling passed Molnár on lap one and spent the race fighting over second, with Fluxá coming out ahead and Rehm inheriting third after penalties for Campbell-Pilling. Race three brought pole position for VRD's Rodrigo González, who lost the lead to his brother Patricio before running off track and dropping to 13th. Patricio González led Bedrin and [[Arden International|Arden]]'s Leon Wilson to victory as Bedrin grew his championship lead to 106 points over Fluxá.<ref>{{Cite web |last= |first= |date=2026-07-13 |title=Feeder Series weekend review, results and standings: 09–12 July 2026 |url=https://feederseries.net/2026/07/13/feeder-series-weekend-review-results-and-standings-09-12-july-2026/ |access-date=2026-07-29 |website=Feeder Series |language=en}}</ref>
+
+=== Second half ===
+GB3 returned to Silverstone for round five of the season, and both pole positions went to Fairclough.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-08-01 |title=Fairclough flies to double GB3 pole at Silverstone |url=https://formulascout.com/fairclough-flies-to-double-gb3-pole-at-silverstone/139965 |access-date=2026-09-01 |website=Formula Scout |language=en-US}}</ref> The first race saw him hold Molnár behind before he lost his lead after a restart on lap four. However, Fairclough remained close and was able to retake the lead one lap later. Campbell-Piling then moved into second, before Molnár got back past him, set after Fairclough but was unable to make another attack for the lead.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-08-01 |title=Fairclough prevails in Molnar dice to win GB3 opener at Silverstone |url=https://formulascout.com/fairclough-prevails-in-molnar-dice-to-win-gb3-opener-at-silverstone/139970 |access-date=2026-09-01 |website=Formula Scout |language=en-US}}</ref> The contenders for the win in race two were the same, with Fairclough leading Campbell-Piling ahead of Molnár this time. An unsuccessful challenge for second saw Molnár then drop behind Fluxá before the gaps at the front stabilized and Fairclough took another win.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-08-02 |title=Fairclough wins again in GB3 race two at Silverstone |url=https://formulascout.com/fairclough-wins-again-in-gb3-race-two-at-silverstone/139979 |access-date=2026-09-01 |website=Formula Scout |language=en-US}}</ref> Reverse grid pole position went to [[Elite Motorsport|Elite]]'s debutant [[Edu Robinson]], who spent the race fighting with Rodrigo González and Hitech's [[Jacob Micallef]], with the latter taking his maiden victory after overtaking González on the final lap. Championship leader Bedrin did not feature on the podium all weekend, allowing Molnár to slightly reduce his lead to 103 points.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-08-02 |title=Micallef prevails in last-lap battle to grab maiden GB3 win at Silverstone |url=https://formulascout.com/micallef-prevails-in-last-lap-battle-to-grab-maiden-gb3-win-at-silverstone/139982 |access-date=2026-09-01 |website=Formula Scout |language=en-US}}</ref>
+
+Bedrin returned to the front in qualifying one at [[Donington Park]] as Fairclough took another pole position in qualifying two. The latter started the first race in second and moved past polesitter Bedrin on the first lap as Pulling took third off Molnár. Bedrin kept close to the leader and launched multiple attacks in the latter half of the race, but was unable to deny Fairclough the win. The second race saw Bedrin hit the wall on the opening lap after pressure from Wilson and Molnár. Fairclough pulled away from the pair after the ensuing safety car, managing one more interruption on his way to another victory. Reversed-grid pole position went to Lee, but Campbell-Pilling took the lead after starting third. Both cars ran off track when Lee tried retaking the lead, allowing Pulling into the lead. Campbell-Pilling reclaimed first place one lap later, before Hillspeed's Peter Bouzinelos also moved past Pulling. Campbell-Pilling fended off multiple attacks from the Australian to win. Bedrin had another points-free race, his lead over Molnár further reduced to 81 points.<ref>{{Cite web |last= |first= |date=2026-09-07 |title=Feeder Series weekend review, results and standings: 3–6 September 2026 (Europe) |url=https://feederseries.net/2026/09/07/feeder-series-weekend-review-results-and-standings-3-6-september-2026-europe/ |access-date=2026-09-23 |website=Feeder Series |language=en}}</ref><ref>{{Cite web |last=Whitfield |first=Steve |date=2026-09-08 |title=Fairclough flies to more GB3 wins as Bedrin has tough weekend at Donington Park |url=https://www.autosport.com/national/news/fairclough-flies-to-more-gb3-wins-as-bedrin-has-tough-weekend-at-donington-park/10853691/ |access-date=2026-09-23 |website=Autosport}}</ref>
+
+Fairclough notched up two more pole positions in qualifying for the penultimate round at [[Brands Hatch]]. Campbell-Piling started both races alongside him, but a slow start to the first race saw him drop behind Rehm, Bedrin and Pulling. Fairclough comfortably pulled away from the field and built a 14-second gap as he claimed victory over Rehm and Bedrin. Another good start for the second race saw Fairclough lead once more, but he had to contend with an early safety car restart this time. A faultless restart from Campbell-Pilling and Bedrin saw Fairclough pull away again, this time winning by seven seconds as the top three remained static. Reversed-grid pole position went to Bouzinelos, but a bad start for him coupled with a brilliant getaway for Fluxá from fourth on the grid meant the Spaniard took the lead and Bouzinelos dropped to fourth behind teammate Yuhao Fu and Vinci. Hitech's returnee [[Kanato Le]] later took third as Fluxá kept Fu behind to take victory. Fairclough's double win meant he took second in the standings, 89 points behind Bedrin.<ref>{{Cite web |last=Whitfield |first=Steve |date=2026-09-28 |title=Fairclough keeps GB3 title hopes alive with dominant double at Brands Hatch |url=https://www.autosport.com/national/news/fairclough-keeps-gb3-title-hopes-alive-with-dominant-double-at-brands-hatch/10859774/ |access-date=2026-10-28 |website=www.autosport.com |language=en}}</ref><ref>{{Cite web |last= |first= |date=2026-09-29 |title=Feeder Series weekend review, results and standings: 24–27 September 2026 (Europe) |url=https://feederseries.net/2026/09/29/feeder-series-weekend-review-results-and-standings-24-27-september-2026/ |access-date=2026-10-28 |website=Feeder Series |language=en}}</ref>
+
+== Race results ==
+{| class="wikitable" style="font-size: 85%"
+! colspan=2 | Round
+! Circuit
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|GBR}} [[Silverstone Circuit]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R2
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| nowrap| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R3
+|
+| {{flagicon|Japan}} [[Jin Nakamura]]
+| {{flagicon|Japan}} [[Jin Nakamura]]
+| {{flagicon|United Kingdom}} [[Hitech Grand Prix|Hitech]]
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | {{flagicon|BEL}} [[Circuit de Spa-Francorchamps]]
+| {{flagicon|GBR}} [[Abbi Pulling]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|GBR}} [[Abbi Pulling]]
+| nowrap| {{flagicon|NZL}} [[Rodin Motorsport]]
+|-
+! R5
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R6
+|
+| colspan=3 align="center"| ''Race cancelled due to adverse weather conditions''
+|-
+! rowspan=3 | 3
+! R7
+| rowspan=3 | {{flagicon|HUN}} [[Hungaroring]]
+| {{flagicon|HUN}} [[Martin Molnár]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R8
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R9
+|
+| {{flagicon|PHL}} [[Flynn Jackes]]
+| {{flagicon|PHL}} [[Flynn Jackes]]
+| {{flagicon|GBR}} [[Elite Motorsport]]
+|-
+! rowspan=3 | 4
+! R10
+| rowspan=3 | {{flagicon|AUT}} [[Red Bull Ring]]
+| {{flagicon|HUN}} [[Martin Molnár]]
+| {{flagicon|DEU}} [[Maxim Rehm]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R11
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R12
+|
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|MEX}} [[Patricio González (racing driver)|Patricio González]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! rowspan=3 | 5
+! R13
+| rowspan=3 | {{flagicon|GBR}} [[Silverstone Circuit]]
+| nowrap| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|HUN}} [[Martin Molnár]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R14
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R15
+|
+| {{flagicon|MLT}} [[Jacob Micallef]]
+| {{flagicon|MLT}} [[Jacob Micallef]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! rowspan=3 | 6
+! R16
+| rowspan=3 | {{flagicon|GBR}} [[Donington Park]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R17
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R18
+|
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| nowrap| {{flagicon|GBR}} [[Rowan Campbell-Pilling]]
+| {{flagicon|ARE}} Xcel Motorsport
+|-
+! rowspan=3 | 7
+! R19
+| rowspan=3 | {{flagicon|GBR}} [[Brands Hatch]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R20
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R21
+|
+| {{flagicon|GBR}} [[Deagen Fairclough]]
+| {{flagicon|ESP}} [[Lucas Fluxá]]
+| {{flagicon|ARE}} Xcel Motorsport
+|-
+! rowspan=3 | 8
+! R22
+| rowspan=3 nowrap| {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R23
+| {{flagicon|GBR}} [[Lewis Wherrell]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|ITA}} [[Nikita Bedrin]]
+| {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+|-
+! R24
+|
+| {{flagicon|BRA}} [[Aurelia Nobels]]
+| {{flagicon|GBR}} [[Rowan Campbell-Pilling]]
+| {{flagicon|ARE}} Xcel Motorsport
+|}
+
+== Championship standings ==
+=== Scoring system ===
+
+; Races 1 and 2
+Points were awarded to the top 20 classified finishers in races one and two, as follows:
+{| class="wikitable" style="font-size:85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | &nbsp;'''1st'''&nbsp;
+| style="background:#DFDFDF" | &nbsp;'''2nd'''&nbsp;
+| style="background:#FFDF9F" | &nbsp;'''3rd'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''4th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''5th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''6th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''7th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''8th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''9th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''10th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''11th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''12th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''13th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''14th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''15th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''16th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''17th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''18th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''19th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''20th'''&nbsp;
+|-
+! Points
+| style="background:#FFFFBF" | 35
+| style="background:#DFDFDF" | 29
+| style="background:#FFDF9F" | 24
+| style="background:#DFFFDF" | 21
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+|}
+
+; Race 3
+The third race, which has its grid formed by reversing the top twelve from the qualifying order, awarded points for finishers in the top 15, as shown below. It also awarded extra points for positions gained from the drivers' respective starting positions.<ref>{{Cite web |last=Wood |first=Ida |date=2024-03-25 |title=GB3 announces reversed-grid change and superlicence points for 2024 |url=https://formulascout.com/gb3-announces-reversed-grid-change-and-superlicence-points-for-2024/117240 |access-date=2024-03-25 |website=Formula Scout |language=en-US}}</ref>
+{| class="wikitable" style="font-size:85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | &nbsp;'''1st'''&nbsp;
+| style="background:#DFDFDF" | &nbsp;'''2nd'''&nbsp;
+| style="background:#FFDF9F" | &nbsp;'''3rd'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''4th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''5th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''6th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''7th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''8th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''9th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''10th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''11th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''12th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''13th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''14th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''15th'''&nbsp;
+|-
+! Points
+| style="background:#FFFFBF" | 20
+| style="background:#DFDFDF" | 17
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+|}
+
+=== Drivers' Championship ===
+{|
+|
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Driver
+! colspan=3 | [[Silverstone Circuit|SIL1]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=3 | [[Red Bull Ring|RBR]]<br>{{flagicon|AUT}}
+! colspan=3 | [[Silverstone Circuit|SIL2]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DON]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BRH]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+! R19
+! R20
+! R21
+! R22
+! R23
+! R24
+|-
+! 1
+| align="left" | {{flagicon|ITA}} [[Nikita Bedrin]]
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFFFDF" | 11<sup>1</sup>
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 5<sup>7</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFDFDF" | ''2''<sup>10</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5<sup>1</sup>
+| style="background:#DFDFDF" | '''''2'''''
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | ''16''
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 11
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFDF9F" | 3<sup>4</sup>
+! 534
+|-
+! 2
+| align="left" | {{flagicon|GBR}} [[Deagen Fairclough]]
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | ''Ret''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 17
+| style="background:#FFFFFF" | DNS
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 10<sup>2</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 5<sup>7</sup>
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | ''5''<sup>7</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6<sup>12</sup>
+! 401
+|-
+! 3
+| align="left" | {{flagicon|ESP}} [[Lucas Fluxá]]
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3<sup>2</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2<sup>5</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7<sup>2</sup>
+| style="background:#DFFFDF" | 17
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9<sup>1</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4<sup>3</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1<sup>3</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 20
+! 398
+|-
+! 4
+| align="left" | {{flagicon|HUN}} [[Martin Molnár]]
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | '''4'''
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8<sup>2</sup>
+| style="background:#FFDF9F" | '''3'''
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4<sup>7</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9<sup>1</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 17
+! 377
+|-
+! 5
+| align="left" | {{flagicon|DEU}} [[Maxim Rehm]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6<sup>4</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4<sup>4</sup>
+| style="background:#DFFFDF" | ''7''
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6<sup>2</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7<sup>1</sup>
+| style="background:#DFFFDF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10<sup>7</sup>
+! 340
+|-
+! 6
+| align="left" nowrap| {{flagicon|GBR}} [[Rowan Campbell-Pilling]]
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3<sup>1</sup>
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7<sup>4</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1<sup>2</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8<sup>3</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 15
+| style="background:#FFFFBF" | 1
+! 339
+|-
+! 7
+| align="left" | {{flagicon|MEX}} [[Patricio González (racing driver)|Patricio González]]
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5<sup>2</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 14<sup>2</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1<sup>1</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4<sup>3</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 12<sup>4</sup>
+! 287
+|-
+! 8
+| align="left" | {{flagicon|GBR}} [[Abbi Pulling]]
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 21†
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3<sup>3</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8<sup>2</sup>
+! 261
+|-
+! 9
+| align="left" | {{flagicon|PHL}} [[Flynn Jackes]]
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 5<sup>10</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 10<sup>8</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 20
+| style="background:#DFDFDF" | 2<sup>2</sup>
+! 255
+|-
+! 10
+| align="left" | {{flagicon|KOR}} [[Kyuho Lee]]
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 19
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11<sup>3</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 13<sup>3</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 9<sup>4</sup>
+! 229
+|-
+! 11
+| align="left" | {{flagicon|GBR}} Leon Wilson
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 22
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13<sup>6</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 19
+| style="background:#FFDF9F" | 3<sup>2</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 18
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11<sup>4</sup>
+! 179
+|-
+! 12
+| align="left" | {{flagicon|AUS}} Dante Vinci
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 13<sup>2</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12<sup>3</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4<sup>2</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+! 178
+|-
+! 13
+| align="left" | {{flagicon|MEX}} Rodrigo González
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 16
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 11<sup>4</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 18
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18<sup>1</sup>
+! 152
+|-
+! 14
+| align="left" | {{flagicon|AUS}} Peter Bouzinelos
+| style="background:#DFFFDF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 17
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 9<sup>5</sup>
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | NC
+| style="background:#CFCFFF" | 16<sup>2</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2<sup>2</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 22{{dagger}}
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+! 147
+|-
+! 15
+| align="left" | {{flagicon|CHN}} Yuhao Fu
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14<sup>2</sup>
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 15
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 9<sup>9</sup>
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 12<sup>6</sup>
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 20
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 11
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 19
+| style="background:#EFCFFF" | Ret
+! 137
+|-
+! 16
+| align="left" | {{flagicon|MLT}} [[Jacob Micallef]]
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 10<sup>9</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 11
+| style="background:#FFFFBF" | ''1''<sup>2</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10<sup>3</sup>
+|
+|
+|
+|
+|
+|
+! 129
+|-
+! 17
+| align="left" | {{flagicon|BRA}} Ricardo Baptista
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10<sup>4</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 11<sup>6</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 15<sup>4</sup>
+| style="background:#DFFFDF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14<sup>4</sup>
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 16
+| style="background:#CFCFFF" | 18<sup>1</sup>
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 15<sup>5</sup>
+! 126
+|-
+! 18
+| align="left" | {{flagicon|BRA}} [[Aurelia Nobels]]
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 20
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 8<sup>5</sup>
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 16
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13<sup>4</sup>
+| style="background:#DFFFDF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | ''4''
+! 105
+|-
+! 19
+| align="left" | {{flagicon|JPN}} [[Jin Nakamura]]
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | ''1''<sup>3</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 96
+|-
+! 20
+| align="left" | {{flagicon|GBR}} [[Lewis Gilbert (racing driver)|Lewis Gilbert]]
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 16
+| style="background:#CFCFFF" | 17<sup>6</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12<sup>5</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 61
+|-
+! 21
+| align="left" | {{flagicon|JPN}} [[Kanato Le]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3<sup>2</sup>
+|
+|
+|
+! 50
+|-
+! 22
+| align="left" | {{flagicon|AUS}} Jack Taylor
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 16<sup>6</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14<sup>3</sup>
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+|
+|
+|
+! 49
+|-
+! 23
+| align="left" | {{flagicon|ESP}} [[Edu Robinson]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 12
+| style="background:#FFDF9F" | 3
+|
+|
+|
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 16<sup>1</sup>
+|
+|
+|
+! 44
+|-
+! 24
+| align="left" | {{flagicon|KAZ}} [[Kirill Kutskov]]
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 15<sup>2</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 40
+|-
+! 25
+| align="left" | {{flagicon|USA}} Jason Pribyl
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 18
+| style="background:#CFCFFF" | 18<sup>3</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 18
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 18<sup>3</sup>
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16<sup>9</sup>
+! 35
+|-
+! 26
+| align="left" | {{flagicon|JPN}} [[Alexandros Kattoulas]]
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10<sup>3</sup>
+| style="background:#FFFFFF" | WD
+| style="background:#FFFFFF" | WD
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 33
+|-
+! 27
+| align="left" | {{flagicon|IND}} Aditya Kulkarni
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 18
+| style="background:#CFCFFF" | 19<sup>1</sup>
+|
+|
+|
+! 6
+|-
+| colspan="27" | ''Guest drivers inelegible to score points''
+|-
+! —
+| align="left" | {{flagicon|GBR}} [[Lewis Wherrell]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 5
+| style="background:#CFCFFF" | '''2'''
+| style="background:#CFCFFF" | 14
+! –
+|-
+! —
+| align="left" | {{flagicon|GBR}} Fred Green
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 4
+| style="background:#CFCFFF" | 21
+! –
+|-
+! —
+| align="left" | {{flagicon|GBR}} Thomas Ingram Hill
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 19
+! –
+|-
+! —
+| align="left" | {{flagicon|IND}} [[Ary Bansal]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 7
+! –
+|-
+! —
+| align="left" | {{flagicon|DEU}} [[Arjen Kräling]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+! –
+|-
+! —
+| align="left" | {{flagicon|ARE}} Theo Palmer
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+! –
+|-
+! —
+| align="left" | {{flagicon|ISR}} Matan Achituv
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22
+! –
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+! R19
+! R20
+! R21
+! R22
+! R23
+! R24
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Silverstone Circuit|SIL1]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=3 | [[Red Bull Ring|RBR]]<br>{{flagicon|AUT}}
+! colspan=3 | [[Silverstone Circuit|SIL2]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DON]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BRH]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+|}
+| valign="top" nowrap| {{Motorsport driver results legend}}<small>'''Bold'''&nbsp;– Pole</small>
+
+<small>''Italics''&nbsp;– Fastest Lap</small>
+
+<small><sup>1</sup> <sup>2 ... 12</sup>&nbsp;– points earned for positions<br> gained during Race 3.</small>
+|}
+
+=== Teams' Championship ===
+Each team acquired the points earned by their two highest finishing drivers in each race.
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Team
+! colspan=3 | [[Silverstone Circuit|SIL1]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=3 | [[Red Bull Ring|RBR]]<br>{{flagicon|AUT}}
+! colspan=3 | [[Silverstone Circuit|SIL2]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DON]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BRH]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+! R19
+! R20
+! R21
+! R22
+! R23
+! R24
+|-
+! rowspan=2 | 1
+| rowspan=2 align="left" | {{flagicon|USA}} [[Velocity Racing Development|VRD Racing]]
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5<sup>7</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1<sup>1</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 11
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3<sup>4</sup>
+! rowspan=2 | 859
+|-
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5<sup>2</sup>
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 11<sup>4</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2<sup>10</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4<sup>3</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 12<sup>4</sup>
+|-
+! rowspan=2 | 2
+| rowspan=2 align="left" | {{flagicon|NZL}} [[Rodin Motorsport]]
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6<sup>4</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4<sup>4</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4<sup>7</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3<sup>3</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7<sup>1</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8<sup>2</sup>
+! rowspan=2 | 844
+|-
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8<sup>2</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6<sup>2</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10<sup>7</sup>
+|-
+! rowspan=2 | 3
+| rowspan=2 align="left" | {{flagicon|ARE}} Xcel Motorsport
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3<sup>2</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2<sup>5</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7<sup>2</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7<sup>4</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1<sup>2</sup>
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1<sup>3</sup>
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+! rowspan=2 | 769
+|-
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#FFDF9F" | 3<sup>1</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11<sup>6</sup>
+| style="background:#DFFFDF" | 17
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9<sup>1</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4<sup>3</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8<sup>3</sup>
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 15<sup>5</sup>
+|-
+! rowspan=2 | 4
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Hitech GP|Hitech]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1<sup>3</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 10<sup>9</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1<sup>2</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5<sup>7</sup>
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6<sup>12</sup>
+! rowspan=2 | 739
+|-
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14<sup>2</sup>
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9<sup>9</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 12<sup>6</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10<sup>2</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10<sup>3</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3<sup>2</sup>
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 19
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan=2 | 5
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Elite Motorsport]]
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5<sup>10</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10<sup>8</sup>
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 11
+| style="background:#DFDFDF" | 2<sup>2</sup>
+! rowspan=2 | 524
+|-
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11<sup>3</sup>
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 13<sup>3</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 9<sup>4</sup>
+|-
+! rowspan=2 | 6
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Hillspeed]]
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13<sup>2</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 8<sup>5</sup>
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 16<sup>2</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2<sup>2</sup>
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4<sup>2</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+! rowspan=2 | 387
+|-
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 17
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9<sup>5</sup>
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12<sup>3</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 5
+|-
+! rowspan=2 | 7
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Arden Motorsport]]
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 17<sup>6</sup>
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12<sup>5</sup>
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+| style="background:#FFDF9F" | 3<sup>2</sup>
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 18
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11<sup>4</sup>
+! rowspan=2 | 240
+|-
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 22
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13<sup>6</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 19
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22<sup>2</sup>
+|-
+! rowspan=2 | 8
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Fortec Motorsports]]
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10<sup>3</sup>
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14<sup>3</sup>
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+|
+|
+|
+|
+|
+|
+! rowspan=2 | 82
+|-
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 16<sup>6</sup>
+| style="background:#FFFFFF" | WD
+| style="background:#FFFFFF" | WD
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! 9
+| align="left" nowrap| {{flagicon|GBR}} Nitrous Competitions ADM Racing
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 18
+| style="background:#CFCFFF" | 18<sup>3</sup>
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 18
+| style="background:#FFFFFF" | C
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 18<sup>3</sup>
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16<sup>9</sup>
+! 35
+|-
+! 10
+| align="left" | {{flagicon|ARE}} AKCEL GP
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 18
+| style="background:#CFCFFF" | 19<sup>1</sup>
+|
+|
+|
+! 6
+|-
+| colspan=27 | ''Teams only fielding non-scoring guest drivers''
+|-
+! rowspan=2 | —
+| rowspan=2 align="left" | {{flagicon|GBR}} [[JHR Developments]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 5
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 14
+! rowspan=2 | –
+|-
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 19
+|-
+! rowspan=2 | —
+| rowspan=2 align="left" | {{flagicon|USA}} TJ Speed Motorsports
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 7<sup>7</sup>
+! rowspan=2 | –
+|-
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13<sup>10</sup>
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+! R19
+! R20
+! R21
+! R22
+! R23
+! R24
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Silverstone Circuit|SIL1]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=3 | [[Red Bull Ring|RBR]]<br>{{flagicon|AUT}}
+! colspan=3 | [[Silverstone Circuit|SIL2]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Donington Park|DON]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Brands Hatch|BRH]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist|30em}}
+
+== External links ==
+* {{Official website|https://www.gb-3.net/}}
+
+{{GB3 Championship}}
+
+[[Category:BRDC British Formula 3 Championship seasons]]
+[[Category:2026 in British motorsport|GB3]]
+[[Category:2026 in formula racing|GB3]]

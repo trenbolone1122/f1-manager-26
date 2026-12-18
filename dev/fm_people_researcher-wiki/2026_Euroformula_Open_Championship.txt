@@ -1,0 +1,1665 @@
+{{Short description|2026 formula racing championship}}{{Use dmy dates|date=July 2025}}
+
+{{Motorsport season
+|series=Euroformula Open Championship
+|title=[[Euroformula Open Championship|Euroformula Open]]
+|year=2026
+|footer=<small>Partner series:</small><br>[[2026 International GT Open|International GT Open]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]|subheader=<small>Drivers' Champion: </small>[[Enzo Yeh]]<br><small>Teams`Champion: </small>[[Team Motopark]]<br><small>Rookies' Champion: </small>Wiktor Dobrzański}}
+
+The '''2026 Euroformula Open Championship''' was a multi-event [[Open-wheel car|open-wheel single-seater]] [[Motorsport|motor racing]] championship held across Europe. It was the thirteenth season using the Euroformula Open name. The season was held over eight rounds, it started on 17 April at [[Algarve International Circuit]] and concluded on 25 October at [[Circuit de Barcelona-Catalunya]].<ref name=":1">{{Cite web |date=18 July 2025 |title=2026 calendar of the Euroformula Open announced, Misano joins as a new track |url=https://euroformula.gtsport.es/blog/2026-calendar-of-the-euroformula-open-announced-misano-joins-as-a-new-track |access-date=19 July 2025 |website=[[Euroformula Open]]}}</ref>
+
+[[Team Motopark]] driver [[Enzo Yeh]] won the Drivers' Championship title with three races to spare, while his teammate Wiktor Dobrzański won the Rookies' Championship title and their team defended their Teams' Championship title for the eighth year in a row. 
+
+== Teams and drivers ==
+All drivers competed with a [[Toyota]]-powered [[Dallara 324]] car on [[Pirelli]] tires.<ref>{{Cite web |title=The Euroformula Open switches to Dallara 324 {{as written|cha|sis [sic]}} and Toyota engines |url=http://www.euroformulaopen.net/en/news/5173/the-euroformula-open-switches-to-dallara-324-chasis-and-toyota-engines |access-date=19 July 2024 |website=[[Euroformula Open]] |language=en}}</ref>
+{|
+|
+{| class="wikitable" style="font-size: 85%;"
+!Team
+!No.
+!Driver
+!Status
+!Rounds
+|-
+| rowspan="10" |{{flagicon|ITA}} BVM Racing
+|1
+|{{flagicon|ITA}} [[Niccolò Maccagnani]]<ref name=":4">{{Cite web |title=EFO Monza Entry List |url=https://gtsports-media.s3.eu-west-3.amazonaws.com/26-20%20EFO%20Monza%20Entry%20List%20prov.pdf |access-date=2026-09-24 |website=[[Euroformula Open Championship]]}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+|7
+|-
+| 3
+| {{flagicon|MEX}} [[Javier Herrera]]<ref>{{Cite web |date=2026-01-20 |title=Feeder Series on X: 'DRIVER ANNOUNCEMENT {{!}} 🇲🇽 Javier Herrera joins BVM Racing for the upcoming Euroformula Open season!' |url=https://x.com/feeder_series/status/2013612198803747133 |access-date=2026-01-20 |website=X}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| All
+|-
+| 4
+| {{flagicon|BRA}} Ricardo Baptista<ref>{{Cite web |title=Euroformula Open - Misano 5 - 7 June 2026 - Entry List |url=https://gtsports-media.s3.eu-west-3.amazonaws.com/26-07%20EFO%20Misano%20Entry%20List%20prov.pdf |access-date=2026-06-02 |website=[[Euroformula Open Championship]]}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| 3, 8
+|-
+| rowspan="2" | 8
+| {{flagicon|BRA}} [[Alceu Feldmann Neto]]<ref>{{Cite web |date=2026-05-07 |title=Feldmann joins BVM Racing in a fourth car at Spa |url=https://euroformula.gtsport.es/blog/feldmann-joins-bvm-racing-in-a-fourth-car-at-spa |access-date=2026-05-08 |website=[[Euroformula Open Championship]]}}</ref>
+|
+| 2, 5
+|-
+|{{flagicon|NLD}} [[Niels Koolen]]<ref name=":4" />
+|
+|8
+|-
+| 11
+| {{flagicon|VEN}} [[Alessandro Famularo]]<ref>{{Cite web|url=https://x.com/feeder_series/status/2017372599769043265|title=Feeder Series on X: 'DRIVER ANNOUNCEMENT {{!}} 🇻🇪 Alessandro Famularo stays with BVM Racing for a full Euroformula Open season!'|date=2026-01-31|access-date=2026-01-31|website=X}}</ref>
+|
+| All
+|-
+|46
+|{{flagicon|IND}} [[Ary Bansal]]<ref name="Website-1">{{Cite web |title=Euroformula Open - Circuit de Barcelona-Catalunya - Entry List |url=https://gtsports-media.s3.eu-west-3.amazonaws.com/26-24%20Barcelona%20EFO%20Entry%20List%20prov.pdf |access-date=2026-10-21 |website=[[Euroformula Open Championship]]}}</ref>
+| align="center" |{{motorsport class|Rookie}} {{Motorsport class|Guest}}
+|8
+|-
+| 55
+| {{flagicon|IND}} Divy Nandan<ref name=":2">{{Cite web |last=Harper |first=Archie |date=2026-04-15 |title=Euroformula Open: 2026 season guide |url=https://feederseries.net/2026/04/15/euroformula-open-2026-season-guide/ |access-date=2026-04-16 |website=Feeder Series |language=en}}</ref>
+|
+| 1–6
+|-
+|64
+|{{flagicon|NLD}} [[Maya Weug]]<ref>{{Cite web |title=Euroformula Open Hockenheimring Entry List |url=https://gtsports-media.s3.eu-west-3.amazonaws.com/26-16%20EFO%20Hockenheim%20Entry%20List%20prov.pdf |access-date=2026-09-09 |website=[[Euroformula Open Championship]]}}</ref>
+|
+|6
+|-
+| 1
+| rowspan="2" | {{flagicon|BRA}} Celo Hahn<ref>{{Cite web |date=2026-07-02 |title=Another Hahn in the racing : Celo debuts in Euroformula with BVM |url=https://euroformula.gtsport.es/blog/another-hahn-in-the-racing--celo-debuts-in-euroformula-with-bvm |access-date=2026-07-04 |website=[[Euroformula Open Championship]]}}</ref>
+| align="center" rowspan="2" |{{motorsport class|Rookie}}
+| 4
+|-
+| rowspan="3" | {{flagicon|ESP}} [[Drivex]]<ref>{{Cite web |date=2026-05-08 |title=Drivex Team on Instagram: 'We’re thrilled to announce that we’re returning to @euroformula.official this year to compete in upcoming races of the championship' |url=https://www.instagram.com/p/DYFkJi2ioPZ/ |access-date=2026-05-08 |website=[[Instagram]]}}</ref>
+| 14
+| 5
+|-
+| 37
+| {{flagicon|BRA}} [[Filippo Fiorentino]]<ref name=":3">{{Cite web |date=2026-05-12 |title=Euroformula goes to Spa with expanded grid: Drivex rejoins, BVM enters fourth car |url=https://euroformula.gtsport.es/blog/euroformula-goes-to-spa-with-expanded-grid-drivex-rejoins-bvm-enters-fourth-car |access-date=2026-05-12 |website=[[Euroformula Open Championship]]}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| 2, 5
+|-
+| 48
+| {{flagicon|ARG}} [[Gino Trappa]]<ref name=":3" />
+| align="center" |{{motorsport class|Rookie}}
+| 2, 5
+|-
+| rowspan="9" | {{flagicon|DEU}} [[Team Motopark]]
+| 7
+| {{flagicon|POL}} Wiktor Dobrzański<ref>{{cite instagram|user=motopark_group|author=Motopark Group|postid=DWCSoBbiLqR|title=DRIVER ANNOUNCEMENT 🏁 Witamy, Wiktor! 🇵🇱 We're excited to welcome Wiktor Dobrzański to Team Motopark|date=18 March 2026|access-date=18 March 2026}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| All
+|-
+| rowspan="3" | 9
+| {{flagicon|USA}} [[Everett Stack]]<ref>{{Cite web |date=2026-03-12 |title=Stack to contest second EFO campaign with Motopark |url=https://euroformula.gtsport.es/blog/stack-to-contest-second-efo-campaign-with-motopark |access-date=2026-03-13 |website=[[Euroformula Open Championship]]}}</ref>
+|
+| 1–6
+|-
+|{{flagicon|NLD}} [[Niels Koolen]]<ref name=":4" />
+|
+|7
+|-
+|{{flagicon|CHN}} Yuhao Fu<ref name="Website-1" />
+| style="text-align: center;" |{{Motorsport class|Guest}}
+|8
+|-
+| 10
+| {{flagicon|MEX}} Lorenzo Castillo<ref>{{Cite web |date=2026-03-15 |title=Motopark Group on Instagram: 'DRIVER ANNOUNCEMENT 🏁 The first new driver joining our Euroformula Open line-up for the 2026 season. Bienvenido, Lorenzo Castillo. 🇲🇽' |url=https://www.instagram.com/p/DV6jiZRiCXM/?img_index=1 |access-date=2026-03-15 |website=[[Instagram]]}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| All
+|-
+| 21
+| {{flagicon|TPE}} [[Enzo Yeh]]<ref>{{Cite web |date=2026-03-17 |title=Motopark Group on Instagram: 'DRIVER ANNOUNCEMENT 🏁17-year-old Taiwanese driver 🇹🇼 Enzo Yeh joins Team Motopark.' |url=https://www.instagram.com/p/DV_t77fiKLL/?img_index=1 |access-date=2026-03-18 |website=[[Instagram]]}}</ref>
+|
+| All
+|-
+| 27
+| nowrap="" | {{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]<ref name=":2" />
+|
+| All
+|-
+| 44
+| {{flagicon|MEX}} Diego de la Torre 
+|
+| All
+|-
+| 50
+| {{flagicon|CZE}} Jan Koller<ref>{{Cite web| date=2026-03-16 |title=Motopark Group on Instagram: '18-year-old Czech driver 🇨🇿 Jan Koller joins Team Motopark.' |url=https://www.instagram.com/p/DV9InDkCAMC/?hl=en&img_index=1 |access-date=2026-03-16 |website=[[Instagram]]}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| All
+|-
+| {{flagicon|BEL}} Neri Autosport<ref>{{Cite web |date=2026-02-19 |title=French team Neri Autosport to join the Euroformula Open |url=https://euroformula.gtsport.es/blog/french-team-neri-autosport-to-join-the-euroformula-open |access-date=2026-02-20 |website=[[Euroformula Open Championship]]}}</ref>
+| 58
+| {{flagicon|BEL}} Aaron Ferrazzano<ref>{{Cite web |date=2026-03-12 |title=Belgian promise Aaron Ferrazzano joins Neri Autosport |url=https://euroformula.gtsport.es/blog/belgian-promise-aaron-ferrazzano-joins-neri-autosport |access-date=2026-03-13 |website=[[Euroformula Open Championship]]}}</ref>
+| align="center" |{{motorsport class|Rookie}}
+| All
+|}
+|style="vertical-align:top"|
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! Class
+|-
+|style="text-align:center"| {{motorsport class|Rookie}}
+| Rookie Championship
+|-
+| style="text-align: center;" |{{Motorsport class|Guest}}
+|Guest driver
+|}
+|}
+
+* G Motorsport announced a two-car entry into the Euroformula Open Championship, but did not enter any rounds.<ref>{{Cite web |date=2025-12-23 |title=Euroformula Open on Instagram: 'The Euroformula welcomes a new team: G-Motorsport' |url=https://www.instagram.com/p/DSnQZRVjC58/ |access-date=2025-12-24 |website=[[Instagram]]}}</ref>
+* [[Nielsen Racing]] announced it would enter three cars under a newly rebranded ''Northstar Racing'' guise, but did not enter any rounds.<ref>{{Cite web |date=2026-01-15 |title=Nielsen rebrands as Northstar Racing |url=https://euroformula.gtsport.es/blog/nielsen-rebrands-as-northstar-racing |access-date=2026-01-16 |website=[[Euroformula Open Championship]]}}</ref>
+
+== Race calendar ==
+The eight-round calendar was announced on 18 July 2025.<ref name=":1" /> The championship made its debut at [[Misano World Circuit]], while the [[Red Bull Ring]] was not part of the schedule for the first time since the [[2018 Euroformula Open Championship|2018 season]].<ref>{{Cite web |date=18 July 2025 |title=Il calendario 2026 GT ed Euroformula Per la prima volta si correrà a Misano - GT OPEN |url=https://www.italiaracing.net/newsint.aspx?id=252769&cat=48 |access-date=19 July 2025 |website=www.italiaracing.net |language=it-IT}}</ref> The season finale at Circuit de Barcelona-Catalunya was later shifted by a week to 23–25 October.<ref>{{Cite web |date=2 October 2025 |title=2026 Calendar: the Barcelona round moved to 23-25 October |url=https://euroformula.gtsport.es/blog/2026-calendar-the-barcelona-round-moved-to-23-25-october |access-date=2 October 2025 |website=[[Euroformula Open Championship]]}}</ref> 
+
+{| class="wikitable" style="font-size: 85%;"
+! colspan="2" | Round
+! Circuit
+! Date
+!Support bill
+!Map of circuit locations
+|-
+! rowspan="3" | 1
+! R1
+| rowspan="3" | {{flagicon|PRT}} [[Algarve International Circuit]], [[Portimão]]
+| 18 April
+| rowspan="3" |''[[2026 International GT Open|International GT Open]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]''
+| rowspan="24" |{{location map+|Europe|float=right|width=350|caption=|places=
+
+{{location map~ |Europe |lat=37.232 |long=-8.632 |label='''[[Algarve International Circuit|Portimão]]''' |position=right}}
+
+{{location map~ |Europe |lat=49.327778 |long=8.565833 |label='''[[Hockenheimring|Hockenheim]]''' |position=left}}
+
+{{location map~ |Europe |lat=50.437222 |long=5.971389 |label='''[[Circuit de Spa-Francorchamps|Spa]]''' |position=top}}
+
+{{location map~ |Europe |lat=47.582222 |long=19.251111 |label='''[[Hungaroring|Budapest]]''' |position=top}}
+
+{{location map~ |Europe |lat=43.250556 |long=5.791667 |label='''[[Circuit Paul Ricard|Le Castellet]]''' |position=right}}
+
+{{location map~ |Europe |lat=45.620556 |long=9.289444 |label='''[[Monza Circuit|Monza]]''' |position=left}}
+
+{{location map~ |Europe |lat=41.57 |long=2.261111 |label='''[[Circuit de Barcelona-Catalunya|Barcelona]]''' |position=left}}
+
+{{location map~ |Europe |lat=43.961389 |long=12.683333 |label='''[[Misano World Circuit|Misano]]''' |position=right}}
+
+}}
+|-
+! R2
+| rowspan="2" |19 April
+|-
+! R3
+|-
+! rowspan="3" | 2
+! R1
+| rowspan="3" | {{flagicon|BEL}} [[Circuit de Spa-Francorchamps]], [[Stavelot]]
+| 16 May
+| rowspan="3" |''[[2026 International GT Open|International GT Open]]<br>[[2026 TCR Europe Touring Car Series|TCR Europe Touring Car Series]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]<br>[[2026 Porsche Carrera Cup Germany|Porsche Carrera Cup Germany]]''
+|-
+! R2
+| rowspan="2" |17 May
+|-
+! R3
+|-
+! rowspan="3" |3
+!R1
+| rowspan="3" |{{flagicon|ITA}} [[Misano World Circuit]], [[Misano Adriatico]]
+|6 June
+| rowspan="3" |''[[2026 International GT Open|International GT Open]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]''
+|-
+!R2
+| rowspan="2" |7 June
+|-
+!R3
+|-
+! rowspan="3" |4
+!R1
+| rowspan="3" |{{flagicon|HUN}} [[Hungaroring]], [[Mogyoród]]
+|4 July
+| rowspan="3" |''[[2026 International GT Open|International GT Open]]<br>[[2026 Formula Regional European Championship|Formula Regional European Championship]]<br>[[2026 TCR Europe Touring Car Series|TCR Europe Touring Car Series]]<br>[[2026 GB3 Championship|GB3 Championship]]''
+|-
+!R2
+| rowspan="2" |5 July
+|-
+!R3
+|-
+! rowspan="3" |5
+!R1
+| rowspan="3" |{{flagicon|FRA}} [[Circuit Paul Ricard]], [[Le Castellet, Var|Le Castellet]]
+|18 July
+| rowspan="3" |''[[2026 International GT Open|International GT Open]]<br>[[2026 Formula Regional European Championship|Formula Regional European Championship]]<br>[[2026 E4 Championship|E4 Championship]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]''
+|-
+!R2
+| rowspan="2" |19 July
+|-
+!R3
+|-
+! rowspan="3" | 6
+! R1
+| rowspan="3" | {{flagicon|GER}} [[Hockenheimring]], [[Hockenheim]]
+| 12 September
+| rowspan="3" |''[[2026 International GT Open|International GT Open]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]<br>[[2026 Formula Regional European Championship|Formula Regional European Championship]]''
+|-
+! R2
+| rowspan="2" |13 September
+|-
+! R3
+|-
+! rowspan="3" |7
+!R1
+| rowspan="3" |{{flagicon|ITA}} [[Monza Circuit]], [[Monza]]
+| rowspan="2" |26 September
+| rowspan="3" |''[[2026 International GT Open|International GT Open]]<br>[[2026 TCR Europe Touring Car Series|TCR Europe Touring Car Series]]''
+|-
+!R2
+|-
+!R3
+|27 September
+|-
+! rowspan="3" | 8
+! R1
+| rowspan="3" nowrap="" | {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]], [[Montmeló]]
+| nowrap="" | 24 October
+| rowspan="3" nowrap="" |''[[2026 International GT Open|International GT Open]]<br>[[2026 TCR Europe Touring Car Series|TCR Europe Touring Car Series]]<br>[[2026 GT Cup Open Europe|GT Cup Open Europe]]''
+|-
+! R2
+| rowspan="2" |25 October
+|-
+! R3
+|}
+
+== Race results ==
+{| class="wikitable" style="font-size: 85%;"
+! colspan="2" | Round
+! Circuit
+! Pole position
+!Fastest lap
+!Winning driver
+!Winning team
+!Rookie winner
+|-
+! rowspan="3" | 1
+! R1
+| rowspan="3" | {{flagicon|PRT}} [[Algarve International Circuit]]
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|POL}} Wiktor Dobrzański
+|-
+! R2
+|rowspan="2"|
+|{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|{{flagicon|VEN}} [[Alessandro Famularo]]
+|{{flagicon|ITA}} BVM Racing
+|{{flagicon|POL}} Wiktor Dobrzański
+|-
+! R3
+|{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} Lorenzo Castillo
+|-
+! rowspan="3" | 2
+! R1
+| rowspan="3" | {{flagicon|BEL}} [[Circuit de Spa-Francorchamps]]
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+! R2
+|
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+! R3
+|
+|{{flagicon|ARG}} [[Gino Trappa]]
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|ARG}} [[Gino Trappa]]
+|-
+! rowspan="3" |3
+!R1
+| rowspan="3" |{{flagicon|ITA}} [[Misano World Circuit]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|{{flagicon|ITA}} BVM Racing
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+!R2
+|
+|{{flagicon|VEN}} [[Alessandro Famularo]]
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|POL}} Wiktor Dobrzański
+|-
+!R3
+|
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+! rowspan="3" |4
+!R1
+| rowspan="3" |{{flagicon|HUN}} [[Hungaroring]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|{{flagicon|USA}} [[Everett Stack]]
+|{{flagicon|USA}} [[Everett Stack]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+!R2
+|
+|{{flagicon|CZE}} Jan Koller
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+!R3
+|
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+! rowspan="3" |5
+!R1
+| rowspan="3" |{{flagicon|FRA}} [[Circuit Paul Ricard]]
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|{{flagicon|MEX}} Diego de la Torre
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+!R2
+|
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|BRA}} [[Filippo Fiorentino]]
+|{{flagicon|ESP}} [[Drivex]]
+|{{flagicon|BRA}} [[Filippo Fiorentino]]
+|-
+!R3
+|
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|USA}} [[Everett Stack]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|ARG}} [[Gino Trappa]]
+|-
+! rowspan="3" | 6
+! R1
+| rowspan="3" | {{flagicon|GER}} [[Hockenheimring]]
+|align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|CZE}} Jan Koller
+|-
+! R2
+|
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|VEN}} [[Alessandro Famularo]]
+|{{flagicon|ITA}} BVM Racing
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+! R3
+|
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|POL}} Wiktor Dobrzański
+|-
+! rowspan="3" |7
+!R1
+| rowspan="3" |{{flagicon|ITA}} [[Monza Circuit]]
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|MEX}} [[Javier Herrera]]
+|-
+!R2
+|
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|ITA}} [[Niccolò Maccagnani]]
+|-
+!R3
+|
+|{{flagicon|POL}} Wiktor Dobrzański
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|POL}} Wiktor Dobrzański
+|-
+! rowspan="3" | 8
+! R1
+| rowspan="3" nowrap="" | {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]]
+| align="left" |{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+| align="left" |{{flagicon|MEX}} [[Javier Herrera]]
+| align="left" |{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|POL}} Wiktor Dobrzański
+|-
+! R2
+|
+|{{flagicon|MEX}} [[Javier Herrera]]
+|{{flagicon|MEX}} Diego de la Torre
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|BRA}} Ricardo Baptista
+|-
+! R3
+|
+|{{flagicon|MEX}} [[Javier Herrera]]
+|{{flagicon|TPE}} [[Enzo Yeh]]
+|{{flagicon|DEU}} [[Team Motopark]]
+|{{flagicon|IND}} [[Ary Bansal]]
+|}
+
+== Season report ==
+
+=== First half ===
+The first round of the 2026 Euroformula Open Championship was held at the [[Algarve International Circuit]]. [[Enzo Yeh]] claimed pole position for [[Team Motopark]], before four cars stalled off the line at the start of the first race. Yeh and his two teammates Diego de la Torre and [[Everett Stack]] were not among those and assumed the top three positions. The leader remained untroubled for the remainder of the race to seal victory as Stack passed De la Torre for second place. Race two saw BVM's Divy Nandan start first, with teammate [[Alessandro Famularo]] slotting into second. Nandan ran wide and fell to fifth on the penultimate lap, handing the lead and the win to Famularo. Yeh finished third, before a penalty dropped him to fifth and Stack inherited the podium. Race three began with a slow start for both front-row starters, allowing Stack into the lead. A collision with his teammate [[Jesse Carrasquedo Jr.]] then put both out of contention, allowing Yeh to claim a second victory ahead of De la Torre and Famularo to end the weekend leading the standings.<ref>{{Cite web |last= |first= |date=2026-04-20 |title=Feeder Series weekend review, results and standings: 17–19 April 2026 |url=https://feederseries.net/2026/04/20/feeder-series-weekend-review-results-and-standings-17-19-april-2026/ |access-date=2026-04-22 |website=Feeder Series |language=en}}</ref>
+
+Round two at [[Circuit de Spa-Francorchamps]] saw Yeh take pole position in qualifying once again. He led Carrasquedo Jr. throughout the opening part of the first race, before a lock-up for the latter saw De la Torre take second. Carrasquedo Jr. and Stack then collided fighting over third, allowing BVM's [[Javier Herrera]] through on the final lap. Race two saw Motopark's Lorenzo Castillo jump the start as Yeh rose from sixth on the grid to the lead on lap two. Stack initially held second, before being handed a drive-through penalty. That handed second to Herrera, with Carrasquedo Jr. taking third. Race three began under safety car after rain. Despite a closed pitlane, Yeh and Famularo took on slick tires right away. The rest of the field changed tires when the safety car was withdrawn, handing a big lead to Yeh and Famularo. The pair received drive-through penalties, which dropped Famularo to fourth behind Stack and [[Drivex]]'s [[Gino Trappa]], but made no difference for Yeh, who took his fourth win in a row to grow his championship lead over De la Torre to 49 points.<ref>{{Cite web |last= |first= |date=2026-05-18 |title=Feeder Series weekend review, results and standings: 15–17 May 2026 |url=https://feederseries.net/2026/05/18/feeder-series-weekend-review-results-and-standings-15-17-may-2026/ |access-date=2026-06-02 |website=Feeder Series |language=en}}</ref>
+
+Next came the series' debut at [[Misano World Circuit]], where Herrera secured pole position in qualifying. He gapped points leader Yeh throughout the opening race as Famularo pressured Stack for third. The Venezuelan got past him on lap nine after multiple attempts and secured the final podium spot as championship chaser De la Torre finished outside the points. The second race saw Motopark's Wiktor Dobrzański start in first, with Carrasquedo Jr. alongside him as Yeh and Herrera slotted in behind. Herrera pressured Yeh until he was able to pass him on lap ten, before Carrasquedo Jr. was able to do the same to the leader on lap 16 to claim victory. A post-race penalty for Herrera handed third back to Yeh, who was then unable to partake in the formation lap for race three and dropped to the back. Carrasquedo Jr. won that race from pole position as Stack and De la Torre secured podium positions. Yeh recovered to sixth by lap four before he fought Herrera and ultimately remained sixth, still increasing his lead over De la Torre to now 65 points.<ref>{{Cite web |last= |first= |date=2026-06-08 |title=Feeder Series weekend review, results and standings: 04–07 June 2026 |url=https://feederseries.net/2026/06/08/feeder-series-weekend-review-results-and-standings-04-07-june-2026/ |access-date=2026-06-26 |website=Feeder Series |language=en}}</ref>
+
+The first half of the season concluded at the [[Hungaroring]], and Herrera took pole position again. A bad start to the first race for him and teammate Famularo saw Stack and Yeh move into first and second, before Herrera reclaimed second off Yeh with a move that was later penalized for contact. Meanwhile, Stack was free to build a gap and convert his lead into victory. Herrera's penalty saw him drop to fourth behind Famularo. Carrasquedo Jr. had pole position for race two, but also got away slowly, allowing De la Torre and Yeh past him. Yeh tried taking the lead twice, but De la Torre held on to victory as Carrasquedo Jr. dropped down the order to fifth and Stack took the final spot on the podium. The battle for the lead repeated itself in race three, as polesitter De la Torre once again had to contend with Yeh, wo overtook Carrasquedo Jr. at the start. This time, Yeh was able to force De la Torre into a mistake and take the lead on lap 15. He claimed victory as his three top-two finishes placed him 74 points ahead of De la Torre in the championship.<ref>{{Cite web |last= |first= |date=2026-07-06 |title=Feeder Series weekend review, results and standings: 03–05 July 2026 |url=https://feederseries.net/2026/07/06/feeder-series-weekend-review-results-and-standings-03-05-july-2026/ |access-date=2026-07-11 |website=Feeder Series |language=en}}</ref>
+
+=== Second half ===
+Round five at [[Circuit Paul Ricard]] saw pole position in qualifying go to Carrasquedo Jr. ahead of Herrera and De la Torre. Yeh started fourth and immediately moved into second at the start of the first race, before Stack took third off Herrera. The top three positions remained unchanged afterwards as Carrasquedo Jr. took a controlled victory. Reverse grid pole position for race two went to Drivex's [[Filippo Fiorentino]], who led Trappa before the latter dropped to sixth. Dobrzański fended off Herrera for second place, before the latter dropped back towards De la Torre and the pair made contact. Resulting damage for De la Torre saw Herrera take third place as Fiorentino claimed the first win for Drivex since 2019. Race three saw Koller initially hold on to pole position as Famularo dropped behind Stack, who claimed the lead soon after. Yeh then suffered a puncture while trying to take third, before Trappa moved into second ahead of Koller. Stack took victory to move into second in the standings as Yeh's lead was reduced to 60 points after he finished tenth.<ref>{{Cite web |last= |first= |date=2026-07-20 |title=Feeder Series weekend review, results and standings: 17-19 July 2026 |url=https://feederseries.net/2026/07/20/feeder-series-weekend-review-results-and-standings-17-19-july-2026/ |access-date=2026-09-07 |website=Feeder Series |language=en}}</ref>
+
+Three drivers withdrew ahead of round six at the [[Hockenheimring]], among them second-placed man Stack, as Carrasquedo Jr. took another pole position. Yeh, however, had the better start from second place and took the lead into the first turn. Dobrzański initially claimed third, before losing out to De la Torre on lap three. By that point the leading pair was gapping the remaining six cars, and Yeh claimed the seventh win of his campaign. Castillo and Koller formed the front row for race two, before Famularo passed both on the opening lap. The pair then made contact and both retired, before De la Torre lost out to both Carrasquedo Jr. and Yeh, who finished second and third after Famularo held them both off. Race control mandated wet tires as it rained ahead of race three, but Herrera and Famularo still started on dry tires. The pair then pitted while the pitlane was closed, and both were disqualified. De la Torre won an otherwise uneventful race ahead of Dobrzański and Yeh, moving into second place in the standings, 85 points behind leader Yeh.<ref>{{Cite web |last= |first= |date=2026-09-14 |title=Feeder Series weekend review, results and standings: 11–13 September 2026 |url=https://feederseries.net/2026/09/14/feeder-series-weekend-review-results-and-standings-11-13-september-2026/ |access-date=2026-09-25 |website=Feeder Series |language=en}}</ref>
+
+The penultimate round of the season at [[Monza Circuit]] began with another pole position for Carrasquedo Jr., but neither he nor fellow front-row starter De la Torre managed to make a good start to the first race and lost out to Yeh, BVM's debutant [[Niccolò Maccagnani]] and Herrera. The latter then got into the lead, before De la Torre reentered the lead battle and eventually took victory ahead of Herrera and Famularo. Yeh dropped to sixth, handing him a front-row start next to teammate [[Niels Koolen]], who stalled off the line. That promoted Maccagnani to second, before he took the lead. He remained there until De la Torre overtook both of the top two in one move along the main straight. Despite efforts from Yeh and Maccagnani behind, De la Torre held on to take another victory. Race three saw the battle resume straight away, but this time it ended in retirement for De la Torre after colliding with Herrera. Yeh claimed victory, thereby also sealing the championship title with three races to spare, as Carrasquedo Jr. and Dobrzański completed the podium.<ref>{{Cite web |last= |first= |date=2026-09-29 |title=Feeder Series weekend review, results and standings: 24–27 September 2026 (Europe) |url=https://feederseries.net/2026/09/29/feeder-series-weekend-review-results-and-standings-24-27-september-2026/ |access-date=2026-10-21 |website=Feeder Series |language=en}}</ref>
+
+Carrasquedo Jr. took pole position once more for the final round at [[Circuit de Barcelona-Catalunya]]. Yeh moved past him at the start of the first race as De la Torre slotted into third place. After an early safety car, Carrasquedo Jr. closely followed Yeh for the remainder of the race, but was unable to challenge him as the top three remained unchanged. Herrera had pole position alongside Famularo for race two, but both had bad getaways. De la Torre was therefore able to take the lead ahead of Baptista and Dobrzański after starting sixth. Herrera initially fought back up to second before retiring with a gearbox issue, returning Baptista and Dobrzański back to the podium places. Baptista led Koller at the start of race three, with Koller moving into the lead at the start. Yeh took second off Baptista on lap two before moving into the lead on lap six. He went on to end the year with his tenth victory, while BVM's guest driver [[Ary Bansal]] took second and Koller fended off Baptista to take third. Eleventh place for Dobrzański saw him claim the rookie title by four points.<ref>{{Cite web |last= |first= |date=2026-10-26 |title=Feeder Series weekend review, results and standings: 22–25 October 2026 |url=https://feederseries.net/2026/10/26/feeder-series-weekend-review-results-and-standings-22-25-october-2026/ |access-date=2026-11-23 |website=Feeder Series |language=en}}</ref>
+
+== Championship standings ==
+
+=== Drivers' championship ===
+Points were awarded as follows:
+{| class="wikitable" style="font-size: 85%;" text-align="center"
+!Position
+!&nbsp;1st&nbsp;
+!&nbsp;2nd&nbsp;
+!&nbsp;3rd&nbsp;
+!&nbsp;4th&nbsp;
+!&nbsp;5th&nbsp;
+!&nbsp;6th&nbsp;
+!&nbsp;7th&nbsp;
+!&nbsp;8th&nbsp;
+!&nbsp;9th&nbsp;
+!&nbsp;10th&nbsp;
+![[Pole position|Pole]]
+![[Fastest lap|FL]]
+|- align="center"
+!Points
+| style="background:#FFFFBF;" |25
+| style="background:#DFDFDF;" |18
+| style="background:#FFDF9F;" |15
+| style="background:#DFFFDF;" |12
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |2
+| style="background:#DFFFDF;" |1
+|'''1'''
+|''1''
+|}
+Each drivers' three worst scores (excluding disqualifications) were dropped.<ref name=":0">{{Cite web |last=Albertini |first=Marco |date=2025-04-23 |title=Euroformula Open: 2025 season guide |url=https://feederseries.net/2025/04/23/euroformula-open-2025-season-guide/ |access-date=2025-05-11 |website=Feeder Series |language=en}}</ref>
+{|
+|valign="top"|
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan="2" valign="middle" |Pos
+! rowspan="2" valign="middle" |Driver
+! colspan="3" |[[Algarve International Circuit|PRT]]<br>{{flagicon|POR}}
+! colspan="3" |[[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan="3" |[[Misano World Circuit|MIS]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan="3" |[[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan="3" |[[Hockenheimring|HOC]]<br>{{flagicon|DEU}}
+! colspan="3" |[[Autodromo Nazionale Monza|MNZ]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+! rowspan="2" valign="middle" |Pts
+|-
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+|-
+!1
+| align="left" nowrap="" |{{flagicon|TPE}} [[Enzo Yeh]]
+| style="background:#FFFFBF;" |'''''1'''''
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |'''1'''
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#DFDFDF;" |2
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |(6)
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |''1''
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |(''10'')
+| style="background:#FFFFBF;" |1
+| style="background:#FFDF9F;" |''3''
+| style="background:#FFDF9F;" |''3''
+| style="background:#DFFFDF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#DFFFDF;" |(8)
+| style="background:#FFFFBF;" |1
+!{{Tooltip|420|435, including dropped scores}}
+|-
+!2
+| align="left" |{{flagicon|MEX}} Diego de la Torre 
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2 
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |''2''
+| style="background:#DFFFDF;" |''6''
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |(11)
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |''4''
+| style="background:#CFCFFF;" |(''14'')
+| style="background:#DFFFDF;" |4
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |''1''
+| style="background:#FFFFBF;" |''1''
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#FFDF9F;" |3
+| style="background:#FFFFBF;" |1
+| style="background:#DFFFDF;" |6
+!345
+|-
+!3
+| align="left" nowrap|{{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |''7''
+| style="background:#EFCFFF;" |(''Ret'')
+| style="background:#CFCFFF;" |(13†)
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |''1''
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#FFFFBF;" |'''1'''
+| style="background:#DFFFDF;" |6
+| style="background:#CFCFFF;" |(11†)
+| style="background:#DFDFDF;" |'''''2'''''
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |'''8'''
+| style="background:#DFFFDF;" |4
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |'''2'''
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |8
+!291
+|-
+!4
+| align="left" |{{flagicon|VEN}} [[Alessandro Famularo]]
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |4
+| style="background:#FFDF9F;" |3
+| style="background:#EFCFFF;" |(''Ret'')
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |8
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |1
+| style="background:#000000; color:white;" | DSQ
+| style="background:#FFDF9F;" |3
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |7
+!228
+|-
+!5
+| align="left" |{{flagicon|USA}} [[Everett Stack]]
+| style="background:#DFDFDF;" |2
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |13†
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |4
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |''1''
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |4
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFFF;" |WD
+| style="background:#FFFFFF;" |WD
+| style="background:#FFFFFF;" |WD
+|
+|
+|
+|
+|
+|
+!211
+|-
+!6
+| align="left" |{{flagicon|MEX}} [[Javier Herrera]]
+| style="background:#DFFFDF;" |8
+| style="background:#CFCFFF;" |(11)
+| style="background:#DFFFDF;" |6
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |9
+| style="background:#FFFFBF;" |'''''1'''''
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |'''4'''
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFFF;" |(DNS)
+| style="background:#DFFFDF;" |4
+| style="background:#000000; color:white;" | DSQ
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |''8''
+| style="background:#DFFFDF;" |''6''
+| style="background:#DFFFDF;" |''9''
+!208
+|-
+!7
+| align="left" |{{flagicon|POL}} Wiktor Dobrzański
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |8
+| style="background:#CFCFFF;" |(12)
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |''3''
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |11
+!185
+|-
+!8
+| align="left" |{{flagicon|CZE}} Jan Koller
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |7
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |12
+| style="background:#CFCFFF;" |12
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |10
+| style="background:#CFCFFF;" |12
+| style="background:#DFFFDF;" |''8''
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |9
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#EFCFFF;" |Ret
+| style="background:#DFFFDF;" |7
+| style="background:#EFCFFF;" |Ret
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |11
+| style="background:#DFFFDF;" |9
+| style="background:#DFDFDF;" |3
+!97
+|-
+!9
+| align="left" |{{flagicon|MEX}} Lorenzo Castillo
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |9
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |9
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |6
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |5
+| style="background:#EFCFFF;" |(Ret)
+| style="background:#DFFFDF;" |12
+| style="background:#CFCFFF;" |13
+!88
+|-
+!10
+| align="left" |{{flagicon|BRA}} Ricardo Baptista
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#FFDF9F;" |4
+!59
+|-
+!11
+| align="left" |{{flagicon|ARG}} [[Gino Trappa]]
+|
+|
+|
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |12†
+| style="background:#FFDF9F;" |''3''
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |7
+| style="background:#DFDFDF;" |2
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!56
+|-
+!12
+| align="left" |{{flagicon|BRA}} [[Filippo Fiorentino]]
+|
+|
+|
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |7
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |8
+| style="background:#FFFFBF;" |1
+| style="background:#DFFFDF;" |9
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!46
+|-
+!13
+| align="left" |{{flagicon|NLD}} [[Niels Koolen]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |13†
+| style="background:#DFFFDF;" |5
+!44
+|-
+!14
+| align="left" |{{flagicon|BEL}} Aaron Ferrazzano
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |13
+| style="background:#DFFFDF;" |10
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |9
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |10
+| style="background:#EFCFFF;" |Ret
+| style="background:#EFCFFF;" |Ret
+| style="background:#CFCFFF;" |13
+| style="background:#EFCFFF;" |Ret
+| style="background:#FFFFFF;" |(WD)
+| style="background:#FFFFFF;" |(WD)
+| style="background:#FFFFFF;" |(WD)
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |12
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |12
+!42
+|-
+!15
+| align="left" |{{flagicon|IND}} Divy Nandan
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |9
+| style="background:#DFFFDF;" |8
+| style="background:#CFCFFF;" |12
+| style="background:#DFFFDF;" |10
+| style="background:#CFCFFF;" |12
+| style="background:#DFFFDF;" |8
+| style="background:#CFCFFF;" |11
+| style="background:#CFCFFF;" |15
+| style="background:#EFCFFF;" |Ret
+| style="background:#FFFFFF;" |WD
+| style="background:#FFFFFF;" |WD
+| style="background:#FFFFFF;" |WD
+|
+|
+|
+|
+|
+|
+!36
+|-
+!16
+| align="left" |{{flagicon|ITA}} [[Niccolò Maccagnani]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |4
+| style="background:#FFDF9F;" |3
+| style="background:#EFCFFF;" |Ret
+|
+|
+|
+!27
+|-
+!17
+| align="left" |{{flagicon|NLD}} [[Maya Weug]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |8
+| style="background:#DFFFDF;" |7
+| style="background:#DFFFDF;" |5
+|
+|
+|
+|
+|
+|
+!20
+|-
+!18
+| align="left" nowrap="" |{{flagicon|BRA}} [[Alceu Feldmann Neto]]
+|
+|
+|
+| style="background:#CFCFFF;" |11
+| style="background:#EFCFFF;" |Ret
+| style="background:#EFCFFF;" |Ret
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF;" |Ret
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |6
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!9
+|-
+!19
+| align="left" |{{flagicon|BRA}} Celo Hahn
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |9
+| style="background:#CFCFFF;" |11
+| style="background:#DFFFDF;" |10
+| style="background:#DFFFDF;" |9
+| style="background:#CFCFFF;" |12
+| style="background:#DFFFDF;" |8
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!9
+|-
+| colspan="27" |''Guest drivers ineligible to score points''
+|-
+!—
+| align="left" |{{flagicon|IND}} [[Ary Bansal]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background:#CFCFFF;" |9
+|style="background:#CFCFFF;" |7
+|style="background:#CFCFFF;" |2
+!0
+|-
+!—
+| align="left" |{{flagicon|CHN}} Yuhao Fu
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background:#CFCFFF;" |10
+|style="background:#CFCFFF;" |11
+|style="background:#CFCFFF;" |10
+!0
+|-
+! rowspan="2" |Pos
+! rowspan="2" |Driver
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+! rowspan="2" |Pts
+|-
+! colspan="3" |[[Algarve International Circuit|PRT]]<br>{{flagicon|POR}}
+! colspan="3" |[[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan="3" |[[Misano World Circuit|MIS]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan="3" |[[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan="3" |[[Hockenheimring|HOC]]<br>{{flagicon|DEU}}
+! colspan="3" |[[Autodromo Nazionale Monza|MNZ]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+|}
+| valign="top" nowrap|{{Motorsport driver results legend}}
+
+'''Bold'''&nbsp;– Pole
+
+''Italics''&nbsp;– Fastest Lap
+
+†&nbsp;– Did not finish, but classified<br>(completed more than 75%<br>of the race distance)
+|}
+
+=== Rookies' championship ===
+Points were awarded as follows:
+{| class="wikitable" style="font-size: 85%;" text-align="center"
+!Position
+!&nbsp;1st&nbsp;
+!&nbsp;2nd&nbsp;
+!&nbsp;3rd&nbsp;
+!&nbsp;4th&nbsp;
+!&nbsp;5th&nbsp;
+|- align="center"
+!Points
+| style="background:#FFFFBF;" |10
+| style="background:#DFDFDF;" |8
+| style="background:#FFDF9F;" |6
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |3
+|}
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan="2" valign="middle" |Pos
+! rowspan="2" valign="middle" |Driver
+! colspan="3" |[[Algarve International Circuit|PRT]]<br>{{flagicon|POR}}
+! colspan="3" |[[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan="3" |[[Misano World Circuit|MIS]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan="3" |[[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan="3" |[[Hockenheimring|HOC]]<br>{{flagicon|DEU}}
+! colspan="3" |[[Autodromo Nazionale Monza|MNZ]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+! rowspan="2" valign="middle" |Pts
+|-
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+|-
+!1
+| align="left" |{{flagicon|POL}} Wiktor Dobrzański
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |7
+| style="background:#DFFFDF;" |4
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |1
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |Ret
+| style="background:#FFDF9F;" |3
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |1
+| style="background:#EFCFFF;" |Ret
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+!159
+|-
+!2
+| align="left" |{{flagicon|MEX}} [[Javier Herrera]]
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |1
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#FFFFBF;" |1
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#FFFFFF;" |DNS
+| style="background:#FFFFBF;" |1
+| style="background:#000000; color:white;" | DSQ
+| style="background:#FFFFBF;" |1
+| style="background:#EFCFFF;" |Ret
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |4
+!157
+|-
+!3
+| align="left" |{{flagicon|MEX}} Lorenzo Castillo
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#FFFFBF;" |1
+| style="background:#DFFFDF;" |4
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |6
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |4
+| style="background:#FFDF9F;" |3
+| style="background:#EFCFFF;" |Ret
+| style="background:#CFCFFF;" |7
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |Ret
+| style="background:#DFDFDF;" |2
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |4
+| style="background:#DFDFDF;" |2
+| style="background:#EFCFFF;" |Ret
+| style="background:#CFCFFF;" |7
+| style="background:#CFCFFF;" |7
+!100
+|-
+!4
+| align="left" |{{flagicon|CZE}} Jan Koller
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |4
+| style="background:#EFCFFF;" |Ret
+| style="background:#CFCFFF;" |6
+| style="background:#CFCFFF;" |6
+| style="background:#CFCFFF;" |6
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |6
+| style="background:#FFDF9F;" |3
+| style="background:#EFCFFF;" |Ret
+| style="background:#EFCFFF;" |Ret
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |1
+| style="background:#EFCFFF;" |Ret
+| style="background:#FFDF9F;" |3
+| style="background:#EFCFFF;" |Ret
+| style="background:#FFDF9F;" |3
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |5
+| style="background:#FFFFBF;" |2
+!87
+|-
+!5
+| align="left" |{{flagicon|BEL}} Aaron Ferrazzano
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |4
+| style="background:#DFDFDF;" |2
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |2
+| style="background:#CFCFFF;" |7
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |6
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |5
+| style="background:#EFCFFF;" |Ret
+| style="background:#EFCFFF;" |Ret
+| style="background:#CFCFFF;" |9
+| style="background:#EFCFFF;" |Ret
+| style="background:#FFFFFF;" |WD
+| style="background:#FFFFFF;" |WD
+| style="background:#FFFFFF;" |WD
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |5
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |6
+| style="background:#DFFFDF;" |6
+!60
+|-
+!6
+| align="left" |{{flagicon|BRA}} Ricardo Baptista
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |4
+| style="background:#DFDFDF;" |2
+| style="background:#DFDFDF;" |2
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |1
+| style="background:#DFDFDF;" |3
+!46
+|-
+!7
+| align="left" |{{flagicon|ARG}} [[Gino Trappa]]
+|
+|
+|
+| style="background:#DFDFDF;" |2
+| style="background:#CFCFFF;" |7†
+| style="background:#FFFFBF;" |1
+|
+|
+|
+|
+|
+|
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |1
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!38
+|-
+!8
+| align="left" |{{flagicon|BRA}} [[Filippo Fiorentino]]
+|
+|
+|
+| style="background:#FFDF9F;" |3
+| style="background:#DFFFDF;" |5
+| style="background:#DFDFDF;" |2
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |4
+| style="background:#FFFFBF;" |1
+| style="background:#CFCFFF;" |7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!31
+|-
+!9
+| align="left" |{{flagicon|ITA}} [[Niccolò Maccagnani]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFDFDF;" |2
+| style="background:#FFFFBF;" |1
+| style="background:#EFCFFF;" |Ret
+|
+|
+|
+!18
+|-
+!10
+| align="left" |{{flagicon|BRA}} Celo Hahn
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF;" |4
+| style="background:#CFCFFF;" |6
+| style="background:#DFFFDF;" |4
+| style="background:#DFFFDF;" |5
+| style="background:#CFCFFF;" |8
+| style="background:#CFCFFF;" |6
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!11
+|-
+!11
+| align="left" |{{flagicon|BRA}} [[Alceu Feldmann Neto]]
+|
+|
+|
+| style="background:#CFCFFF;" |6
+| style="background:#EFCFFF;" |Ret
+| style="background:#EFCFFF;" |Ret
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF;" |Ret
+| style="background:#CFCFFF;" |6
+| style="background:#DFFFDF;" |4
+|
+|
+|
+|
+|
+|
+|
+|
+|
+!4
+|-
+| colspan="27" |''Guest drivers ineligible to score points''
+|-
+!—
+| align="left" |{{flagicon|IND}} [[Ary Bansal]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF;" |4
+| style="background:#CFCFFF;" |4
+| style="background:#CFCFFF;" |1
+!0
+|-
+! rowspan="2" |Pos
+! rowspan="2" |Driver
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+!R1
+!R2
+!R3
+! rowspan="2" |Pts
+|-
+! colspan="3" |[[Algarve International Circuit|PRT]]<br>{{flagicon|POR}}
+! colspan="3" |[[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan="3" |[[Misano World Circuit|MIS]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan="3" |[[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan="3" |[[Hockenheimring|HOC]]<br>{{flagicon|DEU}}
+! colspan="3" |[[Autodromo Nazionale Monza|MNZ]]<br>{{flagicon|ITA}}
+! colspan="3" |[[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+|}
+
+=== Teams' championship ===
+Points were awarded according to the same structure as in the rookies' championship, with each team nominating two drivers to score teams' championship points ahead of the round and non-nominated drivers not scoring nor blocking points.<ref>{{Cite web |date=May 2025 |title=SPORTING REGULATION - APPENDIX 4 |url=https://www.euroformulaopen.net/uploads/doc/2025/Regs/Sporting/4%20Appendix-Anexo%204%20-%20Euroformula%202025%20art%2010-2%20_approved_RFEDA.pdf |access-date=9 June 2025 |website=[[Euroformula Open]]}}</ref>
+{| class="wikitable" style="font-size: 85%;" text-align="center"
+!Pos
+!Team
+!Points
+|-
+!1
+| align="left" |{{flagicon|DEU}} [[Team Motopark]]
+!356
+|-
+!2
+| align="left" |{{flagicon|ITA}} BVM Racing
+!225
+|-
+!3
+| align="left" |{{flagicon|ESP}} [[Drivex]]
+!64
+|-
+!4
+| align="left" |{{flagicon|BEL}} Neri Autosport
+!60
+|-
+!Pos
+!Team
+!Points
+|}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|http://www.euroformulaopen.net/}}
+
+{{Spanish F3 Seasons}}
+
+[[Category:Euroformula Open Championship seasons]]
+[[Category:2026 in European sport|Euroformula Open]]
+[[Category:2026 in formula racing|Euroformula Open]]

@@ -1,0 +1,10989 @@
+{{Short description|none}}
+{{Use dmy dates|date=December 2023}}
+[[File:F1 drivers by country - champions, GP winners, participants.svg|thumb|300px| Countries marked in gold are those that have produced Formula 1 World Drivers' Champions. Those in green produced winners of Formula 1 Grands Prix, while those in blue – only Formula 1 race participants. [[East Germany]] and [[West Germany]] are combined with modern-day [[Germany]] into one country, while modern-day [[Zimbabwe]] is highlighted as a stand-in for [[Rhodesia]].]]
+{{Formula One|lists}}
+[[Formula One]], abbreviated to F1, is the highest class of [[open-wheel car|open-wheeled]] [[auto racing]] defined by the [[Fédération Internationale de l'Automobile]] (FIA), motorsport's world governing body.<ref>{{cite web|url=http://www.fia.com/en-GB/the-fia/about-fia/Pages/AboutFIA.aspx |title=About FIA |publisher=[[Fédération Internationale de l'Automobile]] |access-date=31 October 2008 |url-status=dead |archive-url=https://web.archive.org/web/20110628200958/http://www.fia.com/en-GB/the-fia/about-fia/Pages/AboutFIA.aspx |archive-date=28 June 2011}}</ref> The "formula" in the name refers to a set of rules to which all participants and cars must conform.<ref>{{cite web|last=Williamson|first=Martin|title=A brief history of Formula One|url=http://en.espn.co.uk/f1/motorsport/story/3831.html|publisher=[[ESPN]]|access-date=23 December 2020|archive-url=https://web.archive.org/web/20150406023200/http://en.espn.co.uk/f1/motorsport/story/3831.html|archive-date=6 April 2015}}</ref> Each year, the [[List of Formula One seasons|F1 World Championship season]] is held. It consists of a series of races, known as {{not a typo|[[List of Formula One Grands Prix|Grands Prix]]}}, held usually on purpose-built [[List of Formula One circuits|circuits]], and in a few cases on [[Street circuit|closed city streets]].<ref>{{cite book|last1=Hughes|first1=Mark|author-link1=Mark Hughes (journalist)|title=The Concise Encyclopedia of Formula 1|url=https://archive.org/details/conciseencyclope0000trem_m9u1|last2=Tremayne|first2=David|author-link2=David Tremayne|publisher=Parragon|year=2002|isbn=978-0-7525-8766-0|pages=82–83|url-access=registration}}</ref> Drivers are awarded points based on their finishing position in each race, and the driver who accumulates the most points over each championship is crowned that year's [[List of Formula One World Drivers' Champions|World Drivers' Champion]].<ref>{{cite web|date=7 April 2020|title=2020 Formula One Sporting Regulations|url=https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_6_-_2020-04-07.pdf|access-date=15 April 2020|publisher=Fédération Internationale de l'Automobile (FIA)|pages=3–4|archive-date=12 April 2020|archive-url=https://web.archive.org/web/20200412175805/https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_6_-_2020-04-07.pdf|url-status=live}}</ref> As of the [[2025 Abu Dhabi Grand Prix]], there have been 781 Formula One drivers from 41 different [[FIA Super Licence#Nationality of drivers|nationalities]] who have started at least one of the 1,149 FIA [[Formula One|World Championship races]] since the first such event,<ref name=SkyDriversStats>{{Cite web|title=F1 Stats Zone – Results by Driver|url=https://www.skysports.com/f1/stats/drivers/search|access-date=7 December 2025|publisher=[[Sky Sports]]}}</ref><ref>{{Cite web|title=All-Time Calendar|url=https://www.chicanef1.com/cal.pl|access-date=7 December 2025|publisher=ChicaneF1}}</ref><ref>{{Cite web|title=Statistics Drivers - Grands Prix - Number|url=https://www.statsf1.com/en/statistiques/pilote/gp/nombre.aspx|access-date=7 December 2025 |website=www.statsf1.com}}</ref> the {{F1GP||1950 British}}.<ref>{{cite web|url=https://news.bbc.co.uk/sport1/hi/motorsport/formula_one/8110859.stm|title=British GP is secure: Ecclestone|publisher=[[BBC Sport]]|access-date=12 January 2010|date=20 June 2009|archive-date=31 July 2017|archive-url=https://web.archive.org/web/20170731004510/http://news.bbc.co.uk/sport1/hi/motorsport/formula_one/8110859.stm|url-status=live}}</ref>
+
+Seven-time champions [[Michael Schumacher]] and [[Lewis Hamilton]] hold the record for the most championships.<ref name="8WChamps">{{cite web|last=Diepraam|first=Mattijs|date=3 November 2019|title=European & World Champions|url=http://8w.forix.com/6thgear/worldchampions.html|access-date=18 September 2020|publisher=8W|archive-date=4 November 2020|archive-url=https://web.archive.org/web/20201104074843/http://8w.forix.com/6thgear/worldchampions.html|url-status=live}}</ref><ref name="CF1Champs">{{cite web|title=Drivers' Championships|url=https://www.chicanef1.com/alldchmps.pl|access-date=19 September 2020|publisher=ChicaneF1|archive-date=5 July 2020|archive-url=https://web.archive.org/web/20200705152152/http://chicanef1.com/alldchmps.pl|url-status=live}}</ref> Hamilton also holds the record for the most wins with {{F1stat|HAM|wins}},<ref>{{cite web|last1=Diepraam|first1=Mattijs|last2=Young|first2=Rob|title=World Championship Grand Prix wins|url=http://8w.forix.com/6thgear/wins.html|work=8W|publisher=Forix|date=13 December 2020|access-date=10 February 2021|archive-date=14 April 2016|archive-url=https://web.archive.org/web/20160414125607/http://8w.forix.com/6thgear/wins.html|url-status=live}}</ref> the most pole positions with {{F1stat|HAM|poles}},<ref>{{cite web|title=Pole Positions By Number|url=https://www.statsf1.com/en/statistiques/pilote/pole/nombre.aspx|url-status=live|archive-url=https://web.archive.org/web/20190614162055/https://www.statsf1.com/en/statistiques/pilote/pole/nombre.aspx|archive-date=14 June 2019|access-date=18 November 2020|publisher=StatsF1}}</ref> the most points with {{F1stat|HAM|careerpoints}},<ref>{{cite web|last1=Diepraam|first1=Mattijs|last2=Fisher|first2=Alan|title=Total World Championship points|url=http://8w.forix.com/6thgear/pointstotal.html|work=8W|publisher=Forix|date=13 December 2020|access-date=10 February 2021|archive-date=10 April 2021|archive-url=https://web.archive.org/web/20210410183830/http://8w.forix.com/6thgear/pointstotal.html|url-status=live}}</ref> and the most podiums with {{F1stat|HAM|podiums}}.<ref>{{cite web|title=Podiums By Number|url=https://www.statsf1.com/en/statistiques/pilote/podium/nombre.aspx|url-status=live|archive-url=https://web.archive.org/web/20201105125218/https://www.statsf1.com/en/statistiques/pilote/podium/nombre.aspx|archive-date=5 November 2020|access-date=18 November 2020|publisher=StatsF1}}</ref> [[Fernando Alonso]] has entered more {{not a typo|Grands Prix}} than anyone else ({{f1stat|ALO|entries}}) and also holds the record for the most Grand Prix starts ({{f1stat|ALO|starts}}).<ref name=StatsF1ChronlogyRecord>{{Cite web|title=Statistics Drivers – Grands Prix – Chronology of the record|url=https://www.statsf1.com/en/statistiques/pilote/gp/chronologie-record.aspx|url-status=live|archive-url=https://web.archive.org/web/20201008202955/https://www.statsf1.com/en/statistiques/pilote/gp/chronologie-record.aspx|archive-date=8 October 2020|access-date=11 October 2020|website=statsf1.com}}</ref> The United Kingdom is the most represented country, having produced 163 drivers.<ref>{{Cite web|title=United Kingdom – Drivers|url=https://www.statsf1.com/en/united-kingdom/pilote.aspx|url-status=live|archive-url=https://web.archive.org/web/20170905094715/http://www.statsf1.com/en/united-kingdom/pilote.aspx|archive-date=5 September 2017|access-date=18 November 2020|publisher=StatsF1}}</ref> Nine countries have been represented by just one.<ref name=SkyDriversStats/> [[China]] became the latest country to be represented by a driver when [[Zhou Guanyu]] made his [[Formula One]] debut at the {{F1GP||2022 Bahrain}} driving for [[Alfa Romeo in Formula One|Alfa Romeo]].<ref>{{Cite news|last=Takle|first=Abhishek|editor-last=Holmes|editor-first=Sam|title=Motor racing-China's first F1 driver Zhou celebrates dream debut|url=https://www.reuters.com/article/motor-f1-bahrain-idUKL6N2VN014|work=[[Reuters]]|date=20 March 2022|access-date=24 March 2022|archive-date=17 July 2022|archive-url=https://web.archive.org/web/20220717005011/https://www.reuters.com/article/motor-f1-bahrain-idUKL6N2VN014|url-status=live}}</ref> The most recent drivers to make their Formula One debuts are [[Kimi Antonelli]], [[Gabriel Bortoleto]] and [[Isack Hadjar]], who debuted at the {{F1GP||2025 Australian}}.<ref name=StatsF1Drivers>{{cite web|title=Grands Prix chronology|url=http://www.statsf1.com/en/statistiques/pilote/gp/chronologie.aspx|url-status=live|archive-url=https://web.archive.org/web/20141021070356/http://www.statsf1.com/en/statistiques/pilote/gp/chronologie.aspx|archive-date=21 October 2014|access-date=16 October 2014|publisher=Stats F1}}</ref>
+
+This list includes all drivers who have entered a World Championship race, including 104 participants of the [[Indianapolis 500]] between {{F1|1950}} and {{F1|1960}} when it formed a round of the World Championship (although not being run according to Formula One rules or sanctioned by the FIA).<ref>{{Cite web|url=https://www.formula1.com/en/results.html/1950/races.html|title=Results|website=Formula1.com|access-date=26 March 2018|archive-date=5 April 2018|archive-url=https://web.archive.org/web/20180405153922/https://www.formula1.com/en/results.html/1950/races.html|url-status=live}}</ref>
+
+<gallery mode="packed" widths="150px" heights="150px" caption="Drivers with 4 or more World Championships">
+File:Michael Schumacher 2005 United States GP (19872855) (cropped).jpg|[[Michael Schumacher]] won seven World Drivers' Championship titles between {{F1|1994}} and {{F1|2004}}.
+File:Lewis Hamilton 2016 Malaysia 2.jpg|[[Lewis Hamilton]] has won seven World Drivers' Championship titles since {{F1|2008}}.
+File:Juan Manuel Fangio (circa 1952).jpg|[[Juan Manuel Fangio]] won five World Drivers' Championship titles between {{F1|1951}} and {{F1|1957}}.
+File:Alain Prost 2009 MEDEF cropped.jpg|[[Alain Prost]] won four World Drivers' Championship titles between {{F1|1985}} and {{F1|1993}}.
+File:Sebastian Vettel 2010 Japan.jpg|[[Sebastian Vettel]] won four consecutive World Drivers' Championship titles from {{F1|2010}} to {{F1|2013}}.
+File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3973 by Stepro (headshot2).jpg|[[Max Verstappen]] has won four consecutive World Drivers' Championship titles from {{F1|2021}} to {{F1|2024}}.
+</gallery>
+
+{{Compact TOC | side=yes | center=yes | align=center | nobreak=yes | num=no | refs=yes | extlinks=no |notes=yes |custom1=By country}}
+
+==Drivers{{sticky header}}==
+{| Class="wikitable"
+|+Key
+!scope=col|Symbol
+!scope=col|Meaning
+|-
+|style="background: #F2CEE0"|~
+|Driver is contracted to compete in {{F1|2026}} and has won the [[List of Formula One World Drivers' Champions|World Drivers' Championship]]
+|-
+|style="background: #CEF2E0"|*
+|Driver is contracted to compete in 2026 and has not won the World Drivers' Championship
+|-
+|style="background: #F2E0CE"|^
+|Driver has won the World Drivers' Championship and is not contracted to compete in 2026
+|}
+
+This list is accurate as of the [[{{F1stat|UPTO}}]]. Drivers who only participated in Friday practice and who were not actually entered for the race are not included.
+
+{|class="wikitable sortable sticky-header" style="font-size: 85%; text-align:center"
+!scope=col|Driver name
+!scope=col|[[FIA Super Licence#Nationality of drivers|Nationality]]
+!scope=col|Seasons competed
+!scope=col|Drivers' Championships
+!scope=col|Race entries
+!scope=col|Race starts
+!scope=col|Pole positions
+!scope=col|Race wins
+!scope=col|Podiums
+!scope=col|Fastest laps
+!scope=col|Points{{efn|name=Points|The number of points awarded for each finishing position has varied over the years. Also, up until {{F1|1990}}, not all points scored by a driver contributed to their final World Championship tally. Numbers without parentheses are points that counted towards championships; numbers in parentheses are total points scored. See [[List of Formula One World Championship points scoring systems|list of points scoring systems]] for more information.<ref name=PointsHistory>{{cite web|last=Diepraam|first=Mattijs|title=World Championship points systems|url=http://8w.forix.com/6thgear/points.html|work=8W|date=18 January 2019|access-date=18 November 2020|archive-date=24 September 2019|archive-url=https://web.archive.org/web/20190924032459/http://8w.forix.com/6thgear/points.html|url-status=live}}</ref>}}
+|-
+|align="left"|{{sortname|Carlo|Abate|Carlo Maria Abate}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1962}}–{{F1|1963}}
+|0
+|3
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|George|Abecassis}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1951}}–{{F1|1952}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Kenny|Acheson}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1983}}, {{F1|1985}}
+|0
+|10
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Andrea de|Adamich}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1968}}, {{F1|1970}}–{{F1|1973}}
+|0
+|36
+|30
+|0
+|0
+|0
+|0
+|6
+|-
+|align="left"|{{sortname|Philippe|Adams}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1994}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Walt|Ader}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}
+|0
+|1{{efn|name=Indy|Competed only in [[Indianapolis 500]] events, which were included as rounds of the World Championship from {{F1|1950}} to {{F1|1960}}.<ref>{{cite book|last=Jones|first=Bruce|title=World Formula 1 Records 2016|edition=Fifth|year=2015|publisher=Sevenoaks|location=London, England|page=68|isbn=978-1-78177-268-3}}</ref>}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Kurt|Adolff}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Fred|Agabashian}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1957}}
+|0
+|9{{efn|name=Indy}}
+|8
+|1
+|0
+|0
+|0
+|1.5
+|-
+|align="left"|{{sortname|Kurt|Ahrens Jr.}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1966}}–{{F1|1969}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+| align="left"|{{sortname|Jack|Aitken}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2020}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Christijan|Albers}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|2005}}–{{F1|2007}}
+|0
+|46
+|46
+|0
+|0
+|0
+|0
+|4
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Alexander|Albon}}*
+|align="left"|{{Flagu|Thailand}}
+|{{F1|2019}}–{{F1|2020}}, {{f1|2022}}–{{F1|2025}}
+|0
+|{{F1stat|ALB|entries}}
+|{{F1stat|ALB|starts}}
+|{{F1stat|ALB|poles}}
+|{{F1stat|ALB|wins}}
+|{{F1stat|ALB|podiums}}
+|{{F1stat|ALB|fastestlaps}}
+|{{F1stat|ALB|careerpoints}}
+|-
+|align="left"|{{sortname|Michele|Alboreto}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1981}}–{{F1|1994}}
+|0
+|215
+|194
+|2
+|5
+|23
+|5
+|186.5
+|-
+|align="left"|{{sortname|Jean|Alesi}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1989}}–{{F1|2001}}
+|0
+|202
+|201
+|2
+|1
+|32
+|4
+|241
+|-
+|align="left"|{{sortname|Jaime|Alguersuari}}
+|align="left"|{{Flagu|Spain}}
+|{{F1|2009}}–{{F1|2011}}
+|0
+|46
+|46
+|0
+|0
+|0
+|0
+|31
+|-
+| align="left"|{{sortname|Ray|Allen}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1972}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Philippe|Alliot}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1984}}–{{F1|1990}}, {{F1|1993}}–{{F1|1994}}
+|0
+|116
+|109
+|0
+|0
+|0
+|0
+|7
+|-
+|align="left"|{{sortname|Cliff|Allison}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1958}}–{{F1|1961}}
+|0
+|18
+|16
+|0
+|0
+|1
+|0
+|11
+|-
+|style="text-align: left; background: #F2CEE0|{{sortname|Fernando|Alonso}}~
+|align="left"|{{Flagu|Spain}}
+|{{F1|2001}}, {{F1|2003}}–{{F1|2018}}, {{F1|2021}}–{{F1|2025}}
+|{{sort|2|2}}<br />{{small|{{F1|2005}}–{{F1|2006}}}}
+|{{F1stat|ALO|entries}}
+|{{F1stat|ALO|starts}}
+|{{F1stat|ALO|poles}}
+|{{F1stat|ALO|wins}}
+|{{F1stat|ALO|podiums}}
+|{{F1stat|ALO|fastestlaps}}
+|{{F1stat|ALO|careerpoints}}
+|-
+|align="left"|{{sortname|Giovanna|Amati}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1992}}
+|0
+|3
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|George|Amick}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1958}}
+|0
+|2{{efn|name=Indy}}
+|1
+|0
+|0
+|1
+|0
+|6
+|-
+|align="left"|{{sortname|Red|Amick}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1959}}–{{F1|1960}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Chris|Amon}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1963}}–{{F1|1976}}
+|0
+|108
+|96
+|5
+|0
+|11
+|3
+|83
+|-
+|align="left"|{{sortname|Bob|Anderson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1963}}–{{F1|1967}}
+|0
+|29
+|25
+|0
+|0
+|1
+|0
+|8
+|-
+|align="left"|{{sortname|Conny|Andersson|dab=racing driver}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1976}}–{{F1|1977}}
+|0
+|5
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Emil|Andres|}}
+|align="left"|{{Flagu|United States|variant=1912}}
+|{{F1|1950}}
+|0
+|1{{efn|name=Indy}}
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Mario|Andretti}}^
+|align="left"|{{Flagu|United States}}
+|{{F1|1968}}–{{F1|1972}}, {{F1|1974}}–{{F1|1982}}
+||{{sort|1|1}}<br />{{small|{{F1|1978}}}}
+|131
+|128
+|18
+|12
+|19
+|10
+|180
+|-
+|align="left"|{{sortname|Michael|Andretti}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1993}}
+|0
+|13
+|13
+|0
+|0
+|1
+|0
+|7
+|-
+|align="left"|{{sortname|Keith|Andrews|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1955}}–{{F1|1956}}
+|0
+|3{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Elio de|Angelis}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1979}}–{{F1|1986}}
+|0
+|109
+|108
+|3
+|2
+|9
+|0
+|122
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Kimi|Antonelli}}*
+|align="left"|{{Flagu|Italy}}
+|{{F1|2025}}
+|0
+|{{F1stat|ANT|entries}}
+|{{F1stat|ANT|starts}}
+|{{F1stat|ANT|poles}}
+|{{F1stat|ANT|wins}}
+|{{F1stat|ANT|podiums}}
+|{{F1stat|ANT|fastestlaps}}
+|{{F1stat|ANT|careerpoints}}
+|-
+|align="left"|{{sortname|Marco|Apicella}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1993}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mário de|Araújo Cabral}}
+|align="left"|{{Flagu|Portugal}}
+|{{F1|1959}}–{{F1|1960}}, {{F1|1963}}–{{F1|1964}}
+|0
+|5
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Frank|Armi}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1954}}
+|0
+|3{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Chuck|Arnold}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1959}}
+|0
+|2{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|René|Arnoux}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1978}}–{{F1|1989}}
+|0
+|164
+|149
+|18
+|7
+|22
+|12
+|181
+|-
+|align="left"|{{sortname|Peter|Arundell}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1963}}–{{F1|1964}}, {{F1|1966}}
+|0
+|13
+|11
+|0
+|0
+|2
+|0
+|12
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Alberto|Ascari}}^
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1955}}
+|{{sort|2|2}}<br />{{small|{{F1|1952}}–{{F1|1953}}}}
+|33
+|32
+|14
+|13
+|17{{efn|name=ascari|Ascari shared podium positions with [[Dorino Serafini]] (2nd, {{F1GP||1950 Italian}}) and [[José Froilán González]] (2nd, {{F1GP||1951 French}}).<ref name=1950italy>{{cite web|url=http://www.formula1.com/results/season/1950/385/|title=1950 Italian Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=5 January 2015|archive-url=https://web.archive.org/web/20150105020425/http://www.formula1.com/results/season/1950/385/|url-status=live}}</ref><ref name=1951france>{{cite web|url=http://www.formula1.com/results/season/1951/575/|title=1951 French Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=18 January 2015|archive-url=https://web.archive.org/web/20150118230218/http://www.formula1.com/results/season/1951/575/|url-status=live}}</ref>}}
+|12
+|107.64 (140.14){{efn|name=GBR54|Seven drivers ([[Alberto Ascari]], [[Jean Behra]], [[Juan Manuel Fangio]], [[José Froilán González]], [[Mike Hawthorn]], [[Onofre Marimón]] and [[Stirling Moss]]) were all credited with the same fastest lap time in the {{F1GP||1954 British}}, which was worth 1 [[List of Formula One World Championship points scoring systems|championship point]] at the time. Each was credited with {{frac|1|7}} (~0.14) of a point, although this is not shown in Fangio's total as it did not contribute to his World Championship tally.<ref name=PointsHistory/>}}
+|-
+|align="left"|{{sortname|Peter|Ashdown}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ian|Ashley}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1974}}–{{F1|1977}}
+|0
+|11
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gerry|Ashmore}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1961}}–{{F1|1962}}
+|0
+|4
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bill|Aston}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Richard|Attwood}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1964}}–{{F1|1965}}, {{F1|1967}}–{{F1|1969}}
+|0
+|17
+|17
+|0
+|0
+|1
+|1
+|11
+|-
+|align="left"|{{sortname|Manny|Ayulo}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1954}}
+|0
+|6{{efn|name=Indy}}
+|4
+|0
+|0
+|1{{efn|name=ayulo|Ayulo shared a podium with [[Jack McGrath (racing driver)|Jack McGrath]] (3rd, [[1951 Indianapolis 500]]).<ref name=1951indy>{{cite web|url=http://www.formula1.com/results/season/1951/573/|title=1951 Indianapolis 500|publisher=formula1.com|access-date=21 December 2009|archive-date=18 January 2015|archive-url=https://web.archive.org/web/20150118225531/http://www.formula1.com/results/season/1951/573/|url-status=live}}</ref>}}
+|0
+|2
+|-
+|align="left"|<span id="B"></span>{{sortname|Luca|Badoer}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1993}}, {{F1|1995}}–{{F1|1996}}, {{F1|1999}}, {{F1|2009}}
+|0
+|58
+|50
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Giancarlo|Baghetti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}–{{F1|1967}}
+|0
+|21
+|21
+|0
+|1
+|1
+|1
+|14
+|-
+|align="left"|{{sortname|Julian|Bailey|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1988}}, {{F1|1991}}
+|0
+|20
+|7
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Mauro|Baldi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1982}}–{{F1|1985}}
+|0
+|41
+|36
+|0
+|0
+|0
+|0
+|5
+|-
+|align="left"|{{sortname|Bobby|Ball|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1952}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Marcel|Balsa}}
+|align="left"|{{Flagu|France}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Lorenzo|Bandini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}–{{F1|1967}}
+|0
+|42
+|42
+|1
+|1
+|8
+|2
+|58
+|-
+|align="left"|{{sortname|Henry|Banks}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|5{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Fabrizio|Barbazza}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1991}}, {{F1|1993}}
+|0
+|20
+|8
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|John|Barber|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Skip|Barber}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1971}}–{{F1|1972}}
+|0
+|6
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paolo|Barilla}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1989}}–{{F1|1990}}
+|0
+|15
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rubens|Barrichello}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1993}}–{{F1|2011}}
+|0
+|326
+|322
+|14
+|11
+|68
+|17
+|658
+|-
+|align="left"|{{sortname|Michael|Bartels}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|1991}}
+|0
+|4
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Edgar|Barth}}
+|align="left"|{{Flagu|East Germany|1949}}, West Germany{{efn|name=barth|East German until 1957, then West German. Only the [[Flag of Germany|flag of West Germany]] is used here, because until 1959, the [[Flag of the German Democratic Republic|flag of East Germany]] looked exactly the same.}}
+|{{F1|1953}}, {{F1|1957}}–{{F1|1958}}, {{F1|1960}}, {{F1|1961}}, {{F1|1964}}
+|0
+|7
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Giorgio|Bassi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1965}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Erwin|Bauer}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Zsolt|Baumgartner}}
+|align="left"|{{Flagu|Hungary}}
+|{{F1|2003}}–{{F1|2004}}
+|0
+|20
+|20
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Élie|Bayol}}
+|align="left"|{{Flagu|France}}
+|{{F1|1952}}–{{F1|1956}}
+|0
+|8
+|7
+|0
+|0
+|0
+|0
+|2
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Oliver|Bearman}}*
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2024}}–{{F1|2025}}
+|0
+|{{F1stat|BEA|entries}}
+|{{F1stat|BEA|starts}}
+|{{F1stat|BEA|poles}}
+|{{F1stat|BEA|wins}}
+|{{F1stat|BEA|podiums}}
+|{{F1stat|BEA|fastestlaps}}
+|{{F1stat|BEA|careerpoints}}
+|-
+|align="left"|{{sortname|Don|Beauman}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1954}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Karl-Günther|Bechem|Günther Bechem}}{{efn|name=bechem|Bechem competed in the {{F1GP||1952 German}} under the pseudonym [[Bernd Nacke]].<ref>{{cite web|title=Gunther Bechem|url=https://database.motorsportmagazine.com/database/drivers/gunther-bechem|work=Motor Sport|access-date=18 November 2020|archive-date=12 August 2020|archive-url=https://web.archive.org/web/20200812213614/https://database.motorsportmagazine.com/database/drivers/gunther-bechem|url-status=live}}</ref>}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean|Behra}}
+|align="left"|{{Flagu|France}}
+|{{F1|1952}}–{{F1|1959}}
+|0
+|53
+|52
+|0
+|0
+|9{{efn|name=behra|Behra shared a podium with [[Cesare Perdisa]] (3rd, {{F1GP||1955 Monaco}}).<ref name=1955monaco>{{cite web|url=http://www.formula1.com/results/season/1955/699/|title=1955 Monaco Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=19 February 2014|archive-url=https://web.archive.org/web/20140219060444/http://www.formula1.com/results/season/1955/699/|url-status=live}}</ref>}}
+|1
+|51.14{{efn|name=GBR54}}
+|-
+|align="left"|{{sortname|Derek|Bell|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1968}}–{{F1|1972}}, {{F1|1974}}
+|0
+|16
+|9
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Stefan|Bellof}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1984}}–{{F1|1985}}
+|0
+|22
+|20
+|0
+|0
+|0
+|0
+|4
+|-
+|align="left"|{{sortname|Paul|Belmondo}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1992}}, {{F1|1994}}
+|0
+|27
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tom|Belsø}}
+|align="left"|{{Flagu|Denmark}}
+|{{F1|1973}}–{{F1|1974}}
+|0
+|5
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean-Pierre|Beltoise}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1967}}–{{F1|1974}}
+|0
+|88
+|86
+|0
+|1
+|8
+|4
+|77
+|-
+|align="left"|{{sortname|Olivier|Beretta}}
+|align="left"|{{Flagu|Monaco}}
+|{{F1|1994}}
+|0
+|10
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Allen|Berg}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1986}}
+|0
+|9
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Georges|Berger}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1953}}–{{F1|1954}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gerhard|Berger}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1984}}–{{F1|1997}}
+|0
+|210
+|210
+|12
+|10
+|48
+|21
+|385
+|-
+|align="left"|{{sortname|Éric|Bernard}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1989}}–{{F1|1991}}, {{F1|1994}}
+|0
+|47
+|45
+|0
+|0
+|1
+|0
+|10
+|-
+|align="left"|{{sortname|Enrique|Bernoldi}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2001}}–{{F1|2002}}
+|0
+|29
+|28
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Enrico|Bertaggia}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1989}}
+|0
+|6
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Bettenhausen}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1950}}–{{F1|1960}}
+|0
+|11{{efn|name=Indy}}
+|11
+|0
+|0
+|1{{efn|name=bettenhausen|Bettenhausen shared a podium with [[Paul Russo]] (2nd, [[1955 Indianapolis 500]]).<ref name=1955indy>{{cite web|url=http://www.formula1.com/results/season/1955/700/|title=1955 Indianapolis 500|publisher=formula1.com|access-date=21 December 2009|archive-date=18 November 2020|archive-url=https://web.archive.org/web/20201118092845/https://www.formula1.com/en/results.html|url-status=live}}</ref>}}
+|1
+|11
+|-
+|align="left"|{{sortname|Mike|Beuttler}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1971}}–{{F1|1973}}
+|0
+|29
+|28
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Birabongse|Bhanudej}}
+|align="left"|{{Flagu|Thailand}}
+|{{F1|1950}}–{{F1|1954}}
+|0
+|19
+|19
+|0
+|0
+|0
+|0
+|8
+|-
+|align="left"|{{sortname|Jules|Bianchi}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|2013}}–{{F1|2014}}
+|0
+|34
+|34
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Lucien|Bianchi}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1959}}–{{F1|1963}}, {{F1|1965}}, {{F1|1968}}
+|0
+|19
+|17
+|0
+|0
+|1
+|0
+|6
+|-
+|align="left"|{{sortname|Gino|Bianco}}
+|align="left"|{{Flagu|Brazil|variant=1889}}
+|{{F1|1952}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Hans|Binder}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1976}}–{{F1|1978}}
+|0
+|15
+|13
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Clemente|Biondetti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pablo|Birger}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1953}}, {{F1|1955}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Art|Bisch}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1958}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Harry|Blanchard}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1959}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Michael|Bleekemolen}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1977}}–{{F1|1978}}
+|0
+|5
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alex|Blignaut}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1965}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Trevor|Blokdyk}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1963}}, {{F1|1965}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mark|Blundell}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1991}}, {{F1|1993}}–{{F1|1995}}
+|0
+|63
+|61
+|0
+|0
+|3
+|0
+|32
+|-
+|align="left"|{{sortname|Raul|Boesel}}
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1982}}–{{F1|1983}}
+|0
+|30
+|23
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Menato|Boffa}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bob|Bondurant}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1965}}–{{F1|1966}}
+|0
+|9
+|9
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Felice|Bonetto}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1953}}
+|0
+|16
+|15
+|0
+|0
+|2{{efn|name=bonetto|Bonetto shared podiums with [[Nino Farina]] (3rd, {{F1GP||1951 Italian}}) and [[José Froilán González]] (3rd, {{F1GP||1953 Dutch}}).<ref name=1951italy>{{cite web|url=http://www.formula1.com/results/season/1951/578/|title=1951 Italian Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=18 January 2015|archive-url=https://web.archive.org/web/20150118201126/http://www.formula1.com/results/season/1951/578/|url-status=live}}</ref><ref name=1953dutch>{{cite web|url=http://www.formula1.com/results/season/1953/691/|title=1953 Dutch Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=18 January 2015|archive-url=https://web.archive.org/web/20150118203358/http://www.formula1.com/results/season/1953/691/|url-status=live}}</ref>}}
+|0
+|17.5
+|-
+|align="left"|{{sortname|Jo|Bonnier|Joakim Bonnier}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1956}}–{{F1|1971}}
+|0
+|108
+|104
+|1
+|1
+|1
+|0
+|39
+|-
+|align="left"|{{sortname|Roberto|Bonomi}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Juan Manuel|Bordeu}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1961}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Slim|Borgudd}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1981}}–{{F1|1982}}
+|0
+|15
+|10
+|0
+|0
+|0
+|0
+|1
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Gabriel|Bortoleto}}*
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2025}}
+|0
+|{{F1stat|BOR|entries}}
+|{{F1stat|BOR|starts}}
+|{{F1stat|BOR|poles}}
+|{{F1stat|BOR|wins}}
+|{{F1stat|BOR|podiums}}
+|{{F1stat|BOR|fastestlaps}}
+|{{F1stat|BOR|careerpoints}}
+|-
+|align="left"|{{sortname|Luki|Botha}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1967}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Valtteri|Bottas}}*
+|align="left"|{{Flagu|Finland}}
+|{{F1|2013}}–{{F1|2024}}
+|0
+|247
+|246
+|20
+|10
+|67
+|19
+|1797
+|-
+|align="left"|{{sortname|Jean-Christophe|Boullion}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1995}}
+|0
+|11
+|11
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Sébastien|Bourdais}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|2008}}–{{F1|2009}}
+|0
+|27
+|27
+|0
+|0
+|0
+|0
+|6
+|-
+|align="left"|{{sortname|Thierry|Boutsen}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1983}}–{{F1|1993}}
+|0
+|164
+|163
+|1
+|3
+|15
+|1
+|132
+|-
+|align="left"|{{sortname|Johnny|Boyd}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1955}}–{{F1|1960}}
+|0
+|6{{efn|name=Indy}}
+|6
+|0
+|0
+|1
+|0
+|4
+|-
+|align="left"|{{sortname|David|Brabham}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1990}}, {{F1|1994}}
+|0
+|30
+|24
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gary|Brabham}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1990}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Jack|Brabham}}^
+|align="left"|{{Flagu|Australia}}
+|{{F1|1955}}–{{F1|1970}}
+|{{sort|3|3}}<br />{{small|{{F1|1959}}–{{F1|1960}}, {{F1|1966}}}}
+|128
+|126
+|13
+|14
+|31
+|12
+|253 (261)
+|-
+|align="left"|{{sortname|Bill|Brack}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1968}}–{{F1|1969}}, {{F1|1972}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ernesto|Brambilla}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1963}}, {{F1|1969}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Vittorio|Brambilla}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1974}}–{{F1|1980}}
+|0
+|79
+|74
+|1
+|1
+|1
+|1
+|15.5
+|-
+|align="left"|{{sortname|Toni|Branca}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gianfranco|Brancatelli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1979}}
+|0
+|3
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Eric|Brandon}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}, {{F1|1954}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Don|Branson}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1959}}–{{F1|1960}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Tom|Bridger}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1958}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Brise}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1975}}
+|0
+|10
+|10
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Chris|Bristow}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}–{{F1|1960}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Peter|Broeker}}
+|align="left"|{{flagu|Canada|1957}}
+|{{F1|1963}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Brooks|Tony Brooks (racing driver)}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1956}}–{{F1|1961}}
+|0
+|39
+|38
+|3
+|6{{efn|name=brooks|Brooks shared a win with [[Stirling Moss]] ({{F1GP||1957 British}}).<ref name=1957britain>{{cite web|url=http://www.formula1.com/results/season/1957/674/|title=1957 British Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=18 February 2014|archive-url=https://web.archive.org/web/20140218094805/http://www.formula1.com/results/season/1957/674/|url-status=live}}</ref>}}
+|10
+|3
+|75
+|-
+|align="left"|{{sortname|Alan|Brown|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1954}}
+|0
+|9
+|8
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Walt|Brown|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Warwick|Brown}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1976}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Adolf|Brudes}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Martin|Brundle}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1984}}–{{F1|1989}}, {{F1|1991}}–{{F1|1996}}
+|0
+|165
+|158
+|0
+|0
+|9
+|0
+|98
+|-
+|align="left"|{{sortname|Gianmaria|Bruni}}
+|align="left"|{{Flagu|Italy|variant=2003}}
+|{{F1|2004}}
+|0
+|18
+|18
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jimmy|Bryan}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1952}}–{{F1|1960}}
+|0
+|10{{efn|name=Indy}}
+|9
+|0
+|1
+|3
+|0
+|18
+|-
+|align="left"|{{sortname|Clemar|Bucci}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1954}}–{{F1|1955}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ronnie|Bucknum}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1964}}–{{F1|1966}}
+|0
+|11
+|11
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Ivor|Bueb}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1957}}–{{F1|1959}}
+|0
+|6
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Sébastien|Buemi}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|2009}}–{{F1|2011}}
+|0
+|55
+|55
+|0
+|0
+|0
+|0
+|29
+|-
+|align="left"|{{sortname|Luiz|Bueno}}
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1973}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ian|Burgess}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1958}}–{{F1|1963}}
+|0
+|20
+|16
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Luciano|Burti}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2000}}–{{F1|2001}}
+|0
+|15
+|14
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Roberto|Bussinello}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}, {{F1|1965}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Jenson|Button}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2000}}–{{F1|2017}}
+|{{sort|1|1}}<br />{{small|{{F1|2009}}}}
+|309
+|306
+|8
+|15
+|50
+|8
+|1235
+|-
+|align="left"|{{sortname|Tommy|Byrne|dab=racing driver}}
+|align="left"|{{Flagu|Ireland}}
+|{{F1|1982}}
+|0
+|5
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="C"></span>{{sortname|Giulio|Cabianca}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1958}}–{{F1|1960}}
+|0
+|4
+|3
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Phil|Cade}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1959}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alex|Caffi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1986}}–{{F1|1991}}
+|0
+|75
+|56
+|0
+|0
+|0
+|0
+|6
+|-
+|align="left"|{{sortname|John|Campbell-Jones}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1962}}–{{F1|1963}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Adrián|Campos}}
+|align="left"|{{Flagu|Spain}}
+|{{F1|1987}}–{{F1|1988}}
+|0
+|21
+|17
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|John|Cannon|dab=racing driver}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1971}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Eitel|Cantoni}}
+|align="left"|{{Flagu|Uruguay}}
+|{{F1|1952}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bill|Cantrell|William Cantrell}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}
+|0
+|2{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ivan|Capelli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1985}}–{{F1|1993}}
+|0
+|98
+|93
+|0
+|0
+|3
+|0
+|31
+|-
+|align="left"|{{sortname|Piero|Carini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Duane|Carter}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1950}}–{{F1|1955}}, {{F1|1959}}–{{F1|1960}}
+|0
+|8{{efn|name=Indy}}
+|8
+|0
+|0
+|1{{efn|name=carter|Carter shared a podium with [[Sam Hanks]] (3rd, [[1953 Indianapolis 500]]).<ref name=1953indy>{{cite web|url=http://www.formula1.com/results/season/1953/690/|title=1953 Indianapolis 500|publisher=formula1.com|access-date=21 December 2009|archive-date=2 January 2010|archive-url=https://web.archive.org/web/20100102054130/http://www.formula1.com/results/season/1953/690/|url-status=live}}</ref>}}
+|0
+|6.5
+|-
+|align="left"|{{sortname|Eugenio|Castellotti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1955}}–{{F1|1957}}
+|0
+|14
+|14
+|1
+|0
+|3
+|0
+|19.5
+|-
+|align="left"|{{sortname|Johnny|Cecotto}}
+|align="left"|{{flagu|Venezuela|1930}}
+|{{F1|1983}}–{{F1|1984}}
+|0
+|23
+|18
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Andrea de|Cesaris}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1980}}–{{F1|1994}}
+|0
+|214
+|208
+|1
+|0
+|5
+|1
+|59
+|-
+|align="left"|{{sortname|François|Cevert}}
+|align="left"|{{Flagu|France}}
+|{{F1|1970}}–{{F1|1973}}
+|0
+|48
+|47
+|0
+|1
+|13
+|2
+|89
+|-
+|align="left"|{{sortname|Eugène|Chaboud}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Jay|Chamberlain}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1962}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Karun|Chandhok}}
+|align="left"|{{Flagu|India}}
+|{{F1|2010}}–{{F1|2011}}
+|0
+|11
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alain de|Changy}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1959}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Colin|Chapman}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1956}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Dave|Charlton}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1965}}, {{F1|1967}}–{{F1|1968}}, {{F1|1970}}–{{F1|1975}}
+|0
+|14
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pedro|Chaves}}
+|align="left"|{{Flagu|Portugal}}
+|{{F1|1991}}
+|0
+|13
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bill|Cheesbourg}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1957}}–{{F1|1959}}
+|0
+|4{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Eddie|Cheever}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1978}}, {{F1|1980}}–{{F1|1989}}
+|0
+|143
+|132
+|0
+|0
+|9
+|0
+|70
+|-
+|align="left"|{{sortname|Andrea|Chiesa}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1992}}
+|0
+|10
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Max|Chilton}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2013}}–{{F1|2014}}
+|0
+|35
+|35
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ettore|Chimeri}}
+|align="left"|{{Flagu|Venezuela|1930}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Louis|Chiron}}
+|align="left"|{{Flagu|Monaco}}
+|{{F1|1950}}–{{F1|1951}}, {{F1|1953}}, {{F1|1955}}–{{F1|1956}}, {{F1|1958}}
+|0
+|19
+|15
+|0
+|0
+|1
+|0
+|4
+|-
+|align="left"|{{sortname|Joie|Chitwood}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Bob|Christie|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1956}}–{{F1|1960}}
+|0
+|7{{efn|name=Indy}}
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Johnny|Claes}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1950}}–{{F1|1953}}, {{F1|1955}}
+|0
+|25
+|23
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Clapham}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1965}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Jim|Clark}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1960}}–{{F1|1968}}
+|{{sort|2|2}}<br />{{small|{{F1|1963}}, {{F1|1965}}}}
+|73
+|72
+|33
+|25
+|32
+|28
+|255 (274)
+|-
+|align="left"|{{sortname|Kevin|Cogan}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1980}}–{{F1|1981}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Franco|Colapinto}}*
+|align="left"|{{Flagu|Argentina}}
+|{{F1|2024}}–{{F1|2025}}
+|0
+|{{F1stat|COL|entries}}
+|{{F1stat|COL|starts}}
+|{{F1stat|COL|poles}}
+|{{F1stat|COL|wins}}
+|{{F1stat|COL|podiums}}
+|{{F1stat|COL|fastestlaps}}
+|{{F1stat|COL|careerpoints}}
+|-
+|align="left"|{{sortname|Peter|Collins|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1958}}
+|0
+|35
+|32
+|0
+|3
+|9{{efn|name=collins|Collins shared podiums with [[Juan Manuel Fangio]] (2nd, {{F1GP||1956 Monaco}} & {{F1GP||1956 Italian}}) and [[Alfonso de Portago]] (2nd, {{F1GP||1956 British}}).<ref name=1956monaco>{{cite web|url=http://www.formula1.com/results/season/1956/663/|title=1956 Monaco Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=3 January 2015|archive-url=https://web.archive.org/web/20150103090201/http://www.formula1.com/results/season/1956/663/|url-status=live}}</ref><ref name=1956italy>{{cite web|url=http://www.formula1.com/results/season/1956/669/|title=1956 Italian Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=3 January 2015|archive-url=https://web.archive.org/web/20150103091208/http://www.formula1.com/results/season/1956/669/|url-status=live}}</ref><ref name=1956british>{{cite web|url=http://www.formula1.com/results/season/1956/667/|title=1956 British Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=3 January 2015|archive-url=https://web.archive.org/web/20150103091910/http://www.formula1.com/results/season/1956/667/|url-status=live}}</ref>}}
+|0
+|47
+|-
+|align="left"|{{sortname|Bernard|Collomb}}
+|align="left"|{{Flagu|France}}
+|{{F1|1961}}–{{F1|1964}}
+|0
+|6
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alberto|Colombo|dab=racing driver}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1978}}
+|0
+|3
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Érik|Comas}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1991}}–{{F1|1994}}
+|0
+|63
+|59
+|0
+|0
+|0
+|0
+|7
+|-
+|align="left"|{{sortname|Franco|Comotti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}, {{F1|1952}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|George|Connor|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|4{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|George|Constantine|George Constantine (racing driver)}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1959}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|John|Cordts}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1969}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Coulthard}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1994}}–{{F1|2008}}
+|0
+|247
+|246
+|12
+|13
+|62
+|18
+|535
+|-
+|align="left"|{{sortname|Piers|Courage}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1967}}–{{F1|1970}}
+|0
+|29
+|28
+|0
+|0
+|2
+|0
+|20
+|-
+|align="left"|{{sortname|Chris|Craft|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1971}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jim|Crawford|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1975}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ray|Crawford|dab=racing driver}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1955}}–{{F1|1956}}, {{F1|1959}}
+|0
+|5{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alberto|Crespo}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1952}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Antonio|Creus}}
+|align="left"|{{flagu|Spain|1945}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Larry|Crockett}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1954}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Crook|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Art|Cross}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1952}}–{{F1|1955}}
+|0
+|4{{efn|name=Indy}}
+|4
+|0
+|0
+|1
+|0
+|8
+|-
+|align="left"|{{sortname|Geoffrey|Crossley}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left"|{{sortname|Jérôme|d'Ambrosio}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|2011}}–{{F1|2012}}
+|0
+|20
+|20
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="D"></span>{{sortname|Chuck|Daigh}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|6
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Yannick|Dalmas}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1987}}–{{F1|1990}}, {{F1|1994}}
+|0
+|49
+|24
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Derek|Daly}}
+|align="left"|{{Flagu|Ireland}}
+|{{F1|1978}}–{{F1|1982}}
+|0
+|64
+|49
+|0
+|0
+|0
+|0
+|15
+|-
+|align="left"|{{sortname|Christian|Danner}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1985}}–{{F1|1987}}, {{F1|1989}}
+|0
+|47
+|36
+|0
+|0
+|0
+|0
+|4
+|-
+|align="left"|{{sortname|Jorge|Daponte}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1954}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Anthony|Davidson}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2002}}, {{F1|2005}}, {{F1|2007}}–{{F1|2008}}
+|0
+|24
+|24
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jimmy|Davies|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}, {{F1|1953}}–{{F1|1955}}
+|0
+|8{{efn|name=Indy}}
+|5
+|0
+|0
+|1
+|0
+|4
+|-
+|align="left"|{{sortname|Colin|Davis|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jimmy|Daywalt}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1953}}–{{F1|1957}}, {{F1|1959}}
+|0
+|10{{efn|name=Indy}}
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean-Denis|Delétraz}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1994}}–{{F1|1995}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Patrick|Depailler}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1972}}, {{F1|1974}}–{{F1|1980}}
+|0
+|95
+|95
+|1
+|2
+|19
+|4
+|139 (141)
+|-
+|align="left"|{{sortname|Pedro|Diniz}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1995}}–{{F1|2000}}
+|0
+|99
+|98
+|0
+|0
+|0
+|0
+|10
+|-
+|align="left"|{{sortname|Duke|Dinsmore}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}, {{F1|1953}}, {{F1|1956}}
+|0
+|6{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Frank|Dochnal}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1963}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|José|Dolhem}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1974}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Martin|Donnelly|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1989}}–{{F1|1990}}
+|0
+|15
+|13
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mark|Donohue}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1971}}, {{F1|1974}}–{{F1|1975}}
+|0
+|16
+|14
+|0
+|0
+|1
+|0
+|8
+|-
+|style="text-align: left"|{{sortname|Jack|Doohan}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|2024}}–{{F1|2025}}
+|0
+|{{F1stat|DOO|entries}}
+|{{F1stat|DOO|starts}}
+|{{F1stat|DOO|poles}}
+|{{F1stat|DOO|wins}}
+|{{F1stat|DOO|podiums}}
+|{{F1stat|DOO|fastestlaps}}
+|{{F1stat|DOO|careerpoints}}
+|-
+|align="left"|{{sortname|Robert|Doornbos}}
+|align="left"|{{Flagu|Monaco}}<br />{{Flagu|Netherlands}}
+|{{F1|2005}}–{{F1|2006}}
+|0
+|11
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ken|Downing}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bob|Drake|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paddy|Driver}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1963}}, {{F1|1974}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Piero|Drogo}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bernard de|Dryver}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1977}}–{{F1|1978}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Johnny|Dumfries|John Crichton-Stuart, 7th Marquess of Bute}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1986}}
+|0
+|16
+|15
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Len|Duncan}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1954}}
+|0
+|4{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Piero|Dusio}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1952}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="E"></span>{{sortname|George|Eaton|dab=racing driver}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1969}}–{{F1|1971}}
+|0
+|13
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bernie|Ecclestone}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1958}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Don|Edmunds}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1957}}
+|0
+|2{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Guy|Edwards}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1974}}, {{F1|1976}}–{{F1|1977}}
+|0
+|17
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Vic|Elford}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1968}}–{{F1|1969}}, {{F1|1971}}
+|0
+|13
+|13
+|0
+|0
+|0
+|0
+|8
+|-
+|align="left"|{{sortname|Ed|Elisian}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1954}}–{{F1|1958}}
+|0
+|5{{efn|name=Indy}}
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paul|Emery}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1956}}, {{F1|1958}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tomáš|Enge}}
+|align="left"|{{Flagu|Czech Republic}}
+|{{F1|2001}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paul|England|dab=racing driver}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1957}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Marcus|Ericsson}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|2014}}–{{F1|2018}}
+|0
+|97
+|97
+|0
+|0
+|0
+|0
+|18
+|-
+|align="left"|{{sortname|Harald|Ertl}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1975}}–{{F1|1978}}, {{F1|1980}}
+|0
+|28
+|19
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Nasif|Estéfano}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1960}}, {{F1|1962}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Philippe|Étancelin|Philippe Étancelin}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|12
+|12
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Bob|Evans|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1975}}–{{F1|1976}}
+|0
+|12
+|10
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="F"></span>{{sortname|Corrado|Fabi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1983}}–{{F1|1984}}
+|0
+|18
+|12
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Teo|Fabi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1982}}, {{F1|1984}}–{{F1|1987}}
+|0
+|71
+|64
+|3
+|0
+|2
+|2
+|23
+|-
+|align="left"|{{sortname|Pascal|Fabre}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1987}}
+|0
+|14
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Carlo|Facetti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1974}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Luigi|Fagioli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|7
+|7
+|0
+|1{{efn|name=fagioli|Fagioli shared a win with [[Juan Manuel Fangio]] ([[1951 French Grand Prix]]).<ref name=1951france/>}}
+|6
+|0
+|28 (32)
+|-
+|align="left"|{{sortname|Jack|Fairman}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1953}}, {{F1|1955}}–{{F1|1961}}
+|0
+|13
+|12
+|0
+|0
+|0
+|0
+|5
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Juan Manuel|Fangio}}^
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1950}}–{{F1|1951}}, {{F1|1953}}–{{F1|1958}}
+|{{sort|5|5}}<br />{{small|{{F1|1951}}, {{F1|1954}}–{{F1|1957}}}}
+|52
+|51
+|29
+|24{{efn|name=fangio|Fangio shared wins with [[Luigi Fagioli]] ({{F1GP||1951 French}}) and [[Luigi Musso]] ({{F1GP||1956 Argentine}}).<ref name=1951france/><ref name=1956argentina>{{cite web|url=http://www.formula1.com/results/season/1956/662/ |publisher=formula1.com |title=1956 Argentine Grand Prix |access-date=21 December 2009 |url-status=dead |archive-url=https://web.archive.org/web/20140319035046/http://www.formula1.com/results/season/1956/662/ |archive-date=19 March 2014}}</ref>}}
+|35{{efn|name=fangio2|Fangio shared podiums with [[Peter Collins (racing driver)|Peter Collins]] (2nd, {{F1GP||1956 Monaco}} & {{F1GP||1956 Italian}}.<ref name=1956monaco/><ref name=1956italy/>}}
+|23
+|245 (277.64){{efn|name=GBR54}}
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Nino|Farina|Giuseppe Farina}}^
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1955}}
+|{{sort|1|1}}<br />{{small|{{F1|1950}}}}
+|34
+|33
+|5
+|5
+|20{{efn|name=farina|Farina shared podiums with [[José Froilán González]]/[[Maurice Trintignant]] (2nd, {{F1GP||1955 Argentine}}), [[Felice Bonetto]] (3rd, {{F1GP||1951 Italian}}) and [[Maurice Trintignant]]/[[Umberto Maglioli]] (3rd, {{F1GP||1955 Argentine}}).<ref name=1951italy/><ref name=1955argentina>{{cite web|url=http://www.formula1.com/results/season/1955/698/|title=1955 Argentine Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=25 February 2009|archive-url=https://web.archive.org/web/20090225052712/http://formula1.com/results/season/1955/698|url-status=live}}</ref>}}
+|5
+|115.33 (127.33)
+|-
+|align="left"|{{sortname|Walt|Faulkner}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}, {{F1|1953}}–{{F1|1955}}
+|0
+|6{{efn|name=Indy}}
+|5
+|1
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|William|Ferguson|dab=racing driver}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1972}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Maria Teresa de|Filippis}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1958}}–{{F1|1959}}
+|0
+|5
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ralph|Firman}}
+|align="left"|{{Flagu|Ireland}}
+|{{F1|2003}}
+|0
+|15
+|14
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Ludwig|Fischer|dab=racing driver}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rudi|Fischer}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1951}}–{{F1|1952}}
+|0
+|8
+|7
+|0
+|0
+|2
+|0
+|10
+|-
+|align="left"|{{sortname|Mike|Fisher|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1967}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Giancarlo|Fisichella}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1996}}–{{F1|2009}}
+|0
+|231
+|229
+|4
+|3
+|19
+|2
+|275
+|-
+|align="left"|{{sortname|John|Fitch|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1953}}, {{F1|1955}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Christian|Fittipaldi}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1992}}–{{F1|1994}}
+|0
+|43
+|40
+|0
+|0
+|0
+|0
+|12
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Emerson|Fittipaldi}}^
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1970}}–{{F1|1980}}
+|{{sort|2|2}}<br />{{small|{{F1|1972}}, {{F1|1974}}}}
+|149
+|144
+|6
+|14
+|35
+|6
+|281
+|-
+|style="text-align: left; |{{sortname|Pietro|Fittipaldi}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2020}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Wilson|Fittipaldi}}
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1972}}–{{F1|1973}}, {{F1|1975}}
+|0
+|38
+|35
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Theo|Fitzau}}
+|align="left"|{{Flagu|East Germany|1949}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pat|Flaherty|Pat Flaherty (racing driver)}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1950}}, {{F1|1953}}–{{F1|1956}}, {{F1|1959}}
+|0
+|6{{efn|name=Indy}}
+|6
+|1
+|1
+|1
+|0
+|8
+|-
+|align="left"|{{sortname|Jan|Flinterman}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ron|Flockhart|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1954}}, {{F1|1956}}–{{F1|1960}}
+|0
+|14
+|12
+|0
+|0
+|1
+|0
+|5
+|-
+|align="left"|{{sortname|Myron|Fohr}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gregor|Foitek}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1989}}–{{F1|1990}}
+|0
+|22
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|George|Follmer}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1973}}
+|0
+|13
+|12
+|0
+|0
+|1
+|0
+|5
+|-
+|align="left"|{{sortname|George|Fonder}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1952}}, {{F1|1954}}
+|0
+|5{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Norberto|Fontana}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1997}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Asdrúbal|Fontes Bayardo}}
+|align="left"|{{Flagu|Uruguay}}
+|{{F1|1959}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Carl|Forberg}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}
+|0
+|3{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gene|Force}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1951}}, {{F1|1960}}
+|0
+|5{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Franco|Forini}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1987}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Philip|Fotheringham-Parker}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1951}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|A. J.|Foyt|A. J. Foyt}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1958}}–{{F1|1960}}
+|0
+|3{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Giorgio|Francia}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1977}}, {{F1|1981}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Don|Freeland}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1953}}–{{F1|1960}}
+|0
+|8{{efn|name=Indy}}
+|8
+|0
+|0
+|1
+|0
+|4
+|-
+|align="left"|{{sortname|Heinz-Harald|Frentzen}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|1994}}–{{F1|2003}}
+|0
+|160
+|156
+|2
+|3
+|18
+|6
+|174
+|-
+|align="left"|{{sortname|Paul|Frère}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1952}}–{{F1|1956}}
+|0
+|11
+|10
+|0
+|0
+|1
+|0
+|11
+|-
+|align="left"|{{sortname|Patrick|Friesacher}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|2005}}
+|0
+|11
+|11
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Joe|Fry}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Hiroshi|Fushida}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1975}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="G"></span>{{sortname|Beppe|Gabbiani}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1978}}, {{F1|1981}}
+|0
+|17
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bertrand|Gachot}}
+|align="left"|{{Flagu|Belgium}}<br />{{Flagu|France|variant=1974}}
+|{{F1|1989}}–{{F1|1992}}, {{F1|1994}}–{{F1|1995}}
+|0
+|84
+|47
+|0
+|0
+|0
+|1
+|5
+|-
+|align="left"|{{sortname|Patrick|Gaillard}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1979}}
+|0
+|5
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Divina|Galica}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1976}}, {{F1|1978}}
+|0
+|3
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Nanni|Galli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1970}}–{{F1|1973}}
+|0
+|20
+|17
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Oscar Alfredo|Gálvez}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Fred|Gamble|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Howden|Ganley}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1971}}–{{F1|1974}}
+|0
+|41
+|35
+|0
+|0
+|0
+|0
+|10
+|-
+|align="left"|{{sortname|Giedo van der|Garde}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|2013}}
+|0
+|19
+|19
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Frank|Gardner|dab=racing driver}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1964}}–{{F1|1965}}, {{F1|1968}}
+|0
+|9
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Billy|Garrett}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1956}}, {{F1|1958}}
+|0
+|3{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jo|Gartner}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1984}}
+|0
+|8
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Pierre|Gasly}}*
+|align="left"|{{Flagu|France}}
+|{{F1|2017}}–{{F1|2025}}
+|0
+|{{F1stat|GAS|entries}}
+|{{F1stat|GAS|starts}}
+|{{F1stat|GAS|poles}}
+|{{F1stat|GAS|wins}}
+|{{F1stat|GAS|podiums}}
+|{{F1stat|GAS|fastestlaps}}
+|{{F1stat|GAS|careerpoints}}
+|-
+|align="left"|{{sortname|Tony|Gaze}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1952}}
+|0
+|4
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|[[Geki (racing driver)|Geki]]
+|align="left"|{{Flagu|Italy}}
+|{{F1|1964}}–{{F1|1966}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Olivier|Gendebien}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1956}}, {{F1|1958}}–{{F1|1961}}
+|0
+|15
+|14
+|0
+|0
+|2
+|0
+|18
+|-
+|align="left"|{{sortname|Marc|Gené}}
+|align="left"|{{Flagu|Spain}}
+|{{F1|1999}}–{{F1|2000}}, {{F1|2003}}–{{F1|2004}}
+|0
+|36
+|36
+|0
+|0
+|0
+|0
+|5
+|-
+|align="left"|{{sortname|Elmer|George}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1957}}
+|0
+|3{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bob|Gerard}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}–{{F1|1951}}, {{F1|1953}}–{{F1|1954}}, {{F1|1956}}–{{F1|1957}}
+|0
+|8
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gerino|Gerini|dab=racing driver}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1956}}, {{F1|1958}}
+|0
+|7
+|5
+|0
+|0
+|0
+|0
+|1.5
+|-
+|align="left"|{{sortname|Peter|Gethin}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1970}}–{{F1|1974}}
+|0
+|31
+|30
+|0
+|1
+|1
+|0
+|11
+|-
+|align="left"|{{sortname|Piercarlo|Ghinzani}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1981}}, {{F1|1983}}–{{F1|1989}}
+|0
+|111
+|74
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Bruno|Giacomelli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1977}}–{{F1|1983}}, {{F1|1990}}
+|0
+|82
+|69
+|1
+|0
+|1
+|0
+|14
+|-
+|align="left"|{{sortname|Dick|Gibson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1957}}–{{F1|1958}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|[[Gimax]]
+|align="left"|{{Flagu|Italy}}
+|{{F1|1978}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Richie|Ginther}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}–{{F1|1967}}
+|0
+|54
+|52
+|0
+|1
+|14
+|3
+|102 (107)
+|-
+|align="left"|{{sortname|Antonio|Giovinazzi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|2017}}, {{F1|2019}}–{{F1|2021}}
+|0
+|62
+|62
+|0
+|0
+|0
+|0
+|21
+|-
+|align="left"|{{sortname|Yves|Giraud-Cabantous}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1953}}
+|0
+|13
+|13
+|0
+|0
+|0
+|0
+|5
+|-
+|align="left"|{{sortname|Ignazio|Giunti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1970}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|3
+|-
+|style="text-align: left"|{{sortname|Timo|Glock}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|2004}}, {{F1|2008}}–{{F1|2012}}
+|0
+|95
+|91
+|0
+|0
+|3
+|1
+|51
+|-
+|align="left"|{{sortname|Helm|Glöckler}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paco|Godia}}
+|align="left"|{{flagu|Spain|1945}}
+|{{F1|1951}}, {{F1|1954}}, {{F1|1956}}–{{F1|1958}}
+|0
+|14
+|13
+|0
+|0
+|0
+|0
+|6
+|-
+|align="left"|{{sortname|Carel|Godin de Beaufort}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1957}}–{{F1|1964}}
+|0
+|31
+|28
+|0
+|0
+|0
+|0
+|4
+|-
+|align="left"|{{sortname|Christian|Goethals}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1958}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paul|Goldsmith|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1958}}–{{F1|1960}}
+|0
+|3{{efn|name=Indy}}
+|3
+|0
+|0
+|1
+|0
+|6
+|-
+|align="left"|{{sortname|José Froilán|González}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1950}}–{{F1|1957}}, {{F1|1960}}
+|0
+|26
+|26
+|3
+|2
+|15{{efn|name=jf_gonzalez|González shared podiums with [[Alberto Ascari]] (2nd, {{F1GP||1951 French}}), [[Mike Hawthorn]] (2nd, {{F1GP||1954 German}}), [[Nino Farina]]/[[Maurice Trintignant]] (2nd, {{F1GP||1955 Argentine}}, [[Felice Bonetto]] (3rd, {{F1GP||1953 Dutch}}) and [[Umberto Maglioli]] (3rd, {{F1GP||1954 Italian}}).<ref name=1951france/><ref name=1955argentina/><ref name=1954germany>{{cite web|url=http://www.formula1.com/results/season/1954/710/|title=1954 German Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=4 November 2014|archive-url=https://web.archive.org/web/20141104192810/http://www.formula1.com/results/season/1954/710/|url-status=live}}</ref><ref name=1954italy>{{cite web|url=http://www.formula1.com/results/season/1954/712/|title=1954 Italian Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=4 November 2014|archive-url=https://web.archive.org/web/20141104190220/http://www.formula1.com/results/season/1954/712/|url-status=live}}</ref>}}
+|6
+|72.14 (77.64){{efn|name=GBR54}}
+|-
+|align="left"|{{sortname|Óscar|González|dab=racing driver}}
+|align="left"|{{Flagu|Uruguay}}
+|{{F1|1956}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Aldo|Gordini}}
+|align="left"|{{Flagu|France}}
+|{{F1|1951}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Horace|Gould}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1954}}–{{F1|1958}}, {{F1|1960}}
+|0
+|18
+|14
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Jean-Marc|Gounon}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1993}}–{{F1|1994}}
+|0
+|9
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Emmanuel de|Graffenried|Toulo de Graffenried}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1950}}–{{F1|1954}}, {{F1|1956}}
+|0
+|23
+|22
+|0
+|0
+|0
+|0
+|9
+|-
+|align="left"|{{sortname|Lucas di|Grassi}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2010}}
+|0
+|19
+|18
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Cecil|Green}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Keith|Greene}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}–{{F1|1962}}
+|0
+|6
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Masten|Gregory}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1957}}–{{F1|1963}}, {{F1|1965}}
+|0
+|43
+|38
+|0
+|0
+|3
+|0
+|21
+|-
+|align="left"|{{sortname|Cliff|Griffith}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1952}}, {{F1|1956}}
+|0
+|7{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Georges|Grignard}}
+|align="left"|{{Flagu|France}}
+|{{F1|1951}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bobby|Grim}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1959}}–{{F1|1960}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left" |{{sortname|Romain|Grosjean}}
+|align="left"|{{Flagu|France}}
+|{{F1|2009}}, {{F1|2012}}–{{F1|2020}}
+|0
+|181
+|179
+|0
+|0
+|10
+|1
+|391
+|-
+|align="left"|{{sortname|Olivier|Grouillard}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1989}}–{{F1|1992}}
+|0
+|62
+|41
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Brian|Gubby}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1965}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|André|Guelfi}}
+|align="left"|{{Flagu|France}}
+|{{F1|1958}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Miguel Ángel|Guerra}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1981}}
+|0
+|4
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Roberto|Guerrero}}
+|align="left"|{{Flagu|Colombia}}
+|{{F1|1982}}–{{F1|1983}}
+|0
+|29
+|21
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Maurício|Gugelmin}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1988}}–{{F1|1992}}
+|0
+|80
+|74
+|0
+|0
+|1
+|1
+|10
+|-
+|align="left"|{{sortname|Dan|Gurney}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1959}}–{{F1|1968}}, {{F1|1970}}
+|0
+|87
+|86
+|3
+|4
+|19
+|6
+|133
+|-
+|align="left"|{{sortname|Esteban|Gutiérrez}}
+|align="left"|{{Flagu|Mexico}}
+|{{F1|2013}}–{{F1|2014}}, {{F1|2016}}
+|0
+|59
+|59
+|0
+|0
+|0
+|1
+|6
+|-
+|align="left"|<span id="H"></span>{{sortname|Hubert|Hahne}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1967}}–{{F1|1968}}, {{F1|1970}}
+|0
+|5
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Isack|Hadjar}}*
+|align="left"|{{Flagu|France}}
+|{{F1|2025}}
+|0
+|{{F1stat|HAD|entries}}
+|{{F1stat|HAD|starts}}
+|{{F1stat|HAD|poles}}
+|{{F1stat|HAD|wins}}
+|{{F1stat|HAD|podiums}}
+|{{F1stat|HAD|fastestlaps}}
+|{{F1stat|HAD|careerpoints}}
+|-
+|align="left"|{{sortname|Mike|Hailwood}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1963}}–{{F1|1965}}, {{F1|1971}}–{{F1|1974}}
+|0
+|50
+|50
+|0
+|0
+|2
+|1
+|29
+|-
+|style="text-align: left; background: #F2E0CE" |{{sortname|Mika|Häkkinen}}^
+|align="left"|{{Flagu|Finland}}
+|{{F1|1991}}–{{F1|2001}}
+|{{sort|2|2}}<br />{{small|{{F1|1998}}–{{F1|1999}}}}
+|165
+|161
+|26
+|20
+|51
+|25
+|420
+|-
+|align="left"|{{sortname|Bruce|Halford}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1956}}–{{F1|1957}}, {{F1|1959}}–{{F1|1960}}
+|0
+|9
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jim|Hall|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}–{{F1|1963}}
+|0
+|12
+|11
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Duncan|Hamilton|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1951}}–{{F1|1953}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2CEE0" |{{sortname|Lewis|Hamilton}}~
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2007}}–{{F1|2025}}
+|{{sort|7|7}}<br />{{small|{{F1|2008}}}}, {{small|{{F1|2014}}}}–{{small|{{F1|2015}}}}, {{small|{{F1|2017}}}}–{{small|{{F1|2020}}}}
+|{{F1stat|HAM|entries}}
+|{{F1stat|HAM|starts}}
+|{{F1stat|HAM|poles}}
+|{{F1stat|HAM|wins}}
+|{{F1stat|HAM|podiums}}
+|{{F1stat|HAM|fastestlaps}}
+|{{F1stat|HAM|careerpoints}}
+|-
+|align="left"|{{sortname|David|Hampshire}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Sam|Hanks}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1957}}
+|0
+|8{{efn|name=Indy}}
+|8
+|0
+|1
+|4{{efn|name=hanks|Hanks shared a podium with [[Duane Carter]] (3rd, [[1953 Indianapolis 500]]).<ref name=1953indy/>}}
+|0
+|20
+|-
+|align="left"|{{sortname|Walt|Hansgen}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1961}}, {{F1|1964}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Mike|Harris|dab=racing driver}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1962}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Cuth|Harrison}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brian|Hart}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1967}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brendon|Hartley}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|2017}}–{{F1|2018}}
+|0
+|25
+|25
+|0
+|0
+|0
+|0
+|4
+|-
+|align="left"|{{sortname|Gene|Hartley}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1950}}, {{F1|1952}}–{{F1|1960}}
+|0
+|10{{efn|name=Indy}}
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rio|Haryanto}}
+|align="left"|{{Flagu|Indonesia}}
+|{{F1|2016}}
+|0
+|12
+|12
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Masahiro|Hasemi}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1976}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0{{efn|name=JPN76|It was initially announced that [[Masahiro Hasemi]] set the fastest lap at the {{F1GP||1976 Japanese}}, but it was a measurement mistake, and, several days later, the circuit issued a press release to correct the fastest lap holder of the race to [[Jacques Laffite]].<ref>{{Citation|author=i-dea archives|title='76 F1イン・ジャパン (1976 F1 World Championship in Japan)|url=http://as-web.jp/race100sen/issue_info.php?no=18|series=AUTO SPORT Archives 日本の名レース100選 (The 100 Best races in Japan)|volume=001|date=14 January 2006|publisher=San-eishobo Publishing Co., Ltd.|language=ja|isbn=978-4-7796-0007-4|page=77|url-status=dead|archive-url=https://web.archive.org/web/20101213020236/http://as-web.jp/race100sen/issue_info.php?no=18|archive-date=13 December 2010}}</ref> This press release was promptly made known in Japan, and the [[Japan Automobile Federation]] (JAF) and Japanese media corrected the record.<ref>{{cite web|url=http://www.jaf.or.jp/CGI/msports/results/n-race/detail-result.cgi?race_id=2939|title=Motorsport competition results: 1976 F1 World Championship in Japan|access-date=17 December 2010|language=ja|publisher=[[Japan Automobile Federation]]|archive-date=25 July 2011|archive-url=https://web.archive.org/web/20110725094739/http://www.jaf.or.jp/CGI/msports/results/n-race/detail-result.cgi?race_id=2939|url-status=live}}</ref><ref>{{cite web|url=http://www.nikkansports.com/ns/sports/motor/japan_gp/history/japan-1976.html|title=Archive: 1976 F1 World Championship in Japan|date=25 October 1976|access-date=17 December 2010|language=ja|publisher=[[Nikkan Sports|Nikkan Sports News]]|archive-date=28 March 2012|archive-url=https://web.archive.org/web/20120328192041/http://www.nikkansports.com/ns/sports/motor/japan_gp/history/japan-1976.html|url-status=live}}</ref> But this correction was not made well known outside Japan, thus, Hasemi is credited with the fastest lap of the race in many record books.}}
+|0
+|-
+|align="left"|{{sortname|Naoki|Hattori}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1991}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paul|Hawkins|dab=racing driver}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1965}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Mike|Hawthorn}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1958}}
+|{{sort|1|1}}<br />{{small|{{F1|1958}}}}
+|47
+|45
+|4
+|3
+|18{{efn|name=hawthorn|Hawthorn shared a podium with [[José Froilán González]] (2nd, {{F1GP||1954 German}}).<ref name=1954germany/>}}
+|6
+|112.64 (127.64){{efn|name=GBR54}}
+|-
+|align="left"|{{sortname|Boy|Hayje}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1976}}–{{F1|1977}}
+|0
+|7
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Willi|Heeks}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Nick|Heidfeld}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|2000}}–{{F1|2011}}
+|0
+|185
+|183
+|1
+|0
+|13
+|2
+|259
+|-
+|align="left"|{{sortname|Theo|Helfrich}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}–{{F1|1954}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mack|Hellings}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brian|Henton}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1975}}, {{F1|1977}}, {{F1|1981}}–{{F1|1982}}
+|0
+|37
+|19
+|0
+|0
+|0
+|1
+|0
+|-
+|align="left"|{{sortname|Johnny|Herbert}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1989}}–{{F1|2000}}
+|0
+|165
+|160
+|0
+|3
+|7
+|0
+|98
+|-
+|align="left"|{{sortname|Al|Herman}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1955}}–{{F1|1957}}, {{F1|1959}}–{{F1|1960}}
+|0
+|8{{efn|name=Indy}}
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Hans|Herrmann}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}–{{F1|1955}}, {{F1|1957}}–{{F1|1961}}
+|0
+|19
+|18
+|0
+|0
+|1
+|1
+|10
+|-
+|align="left"|{{sortname|François|Hesnault}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1984}}–{{F1|1985}}
+|0
+|21
+|19
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Hans|Heyer}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1977}}
+|0
+|1
+|1{{efn|name=heyer|Hans Heyer illegally started the race, despite the fact he did not qualify.<ref>{{cite book |last=Roebuck |first=Nigel |author-link=Nigel Roebuck |author2=Hutchinson, Jeff |editor=Kettlewell, Mike |title=[[Autocourse]] 1977–1978 |year=1977 |publisher=Hazleton Securities Ltd |location=Richmond, Surrey |isbn=0-905138-03-1 |page=137}}</ref>}}
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Damon|Hill}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1992}}–{{F1|1999}}
+|{{sort|1|1}}<br />{{small|{{F1|1996}}}}
+|122
+|115
+|20
+|22
+|42
+|19
+|360
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Graham|Hill}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1958}}–{{F1|1975}}
+|{{sort|2|2}}<br />{{small|{{F1|1962}}, {{F1|1968}}}}
+|179
+|176
+|13
+|14
+|36
+|10
+|270 (289)
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Phil|Hill}}^
+|align="left"|{{Flagu|United States}}
+|{{F1|1958}}–{{F1|1964}}, {{F1|1966}}
+|{{sort|1|1}}<br />{{small|{{F1|1961}}}}
+|52
+|49
+|6
+|3
+|16
+|6
+|94 (98)
+|-
+|align="left"|{{sortname|Peter|Hirt}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1951}}–{{F1|1953}}
+|0
+|5
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Hobbs|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1967}}–{{F1|1968}}, {{F1|1971}}, {{F1|1974}}
+|0
+|7
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gary|Hocking}}
+|align="left"|{{Flagu|Rhodesia and Nyasaland}}
+|{{F1|1962}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ingo|Hoffmann}}
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1976}}–{{F1|1977}}
+|0
+|6
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bill|Holland}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}, {{F1|1953}}
+|0
+|3{{efn|name=Indy}}
+|2
+|0
+|0
+|1
+|0
+|6
+|-
+|align="left"|{{sortname|Jackie|Holmes}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}, {{F1|1953}}
+|0
+|4{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bill|Homeier}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1954}}–{{F1|1955}}, {{F1|1960}}
+|0
+|6{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Kazuyoshi|Hoshino}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|1976}}–{{F1|1977}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jerry|Hoyt}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}, {{F1|1953}}–{{F1|1955}}
+|0
+|4{{efn|name=Indy}}
+|4
+|1
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Nico|Hülkenberg}}*
+|align="left"|{{Flagu|Germany}}
+|{{F1|2010}}, {{F1|2012}}–{{F1|2020}}, {{f1|2022}}–{{F1|2025}}
+|0
+|{{F1stat|HUL|entries}}
+|{{F1stat|HUL|starts}}
+|{{F1stat|HUL|poles}}
+|{{F1stat|HUL|wins}}
+|{{F1stat|HUL|podiums}}
+|{{F1stat|HUL|fastestlaps}}
+|{{F1stat|HUL|careerpoints}}
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Denny|Hulme}}^
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1965}}–{{F1|1974}}
+|{{sort|1|1}}<br />{{small|{{F1|1967}}}}
+|112
+|112
+|1
+|8
+|33
+|9
+|248
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|James|Hunt}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1973}}–{{F1|1979}}
+|{{sort|1|1}}<br />{{small|{{F1|1976}}}}
+|93
+|92
+|14
+|10
+|23
+|8
+|179
+|-
+|align="left"|{{sortname|Jim|Hurtubise}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gus|Hutchison}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1970}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="I"></span>{{sortname|Jacky|Ickx}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1967}}–{{F1|1979}}
+|0
+|120
+|116
+|13
+|8
+|25
+|14
+|181
+|-
+|align="left"|{{sortname|Yuji|Ide}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|2006}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jesús|Iglesias}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1955}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Taki|Inoue}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1994}}–{{F1|1995}}
+|0
+|18
+|18
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Innes|Ireland}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}–{{F1|1966}}
+|0
+|53
+|50
+|0
+|1
+|4
+|1
+|47
+|-
+|align="left"|{{sortname|Eddie|Irvine}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1993}}–{{F1|2002}}
+|0
+|148
+|145
+|0
+|4
+|26
+|1
+|191
+|-
+|align="left"|{{sortname|Chris|Irwin}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1966}}–{{F1|1967}}
+|0
+|10
+|10
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|<span id="J"></span>{{sortname|Jean-Pierre|Jabouille}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1974}}–{{F1|1975}}, {{F1|1977}}–{{F1|1981}}
+|0
+|55
+|49
+|6
+|2
+|2
+|0
+|21
+|-
+|align="left"|{{sortname|Jimmy|Jackson|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}, {{F1|1954}}
+|0
+|3{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Joe|James|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1952}}
+|0
+|3{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|John|James|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1951}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean-Pierre|Jarier}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1971}}, {{F1|1973}}–{{F1|1983}}
+|0
+|143
+|135
+|3
+|0
+|3
+|3
+|31.5
+|-
+|align="left"|{{sortname|Max|Jean}}{{efn|name=jean|Jean's name was incorrectly recorded on an entry list as "Jean Max", and this error is often repeated in record books.}}
+|align="left"|{{Flagu|France}}
+|{{F1|1971}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Stefan|Johansson}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1980}}, {{F1|1983}}–{{F1|1991}}
+|0
+|103
+|79
+|0
+|0
+|12
+|0
+|88
+|-
+|align="left"|{{sortname|Eddie|Johnson|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1952}}–{{F1|1960}}
+|0
+|9{{efn|name=Indy}}
+|9
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Leslie|Johnson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bruce|Johnstone|dab=racing driver}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1962}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Alan|Jones|dab=racing driver}}^
+|align="left"|{{Flagu|Australia}}
+|{{F1|1975}}–{{F1|1981}}, {{F1|1983}}, {{F1|1985}}–{{F1|1986}}
+|{{sort|1|1}}<br />{{small|{{F1|1980}}}}
+|117
+|116
+|6
+|12
+|24
+|13
+|199 (206)
+|-
+|align="left"|{{sortname|Tom|Jones|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1967}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Juan|Jover}}
+|align="left"|{{flagu|Spain|1945}}
+|{{F1|1951}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="K"></span>{{sortname|Oswald|Karch}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left"|{{sortname|Narain|Karthikeyan}}
+|align="left"|{{Flagu|India}}
+|{{F1|2005}}, {{F1|2011}}–{{F1|2012}}
+|0
+|48
+|46
+|0
+|0
+|0
+|0
+|5
+|-
+|align="left"|{{sortname|Ukyo|Katayama}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1992}}–{{F1|1997}}
+|0
+|97
+|95
+|0
+|0
+|0
+|0
+|5
+|-
+|align="left"|{{sortname|Ken|Kavanagh}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1958}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rupert|Keegan}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1977}}–{{F1|1978}}, {{F1|1980}}, {{F1|1982}}
+|0
+|37
+|25
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Eddie|Keizan}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1973}}–{{F1|1975}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Al|Keller}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1955}}–{{F1|1959}}
+|0
+|6{{efn|name=Indy}}
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Joe|Kelly|dab=racing driver}}
+|align="left"|{{Flagu|Ireland}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Kennedy|dab=racing driver}}
+|align="left"|{{Flagu|Ireland}}
+|{{F1|1980}}
+|0
+|7
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Loris|Kessel}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1976}}–{{F1|1977}}
+|0
+|6
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bruce|Kessler}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1958}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Nicolas|Kiesa}}
+|align="left"|{{Flagu|Denmark}}
+|{{F1|2003}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Leo|Kinnunen}}
+|align="left"|{{Flagu|Finland}}
+|{{F1|1974}}
+|0
+|6
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Danny|Kladis}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1954}}
+|0
+|5{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Hans|Klenk}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Peter de|Klerk}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1963}}, {{F1|1965}}, {{F1|1969}}–{{F1|1970}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Christian|Klien}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|2004}}–{{F1|2006}}, {{F1|2010}}
+|0
+|51
+|49
+|0
+|0
+|0
+|0
+|14
+|-
+|align="left"|{{sortname|Karl|Kling}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1954}}–{{F1|1955}}
+|0
+|11
+|11
+|0
+|0
+|2
+|1
+|17
+|-
+|align="left"|{{sortname|Ernst|Klodwig}}
+|align="left"|{{Flagu|East Germany|1949}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left"|{{sortname|Kamui|Kobayashi}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|2009}}–{{F1|2012}}, {{F1|2014}}
+|0
+|76
+|75
+|0
+|0
+|1
+|1
+|125
+|-
+|align="left"|{{sortname|Helmut|Koinigg|Helmut Koinigg}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1974}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Heikki|Kovalainen}}
+|align="left"|{{Flagu|Finland}}
+|{{F1|2007}}–{{F1|2013}}
+|0
+|112
+|111
+|1
+|1
+|4
+|2
+|105
+|-
+|align="left"|{{sortname|Mikko|Kozarowitzky}}
+|align="left"|{{Flagu|Finland}}
+|{{F1|1977}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Willi|Krakau}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rudolf|Krause}}
+|align="left"|{{Flagu|East Germany|1949}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Robert|Kubica}}
+|align="left"|{{Flagu|Poland}}
+|{{F1|2006}}–{{F1|2010}}, {{F1|2019}}, {{f1|2021}}
+|0
+|99
+|99
+|1
+|1
+|12
+|1
+|274
+|-
+|align="left"|{{sortname|Kurt|Kuhnke}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1963}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Masami|Kuwashima}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1976}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left;|{{sortname|Daniil|Kvyat}}
+|align="left"|{{Flagu|Russia}}
+|{{F1|2014}}–{{F1|2017}}, {{F1|2019}}–{{F1|2020}}
+|0
+|112
+|110
+|0
+|0
+|3
+|1
+|202
+|-
+|align="left"|<span id="L"></span>{{sortname|Robert|La Caze}}
+|align="left"|{{Flagu|Morocco}}<ref>{{cite web|url=http://www.espn.co.uk/cooper/motorsport/driver/754.html|title=Robert la Caze|work=espn.com|access-date=21 April 2014|archive-date=24 April 2014|archive-url=https://web.archive.org/web/20140424093425/http://www.espn.co.uk/cooper/motorsport/driver/754.html|url-status=live}}</ref>
+|{{F1|1958}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jacques|Laffite}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1974}}–{{F1|1986}}
+|0
+|180
+|176
+|7
+|6
+|32
+|7{{efn|name=JPN76}}
+|228
+|-
+|align="left"|{{sortname|Franck|Lagorce}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1994}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jan|Lammers}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1979}}–{{F1|1982}}, {{F1|1992}}
+|0
+|41
+|23
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pedro|Lamy}}
+|align="left"|{{Flagu|Portugal}}
+|{{F1|1993}}–{{F1|1996}}
+|0
+|32
+|32
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Chico|Landi}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1951}}–{{F1|1953}}, {{F1|1956}}
+|0
+|6
+|6
+|0
+|0
+|0
+|0
+|1.5
+|-
+|align="left"|{{sortname|Hermann|Lang}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}–{{F1|1954}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Claudio|Langes}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1990}}
+|0
+|14
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Nicola|Larini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1987}}–{{F1|1992}}, {{F1|1994}}, {{F1|1997}}
+|0
+|75
+|49
+|0
+|0
+|1
+|0
+|7
+|-
+|align="left"|{{sortname|Oscar|Larrauri}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1988}}–{{F1|1989}}
+|0
+|21
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gérard|Larrousse}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1974}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jud|Larson}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1958}}–{{F1|1959}}
+|0
+|5{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Nicholas|Latifi}}
+|align="left"|{{Flagu|Canada}}
+|{{f1|2020}}–{{F1|2022}}
+|{{sort|0|0}}
+|61
+|61
+|0
+|0
+|0
+|0
+|9
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Niki|Lauda}}^
+|align="left"|{{Flagu|Austria}}
+|{{F1|1971}}–{{F1|1979}}, {{F1|1982}}–{{F1|1985}}
+|{{sort|3|3}}<br />{{small|{{F1|1975}}, {{F1|1977}}, {{F1|1984}}}}
+|177
+|171
+|24
+|25
+|54
+|24
+|420.5
+|-
+|align="left"|{{sortname|Roger|Laurent}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1952}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Giovanni|Lavaggi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1995}}–{{F1|1996}}
+|0
+|10
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Chris|Lawrence|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1966}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Liam|Lawson}}*
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|2023}}–{{F1|2025}}
+|0
+|{{F1stat|LAW|entries}}
+|{{F1stat|LAW|starts}}
+|{{F1stat|LAW|poles}}
+|{{F1stat|LAW|wins}}
+|{{F1stat|LAW|podiums}}
+|{{F1stat|LAW|fastestlaps}}
+|{{F1stat|LAW|careerpoints}}
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Charles|Leclerc}}*
+|align="left"|{{Flagu|Monaco}}
+|{{F1|2018}}–{{F1|2025}}
+|0
+|{{F1stat|LEC|entries}}
+|{{F1stat|LEC|starts}}
+|{{F1stat|LEC|poles}}
+|{{F1stat|LEC|wins}}
+|{{F1stat|LEC|podiums}}
+|{{F1stat|LEC|fastestlaps}}
+|{{F1stat|LEC|careerpoints}}
+|-
+|align="left"|{{sortname|Michel|Leclère}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1975}}–{{F1|1976}}
+|0
+|8
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Neville|Lederle}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1962}}, {{F1|1965}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Geoff|Lees|Geoff Lees (racing driver)}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1978}}–{{F1|1980}}, {{F1|1982}}
+|0
+|12
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gijs van|Lennep}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1971}}, {{F1|1973}}–{{F1|1975}}
+|0
+|10
+|8
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Arthur|Legat}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|JJ|Lehto}}
+|align="left"|{{Flagu|Finland}}
+|{{F1|1989}}–{{F1|1994}}
+|0
+|70
+|62
+|0
+|0
+|1
+|0
+|10
+|-
+|align="left"|{{sortname|Lamberto|Leoni}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1977}}–{{F1|1978}}
+|0
+|5
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Les|Leston}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1956}}–{{F1|1957}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pierre|Levegh}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|6
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bayliss|Levrett}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}
+|0
+|3{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jackie|Lewis}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1961}}–{{F1|1962}}
+|0
+|10
+|9
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Stuart|Lewis-Evans}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1957}}–{{F1|1958}}
+|0
+|14
+|14
+|2
+|0
+|2
+|0
+|16
+|-
+|align="left"|{{sortname|Guy|Ligier}}
+|align="left"|{{Flagu|France}}
+|{{F1|1966}}–{{F1|1967}}
+|0
+|13
+|12
+|0
+|0
+|0
+|0
+|1
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Arvid|Lindblad}}*
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2026}}
+|0
+|{{F1stat|LIN|entries}}
+|{{F1stat|LIN|starts}}
+|{{F1stat|LIN|poles}}
+|{{F1stat|LIN|wins}}
+|{{F1stat|LIN|podiums}}
+|{{F1stat|LIN|fastestlaps}}
+|{{F1stat|LIN|careerpoints}}
+|-
+|align="left"|{{sortname|Andy|Linden|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1957}}
+|0
+|8{{efn|name=Indy}}
+|7
+|0
+|0
+|0
+|0
+|5
+|-
+|align="left"|{{sortname|Roberto|Lippi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}–{{F1|1963}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Vitantonio|Liuzzi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|2005}}–{{F1|2007}}, {{F1|2009}}–{{F1|2011}}
+|0
+|81
+|80
+|0
+|0
+|0
+|0
+|26
+|-
+|align="left"|{{sortname|Dries van der|Lof}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Lella|Lombardi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1974}}–{{F1|1976}}
+|0
+|17
+|12
+|0
+|0
+|0
+|0
+|0.5{{efn|name=lombardi|Lombardi is the only female Formula One driver ever to score World Championship points.<ref>{{cite web|url=https://news.bbc.co.uk/sport1/hi/motorsport/formula_one/4971108.stm|title=Coulthard backs women F1 drivers|publisher=[[BBC Sport]]|access-date=24 December 2009|date=3 May 2006|archive-date=27 May 2006|archive-url=https://web.archive.org/web/20060527143116/http://news.bbc.co.uk/sport1/hi/motorsport/formula_one/4971108.stm|url-status=live}}</ref>}}
+|-
+|align="left"|{{sortname|Ricardo|Londoño}}
+|align="left"|{{Flagu|Colombia}}
+|{{F1|1981}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ernst|Loof}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|André|Lotterer}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|2014}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Henri|Louveau}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|John|Love|dab=racing driver}}
+|align="left"|{{Flagu|Rhodesia}}
+|{{F1|1962}}–{{F1|1965}}, {{F1|1967}}–{{F1|1972}}
+|0
+|10
+|9
+|0
+|0
+|1
+|0
+|6
+|-
+|align="left"|{{sortname|Pete|Lovely}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1959}}–{{F1|1960}}, {{F1|1969}}–{{F1|1971}}
+|0
+|11
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Roger|Loyer}}
+|align="left"|{{Flagu|France}}
+|{{F1|1954}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean|Lucas|dab=racing driver}}
+|align="left"|{{Flagu|France}}
+|{{F1|1955}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean|Lucienbonnet}}
+|align="left"|{{Flagu|France}}
+|{{F1|1959}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Erik|Lundgren}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1951}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brett|Lunger}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1975}}–{{F1|1978}}
+|0
+|43
+|34
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="M"></span>{{sortname|Mike|MacDowel}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1957}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Herbert|MacKay-Fraser}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1957}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bill|Mackey}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Lance|Macklin}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1955}}
+|0
+|15
+|13
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Damien|Magee}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1975}}–{{F1|1976}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Maggs}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1961}}–{{F1|1965}}
+|0
+|27
+|25
+|0
+|0
+|3
+|0
+|26
+|-
+|align="left"|{{sortname|Mike|Magill}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1957}}–{{F1|1959}}
+|0
+|4{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Umberto|Maglioli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1953}}–{{F1|1957}}
+|0
+|10
+|9
+|0
+|0
+|2{{efn|name=maglioli|Maglioli shared podiums with [[José Froilán González]] (3rd, {{F1GP||1954 Italian}}) and [[Nino Farina]]/[[Maurice Trintignant]] (3rd, {{F1GP||1955 Argentine}}).<ref name=1955argentina/><ref name=1954italy/>}}
+|0
+|3.33
+|-
+|align="left"|{{sortname|Jan|Magnussen}}
+|align="left"|{{Flagu|Denmark}}
+|{{F1|1995}}, {{F1|1997}}–{{F1|1998}}
+|0
+|25
+|24
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Kevin|Magnussen}}
+|align="left"|{{Flagu|Denmark}}
+|{{F1|2014}}–{{F1|2020}}, {{F1|2022}}–{{F1|2024}}
+|0
+|187
+|185
+|1
+|0
+|1
+|3
+|202
+|-
+|align="left"|{{sortname|Guy|Mairesse}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Willy|Mairesse}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1960}}–{{F1|1963}}, {{F1|1965}}
+|0
+|13
+|12
+|0
+|0
+|1
+|0
+|7
+|-
+|align="left"|{{sortname|Pastor|Maldonado}}
+|align="left"|{{Flagu|Venezuela}}
+|{{F1|2011}}–{{F1|2015}}
+|0
+|96
+|95
+|1
+|1
+|1
+|0
+|76
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Nigel|Mansell}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1980}}–{{F1|1992}}, {{F1|1994}}–{{F1|1995}}
+|{{sort|1|1}}<br />{{small|{{F1|1992}}}}
+|191
+|187
+|32
+|31
+|59
+|30
+|480 (482)
+|-
+|align="left"|{{sortname|Sergio|Mantovani}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1953}}–{{F1|1955}}
+|0
+|8
+|7
+|0
+|0
+|0
+|0
+|4
+|-
+|align="left"|{{sortname|Johnny|Mantz}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1953}}
+|0
+|1{{efn|name=Indy}}
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Robert|Manzon}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1956}}
+|0
+|29
+|28
+|0
+|0
+|2
+|0
+|16
+|-
+|align="left"|{{sortname|Onofre|Marimón}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1951}}, {{F1|1953}}–{{F1|1954}}
+|0
+|12
+|11
+|0
+|0
+|2
+|1
+|8.14{{efn|name=GBR54}}
+|-
+|align="left"|{{sortname|Helmut|Marko}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1971}}–{{F1|1972}}
+|0
+|10
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tarso|Marques}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1996}}–{{F1|1997}}, {{F1|2001}}
+|0
+|26
+|24
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Leslie|Marr}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1954}}–{{F1|1955}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Marsh|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1957}}–{{F1|1958}}, {{F1|1961}}
+|0
+|5
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Eugène|Martin}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pierluigi|Martini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1984}}–{{F1|1985}}, {{F1|1988}}–{{F1|1995}}
+|0
+|124
+|118
+|0
+|0
+|0
+|0
+|18
+|-
+|align="left"|{{sortname|Jochen|Mass}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1973}}–{{F1|1980}}, {{F1|1982}}
+|0
+|114
+|105
+|0
+|1
+|8
+|2
+|71
+|-
+|style="text-align: left;"|{{sortname|Felipe|Massa}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2002}}, {{F1|2004}}–{{F1|2017}}
+|0
+|272
+|269
+|16
+|11
+|41
+|15
+|1167
+|-
+|align="left"|{{sortname|Cristiano da|Matta}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2003}}–{{F1|2004}}
+|0
+|28
+|28
+|0
+|0
+|0
+|0
+|13
+|-
+|align="left"|{{sortname|Michael|May|dab=racing driver}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1961}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Timmy|Mayer}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1962}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+| align="left"|{{sortname|Nikita|Mazepin}}
+|align="left"|[[File:Russian Automobile Federation flag.svg|23x15px|link=Russian Automobile Federation]] [[Russian Automobile Federation|RAF]]{{efn|[[Nikita Mazepin]] is Russian, but he competed as a neutral competitor as the [[Court of Arbitration for Sport]] upheld a ban on Russia competing at World Championships. The ban was implemented by the [[World Anti-Doping Agency]] in response to [[Doping in Russia|state-sponsored doping program]] of Russian athletes.<ref>{{cite web|url=https://www.motorsport.com/f1/news/russia-mazepin-neutral-flag-f1/5345260/|title=Mazepin set to race under neutral flag after CAS ruling extends to F1|author=Luke Smith|website=Motorsport.com|date=5 February 2021|access-date=5 February 2021|archive-date=5 February 2021|archive-url=https://web.archive.org/web/20210205211019/https://www.motorsport.com/f1/news/russia-mazepin-neutral-flag-f1/5345260/|url-status=live}}</ref>|name=Russia as neutral|group=}}
+|{{F1|2021}}
+|0
+|22
+|21
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|François|Mazet}}
+|align="left"|{{Flagu|France}}
+|{{F1|1971}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gastón|Mazzacane}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|2000}}–{{F1|2001}}
+|0
+|21
+|21
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Kenneth|McAlpine}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1953}}, {{F1|1955}}
+|0
+|7
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Perry|McCarthy}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1992}}
+|0
+|11
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ernie|McCoy|Ernie McCoy (racing driver)}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1953}}–{{F1|1954}}
+|0
+|3{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Johnny|McDowell}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|3{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jack|McGrath|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1955}}
+|0
+|6{{efn|name=Indy}}
+|6
+|1
+|0
+|2{{efn|name=mcgrath|McGrath shared a podium with [[Manny Ayulo]] (3rd, [[1951 Indianapolis 500]]).<ref name=1951indy/>}}
+|1
+|9
+|-
+|align="left"|{{sortname|Brian|McGuire|Brian McGuire (racing driver)}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1977}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bruce|McLaren}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1958}}–{{F1|1970}}
+|0
+|104
+|100
+|0
+|4
+|27
+|3
+|188.5 (196.5)
+|-
+|align="left"|{{sortname|Allan|McNish}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2002}}
+|0
+|17
+|16
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Graham|McRae}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1973}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jim|McWithey}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1959}}–{{F1|1960}}
+|0
+|5{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Carlos|Menditeguy}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1953}}–{{F1|1958}}, {{F1|1960}}
+|0
+|11
+|10
+|0
+|0
+|1
+|0
+|9
+|-
+|align="left"|{{sortname|Roberto|Merhi}}
+|align="left"|{{Flagu|Spain}}
+|{{F1|2015}}
+|0
+|14
+|13
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Harry|Merkel}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Arturo|Merzario}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1972}}–{{F1|1979}}
+|0
+|85
+|57
+|0
+|0
+|0
+|0
+|11
+|-
+|align="left"|{{sortname|Roberto|Mieres}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1953}}–{{F1|1955}}
+|0
+|17
+|17
+|0
+|0
+|0
+|1
+|13
+|-
+|align="left"|{{sortname|François|Migault}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1972}}, {{F1|1974}}–{{F1|1975}}
+|0
+|16
+|13
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|John|Miles|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1969}}–{{F1|1970}}
+|0
+|15
+|12
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|André|Milhoux}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1956}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Chet|Miller}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1952}}
+|0
+|4{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gerhard|Mitter}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1963}}–{{F1|1965}}
+|0
+|7
+|5
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Stefano|Modena}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1987}}–{{F1|1992}}
+|0
+|81
+|70
+|0
+|0
+|2
+|0
+|17
+|-
+|align="left"|{{sortname|Thomas|Monarch}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1963}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Franck|Montagny}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|2006}}
+|0
+|7
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tiago|Monteiro}}
+|align="left"|{{Flagu|Portugal}}
+|{{F1|2005}}–{{F1|2006}}
+|0
+|37
+|37
+|0
+|0
+|1
+|0
+|7
+|-
+|align="left"|{{sortname|Andrea|Montermini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1994}}–{{F1|1996}}
+|0
+|29
+|19
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Peter|Monteverdi}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1961}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Robin|Montgomerie-Charrington}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Juan Pablo|Montoya}}
+|align="left"|{{Flagu|Colombia}}
+|{{F1|2001}}–{{F1|2006}}
+|0
+|95
+|94
+|13
+|7
+|30
+|12
+|307
+|-
+|align="left"|{{sortname|Gianni|Morbidelli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1990}}–{{F1|1992}}, {{F1|1994}}–{{F1|1995}}, {{F1|1997}}
+|0
+|70
+|67
+|0
+|0
+|1
+|0
+|8.5
+|-
+|align="left"|{{sortname|Roberto|Moreno}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1982}}, {{F1|1987}}, {{F1|1989}}–{{F1|1992}}, {{F1|1995}}
+|0
+|77
+|41
+|0
+|0
+|1
+|1
+|15
+|-
+|align="left"|{{sortname|Dave|Morgan|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1975}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Silvio|Moser}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1967}}–{{F1|1971}}
+|0
+|20
+|12
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Bill|Moss|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Stirling|Moss}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1951}}–{{F1|1961}}
+|0
+|67
+|66
+|16
+|16{{efn|name=moss|Moss shared a win with [[Tony Brooks (racing driver)|Tony Brooks]] ({{F1GP||1957 British}}).<ref name=1957britain/>}}
+|24{{efn|name=moss2|Moss shared podiums with [[Cesare Perdisa]] (3rd, {{F1GP||1956 Belgian}}) and [[Maurice Trintignant]] (3rd, {{F1GP||1960 Argentine}}).<ref name=1956belgium>{{cite web|url=http://www.formula1.com/results/season/1956/665/|title=1956 Belgian Grand Prix|publisher=formula1.com|access-date=21 December 2009|archive-date=19 March 2014|archive-url=https://web.archive.org/web/20140319034434/http://www.formula1.com/results/season/1956/665/|url-status=live}}</ref><ref name=1960argentina>{{cite web|url=http://www.formula1.com/results/season/1960/644/ |title=1960 Argentina Grand Prix |publisher=formula1.com |access-date=21 December 2009 |url-status=dead |archive-url=https://web.archive.org/web/20141222220126/http://www.formula1.com/results/season/1960/644/ |archive-date=22 December 2014}}</ref>}}
+|19
+|185.64 (186.64){{efn|name=GBR54}}
+|-
+|align="left"|{{sortname|Gino|Munaron}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1960}}
+|0
+|4
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Murray|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|5
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Luigi|Musso}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1953}}–{{F1|1958}}
+|0
+|25
+|24
+|0
+|1{{efn|name=musso|Musso shared a win with [[Juan Manuel Fangio]] ({{F1GP||1956 Argentine}}).<ref name=1956argentina/>}}
+|7
+|1
+|44
+|-
+|align="left"|<span id="N"></span>{{sortname|Kazuki|Nakajima}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|2007}}–{{F1|2009}}
+|0
+|36
+|36
+|0
+|0
+|0
+|0
+|9
+|-
+|align="left"|{{sortname|Satoru|Nakajima}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1987}}–{{F1|1991}}
+|0
+|80
+|74
+|0
+|0
+|0
+|1
+|16
+|-
+|align="left"|{{sortname|Shinji|Nakano}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1997}}–{{F1|1998}}
+|0
+|33
+|33
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Duke|Nalon}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1953}}
+|0
+|5{{efn|name=Indy}}
+|3
+|1
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alessandro|Nannini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1986}}–{{F1|1990}}
+|0
+|78
+|76
+|0
+|1
+|9
+|2
+|65
+|-
+|align="left"|{{sortname|Emanuele|Naspetti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1992}}–{{F1|1993}}
+|0
+|6
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Felipe|Nasr}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2015}}–{{F1|2016}}
+|0
+|40
+|39
+|0
+|0
+|0
+|0
+|29
+|-
+|align="left"|{{sortname|Massimo|Natili}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brian|Naylor|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1957}}–{{F1|1961}}
+|0
+|8
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mike|Nazaruk}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}, {{F1|1953}}–{{F1|1954}}
+|0
+|4{{efn|name=Indy}}
+|3
+|0
+|0
+|1
+|0
+|8
+|-
+|align="left"|{{sortname|Tiff|Needell}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1980}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jac|Nellemann}}
+|align="left"|{{Flagu|Denmark}}
+|{{F1|1976}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Patrick|Nève}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1976}}–{{F1|1978}}
+|0
+|14
+|10
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|John|Nicholson|dab=racing driver}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1974}}–{{F1|1975}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Cal|Niday}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1953}}–{{F1|1955}}
+|0
+|3{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Helmut|Niedermayr}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brausch|Niemann}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1963}}, {{F1|1965}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gunnar|Nilsson}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1976}}–{{F1|1977}}
+|0
+|32
+|31
+|0
+|1
+|4
+|1
+|31
+|-
+|align="left"|{{sortname|Hideki|Noda}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1994}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2CEE0"|{{sortname|Lando|Norris}}~
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2019}}–{{F1|2025}}
+|{{sort|1|1}}<br />{{small|{{F1|2025}}}}
+|{{F1stat|NOR|entries}}
+|{{F1stat|NOR|starts}}
+|{{F1stat|NOR|poles}}
+|{{F1stat|NOR|wins}}
+|{{F1stat|NOR|podiums}}
+|{{F1stat|NOR|fastestlaps}}
+|{{F1stat|NOR|careerpoints}}
+|-
+|align="left"|{{sortname|Rodney|Nuckey}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1953}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="O"></span>{{sortname|Robert|O'Brien|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Esteban|Ocon}}*
+|align="left"|{{Flagu|France}}
+|{{F1|2016}}–{{F1|2018}}, {{f1|2020}}–{{F1|2025}}
+|0
+|{{F1stat|OCO|entries}}
+|{{F1stat|OCO|starts}}
+|{{F1stat|OCO|poles}}
+|{{F1stat|OCO|wins}}
+|{{F1stat|OCO|podiums}}
+|{{F1stat|OCO|fastestlaps}}
+|{{F1stat|OCO|careerpoints}}
+|-
+|align="left"|{{sortname|Pat|O'Connor|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1954}}–{{F1|1958}}
+|0
+|6{{efn|name=Indy}}
+|5
+|1
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Casimiro de|Oliveira}}
+|align="left"|{{Flagu|Portugal}}
+|{{F1|1958}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jackie|Oliver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1968}}–{{F1|1973}}, {{F1|1977}}
+|0
+|52
+|50
+|0
+|0
+|2
+|1
+|13
+|-
+|align="left"|{{sortname|Danny|Ongais}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1977}}–{{F1|1978}}
+|0
+|6
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rikky von|Opel}}
+|align="left"|{{Flagu|Liechtenstein|variant=1937}}
+|{{F1|1973}}–{{F1|1974}}
+|0
+|14
+|10
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Karl|Oppitzhauser}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1976}}
+|0
+|1{{efn|name=oppitzhauser|Oppitzhauser entered the {{F1GP||1976 Austrian}}, but was refused the necessary clearances to start practice as he did not have enough racing experience.<ref>{{cite book |last=Lyons |first=Pete |editor=Kettlewell, Mike |title=[[Autocourse]] 1976–1977 |year=1976 |publisher=Hazleton Securities Ltd |location=Richmond, Surrey |isbn=0-905138-01-5 |page=157}}</ref>}}
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Fritz|d'Orey}}
+|align="left"|{{Flagu|Brazil|variant=1889}}
+|{{F1|1959}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Arthur|Owen|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="P"></span>{{sortname|Carlos|Pace}}
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1972}}–{{F1|1977}}
+|0
+|73
+|72
+|1
+|1
+|6
+|5
+|58
+|-
+|align="left"|{{sortname|Nello|Pagani}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Riccardo|Paletti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1982}}
+|0
+|8
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Torsten|Palm}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1975}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jolyon|Palmer}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2016}}–{{F1|2017}}
+|0
+|37
+|35
+|0
+|0
+|0
+|0
+|9
+|-
+|align="left"|{{sortname|Jonathan|Palmer}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1983}}–{{F1|1989}}
+|0
+|88
+|83
+|0
+|0
+|0
+|1
+|14
+|-
+|align="left"|{{sortname|Olivier|Panis}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1994}}–{{F1|1999}}, {{F1|2001}}–{{F1|2004}}
+|0
+|158
+|157
+|0
+|1
+|5
+|0
+|76
+|-
+|align="left"|{{sortname|Giorgio|Pantano}}
+|align="left"|{{Flagu|Italy|variant=2003}}
+|{{F1|2004}}
+|0
+|15
+|14
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Massimiliano|Papis}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1995}}
+|0
+|7
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mike|Parkes}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}, {{F1|1966}}–{{F1|1967}}
+|0
+|7
+|6
+|1
+|0
+|2
+|0
+|14
+|-
+|align="left"|{{sortname|Reg|Parnell}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}–{{F1|1952}}, {{F1|1954}}
+|0
+|7
+|6
+|0
+|0
+|1
+|0
+|9
+|-
+|align="left"|{{sortname|Tim|Parnell}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}, {{F1|1961}}, {{F1|1963}}
+|0
+|4
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Johnnie|Parsons}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1958}}
+|0
+|9{{efn|name=Indy}}
+|9
+|0
+|1
+|1
+|1
+|12
+|-
+|align="left"|{{sortname|Riccardo|Patrese}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1977}}–{{F1|1993}}
+|0
+|257
+|256
+|8
+|6
+|37
+|13
+|281
+|-
+|align="left"|{{sortname|Al|Pease}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1967}}–{{F1|1969}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Roger|Penske}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1961}}–{{F1|1962}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Cesare|Perdisa}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1955}}–{{F1|1957}}
+|0
+|8
+|7
+|0
+|0
+|2{{efn|name=perdisa|Perdisa shared podiums with [[Jean Behra]] (3rd, {{F1GP||1955 Monaco}}) and [[Stirling Moss]] (3rd, {{F1GP||1956 Belgian}}).<ref name=1955monaco/><ref name=1956belgium/>}}
+|0
+|5
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Sergio|Pérez}}*
+|align="left"|{{Flagu|Mexico}}
+|{{F1|2011}}–{{F1|2024}}
+|0
+|285
+|281
+|3
+|6
+|39
+|12
+|1638
+|-
+|align="left"|{{sortname|Luis|Pérez-Sala|Luis Pérez-Sala}}
+|align="left"|{{Flagu|Spain}}
+|{{F1|1988}}–{{F1|1989}}
+|0
+|32
+|26
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Larry|Perkins}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1974}}, {{F1|1976}}–{{F1|1977}}
+|0
+|15
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Xavier|Perrot}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1969}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Henri|Pescarolo}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1968}}, {{F1|1970}}–{{F1|1974}}, {{F1|1976}}
+|0
+|64
+|57
+|0
+|0
+|1
+|1
+|12
+|-
+|align="left"|{{sortname|Alessandro|Pesenti-Rossi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1976}}
+|0
+|4
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Josef|Peters|dab=racing driver}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ronnie|Peterson}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1970}}–{{F1|1978}}
+|0
+|123
+|123
+|14
+|10
+|26
+|9
+|206
+|-
+|style="text-align: left"|{{sortname|Vitaly|Petrov}}
+|align="left"|{{Flagu|Russia}}
+|{{F1|2010}}–{{F1|2012}}
+|0
+|58
+|57
+|0
+|0
+|1
+|1
+|64
+|-
+|align="left"|{{sortname|Alfredo|Pián}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1950}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Oscar|Piastri}}*
+|align="left"|{{Flagu|Australia}}
+|{{F1|2023}}–{{f1|2025}}
+|0
+|{{F1stat|PIA|entries}}
+|{{F1stat|PIA|starts}}
+|{{F1stat|PIA|poles}}
+|{{F1stat|PIA|wins}}
+|{{F1stat|PIA|podiums}}
+|{{F1stat|PIA|fastestlaps}}
+|{{F1stat|PIA|careerpoints}}
+|-
+|align="left"|{{sortname|Charles|Pic}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|2012}}–{{F1|2013}}
+|0
+|39
+|39
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|François|Picard|François Picard (racing driver)}}
+|align="left"|{{Flagu|France}}
+|{{F1|1958}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ernie|Pieterse}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1962}}–{{F1|1963}}, {{F1|1965}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paul|Pietsch}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|André|Pilette}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1951}}, {{F1|1953}}–{{F1|1954}}, {{F1|1956}}, {{F1|1961}}, {{F1|1963}}–{{F1|1964}}
+|0
+|14
+|8
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Teddy|Pilette}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1974}}, {{F1|1977}}
+|0
+|4
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Luigi|Piotti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1955}}–{{F1|1958}}
+|0
+|8
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Piper|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}–{{F1|1960}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Nelson|Piquet}}^
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1978}}–{{F1|1991}}
+|{{sort|3|3}}<br />{{small|{{F1|1981}}, {{F1|1983}}, {{F1|1987}}}}
+|207
+|204
+|24
+|23
+|60
+|23
+|481.5 (485.5)
+|-
+|align="left"|{{sortname|Nelson|Piquet Jr.}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2008}}–{{F1|2009}}
+|0
+|28
+|28
+|0
+|0
+|1
+|0
+|19
+|-
+|align="left"|{{sortname|Renato|Pirocchi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Didier|Pironi}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1978}}–{{F1|1982}}
+|0
+|72
+|70
+|4
+|3
+|13
+|5
+|101
+|-
+|align="left"|{{sortname|Emanuele|Pirro}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1989}}–{{F1|1991}}
+|0
+|40
+|37
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Antônio|Pizzonia}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2003}}–{{F1|2005}}
+|0
+|20
+|20
+|0
+|0
+|0
+|0
+|8
+|-
+|align="left"|{{sortname|Eric van de|Poele}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1991}}–{{F1|1992}}
+|0
+|29
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jacques|Pollet}}
+|align="left"|{{Flagu|France}}
+|{{F1|1954}}–{{F1|1955}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ben|Pon}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1962}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Dennis|Poore}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Alfonso de|Portago}}
+|align="left"|{{flagu|Spain|1945}}
+|{{F1|1956}}–{{F1|1957}}
+|0
+|5
+|5
+|0
+|0
+|1
+|0
+|4
+|-
+|align="left"|{{sortname|Sam|Posey}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1971}}–{{F1|1972}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Charles|Pozzi}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jackie|Pretorius}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1965}}, {{F1|1968}}, {{F1|1971}}, {{F1|1973}}
+|0
+|4
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ernesto|Prinoth}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1962}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Prophet}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1963}}, {{F1|1965}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Alain|Prost}}^
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1980}}–{{F1|1991}}, {{F1|1993}}
+|{{sort|4|4}}<br />{{small|{{F1|1985}}–{{F1|1986}}, {{F1|1989}}, {{F1|1993}}}}
+|202
+|199
+|33
+|51
+|106
+|41
+|768.5 (798.5)
+|-
+|align="left"|{{sortname|Tom|Pryce}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1974}}–{{F1|1977}}
+|0
+|42
+|42
+|1
+|0
+|2
+|0
+|19
+|-
+|align="left"|{{sortname|David|Purley}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1973}}–{{F1|1974}}, {{F1|1977}}
+|0
+|11
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Clive|Puzey}}
+|align="left"|{{Flagu|Rhodesia|1964}}
+|{{F1|1965}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="Q"></span>{{sortname|Dieter|Quester}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1969}}, {{F1|1974}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="R"></span>{{sortname|Ian|Raby}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1963}}–{{F1|1965}}
+|0
+|7
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bobby|Rahal}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1978}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Kimi|Räikkönen}}^
+|align="left"|{{Flagu|Finland}}
+|{{F1|2001}}–{{F1|2009}}, {{F1|2012}}–{{F1|2021}}
+|{{sort|1|1}}<br />{{small|{{F1|2007}}}}
+|353
+|349
+|18
+|21
+|103
+|46
+|1873
+|-
+|align="left"|{{sortname|Hermano da Silva|Ramos|Hermano da Silva Ramos}}
+|align="left"|{{Flagu|Brazil|variant=1889}}
+|{{F1|1955}}–{{F1|1956}}
+|0
+|7
+|7
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Pierre-Henri|Raphanel}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1988}}–{{F1|1989}}
+|0
+|17
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Dick|Rathmann}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1950}}, {{F1|1956}}, {{F1|1958}}–{{F1|1960}}
+|0
+|6{{efn|name=Indy}}
+|5
+|1
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Jim|Rathmann|dab=racing driver}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1950}}, {{F1|1952}}–{{F1|1960}}
+|0
+|10{{efn|name=Indy}}
+|10
+|0
+|1
+|4
+|2
+|29
+|-
+|align="left"|{{sortname|Roland|Ratzenberger}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1994}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brian|Raubenheimer}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1965}}
+|0
+|1<ref>{{cite web | title=1965 South African Grand Prix, Pre-Qualifying times - the Nostalgia Forum | url=https://forums.autosport.com/topic/204972-1965-south-african-grand-prix-pre-qualifying-times/ }}</ref>
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Héctor|Rebaque}}
+|align="left"|{{Flagu|Mexico}}
+|{{F1|1977}}–{{F1|1981}}
+|0
+|58
+|41
+|0
+|0
+|0
+|0
+|13
+|-
+|align="left"|{{sortname|Brian|Redman}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1968}}, {{F1|1970}}–{{F1|1974}}
+|0
+|15
+|12
+|0
+|0
+|1
+|0
+|8
+|-
+|align="left"|{{sortname|Jimmy|Reece}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1952}}, {{F1|1954}}–{{F1|1958}}
+|0
+|6{{efn|name=Indy}}
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ray|Reed|dab=racing driver}}
+|align="left"|{{Flagu|Rhodesia|1964}}
+|{{F1|1965}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alan|Rees|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1967}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Clay|Regazzoni}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1970}}–{{F1|1980}}
+|0
+|139
+|132
+|5
+|5
+|28
+|15
+|209 (212)
+|-
+|align="left"|{{sortname|Paul di|Resta}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2011}}–{{F1|2013}}, {{F1|2017}}
+|0
+|59
+|59
+|0
+|0
+|0
+|0
+|121
+|-
+|align="left"|{{sortname|Carlos|Reutemann}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1972}}–{{F1|1982}}
+|0
+|146
+|146
+|6
+|12
+|45
+|6
+|298 (310)
+|-
+|align="left"|{{sortname|Lance|Reventlow}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|4
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Peter|Revson}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1964}}, {{F1|1971}}–{{F1|1974}}
+|0
+|32
+|30
+|1
+|2
+|8
+|0
+|61
+|-
+|align="left"|{{sortname|John|Rhodes|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1965}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alex|Ribeiro}}
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1976}}–{{F1|1977}}, {{F1|1979}}
+|0
+|20
+|10
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Daniel|Ricciardo}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|2011}}–{{F1|2024}}
+|0
+|258
+|257
+|3
+|8
+|32
+|17
+|1329
+|-
+|align="left"|{{sortname|Ken|Richardson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1951}}
+|0
+|1{{efn|name=richardson|Richardson qualified 10th for the {{F1GP||1951 Italian}}, but was not allowed to enter the race as he did not have the correct [[driver's license|licence]].<ref name=1951italy/>}}
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Fritz|Riess}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jim|Rigsby}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1952}}
+|0
+|2{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Jochen|Rindt}}^
+|align="left"|{{Flagu|Austria}}
+|{{F1|1964}}–{{F1|1970}}
+|{{sort|1|1}}<br />{{small|{{F1|1970}}}}
+|62
+|60
+|10
+|6
+|13
+|3
+|107 (109)
+|-
+|align="left"|{{sortname|John|Riseley-Prichard}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1954}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Giovanni de|Riu}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1954}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Richard|Robarts}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1974}}
+|0
+|4
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pedro|Rodríguez|dab=racing driver}}
+|align="left"|{{Flagu|Mexico}}
+|{{F1|1963}}–{{F1|1971}}
+|0
+|56
+|55
+|0
+|2
+|7
+|1
+|71
+|-
+|align="left"|{{sortname|Ricardo|Rodríguez|dab=racing driver}}
+|align="left"|{{flagu|Mexico|1934}}
+|{{F1|1961}}–{{F1|1962}}
+|0
+|6
+|5
+|0
+|0
+|0
+|0
+|4
+|-
+|align="left"|{{sortname|Alberto|Rodríguez Larreta}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Franco|Rol}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alan|Rollinson}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1965}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Rolt}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}, {{F1|1953}}, {{F1|1955}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bertil|Roos}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1974}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Pedro de la|Rosa}}
+|align="left"|{{Flagu|Spain}}
+|{{F1|1999}}–{{F1|2002}}, {{F1|2005}}–{{F1|2006}}, {{F1|2010}}–{{F1|2012}}
+|0
+|107
+|104
+|0
+|0
+|1
+|1
+|35
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Keke|Rosberg}}^
+|align="left"|{{Flagu|Finland}}
+|{{F1|1978}}–{{F1|1986}}
+|{{sort|1|1}}<br />{{small|{{F1|1982}}}}
+|128
+|114
+|5
+|5
+|17
+|3
+|159.5
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Nico|Rosberg}}^
+|align="left"|{{Flagu|Germany}}
+|{{F1|2006}}–{{F1|2016}}
+|{{sort|1|1}}<br />{{small|{{F1|2016}}}}
+|206
+|206
+|30
+|23
+|57
+|20
+|1594.5
+|-
+|align="left"|{{sortname|Mauri|Rose}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|1
+|0
+|4
+|-
+|align="left"|{{sortname|Louis|Rosier}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1956}}
+|0
+|38
+|38
+|0
+|0
+|2
+|0
+|18
+|-
+|align="left"|{{sortname|Ricardo|Rosset}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1996}}–{{F1|1998}}
+|0
+|33
+|26
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alexander|Rossi}}
+|align="left"|{{Flagu|United States}}
+|{{F1|2015}}
+|0
+|7
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Huub|Rothengatter}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1984}}–{{F1|1986}}
+|0
+|30
+|25
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Basil van|Rooyen}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1968}}–{{F1|1969}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Lloyd|Ruby}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}–{{F1|1961}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean-Claude|Rudaz}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1964}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|George|Russell|George Russell (racing driver)}}*
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2019}}–{{F1|2025}}
+|0
+|{{F1stat|RUS|entries}}
+|{{F1stat|RUS|starts}}
+|{{F1stat|RUS|poles}}
+|{{F1stat|RUS|wins}}
+|{{F1stat|RUS|podiums}}
+|{{F1stat|RUS|fastestlaps}}
+|{{F1stat|RUS|careerpoints}}
+|-
+|align="left"|{{sortname|Eddie|Russo}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1955}}–{{F1|1957}}, {{F1|1960}}
+|0
+|7{{efn|name=Indy}}
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Paul|Russo}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1950}}–{{F1|1960}}
+|0
+|11{{efn|name=Indy}}
+|8
+|0
+|0
+|1{{efn|name=russo_p|Russo shared a podium with [[Tony Bettenhausen]] (2nd, [[1955 Indianapolis 500]]).<ref name=1955indy/>}}
+|1
+|8.5
+|-
+|align="left"|{{sortname|Troy|Ruttman}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1950}}–{{F1|1958}}, {{F1|1960}}
+|0
+|12
+|8
+|0
+|1
+|1
+|0
+|9.5
+|-
+|align="left"|{{sortname|Peter|Ryan|dab=racing driver}}
+|align="left"|{{flagu|Canada|1957}}
+|{{F1|1961}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="S"></span>{{sortname|Eddie|Sachs}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1957}}–{{F1|1960}}
+|0
+|7{{efn|name=Indy}}
+|4
+|1
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bob|Said}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1959}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Carlos|Sainz Jr.}}*
+|align="left"|{{Flagu|Spain}}
+|{{F1|2015}}–{{F1|2025}}
+|0
+|{{F1stat|SAI|entries}}
+|{{F1stat|SAI|starts}}
+|{{F1stat|SAI|poles}}
+|{{F1stat|SAI|wins}}
+|{{F1stat|SAI|podiums}}
+|{{F1stat|SAI|fastestlaps}}
+|{{F1stat|SAI|careerpoints}}
+|-
+|align="left"|{{sortname|Eliseo|Salazar}}
+|align="left"|{{Flagu|Chile}}
+|{{F1|1981}}–{{F1|1983}}
+|0
+|37
+|24
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Mika|Salo}}
+|align="left"|{{Flagu|Finland}}
+|{{F1|1994}}–{{F1|2000}}, {{F1|2002}}
+|0
+|111
+|109
+|0
+|0
+|2
+|0
+|33
+|-
+|align="left"|{{sortname|Roy|Salvadori}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1962}}
+|0
+|50
+|47
+|0
+|0
+|2
+|0
+|19
+|-
+|align="left"|{{sortname|Consalvo|Sanesi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Stéphane|Sarrazin}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1999}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Logan|Sargeant}}
+|align="left"|{{Flagu|United States}}
+|{{F1|2023}}–{{f1|2024}}
+|0
+|37
+|36
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Takuma|Sato}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|2002}}–{{F1|2008}}
+|0
+|92
+|90
+|0
+|0
+|1
+|0
+|44
+|-
+|align="left"|{{sortname|Carl|Scarborough}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}, {{F1|1953}}
+|0
+|2{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ludovico|Scarfiotti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1963}}–{{F1|1968}}
+|0
+|12
+|10
+|0
+|1
+|1
+|1
+|17
+|-
+|align="left"|{{sortname|Giorgio|Scarlatti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1956}}–{{F1|1961}}
+|0
+|15
+|12
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Ian|Scheckter}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1974}}–{{F1|1977}}
+|0
+|20
+|18
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Jody|Scheckter}}^
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1972}}–{{F1|1980}}
+|{{sort|1|1}}<br />{{small|{{F1|1979}}}}
+|113
+|112
+|3
+|10
+|33
+|5
+|246 (255)
+|-
+|align="left"|{{sortname|Harry|Schell}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1950}}–{{F1|1960}}
+|0
+|57
+|55
+|0
+|0
+|2
+|0
+|32
+|-
+|align="left"|{{sortname|Tim|Schenken}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1970}}–{{F1|1974}}
+|0
+|36
+|34
+|0
+|0
+|1
+|0
+|7
+|-
+|align="left"|{{sortname|Albert|Scherrer}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Domenico|Schiattarella}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1994}}–{{F1|1995}}
+|0
+|7
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Heinz|Schiller}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1962}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bill|Schindler}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1952}}
+|0
+|3{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jean-Louis|Schlesser}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1983}}, {{F1|1988}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jo|Schlesser}}
+|align="left"|{{Flagu|France}}
+|{{F1|1968}}
+|0
+|3
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bernd|Schneider|dab=racing driver}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1988}}–{{F1|1990}}
+|0
+|34
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rudolf|Schoeller}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rob|Schroeder}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1962}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Michael|Schumacher}}^
+|align="left"|{{Flagu|Germany}}
+|{{F1|1991}}–{{F1|2006}}, {{F1|2010}}–{{F1|2012}}
+|{{sort|7|7}}<br />{{small|{{F1|1994}}–{{F1|1995}}, {{F1|2000}}–{{F1|2004}}}}
+|308
+|306
+|68
+|91
+|155
+|77
+|1566{{efn|name=schumacher_m|Schumacher was disqualified from the {{F1|1997}} World Championship with 78 points, these points are included in the total.<ref>{{cite web|last=Lynch|first=Steven|title=New kids on the block|url=http://en.espnf1.com/f1/motorsport/story/73021.html|publisher=ESPN|date=16 March 2012|access-date=18 November 2020|archive-url=https://web.archive.org/web/20120816081928/http://en.espnf1.com/f1/motorsport/story/73021.html|archive-date=16 August 2012|url-status=dead}}</ref>}}
+|-
+|align="left"|{{sortname|Mick|Schumacher}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|2021}}–{{F1|2022}}
+|0
+|44
+|43
+|0
+|0
+|0
+|0
+|12
+|-
+|align="left"|{{sortname|Ralf|Schumacher}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|1997}}–{{F1|2007}}
+|0
+|181
+|180
+|6
+|6
+|27
+|8
+|329
+|-
+|align="left"|{{sortname|Vern|Schuppan}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1972}}, {{F1|1974}}–{{F1|1975}}, {{F1|1977}}
+|0
+|13
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Adolfo|Schwelm Cruz}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bob|Scott|dab=racing driver}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1952}}–{{F1|1954}}
+|0
+|3{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Archie|Scott Brown}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1956}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Piero|Scotti}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1956}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Wolfgang|Seidel}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1953}}, {{F1|1958}}, {{F1|1960}}–{{F1|1962}}
+|0
+|12
+|10
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Günther|Seiffert}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1962}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Ayrton|Senna}}^
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1984}}–{{F1|1994}}
+|{{sort|3|3}}<br />{{small|{{F1|1988}}, {{F1|1990}}–{{F1|1991}}}}
+|162
+|161
+|65
+|41
+|80
+|19
+|610 (614)
+|-
+|style="text-align: left"|{{sortname|Bruno|Senna}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|2010}}–{{F1|2012}}
+|0
+|46
+|46
+|0
+|0
+|0
+|1
+|33
+|-
+|align="left"|{{sortname|Dorino|Serafini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}
+|0
+|1
+|1
+|0
+|0
+|1{{efn|name=serafini|Serafini shared a podium with [[Alberto Ascari]] (2nd, {{F1GP||1950 Italian}}).<ref name=1950italy/>}}
+|0
+|3
+|-
+|align="left"|{{sortname|Chico|Serra}}
+|align="left"|{{Flagu|Brazil|variant=1968}}
+|{{F1|1981}}–{{F1|1983}}
+|0
+|33
+|18
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Doug|Serrurier}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1962}}–{{F1|1963}}, {{F1|1965}}
+|0
+|3
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Johnny|Servoz-Gavin}}
+|align="left"|{{Flagu|France}}
+|{{F1|1967}}–{{F1|1970}}
+|0
+|13
+|12
+|0
+|0
+|1
+|0
+|9
+|-
+|align="left"|{{sortname|Tony|Settember}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1962}}–{{F1|1963}}
+|0
+|7
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Hap|Sharp}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1961}}–{{F1|1964}}
+|0
+|6
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Brian|Shawe-Taylor}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Carroll|Shelby}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1958}}–{{F1|1959}}
+|0
+|8
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Shelly}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1962}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jo|Siffert}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1962}}–{{F1|1971}}
+|0
+|100
+|96
+|2
+|2
+|6
+|4
+|68
+|-
+|align="left"|{{sortname|André|Simon|dab=racing driver}}
+|align="left"|{{Flagu|France}}
+|{{F1|1951}}–{{F1|1952}}, {{F1|1955}}–{{F1|1957}}
+|0
+|12
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Sergey|Sirotkin|dab=racing driver}}
+|align="left"|{{Flagu|Russia}}
+|{{F1|2018}}
+|0
+|21
+|21
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Rob|Slotemaker}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1962}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Moisés|Solana}}
+|align="left"|{{flagu|Mexico|1934}}
+|{{F1|1963}}–{{F1|1968}}
+|0
+|8
+|8
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alex|Soler-Roig}}
+|align="left"|{{flagu|Spain|1945}}
+|{{F1|1970}}–{{F1|1972}}
+|0
+|10
+|6
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Raymond|Sommer}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Vincenzo|Sospiri}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1997}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Stephen|South}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1980}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mike|Sparken}}
+|align="left"|{{Flagu|France}}
+|{{F1|1955}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Scott|Speed}}
+|align="left"|{{Flagu|United States}}
+|{{F1|2006}}–{{F1|2007}}
+|0
+|28
+|28
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mike|Spence}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1963}}–{{F1|1968}}
+|0
+|37
+|36
+|0
+|0
+|1
+|0
+|27
+|-
+|align="left"|{{sortname|Alan|Stacey}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1958}}–{{F1|1960}}
+|0
+|7
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gaetano|Starrabba}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Will|Stevens}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2014}}–{{F1|2015}}
+|0
+|20
+|18
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Chuck|Stevenson}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1951}}–{{F1|1954}}, {{F1|1960}}
+|0
+|5{{efn|name=Indy}}
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ian|Stewart|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Jackie|Stewart}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1965}}–{{F1|1973}}
+|{{sort|3|3}}<br />{{small|{{F1|1969}}, {{F1|1971}}, {{F1|1973}}}}
+|100
+|99
+|17
+|27
+|43
+|15
+|359 (360)
+|-
+|align="left"|{{sortname|Jimmy|Stewart|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1953}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Siegfried|Stohr}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1981}}
+|0
+|13
+|9
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rolf|Stommelen}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1970}}–{{F1|1976}}, {{F1|1978}}
+|0
+|63
+|54
+|0
+|0
+|1
+|0
+|14
+|-
+|align="left"|{{sortname|Philippe|Streiff}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1984}}–{{F1|1988}}
+|0
+|55
+|54
+|0
+|0
+|1
+|0
+|11
+|-
+|style="text-align: left; background: #CEF2E0"|{{sortname|Lance|Stroll}}*
+|align="left"|{{Flagu|Canada}}
+|{{F1|2017}}–{{F1|2025}}
+|0
+|{{F1stat|STR|entries}}
+|{{F1stat|STR|starts}}
+|{{F1stat|STR|poles}}
+|{{F1stat|STR|wins}}
+|{{F1stat|STR|podiums}}
+|{{F1stat|STR|fastestlaps}}
+|{{F1stat|STR|careerpoints}}
+|-
+|align="left"|{{sortname|Hans|Stuck}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1951}}–{{F1|1953}}
+|0
+|5
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Hans-Joachim|Stuck}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1974}}–{{F1|1979}}
+|0
+|81
+|74
+|0
+|0
+|2
+|0
+|29
+|-
+|align="left"|{{sortname|Otto|Stuppacher}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1976}}
+|0
+|3
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Danny|Sullivan}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1983}}
+|0
+|15
+|15
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Marc|Surer}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1979}}–{{F1|1986}}
+|0
+|88
+|82
+|0
+|0
+|0
+|1
+|17
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|John|Surtees}}^
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1960}}–{{F1|1972}}
+|{{sort|1|1}}<br />{{small|{{F1|1964}}}}
+|113
+|111
+|8
+|6
+|24
+|10
+|180
+|-
+|align="left"|{{sortname|Andy|Sutcliffe}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1977}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left"|{{sortname|Adrian|Sutil}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|2007}}–{{F1|2011}}, {{F1|2013}}–{{F1|2014}}
+|0
+|128
+|128
+|0
+|0
+|0
+|1
+|124
+|-
+|align="left"|{{sortname|Len|Sutton}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1958}}–{{F1|1960}}
+|0
+|4{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Aguri|Suzuki}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1988}}–{{F1|1995}}
+|0
+|88
+|65
+|0
+|0
+|1
+|0
+|8
+|-
+|align="left"|{{sortname|Toshio|Suzuki|dab=racing driver}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1993}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jacques|Swaters}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1951}}, {{F1|1953}}–{{F1|1954}}
+|0
+|8
+|7
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bob|Sweikert}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1952}}–{{F1|1956}}
+|0
+|7{{efn|name=Indy}}
+|5
+|0
+|1
+|1
+|0
+|8
+|-
+|align="left"|<span id="T"></span>{{sortname|Toranosuke|Takagi}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|1998}}–{{F1|1999}}
+|0
+|32
+|32
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Noritake|Takahara}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1976}}–{{F1|1977}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Kunimitsu|Takahashi}}
+|align="left"|{{Flagu|Japan|variant=1870}}
+|{{F1|1977}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Patrick|Tambay}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|1977}}–{{F1|1979}}, {{F1|1981}}–{{F1|1986}}
+|0
+|123
+|114
+|5
+|2
+|11
+|2
+|103
+|-
+|align="left"|{{sortname|Luigi|Taramazzo}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1958}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Gabriele|Tarquini}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1987}}–{{F1|1992}}, {{F1|1995}}
+|0
+|79
+|38
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Piero|Taruffi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1952}}, {{F1|1954}}–{{F1|1956}}
+|0
+|19
+|18
+|0
+|1
+|5
+|1
+|41
+|-
+|align="left"|{{sortname|Dennis|Taylor|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Henry|Taylor|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}–{{F1|1961}}
+|0
+|11
+|8
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|John|Taylor|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1964}}, {{F1|1966}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Mike|Taylor|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}–{{F1|1960}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Trevor|Taylor|Trevor Taylor (racing driver)}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1959}}, {{F1|1961}}–{{F1|1964}}, {{F1|1966}}
+|0
+|29
+|27
+|0
+|0
+|1
+|0
+|8
+|-
+|align="left"|{{sortname|Marshall|Teague|Marshall Teague (racing driver)}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1953}}–{{F1|1954}}, {{F1|1957}}
+|0
+|5{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Shorty|Templeman}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1955}}, {{F1|1958}}, {{F1|1960}}
+|0
+|5{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Max de|Terra}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|André|Testut}}
+|align="left"|{{Flagu|Monaco}}
+|{{F1|1958}}–{{F1|1959}}
+|0
+|2
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mike|Thackwell}}
+|align="left"|{{Flagu|New Zealand}}
+|{{F1|1980}}, {{F1|1984}}
+|0
+|5
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alfonso|Thiele}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Eric|Thompson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Johnny|Thomson}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1953}}–{{F1|1960}}
+|0
+|8{{efn|name=Indy}}
+|8
+|1
+|0
+|1
+|1
+|10
+|-
+|align="left"|{{sortname|Leslie|Thorne}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1954}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bud|Tingelstad}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Sam|Tingle}}
+|align="left"|{{Flagu|Rhodesia}}
+|{{F1|1963}}, {{F1|1965}}, {{F1|1967}}–{{F1|1969}}
+|0
+|5
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Desmond|Titterington}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1956}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Johnnie|Tolan}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1956}}–{{F1|1958}}
+|0
+|7{{efn|name=Indy}}
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alejandro de|Tomaso}}
+|align="left"|{{Flagu|Argentina}}<ref>Twite, Mike. "De Tomaso: Italian Precision with Brute Force", in Northey, Tom, editor. ''World of Automobiles'', (London: Orbis, 1974), Volume 5, p. 531</ref>
+|{{F1|1957}}, {{F1|1959}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Charles de|Tornaco}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|1952}}–{{F1|1953}}
+|0
+|4
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Tony|Trimmer}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1975}}–{{F1|1978}}
+|0
+|6
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Maurice|Trintignant}}
+|align="left"|{{Flagu|France}}
+|{{F1|1950}}–{{F1|1964}}
+|0
+|84
+|81
+|0
+|2
+|10{{efn|name=trintignant|Trintignant shared podiums with [[José Froilán González]]/[[Nino Farina]] (2nd, {{F1GP||1955 Argentine}}), [[Nino Farina]]/[[Umberto Maglioli]] (3rd, {{F1GP||1955 Argentine}}) and [[Stirling Moss]] (3rd, {{F1GP||1960 Argentine}}).<ref name=1955argentina/><ref name=1960argentina/>}}
+|1
+|72.33
+|-
+|align="left"|{{sortname|Wolfgang von|Trips|Wolfgang von Trips}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1956}}–{{F1|1961}}
+|0
+|29
+|27
+|1
+|2
+|6
+|0
+|56
+|-
+|align="left"|{{sortname|Jarno|Trulli}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1997}}–{{F1|2011}}
+|0
+|256
+|252
+|4
+|1
+|11
+|1
+|246.5
+|-
+|align="left"|{{sortname|Yuki|Tsunoda}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|2021}}–{{F1|2025}}
+|0
+|{{F1stat|TSU|entries}}
+|{{F1stat|TSU|starts}}
+|{{F1stat|TSU|poles}}
+|{{F1stat|TSU|wins}}
+|{{F1stat|TSU|podiums}}
+|{{F1stat|TSU|fastestlaps}}
+|{{F1stat|TSU|careerpoints}}
+|-
+|align="left"|{{sortname|Esteban|Tuero}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1998}}
+|0
+|16
+|16
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Guy|Tunmer}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1975}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jack|Turner|dab=racing driver}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1956}}–{{F1|1959}}
+|0
+|5{{efn|name=Indy}}
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="U"></span>{{sortname|Toni|Ulmen}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1952}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Bobby|Unser}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1968}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jerry|Unser Jr.}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1958}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alberto|Uría}}
+|align="left"|{{Flagu|Uruguay}}
+|{{F1|1955}}–{{F1|1956}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="V"></span>{{sortname|Nino|Vaccarella}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1961}}–{{F1|1962}}, {{F1|1965}}
+|0
+|5
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Stoffel|Vandoorne}}
+|align="left"|{{Flagu|Belgium}}
+|{{F1|2016}}–{{F1|2018}}
+|0
+|42
+|41
+|0
+|0
+|0
+|0
+|26
+|-
+|align="left"|{{sortname|Bob|Veith}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1956}}–{{F1|1960}}
+|0
+|5{{efn|name=Indy}}
+|5
+|0
+|0
+|0
+|0
+|0
+|-
+|style="text-align: left"|{{sortname|Jean-Éric|Vergne}}
+|align="left"|{{Flagu|France|variant=1974}}
+|{{F1|2012}}–{{F1|2014}}
+|0
+|58
+|58
+|0
+|0
+|0
+|0
+|51
+|-
+|align="left"|{{sortname|Jos|Verstappen}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1994}}–{{F1|1998}}, {{F1|2000}}–{{F1|2001}}, {{F1|2003}}
+|0
+|107
+|106
+|0
+|0
+|2
+|0
+|17
+|-
+|style="text-align: left; background: #F2CEE0"|{{sortname|Max|Verstappen}}~
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|2015}}–{{F1|2025}}
+|{{sort|4|4}}<br />{{small|{{F1|2021}}–{{F1|2024}}}}
+|{{F1stat|VER|entries}}
+|{{F1stat|VER|starts}}
+|{{F1stat|VER|poles}}
+|{{F1stat|VER|wins}}
+|{{F1stat|VER|podiums}}
+|{{F1stat|VER|fastestlaps}}
+|{{F1stat|VER|careerpoints}}
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Sebastian|Vettel}}^
+|align="left"|{{Flagu|Germany}}
+|{{F1|2007}}–{{F1|2022}}
+|{{sort|4|4}}<br />{{small|{{F1|2010}}–{{F1|2013}}}}
+|300
+|299
+|57
+|53
+|122
+|38
+|3098
+|-
+|align="left"|{{sortname|Gilles|Villeneuve}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1977}}–{{F1|1982}}
+|0
+|68
+|67
+|2
+|6
+|13
+|8
+|101 (107)
+|-
+|style="text-align: left; background: #F2E0CE"|{{sortname|Jacques|Villeneuve}}^
+|align="left"|{{Flagu|Canada}}
+|{{F1|1996}}–{{F1|2006}}
+|{{sort|1|1}}<br />{{small|{{F1|1997}}}}
+|165
+|163
+|13
+|11
+|23
+|9
+|235
+|-
+|align="left"|{{sortname|Jacques|Villeneuve|Jacques Villeneuve (racing driver, born 1953)}} Sr.
+|align="left"|{{Flagu|Canada}}
+|{{F1|1981}}, {{F1|1983}}
+|0
+|3
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Luigi|Villoresi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1950}}–{{F1|1956}}
+|0
+|34
+|31
+|0
+|0
+|8
+|1
+|46 (49)
+|-
+|align="left"|{{sortname|Emilio de|Villota}}
+|align="left"|{{Flagu|Spain}}
+|{{F1|1976}}–{{F1|1978}}, {{F1|1981}}–{{F1|1982}}
+|0
+|15
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ottorino|Volonterio}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1954}}, {{F1|1956}}–{{F1|1957}}
+|0
+|3
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jo|Vonlanthen}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1975}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ernie de|Vos}}
+|align="left"|{{Flagu|Canada|1957}}
+|{{F1|1963}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Nyck de|Vries}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|2022}}–{{F1|2023}}
+|0
+|11
+|11
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Bill|Vukovich}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1951}}–{{F1|1955}}
+|0
+|6{{efn|name=Indy}}
+|5
+|1
+|2
+|2
+|3
+|19
+|-
+|align="left"|{{sortname|Syd van der|Vyver}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1962}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="W"></span>[[Fred Wacker]]
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1953}}–{{F1|1954}}
+|0
+|5
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|David|Walker|dab=racing driver}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|1971}}–{{F1|1972}}
+|0
+|11
+|11
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Peter|Walker|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}–{{F1|1951}}, {{F1|1955}}
+|0
+|4
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Lee|Wallard}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}–{{F1|1951}}
+|0
+|3{{efn|name=Indy}}
+|2
+|0
+|1
+|1
+|1
+|9
+|-
+|align="left"|{{sortname|Heini|Walter}}
+|align="left"|{{Flagu|Switzerland}}
+|{{F1|1962}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Rodger|Ward}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1951}}–{{F1|1960}}, {{F1|1963}}
+|0
+|12
+|12
+|0
+|1
+|2
+|0
+|14
+|-
+|align="left"|{{sortname|Derek|Warwick}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1981}}–{{F1|1990}}, {{F1|1993}}
+|0
+|162
+|147
+|0
+|0
+|4
+|2
+|71
+|-
+|align="left"|{{sortname|John|Watson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1973}}–{{F1|1983}}, {{F1|1985}}
+|0
+|154
+|152
+|2
+|5
+|20
+|5
+|169
+|-
+|align="left"|{{sortname|Spider|Webb|Travis Webb}}
+|align="left"|{{Flagu|United States|1912}}
+|{{F1|1950}}, {{F1|1952}}–{{F1|1954}}
+|0
+|5{{efn|name=Indy}}
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mark|Webber|dab=racing driver}}
+|align="left"|{{Flagu|Australia}}
+|{{F1|2002}}–{{F1|2013}}
+|0
+|217
+|215
+|13
+|9
+|42
+|19
+|1047.5
+|-
+|align="left"|{{sortname|Pascal|Wehrlein}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|2016}}–{{F1|2017}}
+|0
+|40
+|39
+|0
+|0
+|0
+|0
+|6
+|-
+|align="left"|{{sortname|Volker|Weidler}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1989}}
+|0
+|10
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Wayne|Weiler}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1960}}
+|0
+|1{{efn|name=Indy}}
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Karl|Wendlinger}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1991}}–{{F1|1995}}
+|0
+|42
+|41
+|0
+|0
+|0
+|0
+|14
+|-
+|align="left"|{{sortname|Peter|Westbury}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1970}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Chuck|Weyant}}
+|align="left"|{{Flagu|United States|1959}}
+|{{F1|1955}}, {{F1|1957}}–{{F1|1959}}
+|0
+|6{{efn|name=Indy}}
+|4
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Ken|Wharton}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}–{{F1|1955}}
+|0
+|16
+|15
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Ted|Whiteaway}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1955}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Graham|Whitehead}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1952}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Peter|Whitehead|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1950}}–{{F1|1954}}
+|0
+|12
+|10
+|0
+|0
+|1
+|0
+|4
+|-
+|align="left"|{{sortname|Bill|Whitehouse}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1954}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Robin|Widdows}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1968}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Eppie|Wietzes}}
+|align="left"|{{Flagu|Canada}}
+|{{F1|1967}}, {{F1|1974}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Mike|Wilds}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1974}}–{{F1|1976}}
+|0
+|8
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Jonathan|Williams|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1967}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Roger|Williamson}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1973}}
+|0
+|2
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Dempsey|Wilson}}
+|align="left"|{{Flagu|United States}}
+|{{F1|1958}}, {{F1|1960}}
+|0
+|5{{efn|name=Indy}}
+|2
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Desiré|Wilson}}
+|align="left"|{{flagu|South Africa|1928}}
+|{{F1|1980}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Justin|Wilson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|2003}}
+|0
+|16
+|16
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Vic|Wilson|dab=racing driver}}
+|align="left"|{{Flagu|United Kingdom}}
+|{{F1|1960}}, {{F1|1966}}
+|0
+|2
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Joachim|Winkelhock}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1989}}
+|0
+|7
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Manfred|Winkelhock}}
+|align="left"|{{Flagu|West Germany}}
+|{{F1|1980}}, {{F1|1982}}–{{F1|1985}}
+|0
+|56
+|47
+|0
+|0
+|0
+|0
+|2
+|-
+|align="left"|{{sortname|Markus|Winkelhock}}
+|align="left"|{{Flagu|Germany}}
+|{{F1|2007}}
+|0
+|1
+|1
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Reine|Wisell}}
+|align="left"|{{Flagu|Sweden}}
+|{{F1|1970}}–{{F1|1974}}
+|0
+|23
+|22
+|0
+|0
+|1
+|0
+|13
+|-
+|align="left"|{{sortname|Roelof|Wunderink}}
+|align="left"|{{Flagu|Netherlands}}
+|{{F1|1975}}
+|0
+|6
+|3
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alexander|Wurz}}
+|align="left"|{{Flagu|Austria}}
+|{{F1|1997}}–{{F1|2000}}, {{F1|2005}}, {{F1|2007}}
+|0
+|69
+|69
+|0
+|0
+|3
+|1
+|45
+|-
+|align="left"|<span id="X"></span><span id="Y"></span>{{sortname|Sakon|Yamamoto}}
+|align="left"|{{Flagu|Japan}}
+|{{F1|2006}}–{{F1|2007}}, {{F1|2010}}
+|0
+|21
+|21
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Alex|Yoong}}
+|align="left"|{{Flagu|Malaysia}}
+|{{F1|2001}}–{{F1|2002}}
+|0
+|18
+|14
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|<span id="Z"></span>{{sortname|Alessandro|Zanardi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1991}}–{{F1|1994}}, {{F1|1999}}
+|0
+|44
+|41
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Emilio|Zapico}}
+|align="left"|{{Flagu|Spain|1945}}
+|{{F1|1976}}
+|0
+|1
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+|align="left"|{{sortname|Zhou|Guanyu||Zhou, Guanyu}}
+|align="left"|{{Flagu|China}}
+|{{F1|2022}}–{{F1|2024}}
+|0
+|68
+|68
+|0
+|0
+|0
+|2
+|16
+|-
+|align="left"|{{sortname|Ricardo|Zonta}}
+|align="left"|{{Flagu|Brazil}}
+|{{F1|1999}}–{{F1|2001}}, {{F1|2004}}–{{F1|2005}}
+|0
+|37
+|36
+|0
+|0
+|0
+|0
+|3
+|-
+|align="left"|{{sortname|Renzo|Zorzi}}
+|align="left"|{{Flagu|Italy}}
+|{{F1|1975}}–{{F1|1977}}
+|0
+|7
+|7
+|0
+|0
+|0
+|0
+|1
+|-
+|align="left"|{{sortname|Ricardo|Zunino}}
+|align="left"|{{Flagu|Argentina}}
+|{{F1|1979}}–{{F1|1981}}
+|0
+|11
+|10
+|0
+|0
+|0
+|0
+|0
+|-
+!scope=col|Driver name
+!scope=col|[[FIA Super Licence#Nationality of drivers|Nationality]]
+!scope=col|Seasons competed
+!scope=col|Drivers' Championships
+!scope=col|Race entries
+!scope=col|Race starts
+!scope=col|Pole positions
+!scope=col|Race wins
+!scope=col|Podiums
+!scope=col|Fastest laps
+!scope=col|Points{{efn|name=Points}}
+|}
+
+==By country==
+Drivers from 41 countries have entered a World Championship race. The United Kingdom is the most heavily represented with 163 drivers.{{efn|name=F2-UK|Three of these drivers participated in World Championship events, but as [[Formula Two]] entries only: [[Tom Bridger]], [[Dick Gibson (racing driver)|Dick Gibson]], and [[Brian Hart]] (some sources omit these drivers as a result<ref>{{cite web |url=https://www.statsf1.com/en/united-kingdom/pilote.aspx |title=United Kingdom – Drivers |website=StatsF1.com |accessdate=21 August 2023 |archive-date=5 September 2017 |archive-url=https://web.archive.org/web/20170905094715/http://www.statsf1.com/en/united-kingdom/pilote.aspx |url-status=live }}</ref>). They were ineligible for points (see [[List of Formula One World Championship points scoring systems|list of points scoring systems]] for more information).}} Second is the United States with 160; between 1950 and 1960 the American [[Indianapolis 500]] race, then rarely contested by drivers from outside the United States, was part of the World Championship (but it was not sanctioned by the FIA and was instead sanctioned by either [[American Automobile Association|AAA]] in 1950–1955 or [[United States Auto Club|USAC]] in 1956–1960). A total of 58 American drivers have started World Championship races sanctioned by the FIA. Third is Italy with 100. Nine of these countries were represented in the very first race, the {{F1GP||1950 British}}, and the most recent newly represented country is China, with [[Zhou Guanyu]] making his debut at the [[2022 Bahrain Grand Prix]]. Statistics are accurate as of the {{Latest F1GP}}.
+
+{| class="wikitable sortable sticky-header" style="text-align:center; text-align:center; font-size:95%"
+|+
+!Country
+!Total<br />drivers
+![[List of Formula One World Drivers' Champions|Champions]]
+!Championships
+!Race wins
+!First driver(s)
+!Most recent driver(s)/<br />Current driver(s)
+|-
+|align="left"|{{Flag|Argentina}}<br />{{detailslink|Formula One drivers from Argentina}}
+|26
+|{{nts|1}}<br />{{small|([[Juan Manuel Fangio|Fangio]] [5])}}
+|{{nts|5}}<br />{{small|({{F1|1951}}, {{F1|1954}}, {{F1|1955}}, {{F1|1956}}, {{F1|1957}})}}
+|{{nts|38}}
+{{small|([[Juan Manuel Fangio|Fangio]] [24], [[José Froilán González|González]] [2], [[Carlos Reutemann|Reutemann]] [12])}}
+|align="left" data-sort-value="1"|[[Juan Manuel Fangio]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2025"|[[Franco Colapinto]] <br />{{nobr|({{LatestF1GP}})}}
+|-
+|align="left"|{{Flag|Australia}}<br />{{detailslink|Formula One drivers from Australia}}
+|19
+|{{nts|2}}<br />{{small|([[Jack Brabham|Brabham]] [3], [[Alan Jones (racing driver)|Jones]])}}
+|{{nts|4}}<br />{{small|({{F1|1959}}, {{F1|1960}}, {{F1|1966}}, {{F1|1980}})}}
+|{{nts|{{#expr:43+{{F1stat|DOO|wins}}+{{F1stat|PIA|wins}}}}}}
+{{small|([[Jack Brabham|Brabham]] [14], [[Alan Jones (racing driver)|Jones]] [12], [[Mark Webber (racing driver)|Webber]] [9], [[Daniel Ricciardo|Ricciardo]] [{{F1stat|RIC|wins}}], [[Oscar Piastri|Piastri]] [{{F1stat|PIA|wins}}])}}
+|align="left" data-sort-value="6"|[[Tony Gaze]]<br />({{F1GP||1952 Belgian}})
+|align="left" data-sort-value="2025"|[[Oscar Piastri]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Austria}}<br />{{detailslink|Formula One drivers from Austria}}
+|16
+|{{nts|2}}<br />{{small|([[Jochen Rindt|Rindt]], [[Niki Lauda|Lauda]] [3])}}
+|{{nts|4}}<br />{{small|({{F1|1970}}, {{F1|1975}}, {{F1|1977}}, {{F1|1984}})}}
+|{{nts|41}}
+{{small|([[Jochen Rindt|Rindt]] [6], [[Niki Lauda|Lauda]] [25], [[Gerhard Berger|Berger]] [10])}}
+|align="left" data-sort-value="18"|[[Jochen Rindt]]<br />({{F1GP||1964 Austrian}})
+|align="left" data-sort-value="2010"|[[Christian Klien]]<br />{{nobr|({{F1GP||2010 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|Belgium}}<br />{{detailslink|Formula One drivers from Belgium}}
+|24
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|11}}
+{{small|([[Jacky Ickx|Ickx]] [8], [[Thierry Boutsen|Boutsen]] [3])}}
+|align="left" data-sort-value="1"|[[Johnny Claes]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2018"|[[Stoffel Vandoorne]]<br />{{nobr|({{F1GP||2018 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|Brazil}}<br />{{detailslink|Formula One drivers from Brazil}}
+|33
+|{{nts|3}}<br />{{small|([[Emerson Fittipaldi|Fittipaldi]] [2], [[Nelson Piquet|Piquet]] [3], [[Ayrton Senna|Senna]] [3])}}
+|{{nts|8}}<br />{{small|({{F1|1972}}, {{F1|1974}}, {{F1|1981}}, {{F1|1983}}, {{F1|1987}}, {{F1|1988}}, {{F1|1990}}, {{F1|1991}})}}
+|{{nts|{{#expr:101+{{F1stat|BOR|wins}}}}}}
+{{small|([[Emerson Fittipaldi|Fittipaldi]] [14], [[Carlos Pace|Pace]] [1], [[Nelson Piquet|Piquet]] [23], [[Ayrton Senna|Senna]] [41], [[Rubens Barrichello|Barrichello]] [11], [[Felipe Massa|Massa]] [11])}}
+|align="left" data-sort-value="4"|[[Chico Landi]]<br />({{F1GP||1951 German}})
+|align="left" data-sort-value="2025"|[[Gabriel Bortoleto]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Canada}}<br />{{detailslink|Formula One drivers from Canada}}
+|15
+|{{nts|1}}<br />{{small|([[Jacques Villeneuve|J. Villeneuve]])}}
+|{{nts|1}}<br />{{small|({{F1|1997}})}}
+|{{nts|{{#expr:17+{{F1stat|STR|wins}}}}}}
+{{small|({{nowrap|[[Gilles Villeneuve|G. Villeneuve]] [6]}}, {{nowrap|[[Jacques Villeneuve|J. Villeneuve]] [11])}}}}
+|align="left" data-sort-value="16"|[[Peter Ryan (driver)|Peter Ryan]]<br />({{F1GP||1961 United States}})
+|align="left" data-sort-value="2025"|[[Lance Stroll]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Chile}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="23"|[[Eliseo Salazar]]<br />([[1981 USA West Grand Prix]])
+|align="left" data-sort-value="1983"|[[Eliseo Salazar]]<br />{{nobr|({{F1GP||1983 Belgian}})}}
+|-
+|align="left"|{{Flag|China}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="2022"|[[Zhou Guanyu]]<br />([[2022 Bahrain Grand Prix]])
+|align="left" data-sort-value="2024.2"|[[Zhou Guanyu]]<br />{{nobr|({{F1GP||2024 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|Colombia}}<br />{{detailslink|Formula One drivers from Colombia}}
+|3
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|7}}
+{{small|([[Juan Pablo Montoya|Montoya]] [7])}}
+|align="left" data-sort-value="24"|[[Ricardo Londoño]]<br />({{F1GP||1981 Brazilian}})
+|align="left" data-sort-value="2006-1"|[[Juan Pablo Montoya]]<br />{{nobr|({{F1GP||2006 United States}})}}
+|-
+|align="left"|{{Flag|Czech Republic}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="25"|[[Tomáš Enge]]<br />({{F1GP||2001 Italian}})
+|align="left" data-sort-value="2001-2"|[[Tomáš Enge]]<br />{{nobr|({{F1GP||2001 Japanese}})}}
+|-
+|align="left"|{{Flag|Denmark}}<br />{{detailslink|Formula One drivers from Denmark}}
+|5
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="19"|[[Tom Belsø]]<br />({{F1GP||1973 Swedish}})
+|align="left" data-sort-value="2024.2"|[[Kevin Magnussen]]<br />{{nobr|({{F1GP||2024 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|East Germany}}<br />{{detailslink|Formula One drivers from East Germany}}
+|4
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="8"|[[Ernst Klodwig]], [[Rudolf Krause]]<br />({{F1GP||1952 German}})
+|align="left" data-sort-value="1953"|[[Edgar Barth]], [[Theo Fitzau]],<br />[[Ernst Klodwig]], [[Rudolf Krause]]<br />{{nobr|({{F1GP||1953 German}})}}
+|-
+|align="left"|{{Flag|Finland}}<br />{{detailslink|Formula One drivers from Finland}}
+|9
+|{{nts|3}}<br />{{small|([[Keke Rosberg|K. Rosberg]], [[Mika Häkkinen|Häkkinen]] [2], [[Kimi Räikkönen|Räikkönen]])}}
+|{{nts|4}}<br />{{small|({{F1|1982}}, {{F1|1998}}, {{F1|1999}}, {{F1|2007}})}}
+|{{nts|57}}
+{{small|([[Keke Rosberg|K. Rosberg]] [5], [[Mika Häkkinen|Häkkinen]] [20], [[Heikki Kovalainen|Kovalainen]] [1], [[Kimi Räikkönen|Räikkönen]] [21], [[Valtteri Bottas|Bottas]] [{{F1stat|BOT|wins}}])}}
+|align="left" data-sort-value="21"|[[Leo Kinnunen]]<br />({{F1GP||1974 Belgian}})
+|align="left" data-sort-value="2024.2"|[[Valtteri Bottas]]<br />{{nobr|({{F1GP||2024 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|France}}<br />{{detailslink|Formula One drivers from France}}
+|75
+|{{nts|1}}<br />{{small|([[Alain Prost|Prost]] [4])}}
+|{{nts|4}}<br />{{small|({{F1|1985}}, {{F1|1986}}, {{F1|1989}}, {{F1|1993}})}}
+|{{nts|{{#expr:79+{{F1stat|GAS|wins}}+{{F1stat|OCO|wins}}+{{F1stat|HAD|wins}}}}}}
+{{small|([[Maurice Trintignant|Trintignant]] [2], [[François Cevert|Cevert]] [1], [[Jean-Pierre Beltoise|Beltoise]] [2], [[Patrick Depailler|Depailler]] [2], [[Jean-Pierre Jabouille|Jabouille]] [2], [[Didier Pironi|Pironi]] [3], [[Patrick Tambay|Tambay]] [2], [[Jacques Laffite|Laffite]] [6], [[René Arnoux|Arnoux]] [7], [[Alain Prost|Prost]] [51], [[Jean Alesi|Alesi]] [1], [[Olivier Panis|Panis]] [1], [[Pierre Gasly|Gasly]] [{{F1stat|GAS|wins}}], [[Esteban Ocon|Ocon]] [{{F1stat|OCO|wins}}])}}
+|align="left" data-sort-value="1"|[[Philippe Étancelin]], [[Yves Giraud-Cabantous]], [[Eugène Martin]],<br />[[Louis Rosier]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2025"|[[Pierre Gasly]], [[Isack Hadjar]], [[Esteban Ocon]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Germany}} / [[West Germany]]<br />{{detailslink|Formula One drivers from Germany}}
+|54
+|{{nts|3}}<br />{{small|([[Michael Schumacher]] [7], [[Sebastian Vettel|Vettel]] [4], [[Nico Rosberg|N. Rosberg]])}}
+|{{nts|12}}<br />{{small|({{F1|1994}}, {{F1|1995}}, {{F1|2000}}, {{F1|2001}}, {{F1|2002}}, {{F1|2003}}, {{F1|2004}}, {{F1|2010}}, {{F1|2011}}, {{F1|2012}}, {{F1|2013}}, {{F1|2016}})}}
+|{{nts|{{#expr:179+{{F1stat|HUL|wins}}}}}}
+{{small|([[Wolfgang von Trips|von Trips]] [2], [[Jochen Mass|Mass]] [1], [[Michael Schumacher|M. Schumacher]] [91], [[Heinz-Harald Frentzen|Frentzen]] [3], [[Ralf Schumacher|R. Schumacher]] [6], [[Nico Rosberg|N. Rosberg]] [23], [[Sebastian Vettel|Vettel]] [53])}}
+|align="left" data-sort-value="3"|[[Paul Pietsch]]<br />({{F1GP||1950 Italian}})
+|align="left" data-sort-value="2025"|[[Nico Hülkenberg]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Hungary}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="26"|[[Zsolt Baumgartner]]<br />({{F1GP||2003 Hungarian}})
+|align="left" data-sort-value="2004"|[[Zsolt Baumgartner]]<br />{{nobr|({{F1GP||2004 Brazilian}})}}
+|-
+|align="left"|{{Flag|India}}<br />{{detailslink|Formula One drivers from India}}
+|2
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="27"|[[Narain Karthikeyan]]<br />({{F1GP||2005 Australian}})
+|align="left" data-sort-value="2012"|[[Narain Karthikeyan]]<br />{{nobr|({{F1GP||2012 Brazilian}})}}
+|-
+|align="left"|{{Flag|Indonesia}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="30"|[[Rio Haryanto]]<br />({{F1GP||2016 Australian}})
+|align="left" data-sort-value="2016"|[[Rio Haryanto]]<br />{{nobr|({{F1GP||2016 German}})}}
+|-
+|align="left"|{{Flag|Ireland}}<br />{{detailslink|Formula One drivers from Ireland}}
+|5
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="1"|[[Joe Kelly (Formula One)|Joe Kelly]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2003"|[[Ralph Firman]]<br />{{nobr|({{F1GP||2003 Japanese}})}}
+|-
+|align="left"|{{Flag|Italy}}<br />{{detailslink|Formula One drivers from Italy}}
+|100
+|{{nts|2}}<br />{{small|([[Nino Farina|Farina]], [[Alberto Ascari|Ascari]] [2])}}
+|{{nts|3}}<br />{{small|({{F1|1950}}, {{F1|1952}}, {{F1|1953}})}}
+|{{nts|{{#expr:43+{{F1stat|ANT|wins}}}}}}
+{{small|([[Nino Farina|Farina]] [5], [[Alberto Ascari|Ascari]] [13], [[Luigi Fagioli|Fagioli]] [1], [[Luigi Musso|Musso]] [1], [[Piero Taruffi|Taruffi]] [1], [[Giancarlo Baghetti|Baghetti]] [1], [[Lorenzo Bandini|Bandini]] [1], [[Ludovico Scarfiotti|Scarfiotti]] [1], [[Vittorio Brambilla|Brambilla]] [1], [[Elio de Angelis|de Angelis]] [2], [[Riccardo Patrese|Patrese]] [6], [[Alessandro Nannini|Nannini]] [1], [[Michele Alboreto|Alboreto]] [5], [[Giancarlo Fisichella|Fisichella]] [3], [[Jarno Trulli|Trulli]] [1])}}
+|align="left" data-sort-value="1"|[[Luigi Fagioli]], [[Nino Farina]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2025"|[[Kimi Antonelli]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Japan}}<br />{{detailslink|Formula One drivers from Japan}}
+|21
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|{{#expr:0+{{F1stat|TSU|wins}}}}}}
+|align="left" data-sort-value="22"|[[Hiroshi Fushida]]<br />({{F1GP||1975 Dutch}})
+|align="left" data-sort-value="2025"|[[Yuki Tsunoda]]<br />{{nobr|({{F1GP||2025 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|Liechtenstein}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="20"|[[Rikky von Opel]]<br />({{F1GP||1973 French}})
+|align="left" data-sort-value="1974"|[[Rikky von Opel]]<br />{{nobr|({{F1GP||1974 French}})}}
+|-
+|align="left"|{{Flag|Malaysia}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="25"|[[Alex Yoong]]<br />({{F1GP||2001 Italian}})
+|align="left" data-sort-value="2002"|[[Alex Yoong]]<br />{{nobr|({{F1GP||2002 Japanese}})}}
+|-
+|align="left"|{{Flag|Mexico}}<br />{{detailslink|Formula One drivers from Mexico}}
+|6
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|8}}
+{{small|([[Pedro Rodriguez (racing driver)|Rodriguez]] [2], [[Sergio Pérez|Pérez]] [{{F1stat|PER|wins}}])}}
+|align="left" data-sort-value="15"|[[Ricardo Rodríguez (Formula One)|Ricardo Rodríguez]]<br />({{F1GP||1961 Italian}})
+|align="left" data-sort-value="2024.2"|[[Sergio Pérez]]<br />{{nobr|({{F1GP||2024 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|Monaco}}<br />{{detailslink|Formula One drivers from Monaco}}
+|5
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|{{#expr:0+{{F1stat|LEC|wins}}}}}}
+{{small|([[Charles Leclerc|Leclerc]] [{{F1stat|LEC|wins}}])}}
+|align="left" data-sort-value="1"|[[Louis Chiron]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2025"|[[Charles Leclerc]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Morocco}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="11"|[[Robert La Caze]]<br />({{F1GP||1958 Moroccan}})
+|align="left" data-sort-value="1958"|[[Robert La Caze]]<br />{{nobr|({{F1GP||1958 Moroccan}})}}
+|-
+|align="left"|{{Flag|Netherlands}}<br />{{detailslink|Formula One drivers from the Netherlands}}
+|17
+|{{nts|1}}<br />{{small| ([[Max Verstappen|M. Verstappen]] [4])}}
+|{{nts|4}}<br />{{small| ({{F1|2021}}, {{F1|2022}}, {{F1|2023}}, {{F1|2024}})}}
+|{{nts|{{#expr:{{F1stat|VER|wins}}}}}}
+{{small|([[Max Verstappen|M. Verstappen]] [{{F1stat|VER|wins}}])}}
+|align="left" data-sort-value="9"|[[Jan Flinterman]], [[Dries van der Lof]]<br />({{F1GP||1952 Dutch}})
+|align="left" data-sort-value="2025"|[[Max Verstappen]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|New Zealand}}<br />{{detailslink|Formula One drivers from New Zealand}}
+|10
+|{{nts|1}}<br />{{small|([[Denny Hulme|Hulme]])}}
+|{{nts|1}}<br />{{small|({{F1|1967}})}}
+|{{nts|{{#expr:12+{{F1stat|LAW|wins}}}}}}
+{{small|([[Bruce McLaren|McLaren]] [4], [[Denny Hulme|Hulme]] [8])}}
+|align="left" data-sort-value="10"|[[Bruce McLaren]]<br />({{F1GP||1958 German}})
+|align="left" data-sort-value="2025"|[[Liam Lawson]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Poland}}
+|1
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|1}}
+{{small|([[Robert Kubica|Kubica]] [1])}}
+|align="left" data-sort-value="28"|[[Robert Kubica]]<br />({{F1GP||2006 Hungarian}})
+|align="left" data-sort-value="2021"|[[Robert Kubica]]<br />{{nobr|({{F1GP||2021 Italian}})}}
+|-
+|align="left"|{{Flag|Portugal}}<br />{{detailslink|Formula One drivers from Portugal}}
+|5
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="12"|[[Mário de Araújo Cabral|Mário Araújo de Cabral]]<br />({{F1GP||1959 Portuguese}})
+|align="left" data-sort-value="2006-2"|[[Tiago Monteiro]]<br />{{nobr|({{F1GP||2006 Brazilian}})}}
+|-
+|align="left"|{{Flag|Rhodesia}}<br />{{detailslink|Formula One drivers from Rhodesia}}
+|6
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="17"|[[John Love (racing driver)|John Love]]<br />({{F1GP||1962 South African}})
+|align="left" data-sort-value="1972"|[[John Love (racing driver)|John Love]]<br />{{nobr|({{F1GP||1972 South African}})}}
+|-
+|align="left"|{{Flag|Russia}} / {{nowrap|[[File:Russian Automobile Federation flag.svg|23x15px|link=Russian Automobile Federation]] [[Russian Automobile Federation]]{{efn|name=Russia as neutral}}}}<br />{{detailslink|Formula One drivers from Russia}}
+|4
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="29"|[[Vitaly Petrov]]<br />({{F1GP||2010 Bahrain}})
+|align="left" data-sort-value="2021.5" |[[Nikita Mazepin]]<br />{{nobr|([[2021 Abu Dhabi Grand Prix]])}}
+|-
+|align="left"|{{Flag|South Africa}}<br />{{detailslink|Formula One drivers from South Africa}}
+|23
+|{{nts|1}}<br />{{small|([[Jody Scheckter|Scheckter]])}}
+|{{nts|1}}<br />{{small|({{F1|1979}})}}
+|{{nts|10}}
+{{small|([[Jody Scheckter|Scheckter]] [10])}}
+|align="left" data-sort-value="14"|[[Tony Maggs]]<br />({{F1GP||1961 British}})
+|align="left" data-sort-value="1980"|[[Jody Scheckter]]<br />{{nobr|({{F1GP||1980 United States}})}}
+|-
+|align="left"|{{Flag|Spain}}<br />{{detailslink|Formula One drivers from Spain}}
+|15
+|{{nts|1}}<br />{{small|([[Fernando Alonso|Alonso]] [2])}}
+|{{nts|2}}<br />{{small|({{F1|2005}}, {{F1|2006}})}}
+|{{nts|{{#expr:{{F1stat|ALO|wins}}+{{F1stat|SAI|wins}}}}}}
+{{small|([[Fernando Alonso|Alonso]] [{{F1stat|ALO|wins}}], [[Carlos Sainz Jr.|Sainz]] [{{F1stat|SAI|wins}}])}}
+|align="left" data-sort-value="5"|[[Paco Godia]], [[Juan Jover]]<br />({{F1GP||1951 Spanish}})
+|align="left" data-sort-value="2025"|[[Fernando Alonso]], [[Carlos Sainz Jr.]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|Sweden}}<br />{{detailslink|Formula One drivers from Sweden}}
+|11
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|12}}
+{{small|([[Jo Bonnier|Bonnier]] [1], [[Ronnie Peterson|Peterson]] [10], [[Gunnar Nilsson|Nilsson]] [1])}}
+|align="left" data-sort-value="4"|[[Erik Lundgren]]<br />({{F1GP||1951 German}})
+|align="left" data-sort-value="2018"|[[Marcus Ericsson]]<br />{{nobr|({{F1GP||2018 Abu Dhabi}})}}
+|-
+|align="left"|{{Flag|Switzerland}}<br />{{detailslink|Formula One drivers from Switzerland}}
+|29
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|7}}
+{{small|([[Jo Siffert|Siffert]] [2], [[Clay Regazzoni|Regazzoni]] [5])}}
+|align="left" data-sort-value="1"|[[Toulo de Graffenried]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2011"|[[Sébastien Buemi]]<br />{{nobr|({{F1GP||2011 Brazilian}})}}
+|-
+|align="left"|{{Flag|Thailand}}<br />{{detailslink|Formula One drivers from Thailand}}
+|2
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|{{#expr:0+{{F1stat|ALB|wins}}}}}}
+|align="left" data-sort-value="1"|[[Prince Bira]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2025"|[[Alexander Albon]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left"|{{Flag|United Kingdom}}<br />{{detailslink|Formula One drivers from the United Kingdom}}
+|163{{efn|name=F2-UK}}
+|{{nts|11}}<br />{{small|([[Mike Hawthorn|Hawthorn]], [[Graham Hill|G. Hill]] [2], [[Jim Clark|Clark]] [2], [[John Surtees|Surtees]], [[Jackie Stewart|Stewart]] [3], [[James Hunt|Hunt]], [[Nigel Mansell|Mansell]], [[Damon Hill|D. Hill]], [[Lewis Hamilton|Hamilton]] [7], [[Jenson Button|Button]], [[Lando Norris|Norris]])}}
+|{{nts|21}}<br />{{small|({{F1|1958}}, {{F1|1962}}, {{F1|1963}}, {{F1|1964}}, {{F1|1965}}, {{F1|1968}}, {{F1|1969}}, {{F1|1971}}, {{F1|1973}}, {{F1|1976}}, {{F1|1992}}, {{F1|1996}}, {{F1|2008}}, {{F1|2009}}, {{F1|2014}}, {{F1|2015}}, {{F1|2017}}, {{F1|2018}}, {{F1|2019}}, {{F1|2020}}, {{F1|2025}})}}
+|{{nts|{{#expr:204+{{F1stat|HAM|wins}}+{{F1stat|NOR|wins}}+{{F1stat|RUS|wins}}+{{F1stat|BEA|wins}}}}}}<!-- Note: This number is 1 less than the sum of the numbers below: the 1957 British GP was won by Stirling Moss and Tony Brooks in a shared drive, so while it counts as 1 win for each driver, it only counts as 1 win for the United Kingdom -->
+{{small|([[Stirling Moss|Moss]] [16], [[Peter Collins (racing driver)|Collins]] [3], [[Mike Hawthorn|Hawthorn]] [3], [[Innes Ireland|Ireland]] [1], [[Tony Brooks (racing driver)|Brooks]] [6], [[Jim Clark|Clark]] [25], [[John Surtees|Surtees]] [6], [[Graham Hill|G. Hill]] [14], [[Jackie Stewart|Stewart]] [27], [[Peter Gethin|Gethin]] [1], [[James Hunt|Hunt]] [10], [[John Watson (racing driver)|Watson]] [5], [[Nigel Mansell|Mansell]] [31], [[Damon Hill|D. Hill]] [22], [[Johnny Herbert|Herbert]] [3], [[Eddie Irvine|Irvine]] [4],  [[David Coulthard|Coulthard]] [13], [[Jenson Button|Button]] [15], [[Lewis Hamilton|Hamilton]] [{{F1stat|HAM|wins}}], [[George Russell (racing driver)|Russell]] [{{F1stat|RUS|wins}}], [[Lando Norris|Norris]] [{{F1stat|NOR|wins}}])}}
+|align="left" data-sort-value="1"|[[Geoffrey Crossley]], [[Joe Fry]], [[Bob Gerard]], [[David Hampshire]], [[Cuth Harrison]], [[Leslie Johnson (racing driver)|Leslie Johnson]], [[David Murray (driver)|David Murray]], [[Reg Parnell]], [[Peter Walker (driver)|Peter Walker]]<br />({{F1GP||1950 British}})
+|align="left" data-sort-value="2025"|[[Oliver Bearman]], [[Lewis Hamilton]], [[Lando Norris]], [[George Russell (racing driver)|George Russell]]<br />{{nobr|({{Latest F1GP}})}}
+|-
+|align="left" width="120"|{{Flag|United States}}<br />{{detailslink|Formula One drivers from the United States}}
+|58 (+102 1950–1960 Indianapolis 500 only)
+|{{nts|2}}<br />{{small|([[Phil Hill|P. Hill]], [[Mario Andretti|Andretti]])}}
+|{{nts|2}}<br />{{small|({{F1|1961}}, {{F1|1978}})}}
+|{{nts|33}}
+{{small|([[Johnnie Parsons|Parsons]] [1], [[Lee Wallard|Wallard]] [1], [[Troy Ruttman|Ruttman]] [1], [[Bill Vukovich|Vukovich]] [2], [[Bob Sweikert|Sweikert]] [1], [[Pat Flaherty (racing driver)|Flaherty]] [1], [[Sam Hanks|Hanks]] [1], [[Jimmy Bryan|Bryan]] [1], [[Rodger Ward|Ward]] [1], [[Jim Rathmann (race car driver)|Rathmann]] [1], [[Phil Hill|P. Hill]] [3], [[Dan Gurney|Gurney]] [4], [[Richie Ginther|Ginther]] [1], [[Peter Revson|Revson]] [2], [[Mario Andretti|Andretti]] [12])}}
+|align="left" data-sort-value="2"|[[Harry Schell]]<br />({{F1GP||1950 Monaco}})
+|align="left" data-sort-value="2024.1"|[[Logan Sargeant]] ({{F1GP||2024 Dutch}})
+|-
+|align="left"|{{Flag|Uruguay}}<br />{{detailslink|Formula One drivers from Uruguay}}
+|4
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|0}}
+|align="left" data-sort-value="7"|[[Eitel Cantoni]]<br />({{F1GP||1952 British}})
+|align="left" data-sort-value="1959"|[[Asdrúbal Fontes Bayardo]]<br />{{nobr|({{F1GP||1959 French}})}}
+|-
+|align="left"|{{Flag|Venezuela}}<br />{{detailslink|Formula One drivers from Venezuela}}
+|3
+|{{nts|0}}
+|{{nts|0}}
+|{{nts|1}}
+{{small|([[Pastor Maldonado|Maldonado]] [1])}}
+|align="left" data-sort-value="13"|[[Ettore Chimeri]]<br />({{F1GP||1960 Argentine}})
+|align="left" data-sort-value="2015-2"|[[Pastor Maldonado]]<br />{{nobr|({{F1GP||2015 Abu Dhabi}})}}
+|-
+
+!Country
+!Total<br />drivers
+![[List of Formula One World Drivers' Champions|Champions]]
+!Championships
+!Race wins
+!First driver(s)
+!Most recent driver(s)/<br />Current driver(s)
+|}
+{{Clear}}
+
+==Notes==
+{{Notelist}}
+
+==References==
+;General
+*{{cite book |last=Small |first=Steve |title=The Guinness Complete Grand Prix Who's Who |year=1994 |publisher=[[Guinness Publishing]] |location=Enfield |isbn=0-85112-702-9}}
+*{{cite book |last=Griffiths |first=Trevor R. |title=Grand Prix: The Complete Guide |edition=3rd |date=December 1997 |orig-year=1992 |publisher=Blitz Editions |location=Enderby |isbn=1-85605-391-1}}
+*{{cite web|url=https://www.formula1.com/en/results.html|title=Race Results|publisher=[[Formula One]]|access-date=18 November 2020|archive-date=16 October 2007|archive-url=https://web.archive.org/web/20071016235942/http://www.formula1.com/results/driver/1977/381.html|url-status=live}}
+*{{cite web|url=https://www.grandprix.com/drivers|title=Grand Prix Encyclopedia – Drivers|publisher=GrandPrix.com|access-date=18 November 2020|archive-date=9 December 2020|archive-url=https://web.archive.org/web/20201209215709/https://www.grandprix.com/drivers|url-status=live}}
+*Twite, Mike. "De Tomaso: Italian Precision with Brute Force", in Northey, Tom, editor. ''World of Automobiles'', Volume 5, pp.&nbsp;531–2. London: Orbis, 1974.
+
+;Specific
+{{reflist|30em}}
+
+== External links ==
+* {{Official website|http://www.formula1.com/}}
+* [https://www.fia.com/ FIA official website] {{Webarchive|url=https://web.archive.org/web/20220813220721/https://www.fia.com/ |date=13 August 2022 }}
+
+{{featured list}}
+
+{{Formula One nationalities}}
+
+[[Category:Formula One drivers| ]]
+[[Category:Formula One-related lists|Drivers]]
+[[Category:Lists of auto racing people|Formula One drivers]]

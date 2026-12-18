@@ -1,0 +1,127 @@
+[
+  {
+    "t": 0.45,
+    "name": "player_chase",
+    "js": "(() => {\n  const d = window.__drive;\n  d.hud.setVisible(false);\n  d.freeze = true;\n  d.view.setFreeCam(null);\n  d.view.setCamera('chase');\n  const cars = d.view.cars;\n  const player = cars.find(c => c.isPlayer) || cars[0];\n  player.car.group.updateWorldMatrix(true, false);\n  const p0 = { x: player.w.x, y: player.w.y, z: player.w.z, h: player.w.h };\n  const origPos = cars.map(c => ({ x: c.w.x, y: c.w.y, z: c.w.z, h: c.w.h, origSetLod: c.car.setLOD }));\n  const teamMap = new Map();\n  const aiTeamMap = new Map();\n  for (const c of cars) {\n    if (!teamMap.has(c.teamId)) teamMap.set(c.teamId, c);\n    if (c.isPlayer) teamMap.set(c.teamId, c);\n    if (!c.isPlayer && !aiTeamMap.has(c.teamId)) aiTeamMap.set(c.teamId, c);\n  }\n  const toWorld = (local, base) => {\n    const ch = Math.cos(base.h), sh = Math.sin(base.h);\n    return [\n      base.x + local[0] * ch + local[2] * sh,\n      base.y + local[1],\n      base.z - local[0] * sh + local[2] * ch,\n    ];\n  };\n  let activeMoved = [];\n  let activeLodLocked = [];\n  const restoreAll = () => {\n    for (const c of activeMoved) {\n      const i = cars.indexOf(c);\n      if (i >= 0) {\n        const o = origPos[i];\n        c.w.x = o.x; c.w.y = o.y; c.w.z = o.z; c.w.h = o.h;\n      }\n    }\n    activeMoved = [];\n    for (const c of activeLodLocked) {\n      const i = cars.indexOf(c);\n      if (i >= 0) c.car.setLOD = origPos[i].origSetLod;\n      c.lod = -1;\n    }\n    activeLodLocked = [];\n    for (const c of cars) c.hidden = false;\n  };\n  window.__lv = {\n    focus(teamId, posL, lookL, fov, opts = {}) {\n      restoreAll();\n      const target = opts.aiOnly ? aiTeamMap.get(teamId) : teamMap.get(teamId);\n      if (!target) { console.error('[verify] missing team ' + teamId); return; }\n      for (const c of cars) c.hidden = (c !== target);\n      if (!target.isPlayer) {\n        target.w.x = p0.x; target.w.y = p0.y; target.w.z = p0.z; target.w.h = p0.h;\n        activeMoved.push(target);\n      }\n      if (opts.forceLod != null) {\n        const orig = origPos[cars.indexOf(target)].origSetLod;\n        orig.call(target.car, opts.forceLod);\n        target.lod = opts.forceLod;\n        target.car.setLOD = () => {};\n        activeLodLocked.push(target);\n      }\n      d.view.setCamera('chase');\n      d.view.setFreeCam({ pos: toWorld(posL, p0), look: toWorld(lookL, p0), fov, frame: 'world', view: opts.view || 'tcam' });\n    },\n    lineup(teamIds, spacing, posL, lookL, fov) {\n      restoreAll();\n      const chosen = teamIds.map(id => aiTeamMap.get(id) || teamMap.get(id)).filter(Boolean);\n      for (const c of cars) c.hidden = !chosen.includes(c);\n      const mid = (chosen.length - 1) * 0.5;\n      const ch = Math.cos(p0.h), sh = Math.sin(p0.h);\n      chosen.forEach((c, idx) => {\n        const lx = (idx - mid) * spacing;\n        c.w.x = p0.x + lx * ch;\n        c.w.y = p0.y;\n        c.w.z = p0.z - lx * sh;\n        c.w.h = p0.h;\n        if (!c.isPlayer) activeMoved.push(c);\n        const orig = origPos[cars.indexOf(c)].origSetLod;\n        orig.call(c.car, 0);\n        c.lod = 0;\n        c.car.setLOD = () => {};\n        activeLodLocked.push(c);\n      });\n      d.view.setCamera('chase');\n      d.view.setFreeCam({ pos: toWorld(posL, p0), look: toWorld(lookL, p0), fov, frame: 'world', view: 'chase' });\n    },\n    playerCam(camName) {\n      restoreAll();\n      d.view.setFreeCam(null);\n      d.view.setCamera(camName);\n    },\n  };\n  import('./js/drive/look/livery.js').then(m => {\n    const mem = d.view.renderer.info.memory;\n    console.log('[livery verify stats] ' + JSON.stringify({ stats: m.liveryStats(), renderer: { textures: mem.textures, geometries: mem.geometries }, cars: cars.length }));\n  }).catch(err => console.error('[livery stats err]', err));\n})()"
+  },
+  {
+    "t": 0,
+    "name": "player_cockpit_arms",
+    "js": "window.__lv.playerCam('cockpit');"
+  },
+  {
+    "t": 0,
+    "name": "rim_ferrari_f34",
+    "js": "window.__lv.focus('ferrari', [-1.52, 1.12, 1.52], [0.0, 0.72, 0.42], 32);"
+  },
+  {
+    "t": 0,
+    "name": "rim_ferrari_side",
+    "js": "window.__lv.focus('ferrari', [1.92, 0.96, 0.08], [0.0, 0.72, 0.08], 30);"
+  },
+  {
+    "t": 0,
+    "name": "rim_racingbulls_f34",
+    "js": "window.__lv.focus('racingbulls', [-1.52, 1.12, 1.52], [0.0, 0.72, 0.42], 32, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_racingbulls_side",
+    "js": "window.__lv.focus('racingbulls', [1.92, 0.96, 0.08], [0.0, 0.72, 0.08], 30, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_mclaren_f34",
+    "js": "window.__lv.focus('mclaren', [-1.52, 1.12, 1.52], [0.0, 0.72, 0.42], 32, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_mclaren_side",
+    "js": "window.__lv.focus('mclaren', [1.92, 0.96, 0.08], [0.0, 0.72, 0.08], 30, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_mercedes_f34",
+    "js": "window.__lv.focus('mercedes', [-1.52, 1.12, 1.52], [0.0, 0.72, 0.42], 32, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_mercedes_side",
+    "js": "window.__lv.focus('mercedes', [1.92, 0.96, 0.08], [0.0, 0.72, 0.08], 30, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_ferrari_lod1_f34",
+    "js": "window.__lv.focus('ferrari', [-1.52, 1.12, 1.52], [0.0, 0.72, 0.42], 32, { aiOnly: true, forceLod: 1 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_ferrari_lod1_side",
+    "js": "window.__lv.focus('ferrari', [1.92, 0.96, 0.08], [0.0, 0.72, 0.08], 30, { aiOnly: true, forceLod: 1 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_racingbulls_lod1_f34",
+    "js": "window.__lv.focus('racingbulls', [-1.52, 1.12, 1.52], [0.0, 0.72, 0.42], 32, { aiOnly: true, forceLod: 1 });"
+  },
+  {
+    "t": 0,
+    "name": "rim_racingbulls_lod1_side",
+    "js": "window.__lv.focus('racingbulls', [1.92, 0.96, 0.08], [0.0, 0.72, 0.08], 30, { aiOnly: true, forceLod: 1 });"
+  },
+  {
+    "t": 0,
+    "name": "white3_chase_30m",
+    "js": "window.__lv.lineup(['haas', 'racingbulls', 'cadillac'], 3.2, [0.0, 6.4, -30.0], [0.0, 0.65, 0.0], 24);"
+  },
+  {
+    "t": 0,
+    "name": "white3_chase_14m",
+    "js": "window.__lv.lineup(['haas', 'racingbulls', 'cadillac'], 3.1, [0.0, 3.6, -14.0], [0.0, 0.60, 0.0], 36);"
+  },
+  {
+    "t": 0,
+    "name": "white3_rear34",
+    "js": "window.__lv.lineup(['haas', 'racingbulls', 'cadillac'], 3.1, [7.8, 3.8, -10.2], [0.0, 0.55, 0.2], 36);"
+  },
+  {
+    "t": 0,
+    "name": "white3_front34",
+    "js": "window.__lv.lineup(['haas', 'racingbulls', 'cadillac'], 3.1, [7.6, 3.3, 10.4], [0.0, 0.55, 0.2], 36);"
+  },
+  {
+    "t": 0,
+    "name": "driver_player_front",
+    "js": "window.__lv.focus('ferrari', [0.22, 1.44, 1.24], [0.0, 0.62, 0.16], 30, { view: 'tcam' });"
+  },
+  {
+    "t": 0,
+    "name": "driver_player_side",
+    "js": "window.__lv.focus('ferrari', [1.34, 1.06, 0.34], [0.0, 0.63, 0.18], 28, { view: 'tcam' });"
+  },
+  {
+    "t": 0,
+    "name": "driver_rival1_mclaren_front",
+    "js": "window.__lv.focus('mclaren', [0.22, 1.44, 1.24], [0.0, 0.62, 0.16], 30, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "driver_rival1_mclaren_side",
+    "js": "window.__lv.focus('mclaren', [1.34, 1.06, 0.34], [0.0, 0.63, 0.18], 28, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "driver_rival2_mercedes_front",
+    "js": "window.__lv.focus('mercedes', [0.22, 1.44, 1.24], [0.0, 0.62, 0.16], 30, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "driver_rival2_mercedes_side",
+    "js": "window.__lv.focus('mercedes', [1.34, 1.06, 0.34], [0.0, 0.63, 0.18], 28, { aiOnly: true, forceLod: 0 });"
+  },
+  {
+    "t": 0,
+    "name": "driver_rival3_redbull_f34",
+    "js": "window.__lv.focus('redbull', [-1.02, 1.26, 1.04], [0.0, 0.64, 0.16], 28, { aiOnly: true, forceLod: 0 });"
+  }
+]

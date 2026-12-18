@@ -1,0 +1,32 @@
+[
+  {
+    "name": "dry-chase-straight",
+    "js": "window.__dev.wet(0, 0); window.__dev.rain(0); window.__dev.place(85, 0); window.__dev.cam([0.4, 1.35, -5.6], [0, 0.5, 22], 56)",
+    "wait": 450
+  },
+  {
+    "name": "wet-chase-mirror",
+    "js": "window.__dev.wet(0.95, 0.85); window.__dev.rain(0.85); window.__dev.place(85, 0); window.__dev.cam([0.4, 1.35, -5.6], [0, 0.5, 22], 56)",
+    "wait": 600
+  },
+  {
+    "name": "wet-low-puddle-ripples",
+    "js": "window.__dev.wet(0.95, 0.88); window.__dev.rain(0.90); window.__dev.place(85, 0); window.__dev.cam([2.3, 0.34, -3.4], [0.2, 0.16, 12.0], 48)",
+    "wait": 600
+  },
+  {
+    "name": "wet-drying-line",
+    "js": "window.__dev.wet(0.90, 0.18); window.__dev.rain(0.08); window.__dev.place(680, 0); window.__dev.cam([0.8, 2.2, -9.5], [0, 0.35, 38.0], 54)",
+    "wait": 600
+  },
+  {
+    "name": "wet-kerb-gloss",
+    "js": "window.__dev.wet(0.92, 0.82); window.__dev.rain(0.75); window.__dev.place(1120, -2.0); window.__dev.cam([-1.6, 0.52, -4.2], [-3.0, 0.08, 10.0], 45)",
+    "wait": 600
+  },
+  {
+    "name": "wet-tier-low-skyonly",
+    "js": "window.__dev.quality('low'); window.__dev.wet(0.95, 0.85); window.__dev.rain(0.85); window.__dev.place(85, 0); window.__dev.cam([0.4, 1.35, -5.6], [0, 0.5, 22], 56)",
+    "wait": 500
+  }
+]

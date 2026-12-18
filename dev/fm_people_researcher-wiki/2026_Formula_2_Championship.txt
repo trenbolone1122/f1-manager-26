@@ -1,0 +1,2461 @@
+{{Short description|Motor racing championship}}
+{{Use dmy dates|date=June 2025}}
+{{Motorsport season
+|series= FIA Formula 2 Championship
+|year=2026
+|title=[[FIA Formula 2 Championship]]
+| previouslink = 2025 Formula 2 Championship
+| nextlink = 2027 Formula 2 Championship
+|footer=<small>Parent series:</small><br>[[2026 Formula One World Championship|Formula One World Championship]]<br><small>Support series:</small><br>[[2026 FIA Formula 3 Championship|FIA Formula 3 Championship]]<br>[[2026 F1 Academy season|F1 Academy]]<br/>[[2026 Porsche Supercup|Porsche Supercup]]}}
+
+{{Multiple image
+| perrow            = 3/2
+| total_width       = 400
+| image1            = Rafael Câmara in 2022.jpg
+| footer            = [[Rafael Câmara]], driving for [[Invicta Racing]], leads the Drivers' Championship, while [[Campos Racing]] lead the Teams' Championship.
+| image2            = FIA F2 Austria 2026 Nr. 5 León (1).jpg
+}}
+The '''2026 FIA Formula 2 Championship''' is a [[motor racing]] championship for [[Formula Two|Formula 2]] cars sanctioned by the [[Fédération Internationale de l'Automobile]] (FIA). The championship is the sixtieth season of Formula 2 racing and the tenth season run under the [[FIA Formula 2 Championship]] moniker. Formula 2 is an [[open-wheel racing]] category serving as the second tier of [[formula racing]] in the [[FIA Global Pathway]]. The category is run in support of selected rounds of the [[2026 Formula One World Championship]]. As the championship is a [[spec series]], all teams and drivers competing in the championship run the same car, the [[Dallara F2 2024]].
+
+[[Invicta Racing]] entered the championship as the reigning Teams' Champions, having secured their title at the final race of the previous season in Abu Dhabi.
+
+== Entries ==
+The following teams and drivers are contracted to compete in the 2026 Formula 2 Championship. As the championship is a [[One-design#Car racing|spec series]], all teams compete with an identical [[Dallara F2 2024]] chassis using a [[Mecachrome V634 engine|V6 turbo engine]] developed by [[Mecachrome]].<ref>{{Cite web |last=Wood |first=Ida |date=2023-08-31 |title=Formula 2 unveils its new-for-2024 car to be built by Dallara |url=https://formulascout.com/formula-2-unveils-its-new-for-2024-car/110697 |access-date=2025-06-14 |website=Formula Scout |language=en-US}}</ref> All teams compete with tyres supplied by [[Pirelli]].<ref>{{Cite web |title=The car and engine |url=https://www.fiaformula2.com/About/14LCsEEMG9yyx5DkhcN1J8/the-car-and-engine-f2 |access-date=2025-06-14 |website=FIA_F2® - The Official F2® Website |language=en}}</ref>
+
+{| class="wikitable" style="font-size: 85%"
+! Team
+! No.
+! Driver
+! Rounds
+|-
+| rowspan="3" | {{flagicon|GBR}} [[Invicta Racing]]
+| rowspan="2" | 1
+|{{flagicon|BRA}} [[Rafael Câmara]]
+|1–12
+|-
+|{{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+|13
+|-
+| 2
+|{{flagicon|PAR}} [[Joshua Dürksen]]
+|1–13
+|-
+| rowspan="3"| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| 3
+|{{flagicon|JPN}} [[Ritomo Miyata]]
+|1–13
+|-
+| rowspan="2" | 4
+|{{flagicon|USA}} [[Colton Herta]]
+|1–12{{efn|[[Colton Herta]] was entered into the [[2026 Madrid Formula 2 round|Madrid round]], but later withdrew after feeling unwell.<ref>{{cite web|date=13 September 2026 |title=Colton Herta withdraws from both Madring F2 races |url=https://www.motorsport.com/fia-f2/news/colton-herta-withdraws-from-both-madring-f2-races/10855308/ |access-date=18 September 2026 |website=motorsport.com}}</ref>}}
+|-
+|{{flagicon|POL}} [[Roman Bilinski]]
+|13
+|-
+| rowspan="2" | {{flagicon|ESP}} [[Campos Racing]]
+| 5
+|{{flagicon|MEX}} [[Noel León]]
+|1–13
+|-
+| 6
+|{{flagicon|BUL}} [[Nikola Tsolov]]
+|1–13
+|-
+| rowspan="3" | {{flagicon|FRA}} [[DAMS Lucas Oil]]
+| 7
+|{{flagicon|SWE}} [[Dino Beganovic]]
+|1–13
+|-
+| rowspan="2" | 8
+|{{flagicon|POL}} [[Roman Bilinski]]
+|1–12
+|-
+|{{flagicon|COL}} [[Sebastián Montoya]]
+|13
+|-
+| rowspan="2" | {{flagicon|NLD}} [[MP Motorsport]]
+| 9
+|{{flagicon|ITA}} [[Gabriele Minì]]
+|1–13
+|-
+| 10
+|{{flagicon|DEU}} [[Oliver Goethe]]
+|1–13
+|-
+| rowspan="3" | {{flagicon|ITA}} [[Prema Racing]]
+| rowspan="2" | 11
+|{{flagicon|COL}} [[Sebastián Montoya]]
+|1–12
+|-
+|{{flagicon|ITA}} [[Nicola Lacorte]]
+|13
+|-
+| 12
+|{{flagicon|ESP}} [[Mari Boya]]
+|1–13
+|-
+| rowspan="2" nowrap| {{flagicon|NZL}} [[Rodin Motorsport]]
+| 14
+|{{flagicon|NOR}} [[Martinius Stenshorne]]
+|1–13
+|-
+| 15
+|{{flagicon|IRE}} [[Alex Dunne]]
+|1–13
+|-
+| rowspan="2" | {{flagicon|FRA}} [[ART Grand Prix]]
+| 16
+|{{flagicon|IND}} [[Kush Maini]]
+|1–13
+|-
+| 17
+|nowrap|{{flagicon|THA}} [[Tasanapol Inthraphuvasak]]
+|1–13{{efn|[[Tasanapol Inthraphuvasak]] was entered into the [[2026 Montreal Formula 2 round|Montreal round]], but later withdrew following a crash in qualifying.<ref>{{cite web|date=23 May 2026 |title=Inthraphuvasak withdraws from F2 round in Canada |url=https://www.insidef2.com/inthraphuvasak-withdraws-from-f2-round-in-canada/ |access-date=24 May 2026 |website=insideF2}}</ref>}}
+|-
+|rowspan="3" | {{flagicon|ARE}} [[AIX Racing]]
+| 20
+|nowrap| {{flagicon|BRA}} [[Emerson Fittipaldi Jr.]]
+|1–13
+|-
+|rowspan="2" | 21
+|{{flagicon|GBR}} [[Cian Shields]]
+|1–12
+|-
+|{{flagicon|GBR}} [[Nico Pino]]{{efn|Pino is a Chilean driver competing under a British licence.}}
+|13
+|-
+| rowspan="4" nowrap| {{flagicon|NLD}} [[Van Amersfoort Racing]]
+|rowspan="3"| 22
+|{{flagicon|ARG}} [[Nico Varrone]]
+|1–11
+|-
+|{{flagicon|JPN}} [[Hiyu Yamakoshi]]
+|12
+|-
+|{{flagicon|USA}} [[Ugo Ugochukwu]]
+|13
+|-
+| 23
+|{{Flagicon|MEX}} [[Rafael Villagómez]]
+|1–13
+|-
+| rowspan="2" |{{flagicon|ITA}} [[Trident Motorsport|Trident]]
+| 24
+|{{flagicon|NLD}} [[Laurens van Hoepen]]
+|1–13
+|-
+| 25
+|{{flagicon|GBR}} [[John Bennett (racing driver)|John Bennett]]
+|1–13
+|-
+! colspan="4" |Source:<ref>Official entry lists:
+
+*{{cite web |date=5 March 2026 |title=2026 Melbourne Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_entry_list_-_melbourne_2026.pdf |access-date=5 March 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=30 April 2026 |title=2026 Miami Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_miami_event_-_f2_entry_list_-_miami_2026.pdf |access-date=1 May 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=22 May 2026 |title=2026 Montreal Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_montreal_event_-_f2_entry_list_-_montreal_2026.pdf |access-date=22 May 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=4 June 2026 |title=2026 Monaco Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_monaco_event_-_f2_entry_list_-_monaco_2026.pdf |access-date=4 June 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=11 June 2026 |title=2026 Barcelona Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_barcelona_event_-_f2_entry_list_-_barcelona_2026.pdf |access-date=11 June 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=25 June 2026 |title=2026 Spielberg Event – F2 Entry List |url=https://www.fia.com/system/files/documents/doc_6_-_2026_spielberg_event_-_f2_entry_list_-_spielberg_2026.pdf |access-date=26 June 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=2 July 2026 |title=2026 Silverstone Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_silverstone_event_-_f2_entry_list_-_silverstone_2026.pdf |access-date=2 July 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=16 July 2026 |title=2026 Spa-Francorchamps Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_spa_francorchamps_event_-_f2_entry_list_-_spa_2026.pdf |access-date=16 July 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=23 July 2026 |title=2026 Budapest Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_budapest_event_-_f2_entry_list_-_budapest_2026.pdf |access-date=23 July 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=3 September 2026 |title=2026 Monza Event – F2 Entry List |url=https://www.fia.com/system/files/documents/doc_8_-_2026_monza_event_-_f2_entry_list_-_monza_2026.pdf |access-date=6 September 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=10 September 2026 |title=2026 Madrid Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_madrid_-_f2_entry_list_-_madrid_2026.pdf |access-date=10 September 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=24 September 2026 |title=2026 Baku Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_baku_event_-_f2_entry_list_-_baku_2026.pdf |access-date=24 September 2026 |website=[[Fédération Internationale de l'Automobile]]}}
+*{{cite web |date=26 November 2026 |title=2026 Lusail Event – F2 Entry List |url=https://www.fia.com/system/files/decision-document/2026_lusail_event_-_f2_lusail_entry_list.pdf |access-date=26 November 2026 |website=[[Fédération Internationale de l'Automobile]]}}</ref>
+|}
+
+=== Team changes ===
+[[Hitech Grand Prix|Hitech]] ended their partnership with [[Toyota Gazoo Racing]] after one season, dropping the 'TGR' moniker from its name.
+
+=== Driver changes ===
+Reigning teams' champions [[Invicta Racing]] have an all-new driver lineup as reigning drivers' champion [[Leonardo Fornaroli]] joined the [[McLaren F1 Team]] as a reserve driver and [[Roman Staněk]] left Formula 2 to join [[Kondo Racing]]'s Buzz MK Racing offshoot in [[2026 Super Formula Championship|Super Formula]].<ref>{{Cite web |last=Murphy |first=Drew |date=2026-01-15 |title=McLaren confirm Leonardo Fornaroli as 2026 reserve driver in academy update |url=https://www.gpblog.com/en/news/mclaren-confirm-leonardo-fornaroli-as-2026-reserve-driver-in-academy-update |access-date=2026-01-16 |website=GPblog |language=en}}</ref><ref name="Staněk">{{Cite news|url=https://www.autosport.com/super-formula/news/f2-race-winner-stanek-makes-super-formula-switch-with-kondo-racing/10799383/|title=F2 race winner Stanek makes Super Formula switch with Kondo Racing|date=21 February 2026|access-date=21 February 2026|work=[[Autosport]]|last=Klein|first=Jamie}}</ref> Invicta signed [[2025 FIA Formula 3 Championship|2025 FIA Formula 3 Champion]] and [[Ferrari Driver Academy]] driver [[Rafael Câmara]] from [[Trident Motorsport|Trident]], and [[Joshua Dürksen]], who left AIX Racing after finishing the 2025 campaign ninth to join the team for his third season in the championship.<ref>{{Cite web |title=2025 Formula 3 Champion Rafael Câmara steps up to F2 with Invicta Racing|url=https://www.fiaformula2.com/Latest/5EqLKOLpgVAm8ujP8FNlGq/2025-formula-3-champion-rafael-camara-steps-up-to-f2-with-invicta-racing |date=28 October 2025|access-date=28 October 2025|website=FIA_F2® - The Official F2® Website |language=en}}</ref><ref name="DurksenInvicta" />
+
+[[Hitech GP|Hitech]] saw [[Dino Beganovic]] move to DAMS Lucas Oil and [[Luke Browning]] leave the series to compete in Super Formula with Kondo Racing.<ref name="BeganovicDAMS"/><ref>{{Cite news|url=https://www.williamsf1.com/articles/e585a9bc-289d-440e-9553-7dac715b4e73/luke-browning-atlassian-williams-f1-team-reserve-role-full-driver-academy-2026?cid=sm_twx_|title=Luke Browning secures Atlassian Williams F1 Team Reserve role as full Driver Academy line-up is announced|date=16 January 2026|access-date=16 January 2026|work=[[Williams F1 Team]]}}</ref> They signed [[Cadillac in Formula One|Cadillac F1]] test driver [[Colton Herta]] for his Formula 2 debut. He moved over from the [[IndyCar Series]], where he won nine races over eight years and ended the 2025 season in seventh driving for [[Andretti Global]].<ref>{{Cite web |last=Medland |first=Chris |date=2025-10-21 |title=Herta to race with Hitech in F2 {{!}} RACER |url=https://racer.com/2025/10/20/herta-to-race-with-hitech-in-f2 |access-date=2025-10-21 |website=racer.com |language=en |archive-url=https://web.archive.org/web/20251021133708/https://racer.com/2025/10/20/herta-to-race-with-hitech-in-f2 |archive-date=21 October 2025 |url-status=dead}}</ref> The team also signed former [[2023 Super Formula Championship|Super Formula]] champion [[Ritomo Miyata]], who embarks on his third F2 campaign after coming 17th with [[ART Grand Prix]] in 2025.<ref name="Miyata">{{Cite web |title=Hitech announces Ritomo Miyata for 2026 FIA Formula 2 campaign| url=https://www.hitechgp.co.uk/hitech-announces-ritomo-miyata-for-2026-fia-formula-2-campaign/|date=8 December 2025|access-date=8 December 2025|website=[[Hitech GP]]|language=en}}</ref>
+
+Campos Racing saw [[Pepe Martí]] graduate to [[2025–26 Formula E World Championship|Formula E]] with [[Cupra Racing|Cupra]] [[Kiro Race Co|Kiro]] ahead of the penultimate round of the 2025 season, and [[Arvid Lindblad]] graduate to [[2026 Formula One World Championship|Formula One]] with [[Racing Bulls]].<ref name="Marti">{{Cite web |date=21 October 2025 |title=Pepe Martí joins CUPRA KIRO for 2025/26 FIA Formula E season |url=https://kiroraceco.com/latest/pepe-mart-joins-cupra-kiro-for-202526-fia-formula-e-season |access-date=21 October 2025 |website=[[Kiro Race Co]] |language=en}}</ref><ref>{{Cite web |date=2 December 2025 |title=Our Driver Line-Up For 2026|url=https://www.visacashapprb.com/int-en/2026-driver-live-up-announcement|access-date=2 December 2025 |website=[[Racing Bulls]] |language=en}}</ref> 2025 FIA F3 runner-up and [[Red Bull Junior Team]] driver [[Nikola Tsolov]], who already replaced Martí for the final two rounds of the 2025 season, stayed with Campos for his full-season graduation.<ref>{{Cite web |date=16 September 2025 |title=Nikola Tsolov Graduates to FIA Formula 2 with Campos Racing in 2026 |url=https://www.camposracing.com/en/noticias/fia-f2/nikola-tsolov-graduates-to-fia-formula-2-with-campos-racing-in-2026 |access-date=16 September 2025 |website=[[Campos Racing]]}}</ref> He was joined by [[Noel León]], who also stepped up from FIA F3 after finishing the 2025 season in 17th driving for Prema Racing.<ref>{{Cite web |date=21 October 2025 |title=Noel León to Make FIA F2 Debut with Campos Racing in 2026 |url=https://www.camposracing.com/en/noticias/fia-f2/noel-leon-to-make-fia-f2-debut-with-campos-racing-in-2026 |access-date=21 October 2025 |website=[[Campos Racing]]}}</ref>
+
+[[DAMS|DAMS Lucas Oil]] have a new lineup as [[Kush Maini]] moved to [[ART Grand Prix]] and [[Jak Crawford]] left the series to join the [[Aston Martin in Formula One|Aston Martin F1 Team]] as their third driver.<ref>{{Cite web |title=Jak Crawford confirmed as Aston Martin Aramco Third Driver for 2026|url=https://www.astonmartinf1.com/en-GB/news/announcement/jak-crawford-confirmed-as-aston-martin-aramco-third-driver-for-2026|date=28 October 2025 |access-date=28 October 2025 |website=Aston Martin F1}}</ref> [[Ferrari Driver Academy]] member [[Dino Beganovic]] returned to the team where he made his F2 debut in 2024 as he departed [[Hitech GP|Hitech]], with whom he finished seventh in 2025, and [[Roman Bilinski]] made his series debut after finishing eleventh in FIA F3 with [[Rodin Motorsport]].<ref name="BeganovicDAMS">{{Cite web |title=DINO BEGANOVIC IS CONFIRMED FOR 2026!|url=https://damslucasoil.com/2025/10/22/dino-beganovic-is-confirmed-for-2026/|date=21 October 2025 |access-date=22 October 2025 |website=[[DAMS]]}}</ref><ref>{{Cite web |title=Roman Bilinski steps up to Formula 2 with DAMS Lucas Oil for 2026|url=https://www.fiaformula2.com/Latest/3RurcrjQJx9BsvQSUWTnAV/roman-bilinski-steps-up-to-formula-2-with-dams-lucas-oil-for-2026|date=25 November 2025 |access-date=25 November 2025 |website=FIA_F2® - The Official F2® Website}}</ref>
+
+[[Richard Verschoor]] left [[MP Motorsport]] after spending five seasons in the category to join [[Duqueine Team]] in the [[2026 European Le Mans Series|European Le Mans Series]]' LMP2 class.<ref>{{cite web |date=8 July 2025 |title=F2 leader Verschoor confirms this season will be his last |url=https://formulascout.com/f2-leader-verschoor-confirms-this-season-will-be-his-last |access-date=8 July 2025 |website=Formula Scout}}</ref><ref>{{Cite web |last=Klein |first=Jamie |date=2025-12-17 |title=Record 47-Car Provisional Full-Season Entry List Revealed – Sportscar365 |url=https://sportscar365.com/lemans/elms/record-47-car-provisional-full-season-entry-list-revealed/ |access-date=2025-12-17 |language=en-US}}</ref> His replacement was [[Gabriele Minì]], who finished his first full season in F2 in 13th driving for [[Prema Racing]].<ref name="Mini">{{Cite web|title=Minì picks MP Motorsport for second full-season attempt at FIA Formula 2 glory|url=https://www.mpmotorsport.com/news/mini-picks-mp-motorsport-for-second-full-season-attempt-at-fia-formula-2-glory|date=8 December 2025|access-date=8 December 2025|website=[[MP Motorsport]]|language=en}}</ref>
+
+[[Prema Racing]] replaced MP-bound Minì with [[Aston Martin in Formula One#Driver development programme|Aston Martin junior]] driver [[Mari Boya]], who graduated from FIA F3 after finishing the 2025 season in third with [[Campos Racing]].<ref>{{Cite web|title=Boya joins PREMA Racing for 2026 FIA Formula 2 season|url=https://premaracing.com/en/news/19658-promising-spaniard-step-up-to-rookie-f2-year|date=24 November 2025|access-date=24 November 2025|website=[[Prema Racing]]|language=en}}</ref>
+
+[[Rodin Motorsport]] driver [[Amaury Cordeel]] left Formula 2 ahead of the final two rounds of the 2025 season to join [[Team WRT]] in the [[2026 GT World Challenge Europe|GT World Challenge Europe]].<ref>{{Cite web |last=Goodwin |first=Graham |date=2026-02-16 |title=Team WRT Complete 2026 GT World Challenge Europe Roster |url=https://www.dailysportscar.com/2026/02/16/team-wrt-complete-2026-gt-world-challenge-europe-roster.html |access-date=2026-02-16 |website=www.dailysportscar.com |language=en-GB}}</ref> To replace him, the team signed [[Martinius Stenshorne]] for his full-season debut after he had already entered the Baku round of the 2025 season with [[Trident Motorsport|Trident]] before deputising for Cordeel during the final two rounds of 2025. He stepped up from FIA F3, where he came fifth in 2025 with [[Hitech GP|Hitech]].<ref>{{Cite web |date=1 October 2025|title=Martinius Stenshorne joins Rodin Motorsport for 2026 campaign|url=https://www.fiaformula2.com/Latest/5WORxKNqxNTSXTiGgxiEu0/martinius-stenshorne-joins-rodin-motorsport-for-2026-campaign|access-date=1 October 2025|website=FIA Formula 2 Championship}}</ref>
+
+[[ART Grand Prix]] saw [[Ritomo Miyata]] move to Hitech, while [[Victor Martins]] left Formula 2 after three seasons to join [[Alpine Endurance Team|Alpine]] for their [[2026 FIA World Endurance Championship|WEC Hypercar]] programme and the [[Williams F1 Team]] as a test and development driver.<ref>{{Cite web |last=Villemant |first=Thibaut |last2=Khorounzhiy |first2=Valentin |date=2026-01-12 |title=Long-time F1 hopeful joins Alpine WEC roster |url=https://www.the-race.com/endurance/wec-alpine-new-signing-2026-victor-martins-williams/ |access-date=2026-01-12 |website=The Race |language=en}}</ref> The team signed Thai driver [[Tasanapol Inthraphuvasak]], who finished seventh with [[Campos Racing]] in the 2025 FIA F3 season and already made his F2 debut in the 2025 season finale driving for Trident, and [[Kush Maini]], who joined ART for his fourth F2 season after finishing 16th in 2025 with DAMS.<ref>{{Cite web |date=18 November 2025 |title=Tasanapol Inthraphusak graduates to Formula 2 in 2026 |url=https://www.art-grandprix.com/en/tasanapol-inthraphusak-graduates-to-formula-2-in-2026/ |access-date=18 November 2025 |website=[[ART Grand Prix]]}}</ref><ref>{{Cite web |date=9 December 2025 |title=ART Grand Prix sign Kush Maini for the 2026 Formula 2 season |url=https://www.fiaformula2.com/Latest/7SAyy3pFmIDFHfZOmSPzW/art-grand-prix-sign-kush-maini-for-the-2026-formula-2-season|access-date=9 December 2025|website=FIA Formula 2 Championship}}</ref>
+
+[[Joshua Dürksen]] left [[AIX Racing]] after two seasons of driving for the team, to join [[Invicta Racing]].<ref name="DurksenInvicta">{{Cite web |title=Invicta Racing sign Joshua Duerksen for the 2026 Formula 2 season |url=https://www.fiaformula2.com/Latest/21FlttUecWTenudO2ynXx1/invicta-racing-sign-joshua-duerksen-for-the-2026-formula-2-season |access-date=2025-10-22 |website=FIA_F2® - The Official F2® Website |language=en}}</ref> To replace him, AIX signed [[Emerson Fittipaldi Jr.]], who stepped up from [[Eurocup-3]], where he drove for MP Motorsport.<ref>{{Cite web |last=Wood |first=Ida |date=7 September 2025|title=Emmo Fittipaldi to leap up to F2 with AIX Racing in 2026 |url=https://formulascout.com/emmo-fittipaldi-to-leap-up-to-f2-with-aix-racing-in-2026/132980 |access-date=7 September 2025|website=Formula Scout |language=en-US}}</ref>
+
+[[Van Amersfoort Racing]] saw [[John Bennett (racing driver)|John Bennett]] move to [[Trident Motorsport|Trident]].<ref name="Bennett">{{Cite web |title=FIA F2, John Bennett to Contest the 2026 FIA F2 with Trident Motorsport|url=https://www.tridentmotorsport.com/en/news/fia-f2,-john-bennett-to-contest-the-2026-fia-f2-with-trident-motorsport.html|date=9 December 2025|access-date=9 December 2025|website=[[Trident Motorsport]]|language=en}}</ref> [[2023 FIA World Endurance Championship|2023 FIA WEC LMGTE Am]] Champion and 24 Hours of Le Mans winner [[Nico Varrone]], who last competed in single-seaters in the [[2020 BRDC British Formula 3 Championship]], replaced him.<ref>{{Cite web |title=Van Amersfoort Racing welcomes Argentinian driver Nicolas Varrone to 2026 FIA Formula 2 campaign for 2026 |url=https://www.vanamersfoortracing.nl/news/2025/van-amersfoort-racing-welcomes-argentinian-driver-nicolas-varrone-to-2026-fia-formula-2-campaign/ |date=23 October 2025|access-date=23 October 2025|website=[[Van Amersfoort Racing]]|language=en}}</ref>
+
+[[Trident Motorsport|Trident]] have an all-new lineup as [[Max Esterson]] and [[Sami Meguetounif]], who raced for the majority of 2025, did not return to the series, with Esterson joining [[Rahal Letterman Lanigan Racing|RLL Team McLaren]] in [[2026 IMSA SportsCar Championship|IMSA's GTD class]], and Meguetounif  joining [[TDS Racing]] in the European Le Mans Series' LMP2 class.<ref>{{cite web|url=https://sportscar365.com/imsa/iwsc/61-car-rolex-24-entry-list-released/|title=61-Car Rolex 24 Entry List Released|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 9, 2025|access-date=December 9, 2025}}</ref><ref>{{cite web|url=https://www.endurance-info.com/auto/article/119528-tds-racing-mise-sur-meguetounif-et-huffaker-pour-epauler-thomas-en-lmp2-pro-am|title=TDS Racing mise sur Meguetounif et Huffaker pour épauler Thomas en LMP2 Pro-Am|website=Endurance-Info|language=fr|date=8 March 2026|access-date=8 March 2026}}</ref> The team signed [[John Bennett (racing driver)|John Bennett]], who finished his debut F2 season 22nd with [[Van Amersfoort Racing]], and FIA F3 driver [[Laurens van Hoepen]], who came 12th with [[ART Grand Prix]] and already raced with Trident for the last three rounds of 2025.<ref name="Bennett"/><ref>{{Cite web |title=Van Hoepen to compete in the 2026 FIA F2 Championship with Trident|url=https://www.tridentmotorsport.com/en/news/van-hoepen-to-compete-in-the-2026-fia-f2-championship-with-trident.html|date=8 December 2025|access-date=8 December 2025|website=[[Trident Motorsport]]|language=en}}</ref>
+
+==== In-season changes ====
+Ahead of the round at [[Baku City Circuit]], [[Nico Varrone]] announced he had parted ways with [[Van Amersfoort Racing]].<ref>{{Cite web |last=Ramirez |first=Luis |date=2026-09-17 |title=Nico Varrone dejará de competir en la FIA F2 con el equipo VAR con efecto inmediato |trans-title=Nico Varrone will stop competing in FIA F2 with the VAR team, effective immediately. |url=https://lat.motorsport.com/fia-f2/news/nico-varrone-dejara-competir-fia-f2-efecto-inmediato/10856436/ |access-date=2026-09-17 |website=lat.motorsport.com |language=es}}</ref> He was replaced by [[Hiyu Yamakoshi]], who steps up from FIA Formula 3, where he finished ninth after claiming three podiums for the team.<ref>{{Cite web |date=2026-09-17 |title=Van Amersfoort Racing welcomes Hiyu Yamakoshi for FIA Formula 2 debut in Baku |url=https://www.vanamersfoortracing.nl/news/2026/van-amersfoort-racing-welcomes-hiyu-yamakoshi-for-fia-formula-2-debut-in-baku/ |access-date=2026-09-17 |website=Van Amersfoort Racing}}</ref>
+
+Several drivers moved to their [[2027 Formula 2 Championship|2027]] teams ahead of the penultimate round in Qatar, prompted by early departures for [[Colton Herta]], who left the championship, and [[Rafael Câmara]], who was promoted to the [[Haas F1 Team]] ahead of the [[2026 São Paulo Grand Prix|São Paulo Grand Prix]] to replace [[Esteban Ocon]] for the rest of the season.<ref>{{cite news | last=Sarkozi |first=Kada |title=Haas reveals final Ocon decision and driver to replace him in Brazil |url=https://www.gpblog.com/en/breaking-news/haas-reveals-final-ocon-decision-and-driver-to-replace-him-in-brazil |access-date=22 November 2026 |work=GPBlog |date=3 November 2026}}</ref><ref>{{cite web|url=https://www.formula1.com/en/latest/article/haas-confirm-camara-to-race-for-the-team-in-las-vegas-as-hirakawa-returns-for-fp1-appearance.2as7TuSF4UHgXczZlu4245|title=Haas confirm Camara to race for the team in Las Vegas as Hirakawa returns for FP1 appearance|publisher=Formula 1|date=16 November 2026|access-date=22 November 2026}}</ref><ref>{{cite web|url=https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj|title=Haas confirm Camara will drive for the team in final races of 2026|publisher=Formula 1|date=22 November 2026|access-date=22 November 2026}}</ref> Herta's seat at [[Hitech Grand Prix|Hitech]] was filled by [[Roman Bilinski]] ahead of his full-time move to the team in 2027, while [[Sebastián Montoya]] moved from [[Prema Racing]] to [[DAMS Lucas Oil]] ahead of his 2027 campaign. Montoya's place at Prema was filled by [[2026 Formula 3 Championship|FIA F3]] graduate [[Nicola Lacorte]], who debuts in Formula 2 ahead of his full-time step up with the team in 2027.<ref>{{Cite web |date=2026-11-23 |title=Bilinski to Hitech, Montoya to DAMS and Lacorte to see out 2026 with PREMA |url=https://www.fiaformula2.com/en/latest/article/bilinski-to-hitech-montoya-to-dams-and-lacorte-to-see-out-2026-with-prema.5yv3kwzyd8u5YcQ0EiYomM |access-date=2026-11-23 |website=[[Formula 2 Championship]] |language=en}}</ref> [[Van Amersfoort Racing]] replaced [[Hiyu Yamakoshi]] with [[2026 Formula 3 Championship|2026 FIA F3]] Champion [[Ugo Ugochukwu]] for the last two rounds, while [[Invicta Racing]] replaced Haas-bound Câmara with [[Freddie Slater (racing driver)|Freddie Slater]] ahead of his campaign with the team in 2027.<ref>{{Cite web |date=2026-11-23 |title=Ugo Ugochukwu joins Van Amersfoort Racing for Lusail and Yas Marina rounds |url=https://www.fiaformula2.com/en/latest/article/ugo-ugochukwu-joins-van-amersfoort-racing-for-lusail-and-yas-marina-rounds.mFMKntFJf8c8zt90YyDqb |access-date=2026-11-23 |website=[[Formula 2 Championship]]}}</ref><ref>{{Cite web |title=Audi-backed Slater to take over Camara’s F2 seat |url=https://www.formula1.com/en/latest/article/audi-backed-slater-to-take-over-camaras-f2-seat-for-final-two-rounds-in-qatar-and-abu-dhabi.3F0sq83OoErm2IjBqsncqu |access-date=2026-11-24 |website=www.formula1.com |language=en}}</ref> [[AIX Racing]] also had a driver change, as [[Nico Pino]] replaced [[Cian Shields]].<ref>{{Cite web |date=2026-11-25 |title=Nico Pino signs with AIX Racing for the final two rounds of the season |url=https://www.fiaformula2.com/en/latest/article/nico-pino-signs-with-aix-racing-for-the-final-two-rounds-of-the-season.7kMu0X2VVvtnqk4ofHn7k2 |access-date=2026-11-25 |website=[[Formula 2 Championship]]}}</ref>
+
+== Calendar ==
+{| class="wikitable" style="font-size:85%;"
+|-
+! Round
+! Circuit
+! nowrap="" | Sprint race
+! nowrap="" | Feature race(s)
+|-
+!1
+| nowrap="" | {{flagicon|AUS}} [[Albert Park Circuit]], [[Melbourne]]
+|7 March
+|8 March
+|-
+!2
+|nowrap|{{flagicon|USA}} [[Miami International Autodrome]], [[Miami Gardens, Florida]]
+|2 May
+|3 May
+|-
+!3
+|{{flagicon|CAN}} [[Circuit Gilles Villeneuve]], [[Montreal]]
+| 23 May
+| 24 May
+|-
+!4
+| nowrap="" | {{flagicon|MON}} [[Circuit de Monaco]], [[Monaco]]
+|6 June
+|7 June
+|-
+!5
+| nowrap="" | {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]], [[Montmeló]]
+|13 June
+|14 June
+|-
+!6
+| nowrap="" | {{flagicon|AUT}} [[Red Bull Ring]], [[Spielberg, Austria|Spielberg]]
+|27 June
+|28 June
+|-
+!7
+| nowrap="" | {{flagicon|GBR}} [[Silverstone Circuit]], [[Silverstone]]
+|4 July
+|5 July
+|-
+!8
+| nowrap="" | {{flagicon|BEL}} [[Circuit de Spa-Francorchamps]], [[Stavelot]]
+|18 July
+|19 July
+|-
+!9
+| nowrap="" | {{flagicon|HUN}} [[Hungaroring]], [[Mogyoród]]
+|25 July 
+|26 July 
+|-
+!10
+| nowrap="" | {{flagicon|ITA}} [[Monza Circuit]], [[Monza]]
+|5 September 
+|6 September
+|-
+!11
+|{{flagicon|ESP}} [[Madring]], [[Madrid]]
+|12 September
+|13 September
+|-
+!12
+| nowrap="" | {{flagicon|AZE}} [[Baku City Circuit]], [[Baku]]
+| nowrap="" |25 September{{efn|The races of the [[2026 Baku Formula 2 round|Baku round]] were originally scheduled for 26–27 September but were moved forward by one day to accommodate [[Remembrance Day (Azerbaijan)|Remembrance Day]], following a request from the promoter and relevant government stakeholders.|name=Baku round}}
+| nowrap="" |25–26 September{{efn|name=Baku round}}
+|-
+!13
+| nowrap="" | {{flagicon|QAT}} [[Lusail International Circuit]], [[Lusail]]
+|28 November
+|29 November 
+|-
+!14
+| nowrap="" | {{flagicon|ARE}} [[Yas Marina Circuit]], [[Abu Dhabi]]
+|5 December
+|6 December
+|- 
+! colspan="4" | Source: <ref>{{Cite web |date=10 June 2025 |title=FIA Formula 2 Championship 2026 season calendar revealed |url=https://www.fiaformula2.com/Latest/28OvYB98ektUm0D8vrUgYS/fia-formula-2-championship-2026-season-calendar-revealed |access-date=10 June 2025 |website=FIA_F2® - The Official F2® Website |language=en}}</ref>
+|}
+
+===Calendar changes===
+* Formula 2 and FIA Formula 3 followed Formula One in replacing the round at [[Imola Circuit]] with a second round in Spain held at the newly-built [[Madring]].<ref>{{Cite web |last=Wood |first=Ida |date=10 June 2025 |title=F2 and FIA F3 to race at Barcelona as well as streets of Madrid in 2026 |url=https://formulascout.com/f2-and-fia-f3-to-race-at-barcelona-as-well-as-streets-of-madrid-in-2026/131886 |access-date=10 June 2025 |website=Formula Scout |language=en}}</ref><ref>{{Cite web |date=2025-06-10 |title=F2 set to visit major new venue as 2026 calendar confirmed |url=https://racingnews365.com/f2-set-to-visit-major-new-venue-as-2026-calendar-confirmed |access-date=2025-06-14 |website=RacingNews365 |language=en}}</ref>
+* The round at [[Baku City Circuit]] was held a day earlier in the week than usual, with the sprint race held on Friday and the feature race held on Saturday, to accommodate Azerbaijan's [[Remembrance Day (Azerbaijan)|Remembrance Day]] .<ref>{{Cite web |date=30 June 2025 |title=Formula 1 confirms 2026 pre-season testing dates |url=https://www.formula1.com/en/latest/article/formula-1-confirms-2026-pre-season-testing-dates-and-issues-calendar-update.5VKfdqe7JcdsCJcEnQE0xw |access-date=30 June 2025 |website=www.formula1.com |language=en}}</ref> On 14 September, Formula 2 announced that the Baku round would be "supersized", featuring an additional qualifying session and a second feature race.<ref>{{Cite web |title=FIA Formula 2 announce supersized Baku Round |url=https://www.fiaformula2.com/en/latest/article/fia-formula-2-announce-supersized-baku-round.5ixzvM3F663c6zjTWZHLDX |access-date=2026-09-14 |website=www.fiaformula2.com |language=en}}</ref>
+* Two rounds were set to be held at [[Bahrain International Circuit]] and [[Jeddah Corniche Circuit]], but were cancelled due to the [[2026 Iran war|Iran war]].<ref>{{Cite web |date=14 March 2026 |title=Bahrain and Saudi Arabian GPs will not take place in April |url=https://www.formula1.com/en/latest/article/bahrain-and-saudi-arabian-grands-prix-will-not-take-place-in-april.1hnqllVG85RSt8pbFc5Ivx |access-date=14 March 2026 |website=Formula One}}</ref> They were replaced by rounds at [[Miami International Autodrome]] and [[Circuit Gilles Villeneuve]], marking the first time the championship raced in [[North America]].<ref>{{cite web|title=Miami and Montreal to host FIA Formula 2 Championship Rounds in 2026|url=https://www.fiaformula2.com/Latest/piQa16CR1LT7Ks5rIkqAM/miami-and-montreal-to-host-fia-formula-2-championship-rounds-in-2026|publisher=FIA Formula 2 Championship|access-date=9 April 2026}}</ref>
+
+== Regulation changes ==
+
+2025 saw the championship use [[Saudi Aramco|Aramco]]-supplied fuel containing 70% sustainable components, and a further increase in sustainability is planned for 2026 ahead of the series' goal of adopting fully synthetic fuels in 2027.<ref>{{Cite web |last=Lloyd |first=Daniel |date=2024-12-19 |title=F2 and F3's Shared Pathway Towards Fully Synthetic Fuel |url=https://www.racecar-engineering.com/articles/f1/formula-2-and-3/f2-and-f3s-shared-pathway-towards-fully-synthetic-fuel/ |access-date=2025-06-14 |website=Racecar Engineering |language=en-US}}</ref>
+
+== Season report ==
+
+=== Round 1: Australia ===
+{{Further|2026 Melbourne Formula 2 round}}
+The season-opener at [[Albert Park Circuit]] began with [[Dino Beganovic]] qualifying on [[pole position]] followed by [[Martinius Stenshorne]] in second and [[Alex Dunne]] in third. [[Tasanapol Inthraphuvasak]] started the reverse-grid sprint race from pole position by virtue of having qualified tenth. Third-place starter [[Oliver Goethe]] gained a position from [[Joshua Dürksen]] at the start, but later lost the place and then spun out. Dürksen then overtook Inthraphuvasak for the lead on lap two. On lap fifteen, [[Mari Boya]] crashed and brought out the [[safety car]]. [[Noel León]], who started seventh but had improved to third place, overtook Inthraphuvasak for second shortly after racing resumed. Inthraphuvasak was then passed by Stenshorne and Dunne in the closing laps, however Stenshorne was demoted from the podium with a penalty for leaving the track and gaining an advantage, promoting Dunne to third. Dürksen claimed his fifth Formula 2 race win and León achieved a podium in his debut Formula 2 race.
+
+In the feature race, a slow start from pole-sitter Beganovic dropped him to fifth place at the first corner. A collision between teammates Stenshorne and Dunne on lap three eliminated both drivers from the race and allowed [[Nikola Tsolov]] into the lead. Most drivers were running the softest tyre compound and thus made pit stops in the early laps. After the pit stops, Tsolov maintained his position with [[Rafael Câmara]] behind. Beganovic had recovered from his poor start and overtook Câmara on lap fifteen, but soon stopped on-track with a mechanical failure, causing a safety car deployment. Race leader [[Nico Varrone]], who was yet to pit, made his tyre change under the safety car conditions and emerged in first place. Varrone was unable to hold the lead for long and soon received a penalty for speeding in the pit lane, dropping him outside the points. Tsolov crossed the finish line to take his first Formula 2 victory, followed by Câmara and 11th-place starter [[Laurens van Hoepen]], who both achieved their first Formula 2 podium finishes. Tsolov's victory put him in the lead of the championship after the first round, seven points ahead of Câmara in second.
+
+=== Round 2: United States ===
+{{Further|2026 Miami Formula 2 round}}
+The championship's debut appearance at the [[Miami International Autodrome]] began with [[Kush Maini]] on pole position and Rafael Câmara and Martinius Stenshorne qualifying second and third respectively. Nikola Tsolov started the sprint race from first place ahead of Laurens van Hoepen. Joshua Dürksen improved from fourth to second in the early laps but later dropped positions. Van Hoepen and Tsolov then fought for the lead during the second half of the race; van Hoepen took the position on the final lap but Tsolov reclaimed the place in the final few corners. Tsolov achieved his second consecutive victory and van Hoepen a second consecutive podium finish. Alex Dunne, who started seventh, completed the podium.
+
+The feature race took place in wet conditions. Stenshorne overtook Câmara for second place at the start, although Stenshorne was soon required to serve a [[Formula One regulations#Penalties|stop-go penalty]] for a procedural infringement by his team, promoting Dürksen to third place. Tsolov and Tasanapol Inthraphuvasak collided at the first corner, eliminating Tsolov from the race and bringing out the safety car. A crash for Dunne on lap 10 caused another safety car deployment, eliminating the lead built by polesitter Maini. Most drivers now made pit stops and Câmara was able to exit the pit lane ahead of Maini. Dürksen now led the race as one of the few drivers not to pit, but dropped out of the podium positions when he stopped later. Maini soon lost further positions to Dino Beganovic (who had started 11th but gained a number of positions on the first lap), Noel León and [[Gabriele Minì]]. On the penultimate lap, Beganovic challenged Câmara for the lead but their battle allowed Minì to close in. Minì soon passed both drivers to take his first Formula 2 race win, with Beganovic second and Câmara third. Minì's victory promoted him to second in the Drivers' Championship, one point behind Tsolov.
+
+===Round 3: Canada===
+{{Further|2026 Montreal Formula 2 round}}
+The championship made its first appearance at [[Circuit Gilles Villeneuve]]. Qualifying saw [[Laurens van Hoepen]] qualify his [[Trident Motorsport|Trident]] car on pole, with the reverse-grid sprint placing [[Noel León]] on pole.
+In the sprint race, León controlled a chaotic 28-lap contest that featured multiple [[Safety Car]] periods and a late [[Safety car#Virtual safety car (VSC)|Virtual Safety Car]]. He resisted early pressure and managed the restarts cleanly to take his maiden Formula 2 victory by 3.7 seconds. [[Gabriele Minì]] finished second, with [[Martinius Stenshorne]] third for [[Rodin Motorsport]]. Several drivers received penalties for incidents or track limits, shuffling the midfield order.
+The feature race produced a 1-2 result for [[Rodin Motorsport]]. Stenshorne converted a solid strategy into victory ahead of teammate [[Alex Dunne]], with Minì third. [[Nikola Tsolov]] recovered to fourth after contact with [[Kush Maini]] but was penalised, while pole-sitter Van Hoepen crashed at the ''Wall of Champions''. The weekend left the Drivers' Championship tightly contested, with Minì, Câmara and Tsolov all within a handful of points of one another and Campos Racing beginning to assert itself at the top of the Teams’ Championship.
+
+=== Round 4: Monaco ===
+{{Further|2026 Monte Carlo Formula 2 round}}
+Qualifying through the narrow streets of the [[Circuit de Monaco]] saw [[Rafael Câmara]] take his first pole position of the season for [[Invicta Racing]]. In the reverse-grid sprint race, [[Noel León]] capitalized on his front-row start to take the lead into Sainte Dévote. León maintained a disciplined pace, controlling multiple safety car restarts across the tight layout to take his second consecutive sprint victory for [[Campos Racing]], while teammate [[Nikola Tsolov]] set the fastest lap en route to a podium finish.
+The feature race was headlined by pit strategy around the mandatory tyre stop. Polesitter Câmara led the opening stint under heavy pressure from Tsolov. Campos Racing opted for an aggressive overcut, allowing Tsolov to pump in fast sector times and take the fastest lap in clean air. When Tsolov emerged from his pit stop, he narrowly rejoined ahead of Câmara at Massenet. Tsolov held off Câmara's advances through the closing laps to claim his second feature race victory of the year, sealing a double win on the weekend for Campos Racing.
+
+=== Round 5: Spain (Barcelona) ===
+{{Further|2026 Barcelona Formula 2 round}}
+At the [[Circuit de Barcelona-Catalunya]], [[Rafael Câmara]] took his second consecutive feature race pole position, narrowly beating [[Kush Maini]] in qualifying. In the sprint race, Maini produced an untouchable drive for [[ART Grand Prix]], converting a strong grid position into the race win while also setting the fastest lap.
+The feature race saw Câmara convert his pole into an immediate lead, fending off an early attack into Turn 1. While [[John Bennett (racing driver)|John Bennett]] set the fastest lap for [[Trident Motorsport|Trident]] during a charging alternate-strategy stint, Câmara managed his high tyre degradation flawlessly across the stint. The Brazilian crossed the line to score his first Formula 2 victory and a maiden win for Invicta Racing, tightening the fight at the top of the Drivers' Championship with Tsolov.
+
+=== Round 6: Austria ===
+{{Further|2026 Spielberg Formula 2 round}}
+Qualifying at the [[Red Bull Ring]] saw [[Noel León]] capture his maiden Formula 2 pole position for Campos Racing. In the sprint race, Trident's [[John Bennett (racing driver)|John Bennett]] took advantage of reverse-grid positioning and early-lap scuffles to assume the lead. Despite late pressure and a fastest-lap charge from [[Rafael Câmara]], Bennett held his nerve to score his first Formula 2 victory.
+The feature race began with León leading away from pole, but high tyre wear and safety car interventions shuffled the order. [[Nikola Tsolov]] carved his way through the podium places and executed a decisive overtake on León into Turn 3 following the pit window. Despite [[Oliver Goethe]] snatching the fastest lap on fresh rubber late in the race, Tsolov controlled the remaining laps to take his third victory of the season, consolidating Campos Racing's lead in the Teams' Championship.
+
+=== Round 7: United Kingdom ===
+{{Further|2026 Silverstone Formula 2 round}}
+Championship protagonist [[Rafael Câmara]] claimed pole position in a closely contested qualifying session at [[Silverstone Circuit]]. In the sprint race, mixed conditions challenged the field. [[Nikola Tsolov]] delivered a masterclass in car placement and tyre warming, advancing through the top ten to take victory for Campos Racing, while [[Cian Shields]] claimed the fastest lap of the race.
+The feature race saw Câmara lead early from pole, but alternate pit strategies once again played a pivotal role around the abrasive circuit. Tsolov undercut the leaders during the pit cycle and emerged with superior tyre life. León set the fastest lap of the race during his recovery drive, but Tsolov could not be caught out front. Tsolov crossed the line to complete a rare weekend sweep, taking both sprint and feature race wins to extend his advantage in the title race.
+
+=== Round 8: Belgium ===
+{{Further|2026 Spa-Francorchamps Formula 2 round}}
+At the high-speed [[Circuit de Spa-Francorchamps]], [[Rafael Câmara]] continued his qualifying dominance by securing another pole position. The sprint race saw [[Joshua Dürksen]] scythe through from the top ten, displaying exceptional straight-line speed along the Kemmel Straight to take his second sprint win of the campaign for Invicta Racing, with [[Martinius Stenshorne]] setting the fastest lap.
+The feature race was completely dominated by Câmara. Starting from pole, he maintained the lead through La Source, dictated the safety car restarts, and set the fastest lap on his way to an emphatic lights-to-flag victory. With Dürksen finishing strongly behind him, Invicta Racing achieved maximum points across the weekend, closing the gap to Campos in the standings.
+
+=== Round 9: Hungary ===
+{{Further|2026 Budapest Formula 2 round}}
+The technical [[Hungaroring]] saw [[Kush Maini]] take his second pole position of the season for ART Grand Prix. In the sprint race, [[Gabriele Minì]] delivered a measured defensive drive for [[MP Motorsport]] around the tight layout, keeping the pack behind him to secure his second win of the season, while [[Roman Bilinski]] posted the fastest lap.
+The feature race was decided by strategic execution in high track temperatures. Maini led from pole, but an overcut strategy by Campos Racing allowed [[Noel León]] to jump into net race lead following the pit stops. Despite [[Martinius Stenshorne]] setting the fastest lap during a late charge, León absorbed heavy pressure in the final laps to claim his second victory of the year and his maiden feature race win.
+
+=== Round 10: Italy ===
+{{Further|2026 Monza Formula 2 round}}
+The series arrived at the [[Monza Circuit]] with [[Rafael Câmara]] securing pole position at the "Temple of Speed". The weekend belonged entirely to [[Joshua Dürksen]] and Invicta Racing. In the sprint race, Dürksen navigated high-speed slipstreaming battles and repeated chicanes, claiming victory alongside the fastest lap of the race.
+Dürksen repeated his heroics in the feature race. Starting from the second row, he passed Câmara into the Variante del Rettifilo after the pit-stop phase and defended vigorously to complete a clean sweep of both races at Monza. Despite Câmara picking up the fastest lap, Dürksen's double victory catapulted him up the Drivers' Championship standings and gave Invicta Racing a home-soil triumph.
+
+=== Round 11: Spain (Madrid) ===
+{{Further|2026 Madrid Formula 2 round}}
+The championship visited the new [[Madring]] circuit for the first time. Qualifying saw [[Dino Beganovic]] return to the top of the timesheets with pole position for [[DAMS Lucas Oil]]. The sprint race produced drama as [[Ritomo Miyata]] claimed a breakthrough maiden victory for [[Hitech Grand Prix|Hitech]], managing degradation through the technical sectors while [[Cian Shields]] logged the fastest lap.
+The feature race was a redemptive performance for Beganovic. After an early-season plagued by mechanical retirements and poor starts, the Swede executed a faultless lights-to-flag drive from pole position. Although [[Alex Dunne]] claimed the fastest lap with a late-stop charge, Beganovic crossed the line to take his first win of the 2026 season for DAMS, leaving the championship wide open as the paddock prepared for the flyaway rounds.
+
+=== Round 12: Azerbaijan ===
+{{Further|2026 Baku Formula 2 round}}
+Qualifying at [[Baku City Circuit]] saw [[Rodin Motorsport]] take both poles for the weekend, with [[Alex Dunne]] taking pole for Race 1, and [[Martinius Stenshorne]] taking pole for Race 2.
+
+[[Rodin Motorsport]] finished 1-2 in Feature Race 1, with [[Alex Dunne]] taking the victory, followed by teammate [[Martinius Stenshorne]], in a race that saw 8 drivers retire, including Dunne's championship rival [[Nikola Tsolov]]
+
+[[Alex Dunne]] won Feature Race 2 on the road, but was classified 3rd due to a 5-second time penalty for crossing the line at pit entry. [[Rafael Câmara]] inherited first place, while [[Nikola Tsolov]] inherited 2nd. This put Câmara 7 points ahead of Tsolov in the championship, but it would turn out to be his final race, as he abruptly left the series to race in [[2027 Formula One World Championship|Formula One]] with [[Haas F1 Team|Haas]] for the last two months of the season.
+
+== Results and standings ==
+
+=== Season summary ===
+{| class="wikitable" style="font-size: 85%;"
+! colspan="2" |Round
+!Circuit
+![[Pole position]]
+![[Fastest lap]]
+!Winning driver
+!Winning team
+!{{Tooltip|Report|Race report}}
+|-
+! rowspan="2" | 1
+!{{Tooltip|SR|Sprint race}}
+| rowspan="2" | {{flagicon|AUS}} [[Albert Park Circuit]]
+|
+| nowrap| {{flagicon|NOR}} [[Martinius Stenshorne]]
+| {{flagicon|PAR}} [[Joshua Dürksen]]
+| nowrap| {{flagicon|GBR}} [[Invicta Racing]]
+| rowspan="2" | [[2026 Melbourne Formula 2 round|Report]]
+|-
+!{{Tooltip|FR|Feature race}}
+| {{flagicon|SWE}} [[Dino Beganovic]]
+| {{flagicon|SWE}} [[Dino Beganovic]]{{efn|[[Dino Beganovic]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Laurens van Hoepen]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="2" | 2
+!SR
+| rowspan="2" nowrap| {{flagicon|USA}} [[Miami International Autodrome]]
+|
+| {{flagicon|MEX}} [[Noel León]]
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|ESP}} [[Campos Racing]]
+| rowspan="2" | [[2026 Miami Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|IND}} [[Kush Maini]]
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|ITA}} [[Gabriele Minì]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+|-
+! rowspan="2" | 3
+!SR
+| rowspan="2" | {{flagicon|CAN}} [[Circuit Gilles Villeneuve]]
+|
+| {{flagicon|IRL}} [[Alex Dunne]]{{efn|[[Alex Dunne]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Noel León]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|MEX}} [[Noel León]]
+| {{flagicon|ESP}} [[Campos Racing]]
+| rowspan="2" | [[2026 Montreal Formula 2 round|Report]]
+|-
+!FR
+| nowrap| {{flagicon|NLD}} [[Laurens van Hoepen]]
+| {{flagicon|ARG}} [[Nicolás Varrone|Nico Varrone]]
+| nowrap| {{flagicon|NOR}} [[Martinius Stenshorne]]
+| nowrap| {{flagicon|NZL}} [[Rodin Motorsport]]
+|-
+! rowspan="2" | 4
+!SR
+| rowspan="2" | {{flagicon|MON}} [[Circuit de Monaco]]
+|
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|MEX}} [[Noel León]]
+| {{flagicon|ESP}} [[Campos Racing]]
+| rowspan="2" | [[2026 Monte Carlo Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="2" | 5
+!SR
+| rowspan="2" nowrap="" | {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]]
+|
+| {{flagicon|IND}} [[Kush Maini]]
+| {{flagicon|IND}} [[Kush Maini]]
+| {{flagicon|FRA}} [[ART Grand Prix]]
+| rowspan="2" | [[2026 Barcelona Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|GBR}} [[John Bennett (racing driver)|John Bennett]]
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|GBR}} [[Invicta Racing]]
+|-
+! rowspan="2" | 6
+!SR
+| rowspan="2" | {{flagicon|AUT}} [[Red Bull Ring]]
+|
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|GBR}} [[John Bennett (racing driver)|John Bennett]]
+| {{flagicon|ITA}} [[Trident Motorsport|Trident]]
+| rowspan="2" | [[2026 Spielberg Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|MEX}} [[Noel León]]
+| {{flagicon|DEU}} [[Oliver Goethe]]
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="2" | 7
+!SR
+| rowspan="2" | {{flagicon|GBR}} [[Silverstone Circuit]]
+|
+| {{flagicon|GBR}} [[Cian Shields]]{{efn|[[Cian Shields]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Dino Beganovic]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|ESP}} [[Campos Racing]]
+| rowspan="2" | [[2026 Silverstone Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|MEX}} [[Noel León]]
+| {{flagicon|BUL}} [[Nikola Tsolov]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="2" | 8
+!SR
+| rowspan="2" | {{flagicon|BEL}} [[Circuit de Spa-Francorchamps]]
+|
+| {{flagicon|NOR}} [[Martinius Stenshorne]]
+| {{flagicon|PAR}} [[Joshua Dürksen]]
+| {{flagicon|GBR}} [[Invicta Racing]]
+| rowspan="2" |[[2026 Spa-Francorchamps Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|GBR}} [[Invicta Racing]]
+|-
+! rowspan="2" | 9
+!SR
+| rowspan="2" | {{flagicon|HUN}} [[Hungaroring]]
+|
+| {{flagicon|POL}} [[Roman Bilinski]]{{efn|[[Roman Bilinski]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Gabriele Minì]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|ITA}} [[Gabriele Minì]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+| rowspan="2" | [[2026 Budapest Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|IND}} [[Kush Maini]]
+|nowrap| {{flagicon|NOR}} [[Martinius Stenshorne]]{{efn|[[Martinius Stenshorne]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Kush Maini]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|MEX}} [[Noel León]]
+| {{flagicon|ESP}} [[Campos Racing]]
+|-
+! rowspan="2" | 10
+!SR
+| rowspan="2" | {{flagicon|ITA}} [[Monza Circuit]]
+|
+| {{flagicon|PAR}} [[Joshua Dürksen]]
+| {{flagicon|PAR}} [[Joshua Dürksen]]
+| {{flagicon|GBR}} [[Invicta Racing]]
+| rowspan="2" | [[2026 Monza Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|PAR}} [[Joshua Dürksen]]
+| {{flagicon|GBR}} [[Invicta Racing]]
+|-
+! rowspan="2" | 11
+!SR
+| rowspan="2" | {{flagicon|ESP}} [[Madring]]
+|
+| {{flagicon|GBR}} [[Cian Shields]]{{efn|[[Cian Shields]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Ritomo Miyata]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|JPN}} [[Ritomo Miyata]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| rowspan="2" | [[2026 Madrid Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|SWE}} [[Dino Beganovic]]
+| {{flagicon|IRL}} [[Alex Dunne]]
+| {{flagicon|SWE}} [[Dino Beganovic]]
+| {{flagicon|FRA}} [[DAMS|DAMS Lucas Oil]]
+|-
+! rowspan="3" | 12
+!SR
+| rowspan="3" | {{flagicon|AZE}} [[Baku City Circuit]]
+|
+| {{flagicon|BRA}} [[Rafael Câmara]]{{efn|[[Rafael Câmara]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Alex Dunne]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|SWE}} [[Dino Beganovic]]
+| {{flagicon|FRA}} [[DAMS|DAMS Lucas Oil]]
+| rowspan="3" |[[2026 Baku Formula 2 round|Report]]
+|-
+!FR1
+| {{flagicon|IRL}} [[Alex Dunne]]
+| {{flagicon|IRL}} [[Alex Dunne]]
+| {{flagicon|IRL}} [[Alex Dunne]]
+| {{flagicon|NZL}} [[Rodin Motorsport]]
+|-
+!FR2
+| nowrap | {{flagicon|NOR}} [[Martinius Stenshorne]]
+| {{flagicon|COL}} [[Sebastián Montoya]]{{efn|[[Sebastián Montoya]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Nikola Tsolov]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|BRA}} [[Rafael Câmara]]
+| {{flagicon|GBR}} [[Invicta Racing]]
+|-
+! rowspan="2" |13
+!SR
+| rowspan="2" |{{flagicon|QAT}} [[Lusail International Circuit]]
+|
+|
+|
+|
+| rowspan="2" |[[2026 Lusail Formula 2 round|Report]]
+|-
+!FR
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+|
+|
+|
+|-
+! rowspan="2" |14
+!SR
+| rowspan="2" |{{flagicon|ARE}} [[Yas Marina Circuit]]
+|
+|
+|
+|
+| rowspan="2" |[[2026 Yas Island Formula 2 round|Report]]
+|-
+!FR
+|
+|
+|
+|
+|-
+| colspan="8" style="background-color:#EAECF0;text-align:center" align="bottom" |'''Source:<ref>{{cite web|title=FIA Formula 2 Championship Results 2026|url=https://motorsportstats.com/series/fia-formula-2-championship/results/2026|work=Motorsport Stats|access-date=7 March 2026}}</ref>'''
+|}
+
+=== Scoring system ===
+Points are awarded to the top eight classified finishers in the sprint race, and to the top ten classified finishers in the feature race.{{efn|In the event of a race ending prematurely, the number of points-paying positions may be reduced, depending on how much of the race has been completed.<ref name=Regulations/>}} The pole-sitter in the feature race also receives two points, and one point is given to the driver within the top ten who set the fastest lap in both the feature and sprint races. No extra points are awarded to the pole-sitter in the sprint race as the grid for it is set by reversing the top ten qualifiers.<ref name="Regulations">{{cite web |date=24 June 2026 |title=2026 FIA Formula 2 Sporting Regulations |url=https://www.fia.com/system/files/documents/2026_fia_f2_sporting_regulations_v3_24-06-2026.pdf |access-date=11 October 2026 |publisher=[[Fédération Internationale de l'Automobile]]|pages=4-6}}</ref>
+
+; Sprint race points
+
+Points are awarded to the top eight classified finishers. A bonus points is awarded to the driver who set the fastest lap within the top ten finishers.<ref name="Regulations" />
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#ffffbf;" | '''1st''' 
+| style="background:#dfdfdf;" | '''2nd''' 
+| style="background:#ffdf9f;" | '''3rd''' 
+| style="background:#dfffdf;" | '''4th''' 
+| style="background:#dfffdf;" | '''5th''' 
+| style="background:#dfffdf;" | '''6th''' 
+| style="background:#dfffdf;" | '''7th''' 
+| style="background:#dfffdf;" | '''8th''' 
+| '''[[Fastest lap|FL]]''' 
+|-
+!Points
+| style="background:#ffffbf;" |10
+| style="background:#dfdfdf;" |8
+| style="background:#ffdf9f;" |6
+| style="background:#dfffdf;" |5
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |3
+| style="background:#dfffdf;" |2
+| style="background:#dfffdf;" |1
+|1
+|}
+
+; Feature race points
+
+Points are awarded to the top ten classified finishers. Bonus points are awarded to the pole-sitter and to the driver who set the fastest lap within the top ten finishers.<ref name="Regulations" />
+{| class="wikitable" style="font-size:85%; text-align:center"
+!Position
+| style="background:#ffffbf;" | '''1st''' 
+| style="background:#dfdfdf;" | '''2nd''' 
+| style="background:#ffdf9f;" | '''3rd''' 
+| style="background:#dfffdf;" | '''4th''' 
+| style="background:#dfffdf;" | '''5th''' 
+| style="background:#dfffdf;" | '''6th''' 
+| style="background:#dfffdf;" | '''7th''' 
+| style="background:#dfffdf;" | '''8th''' 
+| style="background:#dfffdf;" | '''9th''' 
+| style="background:#dfffdf;" | '''10th''' 
+| '''[[Pole position|Pole]]''' 
+| '''[[Fastest lap|FL]]''' 
+|-
+!Points
+| style="background:#ffffbf;" |25
+| style="background:#dfdfdf;" |18
+| style="background:#ffdf9f;" |15
+| style="background:#dfffdf;" |12
+| style="background:#dfffdf;" |10
+| style="background:#dfffdf;" |8
+| style="background:#dfffdf;" |6
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |2
+| style="background:#dfffdf;" |1
+|2
+|1
+|}
+
+=== Drivers' Championship standings ===
+{|
+| style="vertical-align:top; text-align:center" |
+{| class="wikitable" style="font-size: 85%;"
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Driver
+! colspan="2" |[[2026 Melbourne Formula 2 round|ALB]]<br>{{flagicon|AUS}}
+! colspan="2" |[[2026 Miami Formula 2 round|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Montreal Formula 2 round|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[2026 Monte Carlo Formula 2 round|MON]]<br>{{flagicon|MCO}}
+! colspan="2" |[[2026 Barcelona Formula 2 round|CAT]]<br>{{flagicon|ESP}}
+! colspan="2" |[[2026 Spielberg Formula 2 round|RBR]]<br>{{flagicon|AUT}}
+! colspan="2" |[[2026 Silverstone Formula 2 round|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[2026 Spa-Francorchamps Formula 2 round|SPA]]<br>{{flagicon|BEL}}
+! colspan="2" |[[2026 Budapest Formula 2 round|HUN]]<br>{{flagicon|HUN}}
+! colspan="2" |[[2026 Monza Formula 2 round|MNZ]]<br>{{flagicon|ITA}}
+! colspan="2" |[[2026 Madrid Formula 2 round|MAD]]<br>{{flagicon|ESP}}
+! colspan="3" |[[2026 Baku Formula 2 round|BAK]]<br>{{flagicon|AZE}}
+! colspan="2" |[[2026 Lusail Formula 2 round|LUS]]<br>{{flagicon|QAT}}
+! colspan="2" |[[2026 Yas Island Formula 2 round|YAS]]<br>{{flagicon|ARE}}
+! rowspan="2" |Points
+|-
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR1
+!FR2
+!SR
+!FR
+!SR
+!FR
+|-
+! 1
+| align="left" |{{flagicon|BRA}} [[Rafael Câmara]]
+| style="background:#CFCFFF;" | 11
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 10
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 8
+| style="background:#EFCFFF;" | Ret<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#DFFFDF;" | 6
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 9<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 10
+| style="background:#DFFFDF;" | 5<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#DFFFDF;" | 6
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 4
+| style="background:#FFFFBF;" | 1
+|
+|
+|
+|
+! 207
+|-
+! 2
+| align="left" |{{flagicon|BUL}} [[Nikola Tsolov]]
+| style="background:#CFCFFF;" | 17
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 10<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 8
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 7
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#DFFFDF;" | 5
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+|
+|
+|
+|
+! 200
+|-
+! 3
+| align="left" |{{flagicon|IRL}} [[Alex Dunne]]
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 9
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 8
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 7
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#FFDF9F;" | 3
+|
+|
+|
+|
+! 189
+|-
+! 4
+| align="left" |{{flagicon|ITA}} [[Gabriele Minì]]
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 7
+| style="background:#FFFFBF;" | 1
+| style="background:#DFDFDF;" | 2
+| style="background:#FFDF9F;" | 3
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 11
+| style="background:#DFDFDF;" | 2
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 5
+| style="background:#DFDFDF;" | 2
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 10
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 9
+|
+|
+|
+|
+! 163
+|-
+! 5
+| align="left" |{{flagicon|SWE}} [[Dino Beganovic]]
+| style="background:#CFCFFF;" | 20
+| style="background:#EFCFFF;" | Ret<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#DFFFDF;" | 8
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 6<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#CFCFFF;" | 12
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 10
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#FFFFBF;" | 1
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 7
+|
+|
+|
+|
+! 137
+|-
+! 6
+| align="left" |{{flagicon|MEX}} [[Noel León]]
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 9<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 4
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 10
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 10
+| style="background:#DFFFDF;" | 7<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 7<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#EFCFFF;" | Ret
+| style="background-color:#000000;color:white" | DSQ
+| style="background:#CFCFFF;" | 9
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 20{{dagger}}
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 8
+|
+|
+|
+|
+! 133
+|-
+! 7
+| align="left" |{{flagicon|NOR}} [[Martinius Stenshorne]]
+| style="background:#CFCFFF;" | 10<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 6
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 20
+| style="background:#FFFFFF;" | DNS
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 21
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 4
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 4<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+|
+|
+|
+|
+! 107
+|-
+! 8
+| align="left" |{{flagicon|PAR}} [[Joshua Dürksen]]
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 9
+| style="background:#FFFFBF;" | 1
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 8
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFFFBF;" | 1
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 4
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+|
+|
+|
+|
+! 90
+|-
+! 9
+| align="left" |{{flagicon|IND}} [[Kush Maini]]
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 16
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 4
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 5
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 17
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 12
+|
+|
+|
+|
+! 90
+|-
+! 10
+| align="left" |{{flagicon|NLD}} [[Laurens van Hoepen]]
+| style="background:#DFFFDF;" | 7
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 4
+| style="background:#EFCFFF;" | Ret<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 19
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 12
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 12
+| style="background:#DFDFDF;" | 2
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+|
+|
+|
+|
+! 90
+|-
+! 11
+| align="left" nowrap="" |{{flagicon|THA}} [[Tasanapol Inthraphuvasak]]
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 6
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 15
+| WD
+| WD
+| style="background:#CFCFFF;" | NC
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 9
+| style="background:#CFCFFF;" | 12
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 12
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 19
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+! 71
+|-
+! 12
+| align="left" |{{flagicon|JPN}} [[Ritomo Miyata]]
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 16{{dagger}}
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 19{{dagger}}
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+! 70
+|-
+! 13
+| align="left" nowrap="" |{{Flagicon|MEX}} [[Rafael Villagómez]]
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 11
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 15
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 8
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+! 42
+|-
+! 14
+| align="left" |{{flagicon|GBR}} [[John Bennett (racing driver)|John Bennett]]
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 7<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFFFBF;" | 1
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 10
+| style="background:#DFFFDF;" | 10
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 4
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+! 38
+|-
+! 15
+| align="left" |{{flagicon|DEU}} [[Oliver Goethe]]
+| style="background:#CFCFFF;" | 18
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 10
+| style="background:#CFCFFF;" | 15{{dagger}}
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 18
+| style="background:#DFFFDF;" | 8
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 18
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 12
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 11
+|
+|
+|
+|
+! 37
+|-
+! 16
+| align="left" |{{flagicon|POL}} [[Roman Bilinski]]
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 14
+| style="background:#FFFFFF;" | DNS
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 13
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 21
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 7
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 10
+|
+|
+|
+|
+! 36
+|-
+! 17
+| align="left" |{{flagicon|COL}} [[Sebastián Montoya]]
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 17{{dagger}}
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 10
+| style="background:#CFCFFF;" | 16
+| style="background:#DFDFDF;" | 2
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 9
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 7
+| style="background:#FFFFFF;" | DNS
+| style="background:#CFCFFF;" | 17
+|
+|
+|
+|
+! 30
+|-
+! 18
+| align="left" |{{flagicon|BRA}} [[Emerson Fittipaldi Jr.]]
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 15
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 5
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 19
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 20
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 16
+|
+|
+|
+|
+! 28
+|-
+! 19
+| align="left" |{{flagicon|USA}} [[Colton Herta]]
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 19
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 15
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 15
+| style="background:#EFCFFF;" | Ret
+| WD
+| WD
+| style="background:#CFCFFF;" | 9
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 15
+|
+|
+|
+|
+! 26
+|-
+! 20
+| align="left" |{{flagicon|ESP}} [[Mari Boya]]
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 6
+|
+|
+|
+|
+! 21
+|-
+! 21
+| align="left" |{{flagicon|ARG}} [[Nico Varrone]]
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 6<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | NC
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 15
+|
+|
+|
+|
+|
+|
+|
+! 15
+|-
+! 22
+| align="left" nowrap="" |{{flagicon|GBR}} [[Cian Shields]]
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 18
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 22
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 19
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 12
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+|
+|
+|
+|
+! 10
+|-
+! 23
+| align="left" nowrap="" |{{flagicon|JPN}} [[Hiyu Yamakoshi]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 14
+|
+|
+|
+|
+! 2
+|-
+! 24
+| align="left" nowrap="" |{{flagicon|USA}} [[Ugo Ugochukwu]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| <span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+|
+|
+! 2
+|-
+! —
+| align="left" nowrap="" |{{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! —
+| align="left" nowrap="" |{{flagicon|ITA}} [[Nicola Lacorte]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! —
+| align="left" nowrap="" |{{flagicon|GBR}} [[Nico Pino]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Driver
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR1
+!FR2
+!SR
+!FR
+!SR
+!FR
+! rowspan="2" |Points
+|-
+! colspan="2" |[[2026 Melbourne Formula 2 round|ALB]]<br>{{flagicon|AUS}}
+! colspan="2" |[[2026 Miami Formula 2 round|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Montreal Formula 2 round|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[2026 Monte Carlo Formula 2 round|MON]]<br>{{flagicon|MCO}}
+! colspan="2" |[[2026 Barcelona Formula 2 round|CAT]]<br>{{flagicon|ESP}}
+! colspan="2" |[[2026 Spielberg Formula 2 round|RBR]]<br>{{flagicon|AUT}}
+! colspan="2" |[[2026 Silverstone Formula 2 round|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[2026 Spa-Francorchamps Formula 2 round|SPA]]<br>{{flagicon|BEL}}
+! colspan="2" |[[2026 Budapest Formula 2 round|HUN]]<br>{{flagicon|HUN}}
+! colspan="2" |[[2026 Monza Formula 2 round|MNZ]]<br>{{flagicon|ITA}}
+! colspan="2" |[[2026 Madrid Formula 2 round|MAD]]<br>{{flagicon|ESP}}
+! colspan="3" |[[2026 Baku Formula 2 round|BAK]]<br>{{flagicon|AZE}}
+! colspan="2" |[[2026 Lusail Formula 2 round|LUS]]<br>{{flagicon|QAT}}
+! colspan="2" |[[2026 Yas Island Formula 2 round|YAS]]<br>{{flagicon|ARE}}
+|-
+| colspan="32" align="bottom" style="background-color:#EAECF0;text-align:center" |'''Sources:<ref>{{cite web|title=Driver Standings for the FIA Formula 2 2026 Championship|url=https://www.fiaformula2.com/Standings/Driver|work=FIA Formula 2 Championship|access-date=6 March 2026}}</ref>'''
+|}
+| style="vertical-align:top;" |{{F1 driver results legend 9}}
+{{dagger}} – Driver did not finish the race, but was classified as he completed more than 90% of the race distance.
+|}
+
+=== Teams' Championship standings ===
+{|
+| style="vertical-align:top; text-align:center" |
+{| class="wikitable" style="font-size: 85%;"
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Team
+! colspan="2" |[[2026 Melbourne Formula 2 round|ALB]]<br>{{flagicon|AUS}}
+! colspan="2" |[[2026 Miami Formula 2 round|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Montreal Formula 2 round|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[2026 Monte Carlo Formula 2 round|MON]]<br>{{flagicon|MCO}}
+! colspan="2" |[[2026 Barcelona Formula 2 round|CAT]]<br>{{flagicon|ESP}}
+! colspan="2" |[[2026 Spielberg Formula 2 round|RBR]]<br>{{flagicon|AUT}}
+! colspan="2" |[[2026 Silverstone Formula 2 round|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[2026 Spa-Francorchamps Formula 2 round|SPA]]<br>{{flagicon|BEL}}
+! colspan="2" |[[2026 Budapest Formula 2 round|HUN]]<br>{{flagicon|HUN}}
+! colspan="2" |[[2026 Monza Formula 2 round|MNZ]]<br>{{flagicon|ITA}}
+! colspan="2" |[[2026 Madrid Formula 2 round|MAD]]<br>{{flagicon|ESP}}
+! colspan="3" |[[2026 Baku Formula 2 round|BAK]]<br>{{flagicon|AZE}}
+! colspan="2" |[[2026 Lusail Formula 2 round|LUS]]<br>{{flagicon|QAT}}
+! colspan="2" |[[2026 Yas Island Formula 2 round|YAS]]<br>{{flagicon|ARE}}
+! rowspan="2" |Points
+|-
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR1
+!FR2
+!SR
+!FR
+!SR
+!FR
+|-
+! rowspan="2" | 1
+| rowspan="2" align="left" |{{flagicon|ESP}} [[Campos Racing]]
+| style="background:#DFDFDF;" | 2
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 4
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 10
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 8
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 9
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 5
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+|
+|
+|
+|
+! rowspan="2" | 333
+|-
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 9<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 10<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 10
+| style="background:#DFFFDF;" | 7<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 7<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#EFCFFF;" | Ret
+| style="background-color:#000000;color:white" | DSQ
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 7
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 20{{dagger}}
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 8
+|
+|
+|
+|
+|-
+! rowspan="2" | 2
+| rowspan="2" align="left" |{{flagicon|GBR}} [[Invicta Racing]]
+| style="background:#FFFFBF;" | 1
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 5
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 6
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 9<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 5<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#FFFFBF;" | 1
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 4
+| style="background:#FFFFBF;" | 1
+|
+|
+|
+|
+! rowspan="2" | 297
+|-
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 10
+| style="background:#DFFFDF;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 8
+| style="background:#EFCFFF;" | Ret<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 10
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 8
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+|
+|
+|
+|
+|-
+! rowspan="2" | 3
+| rowspan="2" align="left" |{{flagicon|NZL}} [[Rodin Motorsport]]
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 6
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 8
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 4
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 5
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#FFDF9F;" | 3
+|
+|
+|
+|
+! rowspan="2" | 296
+|-
+| style="background:#CFCFFF;" | 10<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 6
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 20
+| style="background:#FFFFFF;" | DNS
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 21
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 4
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 4<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+|
+|
+|
+|
+|-
+! rowspan="2" | 4
+| rowspan="2" align="left" |{{flagicon|NLD}} [[MP Motorsport]]
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 7
+| style="background:#FFFFBF;" | 1
+| style="background:#DFDFDF;" | 2
+| style="background:#FFDF9F;" | 3
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 11
+| style="background:#DFDFDF;" | 2
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 5
+| style="background:#DFDFDF;" | 2
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 9
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 14
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 9
+|
+|
+|
+|
+! rowspan="2" | 200
+|-
+| style="background:#CFCFFF;" | 18
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 10
+| style="background:#CFCFFF;" | 15{{dagger}}
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 18
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 10
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 12
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 11
+|
+|
+|
+|
+|-
+! rowspan="2" | 5
+| rowspan="2" align="left" |{{flagicon|FRA}} [[DAMS Lucas Oil]]
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 8
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 13
+| style="background:#DFDFDF;" | 2
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 6<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 8
+| style="background:#FFDF9F;" | 3
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 10
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#FFFFBF;" | 1
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 7
+|
+|
+|
+|
+! rowspan="2" | 173
+|-
+| style="background:#CFCFFF;" | 20
+| style="background:#EFCFFF;" | Ret<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 14
+| style="background:#FFFFFF;" | DNS
+| style="background:#DFFFDF;" | 8
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 21
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 7
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 10
+|
+|
+|
+|
+|-
+! rowspan="2"| 6
+| rowspan="2" align="left" |{{flagicon|FRA}} [[ART Grand Prix]]
+| style="background:#DFFFDF;" | 4
+| style="background:#DFFFDF;" | 6
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 4
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFFFDF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 12
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 5
+| style="background:#DFDFDF;" | 2<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P F</sup></span>
+| style="background:#CFCFFF;" | 19
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 8
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 12
+|
+|
+|
+|
+! rowspan="2" | 161
+|-
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 16
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 15
+| WD
+| WD
+| style="background:#CFCFFF;" | NC
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 9
+| style="background:#CFCFFF;" | 12
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 17
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+|-
+! rowspan="2" | 7
+| rowspan="2" align="left" |{{flagicon|ITA}} [[Trident Motorsport|Trident]]
+| style="background:#DFFFDF;" | 7
+| style="background:#FFDF9F;" | 3<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 4
+| style="background:#EFCFFF;" | Ret<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 10
+| style="background:#CFCFFF;" | 15
+| style="background:#FFDF9F;" | 3
+| style="background:#DFFFDF;" | 4
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 4
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 12
+| style="background:#DFDFDF;" | 2
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 5
+|
+|
+|
+|
+! rowspan="2" | 128
+|-
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 14
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 19
+| style="background:#DFFFDF;" | 7<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 17
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 10
+| style="background:#DFFFDF;" | 10
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 12
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 10
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+|-
+! rowspan="2" | 8
+| rowspan="2" align="left" |{{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 6
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 5
+| style="background:#FFFFBF;" | 1<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 9
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 15
+|
+|
+|
+|
+! rowspan="2" | 96
+|-
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 16{{dagger}}
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 18
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 15
+| style="background:#EFCFFF;" | Ret
+| WD
+| WD
+| style="background:#CFCFFF;" | 19{{dagger}}
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+|-
+! rowspan="2" | 9
+| rowspan="2" align="left" nowrap|{{flagicon|NLD}} [[Van Amersfoort Racing]]
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 6<span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>F</sup></span>
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 11
+| style="background:#FFDF9F;" | 3
+| style="background:#CFCFFF;" | 16
+| style="background:#FFDF9F;" | 3
+| style="background:#DFDFDF;" | 2
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 6
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 10
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 14
+|
+| <span style="margin:0 0.1em 0 0.1em;font-size:110%;font-weight:bold;white-space:nowrap;"><sup>P</sup></span>
+|
+|
+! rowspan="2" | 61
+|-
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 17
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 12
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | NC
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 15
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 19
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 9
+| style="background:#EFCFFF;" | Ret
+|
+|
+|
+|
+|-
+! rowspan="2" | 10
+| rowspan="2" align="left" |{{flagicon|ITA}} [[Prema Racing]]
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 16
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 15
+| style="background:#DFFFDF;" | 4
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 10
+| style="background:#CFCFFF;" | 16
+| style="background:#DFDFDF;" | 2
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 9
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 13
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 11
+| style="background:#DFFFDF;" | 7
+| style="background:#EFCFFF;" | Ret
+| style="background:#DFFFDF;" | 6
+|
+|
+|
+|
+! rowspan="2" | 51
+|-
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 13
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 9
+| style="background:#CFCFFF;" | 17{{dagger}}
+| style="background:#DFFFDF;" | 8
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 21
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 11
+| style="background:#CFCFFF;" | 11
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 13
+| style="background:#EFCFFF;" | Ret
+| style="background:#FFFFFF;" | DNS
+| style="background:#CFCFFF;" | 17
+|
+|
+|
+|
+|-
+! rowspan="2" | 11
+| rowspan="2" align="left" |{{flagicon|ARE}} [[AIX Racing]]
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 15
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 12
+| style="background:#DFFFDF;" | 5
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 17
+| style="background:#DFFFDF;" | 7
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 14
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 16
+| style="background:#DFDFDF;" | 2
+| style="background:#DFFFDF;" | 5
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 12
+| style="background:#CFCFFF;" | 16
+|
+|
+|
+|
+! rowspan="2" | 38
+|-
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 19
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 22
+| style="background:#CFCFFF;" | 20
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 19
+| style="background:#CFCFFF;" | 20
+| style="background:#EFCFFF;" | Ret
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 18
+| style="background:#CFCFFF;" | 20
+| style="background:#CFCFFF;" | 16
+| style="background:#CFCFFF;" | 17
+| style="background:#CFCFFF;" | 18
+| style="background:#EFCFFF;" | Ret
+| style="background:#CFCFFF;" | 18
+|
+|
+|
+|
+|-
+! rowspan="2" |{{Tooltip|Pos.|Position}}
+! rowspan="2" |Team
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR
+!SR
+!FR1
+!FR2
+!SR
+!FR
+!SR
+!FR
+! rowspan="2" |Points
+|-
+! colspan="2" |[[2026 Melbourne Formula 2 round|ALB]]<br>{{flagicon|AUS}}
+! colspan="2" |[[2026 Miami Formula 2 round|MIA]]<br>{{flagicon|USA}}
+! colspan="2" |[[2026 Montreal Formula 2 round|MTL]]<br>{{flagicon|CAN}}
+! colspan="2" |[[2026 Monte Carlo Formula 2 round|MON]]<br>{{flagicon|MCO}}
+! colspan="2" |[[2026 Barcelona Formula 2 round|CAT]]<br>{{flagicon|ESP}}
+! colspan="2" |[[2026 Spielberg Formula 2 round|RBR]]<br>{{flagicon|AUT}}
+! colspan="2" |[[2026 Silverstone Formula 2 round|SIL]]<br>{{flagicon|GBR}}
+! colspan="2" |[[2026 Spa-Francorchamps Formula 2 round|SPA]]<br>{{flagicon|BEL}}
+! colspan="2" |[[2026 Budapest Formula 2 round|HUN]]<br>{{flagicon|HUN}}
+! colspan="2" |[[2026 Monza Formula 2 round|MNZ]]<br>{{flagicon|ITA}}
+! colspan="2" |[[2026 Madrid Formula 2 round|MAD]]<br>{{flagicon|ESP}}
+! colspan="3" |[[2026 Baku Formula 2 round|BAK]]<br>{{flagicon|AZE}}
+! colspan="2" |[[2026 Lusail Formula 2 round|LUS]]<br>{{flagicon|QAT}}
+! colspan="2" |[[2026 Yas Island Formula 2 round|YAS]]<br>{{flagicon|ARE}}
+|-
+| colspan="32" align="bottom" style="background-color:#EAECF0;text-align:center" |'''Sources:<ref>{{cite web|title=Team Standings for the FIA Formula 2 2026 Championship|url=https://www.fiaformula2.com/Standings/Team?seasonId=183|work=FIA Formula 2 Championship|access-date=6 March 2026}}</ref>'''
+|}
+| style="vertical-align:top;" |{{F1 driver results legend 9}}
+{{dagger}} – Driver did not finish the race, but was classified as he completed more than 90% of the race distance.
+|}
+
+The standings are sorted by best result; the rows are not related to the drivers. In case of a tie on points, the best positions achieved determined the outcome.
+
+== Notes == 
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [http://www.fiaformula2.com/ FIA Formula 2 Championship official website]
+{{Formula Two years}}
+{{List of FIA Formula 2 rounds}}
+[[Category:FIA Formula 2 Championship seasons]]
+[[Category:2026 in formula racing|Formula 2 Championship]]
+[[Category:Current motorsport seasons|Formula 2 Championship]]

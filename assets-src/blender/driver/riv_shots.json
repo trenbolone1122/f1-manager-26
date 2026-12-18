@@ -1,0 +1,56 @@
+[
+  {
+    "t": 0.5,
+    "cam": "chase",
+    "name": "s1_rival_side",
+    "js": "(() => { const d = window.__drive, v = d.view; d.freeze = true; const p = v.player; const rivals = v.cars.filter(c => !c.isPlayer).sort((a, b) => Math.hypot(a.x - p.x, a.z - p.z) - Math.hypot(b.x - p.x, b.z - p.z)); const riv = rivals[0]; const rivBack = rivals[1] || rivals[0]; const savePose = (c) => ({ x: c.w.x, y: c.w.y, z: c.w.z, h: c.w.h, vx: c.w.vx, vy: c.w.vy, vz: c.w.vz }); const restorePose = (c, s) => { Object.assign(c.w, s); }; const orig = { riv: savePose(riv), back: savePose(rivBack) }; const localToWorld = (car, arr) => { car.car.group.updateMatrixWorld(true); const m = car.car.group.matrixWorld.elements; const x = arr[0], y = arr[1], z = arr[2]; return [m[0]*x + m[4]*y + m[8]*z + m[12], m[1]*x + m[5]*y + m[9]*z + m[13], m[2]*x + m[6]*y + m[10]*z + m[14]]; }; const countVisTris = (root) => { let tris = 0, draws = 0; if (!root) return { tris, draws }; root.traverse(o => { if (!o.isMesh) return; let cur = o, vis = true; while (cur) { if (!cur.visible) { vis = false; break; } cur = cur.parent; } if (!vis) return; draws++; const g = o.geometry; if (g) tris += Math.floor((g.index ? g.index.count : g.attributes.position.count) / 3); }); return { tris, draws }; }; const countAll = (rt) => { let tris = 0, draws = 0; if (!rt) return { tris, draws }; rt.traverse(o => { if (!o.isMesh) return; draws++; const g = o.geometry; if (g) tris += Math.floor((g.index ? g.index.count : g.attributes.position.count) / 3); }); return { tris, draws }; }; const pDrv = p.car.group.getObjectByName('drive-driver'); const r0 = riv.car.group.getObjectByName('rival-driver-lod0'), r1 = riv.car.group.getObjectByName('rival-driver-lod1'), r2 = riv.car.group.getObjectByName('rival-driver-lod2'); const bodyMats = new Set(), helmMaps = new Set(); for (const c of rivals) { const b = c.car.group.getObjectByName('DriverExt_Body'); if (b && b.material) bodyMats.add(b.material.uuid); const h = c.car.group.getObjectByName('DriverExt_Helmet'); if (h && h.material && h.material.map) helmMaps.add(h.material.map.uuid); } const diag = { playerChase: countVisTris(pDrv), rivalName: riv.car.driver && riv.car.driver.code, rivalTeam: riv.car.team && riv.car.team.id, rivalLod0: countAll(r0), rivalLod1: countAll(r1), rivalLod2: countAll(r2), uniqueBodyMats: bodyMats.size, uniqueHelmMaps: helmMaps.size }; console.log('[drive rival-diag] ' + JSON.stringify(diag)); window.__rivCtx = { riv, rivBack, orig, restorePose, localToWorld, countVisTris, pDrv }; v.setFreeCam({ frame: 'world', pos: localToWorld(riv, [1.55, 0.90, 0.36]), look: localToWorld(riv, [0, 0.62, 0.36]), fov: 32 }); })()"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "s2_rival_top",
+    "js": "(() => { const v = window.__drive.view, { riv, localToWorld } = window.__rivCtx; v.setFreeCam({ frame: 'world', pos: localToWorld(riv, [0.0, 2.35, 0.36]), look: localToWorld(riv, [0.0, 0.58, 0.40]), fov: 36 }); })()"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "s3_rival_front34",
+    "js": "(() => { const v = window.__drive.view, { riv, localToWorld } = window.__rivCtx; v.setFreeCam({ frame: 'world', pos: localToWorld(riv, [1.18, 0.98, 1.42]), look: localToWorld(riv, [0.0, 0.63, 0.36]), fov: 32 }); })()"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "s4_player_cockpit_alongside",
+    "js": "(() => { const v = window.__drive.view, p = v.player, { riv, localToWorld, countVisTris, pDrv } = window.__rivCtx; v.setFreeCam(null); const wp = localToWorld(p, [2.45, 0, 3.05]); riv.w.x = wp[0]; riv.w.y = p.w.y; riv.w.z = wp[2]; riv.w.h = p.w.h; riv.w.vx = 0; riv.w.vy = 0; riv.w.vz = 0; v.setCamera('cockpit'); console.log('[drive rival-diag] cockpitPlayer=' + JSON.stringify(countVisTris(pDrv))); })()"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "s7_mirror_zoom",
+    "js": "(() => { const v = window.__drive.view, p = v.player, { riv, rivBack, orig, restorePose, localToWorld } = window.__rivCtx; restorePose(riv, orig.riv); const wp = localToWorld(p, [1.55, 0, -4.60]); rivBack.w.x = wp[0]; rivBack.w.y = p.w.y; rivBack.w.z = wp[2]; rivBack.w.h = p.w.h; rivBack.w.vx = 0; rivBack.w.vy = 0; rivBack.w.vz = 0; v.setCamera('cockpit'); const mL = p.car.group.getObjectByName('MirrorGlass_L'); let mPos = [0.56, 0.65, 0.66]; if (mL && mL.geometry) { mL.geometry.computeBoundingBox(); const bb = mL.geometry.boundingBox; mPos = [(bb.min.x+bb.max.x)/2, (bb.min.y+bb.max.y)/2, (bb.min.z+bb.max.z)/2]; } v.setFreeCam({ frame: 'car', view: 'cockpit', helmet: false, pos: [mPos[0] - 0.16, mPos[1] + 0.03, mPos[2] - 0.34], look: mPos, fov: 22 }); })()"
+  },
+  {
+    "t": 0,
+    "cam": "tcam",
+    "name": "s5_player_tcam",
+    "js": "(() => { const v = window.__drive.view, { rivBack, orig, restorePose, countVisTris, pDrv } = window.__rivCtx; restorePose(rivBack, orig.back); v.setFreeCam(null); v.setCamera('tcam'); console.log('[drive rival-diag] tcamPlayer=' + JSON.stringify(countVisTris(pDrv))); })()"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "s6_player_chase",
+    "js": "(() => { const v = window.__drive.view, { countVisTris, pDrv } = window.__rivCtx; v.setFreeCam(null); v.setCamera('chase'); console.log('[drive rival-diag] chasePlayer=' + JSON.stringify(countVisTris(pDrv))); })()"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "s8_player_chase_close",
+    "js": "(() => { const v = window.__drive.view; v.setCamera('chase'); v.setFreeCam({ frame: 'car', view: 'chase', pos: [1.18, 0.98, 1.42], look: [0.0, 0.63, 0.36], fov: 32 }); })()"
+  },
+  {
+    "t": 0,
+    "cam": "chase",
+    "name": "s9_rival_lod1_mid",
+    "js": "(() => { const v = window.__drive.view, { riv, localToWorld } = window.__rivCtx; const origLod0 = v.perf && v.perf.settings && v.perf.settings.carLod ? v.perf.settings.carLod.lod0 : null; if (origLod0 != null) { v.perf.settings.carLod.lod0 = 0.2; v.setQuality(v.tier); } v.setFreeCam({ frame: 'world', pos: localToWorld(riv, [1.25, 0.98, 1.42]), look: localToWorld(riv, [0.0, 0.65, 0.28]), fov: 32 }); setTimeout(() => { console.log('[drive rival-diag] rivLodInMidShot=' + riv.lod); }, 200); })()"
+  }
+]

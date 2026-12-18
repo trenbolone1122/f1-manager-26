@@ -1,0 +1,370 @@
+{
+ "indeed": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "dpworld": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "okx": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "allwyn": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "pumamcl": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "ceva": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "ibm": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "chivas": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "sponsorunited": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "cashapp": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "tagheuer": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "mobil1": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "coreweave": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "duracell": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "bat": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "revolut": "ERR `exec` concurrency limit reached for tool \"search_web\" (16 calls in flight). Retry with fewer parallel calls to this tool.",
+ "aramco": [
+  {
+   "t": "Aramco extends successful partnership with Aston Martin Formula One® Team to become official title partner",
+   "u": "https://www.aramco.com/en/news-media/news/2023/aramco-extends-successful-partnership-with-aston-martin-formula-one",
+   "s": "Aramco extends successful partnership with Aston Martin Formula One® Team to become official title partner | Aramco ... # Aramco extends successful partnership with Aston Martin Formula One® Team to become official title partner News|December 14, 2023 TechnologyPartnerships - From January 1, 2024, the team will be known as the Aston Martin Aramco Formula One® Team - New five-ye"
+  },
+  {
+   "t": "Aston Martin reveal new team name after big five-year extension announced",
+   "u": "https://www.planetf1.com/news/aston-martin-reveal-new-team-name-after-big-five-year-extension-announced",
+   "s": "**Fernando Alonso and Lance Stroll will race for the Aston Martin Aramco Formula 1 Team in the F1 2024 season after the team announced a five-year extension with the Saudi Arabian oil company.** ... The Silverstone-based outfit’s ties have been strengthened with Aramco, which will be Aston Martin’s sole title sponsor from the start of next year, after the signing of a new long-"
+  },
+  {
+   "t": "Aramco becomes Aston Martin's sole F1 title sponsor",
+   "u": "https://www.straitstimes.com/sport/formula-one/aramco-becomes-aston-martins-sole-f1-title-sponsor",
+   "s": "Aramco becomes Aston Martin's sole F1 title sponsor | The Straits Times # Aramco becomes Aston Martin's sole F1 title sponsor ... Published Dec 14, 2023, 10:07 PM Updated Nov 11, 2024, 11:11 AM LONDON - Saudi Arabian energy giant Aramco has signed a new five-year agreement to become exclusive title sponsor of the Aston Martin Formula One team from next season, both parties anno"
+  },
+  {
+   "t": "F1: Aston Martin Secures Multi-Year Partnership as Aramco ... - autoX",
+   "u": "https://www.autox.com/motorsport-news/f1-aston-martin-secures-multi-year-partnership-as-aramco-becomes-exclusive-title-sponsor-115565/",
+   "s": "F1: Aston Martin Secures Multi-Year Partnership as Aramco Becomes Exclusive Title Sponsor | autoX - Fernando Alonso to Take Aston Martin’s Call of Duty Dreadnought to the Dakar Rally 2027 ... # F1: Aston Martin Secures Multi-Year Partnership as Aramco Becomes Exclusive Title Sponsor Aston Martin F1 Team and Aramco have further bolstered their collaboration by extending their pa"
+  }
+ ],
+ "adidas": [
+  {
+   "t": "Mercedes-AMG PETRONAS' $30mm/year Adidas ...",
+   "u": "https://www.johnwallstreet.com/p/mercedes-amg-petronas-30mm-year-adidas-partnership-shows-winning-not-everything",
+   "s": "Mercedes-AMG PETRONAS' $30mm/year Adidas Partnership Shows Winning Not Everything - Mercedes-AMG PETRONAS' $30mm/year Adidas Partnership Shows Winning Not Everything # Mercedes-AMG PETRONAS' $30mm/year Adidas Partnership Shows Winning Not Everything ... JohnWallStreet Jan 23, 2025 ... But the recently announced Adidas, Mercedes-AMG PETRONAS tie-up is the latest in a series of m"
+  },
+  {
+   "t": "Mercedes' 2026 F1 Sponsors | 29 Partners Led by PETRONAS",
+   "u": "https://f1salaries.com/sponsors/mercedes/",
+   "s": "|#|Sponsor▴ ▾|Annual Value▴ ▾|Tier▴ ▾|Industry▴ ▾| |--|--|--|--|--| |1|PETRONASTitle Partner|$80m|Title Partner|Oil and gas| |2|MicrosoftPrincipal Partner|$60m|Principal Partner|Software and cloud| |3|AdidasTeam Partner|$30m|Team Partner|Sportswear| |4|INEOSPrincipal Partner|$26.5m|Principal Partner|Chemicals| |5|SnapdragonTeam Partner|$12m|Team Partner|Processors| |6|CrowdStri"
+  },
+  {
+   "t": "Archive | JohnWallStreet",
+   "u": "https://www.johnwallstreet.com/archive?p=6154&page=14",
+   "s": "Archive | JohnWallStreet ... ### Mercedes-AMG PETRONAS' $30mm/year Adidas Partnership Shows Winning Not Everything sports. media. finance. JohnWallStreet Jan 21, 2025 7 min read"
+  },
+  {
+   "t": "Audi F1 Sponsors 2026 | Revolut Title Deal at $75m",
+   "u": "https://f1salaries.com/sponsors/audi/",
+   "s": "Audi F1 Sponsors 2026 | Revolut Title Deal at $75m # Audi F1 Sponsors |#|Sponsor▴ ▾|Annual Value▴ ▾|Tier▴ ▾|Industry▴ ▾| |--|--|--|--|--| |1|RevolutTitle Partner|$75m|Title Partner|Digital banking| |2|BpPrincipal Partner|$20m|Principal Partner|Energy| |3|Visit QatarPrincipal Partner|$12m|Principal Partner|Tourism| |4|NexoOfficial Partner|$7m|Official Partner|Digital assets| |5|"
+  }
+ ],
+ "visitqatar": [
+  {
+   "t": "Visit Qatar Announces Principal Partnership with the Future ...",
+   "u": "https://www.qatartourism.com/en/news-and-media/press-releases/visit-qatar-announces-principal-partnership-with-the-future-audi",
+   "s": "Visit Qatar Announces Principal Partnership with the Future Audi F1 Team Ahead of Its 2026 Formula 1 Entry | Qatar Tourism - - Qatar Tourism Awards Winners 2025 - Awards Winners 2026 # Visit Qatar Announces Principal Partnership with the Future Audi F1 Team Ahead of Its 2026 Formula 1 Entry ... Visit Qatar announced that it will become a principal partner of the future Audi F1 "
+  },
+  {
+   "t": "Visit Qatar welcomed by the future Audi F1 Team as a new ...",
+   "u": "https://www.audi.com/en/press-releases/visit-qatar-welcomed-by-the-future-audi-f1-team-as-a-new-principal-partner-16923",
+   "s": "Visit Qatar welcomed by the future Audi F1 Team as a new principal partner | audi.com ... - Formula 1® - Visit Qatar welcomed by the future Audi F1 Team as a new principal partner ... # Visit Qatar welcomed by the future Audi F1 Team as a new principal partner Media release 11/29/2025 ... - Visit Qatar to become a principal partner, showcasing its hospitality and destinations t"
+  },
+  {
+   "t": "Audi announce new major partner ahead of debut F1 season",
+   "u": "https://racingnews365.com/audi-announce-new-major-partner-ahead-of-debut-f1-season",
+   "s": "Audi announce new major partner ahead of debut F1 season | RacingNews365 ... # Audi announce new major partner ahead of debut F1 season ... Audi has confirmed it has signed a deal with Visit Qatar for the 2026 F1 campaign. Visit Qatar will become a principal partner of the Audi F1 squad for its maiden season in the sport, when it takes over the Sauber-run team currently operati"
+  },
+  {
+   "t": "Visit Qatar welcomed by the future Audi F1 Team as a new principal partner",
+   "u": "https://www.audi.com/en/media-releases/visit-qatar-welcomed-by-the-future-audi-f1-team-as-a-new-principal-partner-16923",
+   "s": "Visit Qatar welcomed by the future Audi F1 Team as a new principal partner | audi.com ... - Formula 1® - Visit Qatar welcomed by the future Audi F1 Team as a new principal partner ... # Visit Qatar welcomed by the future Audi F1 Team as a new principal partner Media release 11/29/2025 ... - Visit Qatar to become a principal partner, showcasing its hospitality and destinations t"
+  }
+ ],
+ "tommy": [
+  {
+   "t": "TOMMY HILFIGER JOINS CADILLAC FORMULA 1® TEAM AS OFFICIAL APPAREL...",
+   "u": "https://www.cadillacf1team.com/news/tommy-hilfiger-joins-cadillac-formula-1-r-team-as-official-apparel-partner",
+   "s": "TOMMY HILFIGER JOINS CADILLAC FORMULA 1® TEAM AS OFFICIAL APPAREL PARTNER ... # Cadillac Formula 1® Team 3 Jun2025 # TOMMY HILFIGER JOINS CADILLAC FORMULA 1® TEAM AS OFFICIAL APPAREL PARTNER **NEW YORK – JUNE 3, 2025** – Tommy Hilfiger, which is part of PVH Corp. [NYSE: PVH], and Cadillac Formula 1® Team announce a multi-year partnership with Tommy Hilfiger as the team’s offici"
+  },
+  {
+   "t": "Tommy x Cadillac F1® Team Partnership | Classic American Cool ...",
+   "u": "https://usa.tommy.com/en/tommy-stories/cadillac-f1-team-partnership",
+   "s": "# TOMMY HILFIGER x CADILLAC FORMULA 1 ® TEAM ... We're proud to serve as the official apparel partner and lifestyle sponsor of the Cadillac Formula 1^®^ Team, the sport's first new addition in nearly a decade."
+  },
+  {
+   "t": "Tommy Hilfiger Joins Cadillac Formula 1 Team as Official Apparel Partner",
+   "u": "https://wwd.com/business-news/business-features/tommy-hilfiger-adillac-formula-1-team-official-apparel-partner-1237888139",
+   "s": "Tommy Hilfiger and Cadillac Formula 1 Team have forged a multiyear partnership setting the fashion brand up as the team's official apparel partner. ... The partnership includes team kits featuring the brand's signature design and iconology, with the Tommy Hilfiger logo displayed on the car, driver suits and helmets."
+  },
+  {
+   "t": "Cadillac F1 Team Secures Tommy Hilfiger Sponsorship for 2026 Bid",
+   "u": "https://www.thedrive.com/news/cadillac-f1-team-secures-tommy-hilfiger-sponsorship-for-2026-bid",
+   "s": "Cadillac F1 Team Secures Tommy Hilfiger Sponsorship for 2026 Bid ... # Cadillac F1 Team Secures Tommy Hilfiger Sponsorship for 2026 Bid ## The Drive 🤝 your inbox. Every weekday After nearly a decade of continuously sponsoring Mercedes-AMG Petronas, fashion juggernaut Tommy Hilfiger has confirmed that it will back Cadillac’s Formula 1 effort in 2026 (and beyond) as the team’s o"
+  }
+ ],
+ "jimbeam": [
+  {
+   "t": "News - Cadillac Formula 1® Team",
+   "u": "https://www.cadillacf1team.com/news/jim-beam-and-the-cadillac-formula-1-r-team-announce-global-partnership",
+   "s": "# Cadillac Formula 1® Team 17 Sept2025 # JIM BEAM AND THE CADILLAC FORMULA 1® TEAM ANNOUNCE GLOBAL PARTNERSHIP, FUELING A VISION TO REACH NEW AUDIENCES **Clermont, Kentucky & Fishers, Indiana: September 17, 2025** - Jim Beam® , the world’s No. 1 bourbon, and the Cadillac Formula 1® Team, are proud to announce a multi-year global partnership that brings together two of the - mos"
+  },
+  {
+   "t": "Cadillac F1 team partners with Jim Beam in multi-year ...",
+   "u": "https://apnews.com/article/f1-cadillac-jim-beam-american-partners-b2fd7f1482df9099320c5e761aa5862a",
+   "s": "Cadillac F1 team partners with Jim Beam in multi-year spirits deal | AP News ... # Cadillac F1 team announces multi-year partnership with Jim Beam ## Cadillac F1 team announces multi-year partnership with Jim Beam 1 of 2 | ... 2 of 2 | ... Updated 12:14 PM UTC, September 17, 2025 The new Cadillac F1 team on Wednesday announced a multi-year partnership with Jim Beam that makes t"
+  },
+  {
+   "t": "Jim Beam joins Cadillac F1 in multi-year 2026 partnership ...",
+   "u": "https://www.motorsport.com/f1/news/jim-beam-joins-cadillac-f1-in-multi-year-2026-partnership-deal/10760267/",
+   "s": "Jim Beam joins Cadillac F1 in multi-year 2026 partnership deal as sponsorship values reported - DAILY GRAND PRIX GAME - F1 Schedule 2026 ... # Jim Beam joins Cadillac F1 in multi-year 2026 partnership deal as sponsorship values reported ## Jim Beam has signed a multi-year deal as the official spirits partner of the Cadillac Formula 1 team, aligning two American heritage brands "
+  },
+  {
+   "t": "Jim Beam Just Joined Forces With Formula 1's Newest Team",
+   "u": "https://www.thestate.com/living/article312234358.html",
+   "s": "In 2026, that story will roar into the future as Jim Beam announces a multi-year global partnership with the Cadillac Formula 1 Team-two icons of American heritage uniting on the world's fastest stage."
+  }
+ ],
+ "hugo": [
+  {
+   "t": "HUGO BOSS Group: HUGO PARTNERS WITH VISA CASH APP RB FORMULA ...",
+   "u": "https://group.hugoboss.com/en/newsroom/news/news-detail/hugo-partners-with-visa-cash-app-rb-formula-onetm-team-bringing-its-authentic-style-to-motorsports-fans",
+   "s": "HUGO BOSS Group: HUGO PARTNERS WITH VISA CASH APP RB FORMULA ONE™ TEAM, BRINGING ITS AUTHENTIC STYLE TO MOTORSPORTS FANS HUGO PARTNERS WITH VISA CASH APP RB FORMULA ONE™ TEAM, BRINGING ITS AUTHENTIC STYLE TO MOTORSPORTS FANS ... METZINGEN, FEBRUARY 09, 2024 HUGO takes a bold step into the world of sports and is thrilled to announce a new partnership with the Visa Cash App RB (V"
+  },
+  {
+   "t": "HUGO Partners With Visa Cash App RB F1 Team",
+   "u": "https://www.visacashapprb.com/int-en/hugo-partners-with-visa-cash-app-rb-f1-team",
+   "s": "HUGO Partners With Visa Cash App RB F1 Team ... HUGO Partners With Visa Cash App RB F1 TeamVisa Cash App RB Formula One™ Team is thrilled to announce a new partnership with HUGO, starting from this season 4 min read • Published on 09/04/2024 • 8:45 AM UTC+0 This collaboration positions HUGO as the Official Apparel Partner of the team, an unparalleled opportunity for the brand t"
+  },
+  {
+   "t": "Hugo Visa Cash App Red Bull Formula One Team ...",
+   "u": "https://wwd.com/menswear-news/mens-fashion/hugo-visa-cash-app-red-bull-formula-one-team-1236171407/",
+   "s": "Hugo Visa Cash App Red Bull Formula One Team Partnership: Details ... # Hugo Is the Official Apparel Partner of the Visa Cash App Red Bull Formula One Team ... February 9, 2024, 10:48am ... The German fashion company’s youngest brand, Hugo, is embarking on a partnership with the Visa Cash App Red Bull Formula One team. Hugo will be the team’s official apparel partner. ... ### G"
+  },
+  {
+   "t": "Partnership With HUGO Eyewear | Visa Cash App RB",
+   "u": "https://www.visacashapprb.com/int-en/partnership-with-hugo-eyewear",
+   "s": "Partnership With HUGO Eyewear | Visa Cash App RB © Visa Cash App RB Formula One Team Partnership With HUGO EyewearVisa Cash App RB Formula One™ Team, is thrilled to announce its partnership with HUGO Eyewear, designed and manufactured by Safilo Group S.p.A, starting this season 4 min read • Published on 09/09/2024 • 12:53 PM UTC+0 ... Leveraging the global appeal of F1TM and de"
+  }
+ ],
+ "kraken": [
+  {
+   "t": "Atlassian Williams F1 Team and Kraken Renew Long-Term Fan-First Partnership",
+   "u": "https://www.businesswire.com/news/home/20260127331046/en/Atlassian-Williams-F1-Team-and-Kraken-Renew-Long-Term-Fan-First-Partnership",
+   "s": "Atlassian Williams F1 Team and Kraken Renew Long-Term Fan-First Partnership # Atlassian Williams F1 Team and Kraken Renew Long-Term Fan-First Partnership CHEYENNE, Wyo.--(BUSINESS WIRE)--Atlassian Williams F1 Team and Kraken are pleased to announce that they have renewed their long-term partnership, in a mark of the brands’ continued commitment to extraordinary fan experiences "
+  },
+  {
+   "t": "Williams renews Kraken partnership ahead of 2026 season",
+   "u": "https://sector.world/2026/01/4812/",
+   "s": "Williams renews Kraken partnership ahead of 2026 season | Sector ... # Williams renews Kraken partnership ahead of 2026 season Kraken will continue with a fan-focused collaboration built around digital collectibles, Web3 engagement and global fan zone activations - BY Sector Staff ## 27 January 2026, ## 4:17PM GMT The Atlassian Williams F1 Team and global crypto platform Kraken"
+  },
+  {
+   "t": "Kraken Williams Sponsorship | $5m a Year Crypto Deal",
+   "u": "https://f1salaries.com/sponsors/kraken/",
+   "s": "Neither company put a number on it when the deal was renewed in January 2026. ... Announced January 27, 2026 Started ... Contract Length Long-term Status Renewed ... The January 2026 renewal moved Kraken’s branding from the rear wing to the front wing of the FW48. ... Atlassian Williams F1 Team and Kraken renew long-term fan-first partnership williamsf1.com January 27, 2026 ren"
+  },
+  {
+   "t": "Williams builds diversified sponsorship base with new deals and ...",
+   "u": "https://sportsmintmedia.com/williams-builds-diversified-sponsorship-base-with-new-deals-and-kraken-renewal/",
+   "s": "Atlassian Williams F1 Team has announced a quartet of commercial agreements that underline the team’s evolving off-track strategy, spanning technical performance, financial services, consumer lifestyle and digital fan engagement. The team has confirmed new partnerships with Sparco, Nuveen and Wilkinson Sword, alongside a long-term renewal with Kraken. ... **Kraken renews long-t"
+  }
+ ],
+ "bpcastrol": [
+  {
+   "t": "Audi and bp team up with strategic partnership for Formula 1",
+   "u": "https://www.audi.com/en/media-releases/audi-and-bp-team-up-with-strategic-partnership-for-formula-1-16103",
+   "s": "Audi and bp team up with strategic partnership for Formula 1 | audi.com ... - Formula 1® - Audi and bp team up with strategic partnership for Formula 1 ... # Audi and bp team up with strategic partnership for Formula 1 Media release 07/15/2024 Neuburg a. d. Donau/Hinwil - Exclusive sponsorship and technical partnership sees bp become the first official partner of the future Aud"
+  },
+  {
+   "t": "Castrol to power the Audi Revolut F1® Team through new era",
+   "u": "https://www.castrol.com/en/global/corporate/about-castrol/newsroom/castrol-to-power-the-audi-revolut-f1-team-through-the-new-era.html",
+   "s": "Castrol to power the Audi Revolut F1® Team | Home 1. Castrol to power the Audi Revolut F1® Team # Castrol to power the Audi Revolut F1® Team through new era ## Castrol to power the Audi Revolut F1® Team through the new era of Formula 1® in the 2026 season **London, 2 March 2026** - Castrol is co-engineering with Audi Revolut F1® Team to turbocharge engine performance and reliab"
+  },
+  {
+   "t": "Audi, BP and Castrol team up with strategic partnership for ...",
+   "u": "https://www.castrol.com/en/global/corporate/about-castrol/newsroom/audi-bp-castrol-bp-team-up.html",
+   "s": "Audi, BP and Castrol team up with strategic partnership for Formula 1 | Home 1. Audi, BP and Castrol team up with strategic partnership for Formula 1 # Audi, BP and Castrol team up with strategic partnership for Formula 1 ## Audi, BP and Castrol team up with strategic partnership for Formula 1 **Neuburg a. d. Donau/Hinwil** **July 15, 2024** - Exclusive sponsorship and technica"
+  },
+  {
+   "t": "Audi announces first official partner ahead of F1 arrival - RacingNews365",
+   "u": "https://racingnews365.com/audi-announces-first-official-partner-ahead-of-f1-arrival",
+   "s": "Audi announces first official partner ahead of F1 arrival | RacingNews365 ... # Audi announces first official partner ahead of F1 arrival Audi has signed a strategic and technical partnership with a leading fuel supplier ahead of its 2026 F1 arrival. 15 July 2024 Audi has announced a strategic and technical partnership with bp, who will be the German team's fuel supplier for it"
+  }
+ ],
+ "microsoft": [
+  {
+   "t": "www.isportconnect.com · mercedes-f1-inks-a-us60m-a-yearMercedes F1 inks a US$60m-a-year Microsoft partnership ",
+   "u": "https://www.isportconnect.com/mercedes-f1-inks-a-us60m-a-year-microsoft-partnership-to-drive-innovation-and-ai/",
+   "s": "Mercedes F1 inks a US$60m-a-year Microsoft partnership to drive innovation and AI - iSportConnect ... # Mercedes F1 inks a US$60m-a-year Microsoft partnership to drive innovation and AI January 22, 2026 Mercedes-AMG PETRONAS F1 Team and Microsoft Corp. have announced a multi-year partnership that puts Microsoft’s technologies at the heart of race team operations."
+  },
+  {
+   "t": "Mercedes secures major new Microsoft F1 deal",
+   "u": "https://www.the-race.com/formula-1/microsoft-mercedes-f1-deal/",
+   "s": "# Mercedes secures major new Microsoft F1 deal #### Matt Beer 22 Jan 2026 — 1 min read The Mercedes Formula 1 team has announced a major new sponsorship deal with technology giant Microsoft ahead of the launch of its 2026 car. According to a Sky News report, the deal could be worth up to $60million per season."
+  },
+  {
+   "t": "Mercedes F1 unveil 'US$60m-a-year' Microsoft deal to ...",
+   "u": "https://www.blackbookmotorsport.com/news/mercedes-f1-microsoft-ai-tech-sponsorship-january-2026/",
+   "s": "Mercedes F1 unveil 'US$60m-a-year' Microsoft deal to boost AI capabilities - BlackBook Motorsport # Mercedes F1 unveil ‘US$60m-a-year’ Microsoft deal to boost AI capabilities Reported annual value would make partnership one of the biggest individual team sponsorships in the sport. - January 22, 2026 - Cian Brittle Mercedes **The Mercedes Formula One team have agreed a multi-yea"
+  },
+  {
+   "t": "Mercedes logs onto new F1 era with new trillion-dollar company ...",
+   "u": "https://racingnews365.com/mercedes-logs-onto-f1-new-era-with-new-trillion-dollar-company",
+   "s": "Mercedes logs onto new F1 era with new trillion-dollar company partnership | RacingNews365 ... # Mercedes logs onto new F1 era with new trillion-dollar company partnership ... Jake Nichol 22 January 9:15AM ... Mercedes has announced a brand-new F1 partnership with technical behemoth Microsoft ahead of the 2026 season. ... Explaining the deal, Mercedes said that it was \"partneri"
+  }
+ ],
+ "espn": [
+  {
+   "t": "What's in a name? In F1, it's all about the money - ESPN",
+   "u": "https://www.espn.com/racing/story/_/id/39465138/name-f1-all-money",
+   "s": "What's in a name? In F1, it's all about the money - ESPN ... # What's in a name? In F1, it's all about the money - Nate SaundersFeb 5, 2024, 02:45 PM ET ... ESPN Formula One is gearing up for a new season with two \"new\" teams on the grid, at least in name: Stake F1 and Visa Cash App RB. Only, these are two existing teams under a whole new guise. ... The latter is the new identi"
+  },
+  {
+   "t": "Racing Bulls Sponsors 2026 | Visa and Cash App at $32.5m",
+   "u": "https://f1salaries.com/sponsors/racing-bulls/",
+   "s": "Racing Bulls Sponsors 2026 | Visa and Cash App at $32.5m # Racing Bulls F1 Sponsors Racing Bulls Visa Cash App Racing Bulls ... ## Who Sponsors Racing Bulls in F1? Two payment brands share the team name, which is why the cars run as **Visa Cash App Racing Bulls**. ... ## Who Are Racing Bulls' Biggest F1 Sponsors? The Visa and Cash App naming deal is by far the biggest here. ESP"
+  },
+  {
+   "t": "Cash App Racing Bulls Deal | $20m+ Title Sponsorship",
+   "u": "https://f1salaries.com/sponsors/cashapp/",
+   "s": "Cash App Racing Bulls Deal | $20m+ Title Sponsorship # CashApp Racing Bulls F1 Sponsor ... ## How Much Does Cash App Pay Racing Bulls? Cash App pays Racing Bulls more than $20m a year. Sports Business Journal put its spend above that level in 2024, and we’ve carried the figure into 2026 because nothing newer has come out. ESPN valued the whole Visa and Cash App naming package a"
+  },
+  {
+   "t": "AlphaTauri renamed Visa Cash App RB for new F1 season - ESPN",
+   "u": "https://www.espn.com/f1/story/_/id/39375932/alphatauri-renamed-visa-cash-app-rb-new-f1-season",
+   "s": "AlphaTauri renamed Visa Cash App RB for new F1 season - ESPN ... # AlphaTauri renamed Visa Cash App RB for new F1 season - Nate SaundersJan 24, 2024, 07:00 AM ET ... Red Bull's junior Formula One team, formerly known as Toro Rosso and then AlphaTauri, has been renamed Visa Cash App RB ahead of the 2024 season, the team announced on Wednesday. Red Bull hopes the new deal will he"
+  }
+ ],
+ "claro": [
+  {
+   "t": "CADILLAC FORMULA 1® TEAM WELCOMES TELCEL, INFINITUM, AND CLARO BRANDS",
+   "u": "https://www.cadillacf1team.com/news/cadillac-formula-1-r-team-welcomes-telcel-infinitum-and-claro-brands",
+   "s": "CADILLAC FORMULA 1® TEAM WELCOMES TELCEL, INFINITUM, AND CLARO BRANDS # Cadillac Formula 1® Team 30 Jan2026 # CADILLAC FORMULA 1® TEAM WELCOMES TELCEL, INFINITUM, AND CLARO BRANDS **January 30, 2026** — **Indianapolis, Indiana, Charlotte, North Carolina and Silverstone, UK** — The Cadillac Formula 1^®^ Team is pleased to announce a partnership with América Móvil and its brands "
+  },
+  {
+   "t": "Cadillac land major Sergio Perez sponsor - RacingNews365",
+   "u": "https://racingnews365.com/cadillac-land-major-sergio-perez-sponsor",
+   "s": "Cadillac F1 Team # Cadillac land major Sergio Perez sponsor Cadillac signing Sergio Perez has resulted in the new F1 team landing a major backer of the Mexican driver. ... Perez has been heavily supported throughout his F1 career by a plethora of major Mexican brands, leading to América Movil opting to partner with F1's newest team. The Mexican telecommunications giant will be "
+  },
+  {
+   "t": "Claro Cadillac F1 Sponsorship | $6m Telecom Deal",
+   "u": "https://f1salaries.com/sponsors/claro/",
+   "s": "Claro Cadillac F1 Sponsorship | $6m Telecom Deal # Claro Cadillac F1 Sponsor Cadillac ... América Móvil’s Cadillac deal comes to about $6m a year on our numbers, and that one figure covers Claro, Telcel, and Infinitum together rather than $6m per logo. ... January 30, 2026 ... Claro belongs to América Móvil, the Mexico City group run by Daniel Hajj that sells mobile, broadband "
+  },
+  {
+   "t": "Partners - Cadillac Formula 1® Team",
+   "u": "https://www.cadillacf1team.com/partners",
+   "s": "Cadillac Formula 1® Team - Partners # Cadillac Formula 1® Team # Official Partners ... ## Claro ### Official Telecommunications Partner As the leading telecommunications provider in Latin America, América Móvil brings world-class connectivity and innovation to the Cadillac Formula 1 Team across a global footprint spanning more than 20 countries. The partnership extends América "
+  }
+ ],
+ "claude": [
+  {
+   "t": "Anthropic and Atlassian Williams F1 Team announce",
+   "u": "https://www.globenewswire.com/news-release/2026/02/02/3230247/0/en/anthropic-and-atlassian-williams-f1-team-announce-multi-year-partnership-naming-claude-the-team-s-official-thinking-partner.html",
+   "s": "Anthropic and Atlassian Williams F1 Team announce # Anthropic and Atlassian Williams F1 Team announce multi-year partnership, naming Claude the team’s ‘Official Thinking Partner’ ... Anthropic and Atlassian Williams F1 Team today announce a multi-year partnership, making Claude the team’s Official Thinking Partner. Claude will be integrated across the entire Williams organisati"
+  },
+  {
+   "t": "m1DCavcyDM0RvhLCXuXnDQ==",
+   "u": "https://www.globenewswire.com/atomfeed/organization/m1DCavcyDM0RvhLCXuXnDQ==",
+   "s": "https://www.globenewswire.com/news-release/2026/02/02/3230247/0/en/anthropic-and-atlassian-williams-f1-team-announce-multi-year-partnership-naming-claude-the-team-s-official-thinking-partner.html Anthropic and Atlassian Williams F1 Team announce multi-year partnership, naming Claude the team’s ‘Official Thinking Partner’ 2026-02-02T13:12:11Z"
+  },
+  {
+   "t": "Anthropic's Claude Is Williams F1's 'Thinking Partner' as AI Brands Race Into Sports",
+   "u": "https://www.adweek.com/brand-marketing/anthropics-claude-is-williams-f1s-thinking-partner-as-ai-brands-race-into-sports/",
+   "s": "Anthropic's Claude Is Williams F1's 'Thinking Partner' as AI Brands Race Into Sports ... # Anthropic's Claude Is Williams F1's 'Thinking Partner' as AI Brands Race Into Sports ## With its first sports sponsorship, Anthropic is investing more in brand marketing to compete with its rivals Anthropic has cemented a multi-year partnership with the Atlassian Williams Formula 1 team, "
+  },
+  {
+   "t": "Atlassian Williams gears up for new F1 season in partnership with Claude",
+   "u": "https://www.creativereview.co.uk/atlassian-williams-anthropic-claude-partnership-mother-run-deep-ad",
+   "s": "The Atlassian Williams F1 Team is bringing AI into the heart of its operation, announcing a multi-year partnership with Anthropic that will see its Claude assistant integrated across the entire organisation as its 'Official Thinking Partner'. Rather than a surface-level sponsorship, Claude will work alongside Williams' engineers, strategists and operations teams, supporting dec"
+  }
+ ],
+ "ineos": [
+  {
+   "t": "Mercedes confirms partnership with INEOS - reveals 2020 livery",
+   "u": "https://f1i.com/news/367125-mercedes-confirms-five-year-partnership-with-ineos.html",
+   "s": "# Mercedes confirms partnership with INEOS - reveals 2020 livery ### 40 As widely expected, Mercedes has confirmed its new major partnership with UK chemical giant INEOS, a sponsorship deal that will unite the two companies for five years. The sponsorship deal between the championship-winning team and principal partner INEOS, unveiled at the Royal Automobile Club in London on M"
+  },
+  {
+   "t": "INEOS Mercedes Sponsorship | $26.5m a Year Since 2020",
+   "u": "https://f1salaries.com/sponsors/ineos/",
+   "s": "INEOS Mercedes Sponsorship | $26.5m a Year Since 2020 # INEOS Mercedes F1 Sponsor ... Principal Partner Partner Tier 2020 ... ## How Much Is INEOS' F1 Sponsorship Worth? INEOS’ Mercedes sponsorship is worth $26.5m (£20m) a year on our numbers, carried forward from an older BlackBook Motorsport benchmark because no current fee has been published. That covers the principal partne"
+  },
+  {
+   "t": "Mercedes' 2026 F1 Sponsors | 29 Partners Led by PETRONAS",
+   "u": "https://f1salaries.com/sponsors/mercedes/",
+   "s": "# Mercedes F1 Sponsors |#|Sponsor▴ ▾|Annual Value▴ ▾|Tier▴ ▾|Industry▴ ▾| |--|--|--|--|--| |1|PETRONASTitle Partner|$80m|Title Partner|Oil and gas| |2|MicrosoftPrincipal Partner|$60m|Principal Partner|Software and cloud| |3|AdidasTeam Partner|$30m|Team Partner|Sportswear| |4|INEOSPrincipal Partner|$26.5m|Principal Partner|Chemicals| |5|SnapdragonTeam Partner|$12m|Team Partner|P"
+  },
+  {
+   "t": "Mercedes F1 confirm five-year Ineos sponsorship",
+   "u": "https://www.sportspro.com/news/mercedes-f1-ineos-sponsorship/",
+   "s": "Mercedes F1 confirm five-year Ineos sponsorship - SportsPro # Mercedes F1 confirm five-year Ineos sponsorship ##### Toto Wolff says deal indicates motorsport team’s wish to continue in global series. **Formula One champions Mercedes have confirmed a five-year principal partnership with Ineos, the petrochemicals firm owned by British billionaire Sir Jim Ratcliffe’s.** It was ini"
+  }
+ ],
+ "maaden": [
+  {
+   "t": "Aston Martin Aramco elevates partnership with Maaden as ...",
+   "u": "https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-elevates-partnership-with-maaden",
+   "s": "Aston Martin Aramco elevates partnership with Maaden as the team's first Principal Partner - Aston Martin Aramco Formula One Team Aston Martin Aramco elevates partnership with Maaden as the team's first Principal Partner Announcement 17 Feb 2025 # Aston Martin Aramco elevates partnership with Maaden as the team's first Principal Partner Aston Martin Aramco Formula One Team anno"
+  },
+  {
+   "t": "The making of our elevated partnership announcement with Maaden",
+   "u": "https://www.astonmartinf1.com/api/news/announcement/the-making-of-our-elevated-partnership-announcement-with-maaden",
+   "s": "The making of our elevated partnership announcement with Maaden - Aston Martin Aramco Formula One Team The making of our elevated partnership announcement with Maaden Announcement 26 Feb 2025 # The making of our elevated partnership announcement with Maaden ... Last week, Aston Martin Aramco announced an elevated partnership with Maaden, who now assume a newly developed Princip"
+  },
+  {
+   "t": "Aston Martin elevate Maaden to first F1 principal partner",
+   "u": "https://www.blackbookmotorsport.com/news/aston-martin-f1-maaden-principal-partner-coinbase-cryptocurrency-february-2025",
+   "s": "The Aston Martin Formula One team have agreed an expanded partnership with Maaden and struck a deal with Coinbase ahead of the 2025 season. Contracts: Saudi state-owned mining and metals company Maaden becomes the team's first principal partner"
+  },
+  {
+   "t": "asiasponsorshipnews.com › maaden-steps-up-astonMaaden Steps Up Aston Martin Aramco F1 Team Partnership",
+   "u": "https://asiasponsorshipnews.com/maaden-steps-up-aston-martin-aramco-f1-team-partnership/",
+   "s": "Maaden Steps Up Aston Martin Aramco F1 Team Partnership | Asia Sponsorship News – ASN ... # Maaden Steps Up Aston Martin Aramco F1 Team Partnership February 20, 2025 Saudi Arabian mining firm Maaden has expanded its partnership with Aston Martin Aramco Formula One Team. The landmark deal establishes Maaden as a pivotal principal partner for the F1 team’s on-track excellence and"
+  }
+ ],
+ "nexo": [
+  {
+   "t": "Nexo becomes the official digital asset partner of the Audi Revolut ...",
+   "u": "https://nexo.com/blog/nexo-becomes-first-digital-asset-partner-audi-f1-team",
+   "s": "Nexo becomes the official digital asset partner of the Audi Revolut F1 Team ... # Nexo becomes the official digital asset partner of the Audi Revolut F1 Team ... Nexo has joined the Audi Revolut F1 Team in its inaugural season as the official digital asset partner. ... ### From quattro to crypto Audi and Nexo have signed a four-year strategic partnership, starting with the 2026"
+  },
+  {
+   "t": "Audi Revolut F1 Team Welcomes Nexo as Official Digital Asset Partner",
+   "u": "https://www.businesswire.com/news/home/20260116368670/en/Audi-Revolut-F1-Team-Welcomes-Nexo-as-Official-Digital-Asset-Partner",
+   "s": "Audi Revolut F1 Team Welcomes Nexo as Official Digital Asset Partner # Audi Revolut F1 Team Welcomes Nexo as Official Digital Asset Partner - Multi-year strategic partnership to redefine digital wealth on the world’s most prominent stage - The partnership unites two brands that stand for innovation and precision ... Audi Revolut F1 Team Welcomes Nexo as Official Digital Asset P"
+  },
+  {
+   "t": "Nexo joins Audi Revolut F1 Team in 4-year Formula 1 partnership",
+   "u": "https://www.coindesk.com/business/2026/01/16/nexo-becomes-audi-revolut-f1-team-sponsor-in-4-year-deal",
+   "s": "Nexo joins Audi Revolut F1 Team in 4-year Formula 1 partnership - Consensus Hong Kong 2027Consensus Miami 2027 - Market DataUnrivaled digital asset data for institutional analysis and insights.Index OfferingDiscover our index offerings with $49 billion in benchmarked assets, trusted by 100+ global partners.APIInstitutional-grade crypto data streamed live from 300+ exchanges.Res"
+  },
+  {
+   "t": "Crypto lender Nexo inks inaugural sponsorship deal for Audi's new F1 team",
+   "u": "https://www.theblock.co/news/business/2026-01-16-crypto-lender-nexo-signs-sponsorship-audi-f1-team-385999",
+   "s": "Crypto lender Nexo inks inaugural sponsorship deal for Audi's new F1 team | The Block ... # Crypto lender Nexo inks inaugural sponsorship deal for Audi's new F1 team Audi Revolut F1 Team names Nexo as its first official digital asset partner in a multi-year deal, expanding the lender's sports sponsorships ... #### Quick Take - The Audi Revolut F1 Team announced Friday that cryp"
+  }
+ ],
+ "tgr": [
+  {
+   "t": "Toyota Gazoo Racing to become title sponsors of Haas from 2026",
+   "u": "https://www.formula1.com/en/latest/article/toyota-gazoo-racing-to-become-title-sponsors-of-haas-from-2026.7cSSDjuSpWld580YQKVtvh",
+   "s": "Toyota Gazoo Racing to become title sponsors of Haas from 2026 ... # Toyota Gazoo Racing to become title sponsors of Haas from 2026 The American team will have a new identity next season, as they strengthen their relationship with Toyota Gazoo Racing. Dec 04, 2025 7:42am UTC Toyota will strengthen their relationship with the Haas F1 Team in 2026 when they become title sponsor o"
+  },
+  {
+   "t": "Haas F1 Team | TOYOTA GAZOO Racing",
+   "u": "https://haasf1team.com/partners/toyota-gazoo-racing",
+   "s": "TOYOTA GAZOO Racing | Haas F1 Team # TOYOTA GAZOO Racing In a move signifying a further strengthening of the relationship between the two brands, first announced in November 2024, Haas F1 Team was officially titled TGR Haas F1 Team for the 2026 FIA Formula 1 World Championship – with TOYOTA GAZOO Racing (TGR) – the motorsport competition and research and development division of"
+  },
+  {
+   "t": "Haas F1 Team | TOYOTA GAZOO Racing Set for Title Partnership with Haas F1 Team in 2026",
+   "u": "https://haasf1team.com/news/toyota-gazoo-racing-set-title-partnership-haas-f1-team-2026",
+   "s": "TOYOTA GAZOO Racing Set for Title Partnership with Haas F1 Team in 2026 | Haas F1 Team # TOYOTA GAZOO Racing Set for Title Partnership with Haas F1 Team in 2026 December 4, 2025 In a move signifying a further strengthening of the relationship between the two brands, Haas F1 Team will officially be titled TGR Haas F1 Team for the 2026 FIA Formula 1 World Championship – with TOYO"
+  },
+  {
+   "t": "Haas F1 Signs Toyota Gazoo Racing as Title Partner",
+   "u": "https://www.performanceracing.com/magazine/industry-news/12-04-2025/haas-f1-signs-toyota-gazoo-racing-title-partner",
+   "s": "Haas F1 Signs Toyota Gazoo Racing as Title PartnerPerformance Racing Industry ... December 4, 2025 ## Haas F1 Signs Toyota Gazoo Racing as Title Partner ... **Haas F1**, the American Formula 1 team with operations based in Kannapolis, North Carolina, has expanded its partnership with Toyota Gazoo Racing (TGR) to make the motorsports arm of the Japanese automaker the team's titl"
+  }
+ ]
+}

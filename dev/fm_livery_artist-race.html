@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>F1 Manager 26: race view with changed liveries (dev)</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0d12; color: #e8eaee; font: 12px/1.35 system-ui, sans-serif; overflow: hidden; }
+  #stage { position: fixed; inset: 0; }
+  #bar { position: fixed; left: 8px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px; max-width: calc(100% - 16px); z-index: 3; }
+  #bar button { background: rgba(14, 17, 24, .82); color: #e8eaee; border: 1px solid rgba(255, 255, 255, .16); border-radius: 6px; padding: 6px 9px; font: inherit; cursor: pointer; }
+  #bar button.on { background: #e8eaee; color: #0b0d12; }
+  #info { position: fixed; right: 8px; top: 8px; white-space: pre; background: rgba(14, 17, 24, .7); padding: 6px 8px; border-radius: 6px; z-index: 3; pointer-events: none; }
+  .hide #bar, .hide #info { display: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="bar"></div>
+<div id="info"></div>
+<script type="module" src="./fm_livery_artist-race.js"></script>
+</body>
+</html>

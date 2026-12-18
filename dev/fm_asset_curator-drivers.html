@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Driver photo contact sheet. Owner: fm_asset_curator. Open at http://localhost:8801/dev/fm_asset_curator-drivers.html?new=1 (new=1 hides the first 19 portraits; ids=a,b,c shows only those ids). -->
+<html lang="en"><head><meta charset="utf-8"><title>Driver photos</title>
+<style>
+  body { margin: 0; padding: 14px; background: #14141b; color: #e8e8ee; font: 12px/1.3 system-ui, sans-serif; }
+  h1 { font-size: 15px; margin: 0 0 10px; font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }
+  .cell { background: #1d1d27; border-radius: 8px; padding: 8px; display: grid; grid-template-columns: 112px 1fr; gap: 8px; align-items: start; }
+  .cell > img { width: 112px; height: 140px; border-radius: 4px; display: block; }
+  .av { border-radius: 50%; overflow: hidden; display: inline-block; background: #20202b; box-shadow: 0 0 0 2px #e10600; margin: 2px 6px 4px 2px; vertical-align: middle; }
+  .av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
+  b { display: block; font-size: 12px; } small { color: #9a9aa8; display: block; font-size: 10px; }
+  .bad { outline: 2px solid #ff4d4d; }
+</style></head><body>
+<h1 id="t"></h1><div class="grid" id="g"></div>
+<script type="module">
+import { DRIVER_PHOTO } from '../js/data/assets.js';
+import { DRIVERS } from '../js/data/season.js';
+import { JUNIORS } from '../js/data/world.js';
+const q = new URLSearchParams(location.search);
+const OLD = new Set('albon alonso antonelli bearman bortoleto bottas colapinto hadjar hamilton hulkenberg lawson leclerc lindblad norris piastri russell sainz stroll verstappen'.split(' '));
+const who = new Map(); for (const d of JUNIORS) who.set(d.id, d); for (const d of DRIVERS) who.set(d.id, d);
+const pick = q.get('ids') ? new Set(q.get('ids').split(',')) : null;
+const ids = Object.keys(DRIVER_PHOTO).filter((id) => (pick ? pick.has(id) : q.get('new') !== '1' || !OLD.has(id)));
+const g = document.getElementById('g'); const failed = []; const unknown = []; let loaded = 0;
+const waits = [];
+for (const id of ids) {
+  const d = who.get(id); if (!d) unknown.push(id);
+  const name = d ? (d.name || [d.first, d.last].filter(Boolean).join(' ')) : id;
+  const src = '.' + DRIVER_PHOTO[id];
+  const cell = document.createElement('div'); cell.className = 'cell';
+  const im = new Image(); im.alt = name;
+  waits.push(new Promise((res) => { im.onload = () => { loaded++; if (im.naturalWidth !== 480 || im.naturalHeight !== 600) { failed.push(id + ' size'); cell.classList.add('bad'); } res(); }; im.onerror = () => { failed.push(id); cell.classList.add('bad'); res(); }; }));
+  im.src = src;
+  const side = document.createElement('div');
+  for (const s of [72, 36]) { const a = document.createElement('span'); a.className = 'av'; a.style.width = a.style.height = s + 'px'; const i2 = new Image(); i2.src = src; i2.alt = ''; a.append(i2); side.append(a); }
+  const b = document.createElement('b'); b.textContent = name; const sm = document.createElement('small'); sm.textContent = id + (d && d.rating && d.rating.overall ? ', rated ' + d.rating.overall : '');
+  side.append(b, sm); cell.append(im, side); g.append(cell);
+}
+await Promise.all(waits);
+document.getElementById('t').textContent = `Driver photos: ${ids.length} shown, ${loaded} loaded, ${failed.length} failed, ${unknown.length} unknown ids`;
+window.__sheet = { done: true, n: ids.length, loaded, failed, unknown, height: document.documentElement.scrollHeight };
+</script></body></html>

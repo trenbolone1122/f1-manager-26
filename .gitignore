@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+/out/
+
+# raw generated source meshes (large); the processed game assets live in assets/
+assets-src/generated/
+
+__pycache__/
+*.pyc
+
+# local save server state
+server/access.log
+server/data.db*
+
+# Rebuilt locally from the four source parts
+/assets-src/pit-service/mechanic.glb

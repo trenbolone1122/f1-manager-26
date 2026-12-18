@@ -1,0 +1,13 @@
+import { BRANDS, TEAM_DEALS } from '../js/data/sponsors.js';
+import { SPONSOR_LOGO } from '../js/data/assets.js';
+import fs from 'node:fs';
+const seed = fs.readFileSync(new URL('../docs/brand-seed.md', import.meta.url), 'utf8');
+const seedIds = new Set(seed.split('\n').filter(l => l && !l.startsWith('#') && /^[a-z0-9 ]+$/.test(l.trim())).flatMap(l => l.trim().split(/\s+/)));
+const have = new Set(Object.keys(SPONSOR_LOGO));
+const ids = BRANDS.map(b => b.id);
+const inDeals = new Set(Object.values(TEAM_DEALS).flat().map(d => d.brand));
+console.log('total', ids.length);
+console.log('NEW (not in seed, not in SPONSOR_LOGO):', ids.filter(i => !seedIds.has(i) && !have.has(i)).join(' '));
+console.log('NEW and on a team in 2026:', ids.filter(i => !seedIds.has(i) && !have.has(i) && inDeals.has(i)).join(' '));
+console.log('seed ids not used:', [...seedIds].filter(i => !ids.includes(i)).join(' '));
+console.log('team-deal brands without existing logo:', [...inDeals].filter(i => !have.has(i)).join(' '));

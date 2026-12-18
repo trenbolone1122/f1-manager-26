@@ -1,0 +1,17 @@
+[
+  {
+    "name": "01_lineup_full",
+    "js": "window.__dev.mode('lineup'); window.__dev.sun(35, 34); window.__dev.cam([0, 13.0, 74], [0, 10.5, 0], 42, 'world')",
+    "wait": 400
+  },
+  {
+    "name": "02_lineup_spruce_oak_ground",
+    "js": "window.__dev.mode('lineup'); window.__dev.sun(42, 32); window.__dev.cam([-8, 3.8, 22.0], [-14, 6.2, 2.0], 48, 'world')",
+    "wait": 400
+  },
+  {
+    "name": "03_lineup_grass_bushes",
+    "js": "window.__dev.mode('lineup'); window.__dev.sun(165, 24); window.__dev.cam([2.0, 2.0, 15.5], [1.5, 0.9, 7.6], 46, 'world')",
+    "wait": 400
+  }
+]

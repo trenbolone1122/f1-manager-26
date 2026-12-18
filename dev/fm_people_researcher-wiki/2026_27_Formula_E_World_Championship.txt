@@ -1,0 +1,406 @@
+{{Short description|Motorsport racing series}}
+<noinclude>{{Requested move notice|1=2027 Formula E World Championship|2=Talk:2026–27 Formula E World Championship#Requested move 19 November 2026}}
+</noinclude>{{Use dmy dates|date=August 2026}}
+{{Motorsport season
+| series = Formula E
+| title = [[Formula E|FIA Formula E World Championship]]
+| year = 2026–27
+| previous = 2025–26
+| next = 2027–28
+| link = Formula E World Championship
+| footer = 
+}}
+
+The '''2026–27 ABB FIA Formula E World Championship''' will be the thirteenth season of the FIA [[Formula E]] championship, a motor racing championship for [[Electric vehicles|electrically powered vehicles]] recognised by motorsport's governing body, the [[Fédération Internationale de l'Automobile]] (FIA), as the highest class of competition for electric [[Open-wheel cars|open-wheel racing cars]]. It will begin in January 2027 and end in July 2027.
+
+The 2026–27 season will see a major overhaul in its technical ruleset as the [[Formula E Gen3|Formula E Gen3 Evo]] package will be replaced by the [[Formula E Gen4]] car.<ref>{{Cite web |date=2023-12-06 |title=WMSC gathers in Baku for final meeting of a landmark year |url=https://www.fia.com/news/wmsc-gathers-baku-final-meeting-landmark-year |access-date=2026-05-02 |website=[[Federation Internationale de l'Automobile]] |language=en}}</ref>
+
+== Teams and drivers ==
+All teams will use the [[Formula E Gen4]] car on [[Bridgestone]] tyres.<ref>{{Cite web |date=2026-04-21 |title=GALLERY: Formula E's new GEN4 race car from every angle |url=https://fiaformulae.com/en/news/1021047/gallery-formula-e-s-new-gen4-race-car-from-every-angle |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref>
+{| class="wikitable" style=font-size:85%;
+|+
+!Team
+!Powertrain
+!No.
+!Drivers
+!Rounds
+|-
+| rowspan="2" |{{flagicon|DEU}} [[Porsche Formula E Team]]<ref name=":4">{{Cite web |date=2026-04-20 |title=Porsche reveal new Formula E race car 975 RSE |url=https://fiaformulae.com/en/news/1021452/porsche-reveal-new-formula-e-race-car-975-rse |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref>
+| rowspan="2" |{{nowrap|[[Porsche]] 975 RSE<ref>{{Cite web |title=975 RSE: A new chapter in all-electric motorsport. |url=https://racing.porsche.com/cars/975-rse |access-date=2026-07-09 |website=[[Porsche]]}}</ref>}}
+| align="center" nowrap="" |1
+| nowrap="" | {{flagicon|GER}} [[Pascal Wehrlein]]<ref name="Porsche" />
+|TBC
+|-
+| align="center" nowrap="" |51
+| nowrap="" | {{flagicon|SUI}} [[Nico Müller]]<ref name="Porsche">{{Cite web |title=Porsche to continue with Wehrlein and Müller for GEN4 - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/news/drivers/porsche-to-continue-with-wehrlein-and-mueller-for-gen4 |access-date=2026-10-19 |website=www.fiaformulae.com |language=en}}</ref>
+| TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|USA}} [[Cupra Racing|Cupra]] [[Kiro Race Co|Kiro]]<ref>{{Cite web |last= |first= |date=2026-07-09 |title=Kiro and Cupra extend Formula E partnership into Gen4 era |url=https://racingnews365.com/kiro-and-cupra-extend-formula-e-partnership-into-gen4-era |access-date=2026-07-30 |website=RacingNews365 |language=en}}</ref>
+| rowspan="2" nowrap="" | [[Porsche]] 975 RSE
+| align="center" nowrap="" | 3
+| nowrap="" |  {{flagicon|ESP}} [[Pepe Martí]]<ref>{{Cite web |title=Kiro Race Co |url=https://kiroraceco.com/latest/cupra-kiro-extends-relationship-with-pepe-mart-for-202627-season |access-date=2026-09-02 |website=CUPRA KIRO |language=en-GB}}</ref>
+| TBC
+|-
+| align="center" nowrap="" | 33
+| nowrap="" |  {{flagicon|GBR}} [[Jake Hughes]]<ref>{{Cite web |title=Jake Hughes returns to Formula E with CUPRA KIRO - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/news/drivers/jake-hughes-returns-to-formula-e-with-cupra-kiro |access-date=2026-10-13 |website=www.fiaformulae.com |language=en}}</ref>
+| TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|DEU}} [[Opel GSE Formula E Team]]<ref name=":1">{{Cite web |date=2026-04-23 |title=Opel presents new GEN4 Formula E prototype at GEN4 Unleashed |url=https://fiaformulae.com/en/news/1059372/opel-presents-new-gen4-formula-e-prototype-at-gen4-unleashed |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref>
+| rowspan="2" nowrap="" | [[Opel]] GSE 27FE<ref>{{Cite web |title=Opels erster Formel-E-Rennwagen heißt GSE 27FE |url=https://www.electrive.net/2026/04/22/opels-erster-formel-e-rennwagen-heisst-gse-27fe/ |last=Schaal |first=Sebastian |date=2026-04-22 |access-date=2026-07-09 |website=Electrive |trans-title=Opel's first Formula E race car is called GSE 27FE |language=de}}</ref>
+| align="center" nowrap="" | 4
+| nowrap="" | {{flagicon|NZL}} [[Mitch Evans]]<ref name="EvansOpel">{{Cite web |date=2026-08-25 |title=Mitch Evans to lead Opel’s new Formula E team in Gen4 era |url=https://www.motorsport.com/formula-e/news/mitch-evans-to-lead-opels-new-formula-e-team-in-gen4-era/10849187/ |access-date=2026-08-25 |website=Motorsport.com |language=en}}</ref>
+| TBC
+|-
+| align="center" nowrap="" | 12
+| nowrap="" | {{flagicon|FRA}} [[Théo Pourchaire]]<ref name=":8">{{Cite web |date=2026-08-04 |title=Théo Pourchaire joins Formula E grid with Opel GSE Formula E Team |url=https://fiaformulae.com/en/news/1081338/ |access-date=2026-08-04 |website=The Official Home of Formula E |language=en}}</ref>
+| TBC
+|-
+| rowspan="2" nowrap="" |{{flagicon|GBR}} [[Jaguar Racing (Formula E)|Jaguar TCS Racing]]<ref>{{Cite web |date=2026-04-16 |title=Jaguar TCS Racing reveal GEN4 development car with test livery |url=https://fiaformulae.com/en/news/1020625/jaguar-tcs-racing-reveal-gen4-development-car-with-test-livery |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref>
+| rowspan="2" nowrap="" |[[Jaguar Cars|Jaguar]] I-Type 08
+| align="center" nowrap="" |5
+| nowrap="" | {{Flagicon|BEL}} [[Stoffel Vandoorne]]<ref name="Golding2026-1">{{Cite web |last=Golding |first=Nick |date=2026-11-09 |title=Stoffel Vandoorne handed Jaguar seat in Formula E career lifeline |url=https://racingnews365.com/stoffel-vandoorne-handed-jaguar-seat-in-formula-e-career-lifeline |access-date=2026-11-09 |website=RacingNews365 |language=en}}</ref>
+|TBC
+|-
+| align="center" nowrap="" |13
+| nowrap="" | {{flagicon|POR}} [[António Félix da Costa]]<ref name="DAC">{{Cite web |date=8 October 2025 |title=ANTÓNIO FÉLIX DA COSTA JOINS JAGUAR TCS RACING TO COMPLETE SEASON 12 DRIVER LINE-UP |url=https://media.jaguarracing.com/news/2025/10/antonio-felix-da-costa-joins-jaguar-tcs-racing-complete-season-12-driver-line |website=[[Jaguar TCS Racing]] |language=en}}</ref>
+|TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|GBR}} [[Envision Racing|Paysafe Envision Formula E Team]]<ref name=":3">{{Cite web |date=2026-04-16 |title=The latest on Formula E's new car and early testing |url=https://www.the-race.com/formula-e/formula-e-gen4-big-showcase-what-to-expect/ |access-date=2026-05-02 |website=The Race |language=en}}</ref><ref>{{Cite web |title=Envision Racing welcome Paysafe as new Title Partner |url=https://www.fiaformulae.com/en/news/1085319/envision-racing-welcome-paysafe-as-new-title-partner |date=2026-08-14 |access-date=2026-08-14 |website=Formula E}}</ref>
+| rowspan="2" nowrap="" | [[Jaguar cars|Jaguar]] I-Type 08
+| align="center" nowrap="" | 7
+| nowrap="" | {{flagicon|DEU}} [[Maximilian Günther]]<ref name=":12">{{Cite web |last=King |first=Bryony |date=2026-09-14 |title=Maximilian Günther signs for Paysafe Envision Formula E Team for Season 13 and beyond |url=https://envision-racing.com/maximilian-gunther-signs-for-paysafe-envision-formula-e-team-for-season-13-and-beyond/ |access-date=2026-09-14 |website=[[Envision Racing]] }}</ref>
+| TBC
+|-
+| align="center" nowrap="" | 15
+|  nowrap="" | {{flagicon|GBR}} [[Zak O'Sullivan]]<ref name=":10">{{Cite web |last=Wilde |first=Dominik |date=2026-09-15 |title=O'Sullivan signs with Envision for upcoming FE season |url=https://racer.com/2026/09/14/o-sullivan-signs-with-envision-for-upcoming-fe-season/ |access-date=2026-09-15 |website=Racer |language=en-GB}}</ref>
+| TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|GBR}} [[Lola Cars|Lola Formula E Team]]<ref name=":0" />
+| rowspan="2" nowrap="" | [[Lola Cars|Lola]] T004
+| align="center" nowrap="" | 11
+| nowrap="" | {{Flagicon|BRA}} [[Enzo Fittipaldi]]<ref name="Lola_Formula_E-1">{{Cite web |title=Enzo Fittipaldi completes Lola Formula E’s all-rookie line-up |url=https://lola-fe.com/article/enzo-fittipaldi-completes-lola-formula-es-all-rookie-line-up |access-date=2026-11-12 |website=Lola Formula E |language=en}}</ref>
+| TBC
+|-
+| align="center" nowrap="" | 35
+| nowrap="" | {{Flagicon|ISR}} [[Robert Shwartzman]]<ref name="Golding2026-2">{{Cite web |last=Golding |first=Nick |date=2026-11-11 |title=Former Ferrari F1 hopeful completes 'demanding' Lola Formula E switch |url=https://racingnews365.com/former-ferrari-f1-hopeful-completes-demanding-lola-formula-e-switch |access-date=2026-11-11 |website=RacingNews365 |language=en}}</ref>
+| TBC
+|-
+| rowspan="2" | {{flagicon|AUS}} [[Fortescue Zero Racing]]<ref name=":DS">{{Cite web |date=2026-09-18 |title=Fortescue Zero to compete in Formula E with Racing and Innovation Team |url=https://www.fiaformulae.com/en/news/teams/fortescue-zero-to-compete-in-formula-e-with-racing-and-innovation-team/ |access-date=2026-09-18 |website=FIA Formula E |language=en}}</ref>
+| rowspan="2" | [[Jaguar Cars|Jaguar]] I-Type 08
+| align="center" nowrap="" | 20
+| nowrap="" | {{flagicon|GBR}} [[Dan Ticktum]]<ref name="Website-1">{{Cite web |title=Dan Ticktum to race with Fortescue Zero Racing for 2026/27 - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/news/drivers/dan-ticktum-to-race-with-fortescue-zero-racing-for-2026-27-season |access-date=2026-10-22 |website=www.fiaformulae.com |language=en}}</ref>
+| TBC
+|-
+| align="center" nowrap="" | 30
+| nowrap="" | {{flagicon image|Flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="2" nowrap="" |{{flagicon|IND}} [[Mahindra Racing]]<ref name=":0" />
+| rowspan="2" nowrap="" |[[Mahindra Electric|M13Electro]]<ref name="SeasonEntryList"/>
+| align="center" nowrap="" |21
+| nowrap="" | {{flagicon|NLD}} [[Nyck de Vries]]<ref name=":11">{{Cite web |last=Golding |first=Nick |date=2026-09-29 |title=Mahindra makes Nyck de Vries and Edoardo Mortara decision as Formula E driver pairing confirmed |url=https://racingnews365.com/mahindra-makes-nyck-de-vries-and-edoardo-mortara-decision-as-formula-e-driver-pairing-confirmed |access-date=2026-09-29 |website=RacingNews365 |language=en}}</ref>
+|TBC
+|-
+| align="center" nowrap="" |48
+| nowrap="" | {{flagicon|SUI}} [[Edoardo Mortara]]<ref name=":11" />
+|TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|JPN}} [[Nissan Formula E Team]]<ref name=":0">{{Cite web |title=GEN4 - The Next Evolution {{!}} FIA Formula E World Championship |url=https://www.fiaformulae.com/en/formula-e-gen4-unleashed |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref>
+| rowspan="2" nowrap="" | [[Nissan]] e-4ORCE 06
+| align="center" nowrap="" | 22
+| nowrap="" | {{flagicon|BAR}} [[Zane Maloney]]<ref name=":9">{{Cite web |title=Nissan Formula E Team confirms Zane Maloney alongside Oliver Rowland for Season 13 |url=https://usa.nissannews.com/en-US/releases/nissan-formula-e-team-confirms-zane-maloney-alongside-oliver-rowland-for-season-13 |date=2026-08-26 |access-date=2026-08-26 |website=Nissan USA Newsroom}} </ref>
+| TBC
+|-
+| align="center" nowrap="" | 23
+| nowrap="" | {{flagicon|GBR}} [[Oliver Rowland]]<ref>{{Cite web |title=Rowland rejects rivals' bids to lure him from Nissan |url=https://www.the-race.com/formula-e/oliver-rowland-tempted-by-rival-formula-e-offers-but-sticks-with-nissan/ |last=Smith |first=Sam |date=2026-08-19 |access-date=2026-08-19 |website=The Race}}</ref>
+| TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|FRA}} [[Citroën Racing]]<ref>{{Cite web |date=2026-04-23 |title=Citroën Racing unveils new GEN4 car ahead of 2026/27 season |url=https://fiaformulae.com/en/news/1022310/ |access-date=2026-07-30 |website=The Official Home of Formula E |language=en}}</ref>
+| rowspan="2" nowrap="" | [[Citroën]] Racing ë-CX
+| align="center" nowrap="" | 25
+| nowrap="" | {{flagicon|FRA}} [[Jean-Éric Vergne]]<ref name=":7">{{Cite web |title=Citroën Racing prepares for the APP FIA Formula E World Championship Season 14 and confirms its driver line-up |url=https://citroen-racing.com/article/citroen-racing-prepare-la-saison-13-du-championnat-du-monde-abb-fia-formule-e-et-confirme-son-duo-de-pilotes/ |access-date=2026-07-30 |website=[[Citroen Racing]] |language=en}}</ref>
+| TBC
+|-
+| align="center" nowrap="" | 37
+| nowrap="" | {{flagicon|NZL}} [[Nick Cassidy]]<ref name=":7" />
+| TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|GBR}} [[Fusion Formula E Team]]<ref name="Fusion">{{cite web |last1=Smith |first1=Sam |title=REVEALED! Fusion Formula E joins FE grid with Porsches |url=https://fenotebook.com/2026/10/19/go-new-porsche-customer-team-joins-grid/ |website=FE Notebook |access-date=28 October 2026 |date=19 October 2026}}</ref><ref>{{Cite web |title=Fusion enters the 2027 ABB FIA Formula E World Championship - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/news/teams/fusion-enters-the-2027-abb-fia-formula-e-world-championship |access-date=2026-11-15 |website=www.fiaformulae.com |language=en}}</ref>
+| rowspan="2" nowrap="" | [[Porsche]] 975 RSE
+| align="center" nowrap="" | 26
+| nowrap="" | {{flagicon image|Flag of none.svg}} TBA
+| TBC
+|-
+| align="center" nowrap="" | 90
+| nowrap="" | {{Flag icon|TUR}} [[Ayhancan Güven]]<ref name="SeasonEntryList"/>
+| TBC
+|-
+| rowspan="2" nowrap="" | {{flagicon|USA}} [[Andretti Global|Andretti Formula E]]
+| rowspan="2" nowrap="" | [[Nissan]] e-4ORCE 06
+| align="center" nowrap="" | 27
+| nowrap="" | {{flagicon|GBR}} [[Jake Dennis]]<ref>{{Cite web |date=2026-02-26 |title=Jake Dennis and Andretti agree multi-year contract extension |url=https://fiaformulae.com/en/news/985239/jake-dennis-and-andretti-agree-multi-year-contract-extension |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref>
+| TBC
+|-
+| align="center" nowrap="" | 28
+| nowrap="" | {{flagicon|BRA}} [[Felipe Drugovich]]<ref>{{Cite web |last=Mitchell |first=Lewis |date=2026-07-02 |title=Andretti Formula E Reaffirms Felipe Drugovich for the Start of the GEN4 Era |url=https://andrettiglobal.com/news/2026/07/andretti-formula-e-reaffirms-felipe-drugovich-for-gen4-era/ |access-date=2026-07-02 |website=Andretti Global |language=en-US}}</ref>
+| TBC
+|- class="sortbottom"
+| colspan="5" style="background-color:#EAECF0;text-align:center" |'''Sources:'''<ref name="SeasonEntryList">{{cite web|url=https://d112sbqg9gqc2x.cloudfront.net/formula-e/files/results/12_Season%202027%20-%202026-27/00_R00%20Madrid%20Testing/Event%20Information/S2027_JAR_Official%20Entry%20List.pdf|title=2026 - 2027 ABB FIA FORMULA E WORLD CHAMPIONSHIP Official Season Entry List|website=[[Amazon CloudFront]]|publisher=[[Fédération Internationale de l'Automobile]]|date=16 November 2026|access-date=16 November 2026}}</ref><ref>{{Cite web |title=2027 Season Drivers' Standings - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/results-and-standings |access-date=2026-11-13 |website=www.fiaformulae.com |language=en}}</ref><ref>{{Cite web |title=Teams - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/news/drivers/whos-on-the-grid-formula-es-2026-27-driver-lineup-so-far |access-date=2026-11-13 |website=www.fiaformulae.com |language=en}}</ref><ref>{{Cite web |url=https://results.formulae.fia.com/notice-board|title=Entry Lists|access-date=2026-11-13 |website=results.formulae.fia.com}}</ref>
+|}
+
+=== Team changes ===
+[[Stellantis]] withdrew its [[DS Automobiles]] brand from Formula E after 11 seasons, ending a partnership with [[Penske Autosport]] that had lasted for the last four.<ref>{{Cite web |date=2026-03-19 |title=DS to depart Formula E at the end of 2025/26 season |url=https://fiaformulae.com/en/news/1010223/ds-to-depart-formula-e-at-the-end-of-2025-26-season |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref> [[Opel]] will enter a 12th team, [[Opel GSE Formula E Team]], joining [[Citroën]] as the two Stellantis representatives.<ref name=":1"/> Stellantis later announced in November 2026 that it would be withdrawing from Formula E at the end of this season, making this the one and only season in which Opel will participate as a factory works team.<ref>{{Cite web |date=2026-11-23 |title=Peugeot exits Le Mans, Opel and Citroen quit Formula E as Stellantis winds down racing |url=https://www.autocar.co.uk/car-news/new-cars/peugeot-exits-le-mans-opel-and-citroen-quit-formula-e-stellantis-winds-down-racing |access-date=2026-11-23 |website=Autocar |language=en}}</ref> The Penske operation was acquired by Australian mining and energy company [[Fortescue (company)|Fortescue]], who will enter as [[Fortescue Zero Racing]] using [[Jaguar Cars|Jaguar]] powertrains.<ref name=":DS" />
+
+In November 2025, [[Porsche]] stated its intent to field a second [[Porsche Formula E Team|factory team]] for Season 13 after halting its [[FIA World Endurance Championship]] programme.<ref name=":2">{{Cite web |date=2025-11-17 |title=Shock Formula E entry: Porsche creates second factory team |url=https://www.the-race.com/formula-e/shock-formula-e-entry-porsche-creates-second-factory-team/ |access-date=2026-05-01 |website=The Race |language=en}}</ref> In September 2026, the project was paralysed and turned to a new customer team, later named [[Fusion Formula E Team]].<ref name=":20">{{Cite web |date=2026-09-18 |title=Porsche changes Formula E plans: New customer team replaces second factory squad|url=https://e-formula.news/news/formula-e-news/formula-e-news-detail/porsche-u-turn-second-formula-e-factory-team-dropped-for-season-13-new-customer-team-instead-61892 |access-date=2026-09-18 |website=e-formula.news |language=en}}</ref><ref name="Fusion"/>
+
+[[Andretti Global]] ended its partnership with [[Porsche]] after four seasons and switched to [[Nissan]] powertrains for Season 13 onwards, replacing the customer slot previously used by the former [[McLaren Formula E Team|McLaren]] team.<ref>{{Cite web |date=2026-01-14 |title=Andretti switching from Porsche to Nissan in Formula E |url=https://www.the-race.com/formula-e/andretti-gen4-manufacturer-switch-porsche-nissan/ |access-date=2026-05-02 |website=The Race |language=en}}</ref>
+
+Online payments company [[Paysafe]] was announced as the title sponsor of [[Envision Racing]], renamed as Paysafe Envision Racing for Season 13.
+
+[[Lola Cars]] ended its partnership with the [[Abt Sportsline]] team after two seasons and ran its cars from a newly expanded [[Silverstone]] base.<ref>{{Cite web |date=2026-01-27 |title=Everything you need to know as Lola splits from Abt in Formula E |url=https://www.the-race.com/formula-e/lola-to-split-from-abt-formula-e/ |access-date=2026-05-02 |website=The Race |language=en}}</ref>
+
+=== Driver changes ===
+The [[Lola Cars|Lola Formula E Team]] will have an all-new lineup. [[Lucas di Grassi]], the only driver to have entered every [[Formula E]] event, announced his retirement from professional motorsport despite having a contract with the team, while [[Zane Maloney]] also departed the team after two seasons to join the [[Nissan Formula E Team]].<ref name="Di Grassi">{{Cite web |date=2026-04-30 |title=Lucas di Grassi announces retirement from Formula E |url=https://www.fiaformulae.com/en/news/1062785/lucas-di-grassi-announces-retirement-from-formula-e |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref><ref name=":9" /> At Nissan, Maloney will replace [[Norman Nato]], who parted ways the team after three seasons.<ref>{{Cite web |date=2026-08-17 |title=Norman Nato to leave Nissan |url=https://www.fiaformulae.com/en/news/1085988/www.fiaformulae.com/en/news/1085988/norman-nato-to-leave-nissan |access-date=2026-08-17 |website=The Official Home of Formula E |language=en}}</ref> Lola replaced their lineup with two rookies in [[2025 Indianapolis 500]] pole-sitter [[Robert Shwartzman]] and [[2026 Indy NXT]] runner-up [[Enzo Fittipaldi]].<ref name="Golding2026-2" /><ref name="Lola_Formula_E-1" />
+
+Despite having a contract, [[Joel Eriksson (racing driver)|Joel Eriksson]] left [[Envision Racing]], having spent just a single full-time season at the team. [[Sébastien Buemi]] also stepped down as a driver, effectively retiring from [[Formula E]] after twelve seasons and a championship title, but remained with Envision in an advisory role.<ref>{{Cite web |title=Sébastien Buemi and Joel Eriksson to leave Envision Racing |url=https://www.fiaformulae.com/en/news/1084618/s-bastien-buemi-and-joel-eriksson-to-leave-envision-racing |date=2026-08-13 |access-date=2026-08-13 |website=Formula E}}</ref><ref>{{Cite web |title=Sebastien Buemi to leave Formula E after 12 seasons |url=https://www.motorsport.com/formula-e/news/sebastien-buemi-to-leave-formula-e-after-12-seasons/10846055/ |last=Thukral |first=Rachit |date=2026-08-13 |access-date=2026-08-13 |website=[[Motorsport.com]]}}</ref> Envision signed [[Maximilian Günther]], who left [[DS Penske]] after 4 years in the [[Stellantis]] stable, and promoted its simulator driver [[Zak O'Sullivan]], who previously raced in [[2026 Super Formula Championship|Super Formula]] with [[Team Impul]], to a race seat.<ref name=":12" /><ref name=":10" />
+
+New team [[Opel GSE Formula E Team]] will field [[Mitch Evans]], who departed [[Jaguar Racing (Formula E)|Jaguar TCS Racing]] after ten seasons.<ref>{{Cite web |date=2026-04-27 |title=Mitch Evans to depart Jaguar TCS Racing |url=https://fiaformulae.com/en/news/1061990/mitch-evans-to-depart-jaguar-tcs-racing |access-date=2026-05-01 |website=The Official Home of Formula E |language=en}}</ref><ref name="EvansOpel" /> The team's lineup will be completed by [[2023 Formula 2 Championship|2023 Formula 2]] champion and [[Peugeot Sport|Peugeot]] Hypercar driver [[Théo Pourchaire]], who will make his [[Formula E]] debut after rookie tests with [[Maserati MSG Racing|Maserati]] and [[Citroën Racing|Citroën]] in past seasons.<ref name=":8" />  To replace Evans, Jaguar fielded [[2021–22 Formula E World Championship|2021–22]] champion [[Stoffel Vandoorne]], who was previously a reserve driver for the team in the [[2025–26 Formula E World Championship|2025–26]] season.<ref name="Golding2026-1" />
+
+[[Dan Ticktum]] left [[Cupra Kiro]] after five seasons to join the new [[Fortescue Zero Racing]], where he was to be joined by former DS Penske driver [[Taylor Barnard]].<ref name="Website-1" /><ref name=":13">{{Cite web |last=Hardy |first=Ed |date=12 October 2026 |title=Taylor Barnard secures Formula E future by joining Fortescue Zero |url=https://www.motorsport.com/formula-e/news/taylor-barnard-secures-formula-e-future-by-joining-fortescue-zero/10864637/ |access-date=12 October 2026 |website=[[Motorsport.com]] |language=}}</ref> However, due to a contractual disagreement between the team and Barnard, he was initially left off the season entry list.<ref name="SeasonEntryList" /> 
+
+[[Jake Hughes]] replaced Ticktum in Cupra Kiro. Hughes most recently competed as a full-time driver for [[Maserati MSG Racing]] in the [[2024–25 Formula E World Championship|2024–25 season]] and served as a reserve driver for [[Mahindra Racing|Mahindra]] in the majority of the [[2025–26 Formula E World Championship|2025–26 season]].<ref>{{Cite web |title=Jake Hughes to race for CUPRA KIRO in 2026/27 Formula E season |url=https://kiroraceco.com/latest/jake-hughes-to-race-for-cupra-kiro-in2026-27-formula-e-season |date=2026-10-12 |access-date=2026-10-12 |website=[[Kiro Race Co]]}}</ref>
+
+The new [[Fusion Formula E Team]] intends to field [[2025 Deutsche Tourenwagen Masters|2025 DTM]] champion and [[Porsche in motorsport|Porsche]] factory driver [[Ayhancan Güven]] on his Formula E debut.<ref name="SeasonEntryList"/>
+
+== Calendar ==
+The official calendar was released on 23 June 2026.<ref name=":5">{{Cite web |date=2026-06-23 |title=Formula E and FIA unveil record-breaking 21-race 2026-27 calendar for GEN4 era |url=https://www.fiaformulae.com/en/news/1074657/formula-e-and-fia-unveil-record-breaking-21-race-2026-27-calendar-for-gen4-era |access-date=2026-06-23 |website=The Official Home of Formula E |language=en}}</ref> The following ePrix are contracted to form the 2026–27 Formula E World Championship, which will be the longest season in championship history, consisting of 21 races. On 12 November 2026, the FIA announced an update to the calendar, with Jeddah moved to 16 and 17 April 2027 and Sanya brought forward by two weeks to 3 April 2027.<ref>{{Cite web |title=Formula E announce 2027 calendar update for Jeddah and Sanya - ABB FIA Formula E World Championship |url=https://www.fiaformulae.com/en/news/races/formula-e-announce-2027-calendar-update-for-jeddah-and-sanya-e-prix |access-date=2026-11-12 |website=www.fiaformulae.com |language=en}}</ref><ref>{{Cite web |last=Hardy |first=Ed |date=12 November 2026 |title=Formula E postpones Jeddah E-Prix with Mexico now the season opener |url=https://www.motorsport.com/formula-e/news/formula-e-postpones-jeddah-e-prix-with-mexico-now-the-season-opener/10874048/ |access-date=13 November 2026 |website=[[Motorsport.com]] |publisher=[[Motorsport Network]] |language=}}</ref>
+{| class="wikitable" style=font-size:85%;
+!Round
+!E-Prix
+!Country
+!Circuit
+!Date
+|-
+!1
+|[[Mexico City ePrix]]
+|{{MEX}}
+|[[Autódromo Hermanos Rodríguez]]
+|16 January 2027
+|-
+!2
+|[[Austin ePrix]]
+| rowspan="2" |{{USA}}
+|[[Circuit of the Americas]]
+|6 February 2027
+|-
+!3
+|[[Miami ePrix]]
+|[[Miami International Autodrome]]
+|20 February 2027
+|-
+!4
+|[[São Paulo ePrix]]
+|{{BRA}}
+|[[São Paulo Street Circuit]]
+|13 March 2027
+|-
+!5
+|[[Sanya ePrix]]
+|{{CHN}}
+|[[Sanya Street Circuit]]
+|3 April 2027
+|-
+!6
+| rowspan="2" |[[Jeddah ePrix]]
+| rowspan="2" |{{KSA}}
+| rowspan="2" |[[Jeddah Corniche Circuit]]
+|16 April 2027
+|-
+!7
+|17 April 2027
+|-
+!8
+| rowspan="2" |[[Monaco ePrix]]
+| rowspan="2" |{{MCO}}
+| rowspan="2" |[[Circuit de Monaco]]
+|1 May 2027
+|-
+!9
+|2 May 2027
+|-
+!10
+| rowspan="2" |[[Berlin ePrix]]
+| rowspan="2" |{{DEU}}
+| rowspan="2" |[[Tempelhof Airport Street Circuit]]
+|8 May 2027
+|-
+!11
+|9 May 2027
+|-
+!12
+| rowspan="2" |[[London ePrix|British ePrix]]
+| rowspan="2" |{{GBR}}
+| rowspan="2" |[[Brands Hatch]]
+|29 May 2027
+|-
+!13
+|30 May 2027
+|-
+!14
+| rowspan="2" |[[Zandvoort ePrix|Dutch ePrix]]
+| rowspan="2" |{{NLD}}
+| rowspan="2" |[[Circuit Zandvoort]]
+|18 June 2027
+|-
+!15
+|19 June 2027
+|-
+!16
+| rowspan="2" |[[Madrid ePrix]]
+| rowspan="2" |{{ESP}}
+| rowspan="2" |[[Circuito del Jarama]]
+|26 June 2027
+|-
+!17
+|27 June 2027
+|-
+!18
+| rowspan="2" |[[Shanghai ePrix]]
+| rowspan="2" |{{CHN}}
+| rowspan="2" |[[Shanghai International Circuit]]
+|10 July 2027
+|-
+!19
+|11 July 2027
+|-
+!20
+| rowspan="2" |[[Tokyo ePrix]]
+| rowspan="2" |{{JPN}}
+| rowspan="2" |[[Tokyo Street Circuit]]
+|24 July 2027
+|-
+!21
+|25 July 2027
+|-
+! colspan="5" |Source: <ref name=":5" /><ref>{{Cite web |date=2026-08-04 |title=Formula E updates 2026/27 calendar and secures long-term future in Monaco |url=https://fiaformulae.com/en/news/1081405/formula-e-updates-2026-27-calendar-and-secures-long-term-future-in-monaco |access-date=2026-08-04 |website=The Official Home of Formula E |language=en}}</ref>
+|}
+
+===ePrix locations===
+{{Location map many|World|label5_size=100|position=right|
+|width=775|float=left|alt=ePrix locations in the world|caption=Location of ePrix in season 13<br/>([[Image:Green pog.svg|8px]]: ePrix only)<br/>([[Image:Red pog.svg|8px]]: ePrixUnleashed & ePrix)
+
+|coordinates1={{coord|21|38|N|39|11|E}}|position1=right|label1_size=100|mark1=Red pog.svg|label1=[[Jeddah ePrix|Jeddah]]
+
+|coordinates2={{coord|19|25|N|99|07|W}}|position2=left|label2_size=100|mark2=Green pog.svg|label2=[[Mexico City ePrix|Mexico City]]
+
+|coordinates3={{coord|30|8|N|97|38|W}}|position3=left|label3_size=100|mark3=Green pog.svg|label3=[[Austin ePrix|Austin]]
+
+|coordinates4={{coord|25|27|N|80|24|W}}|position4=right|mark4=Green pog.svg|label4=[[Miami ePrix|Miami]]
+
+|coordinates5={{coord|23|34|S|46|38|W}}|position5=bottom|mark5=Green pog.svg|label5=[[São Paulo ePrix|São Paulo]]
+
+|coordinates6={{coord|18|21|N|109|44|E}}|position6=bottom|mark6=Green pog.svg|label6=[[Sanya ePrix|Sanya]]
+
+|coordinates7={{coord|43|44|N|7|25|E}}|position7=right|label7_size=100|mark7=Red pog.svg|label7=[[Monaco ePrix|Monaco]]
+
+|coordinates8={{coord|52|31|N|13|24|E}}|position8=right|label8_size=100|mark8=Red pog.svg|label8=[[Berlin ePrix|Berlin]]
+
+|coordinates9={{coord|51|21|N|0|16|E}}|position9=left|label9_size=100|mark9=Red pog.svg|label9=[[London ePrix|London]]
+
+|coordinates10={{coord|52|23|N|4|32|E}}|position10=top|label10_size=100|mark10=Red pog.svg|label10=[[Zandvoort ePrix|Zandvoort]]
+
+|coordinates11={{coord|40|37|N|3|36|W}}|position11=bottom|label11_size=100|mark11=Red pog.svg|label11=[[Madrid ePrix|Madrid]]
+
+|coordinates12={{coord|31|23|N|121|47|E}}|position12=left|mark12=Red pog.svg|label12_size=100|label12=[[Shanghai ePrix|Shanghai]]
+
+|coordinates13={{coord|35|42|N|139|44|E}}|position13=right|mark13=Red pog.svg|label13=[[Tokyo ePrix|Tokyo]]
+}}
+{{clear}}
+
+=== Location changes ===
+
+* Formula E will make its debut at [[Circuit of the Americas]] for the inaugural [[Austin ePrix]], at [[Circuit Zandvoort]] for the inaugural [[Zandvoort ePrix]], and at [[Brands Hatch]], which will replace the [[ExCeL London#Motorsport|ExCeL London Circuit]] as the new venue for the [[London ePrix]].<ref name=":6">{{Cite web |last=Smith |first=Sam |date=2026-06-23 |title=Brands Hatch one of three new additions to Formula E's next calendar |url=https://www.the-race.com/formula-e/brands-hatch-one-of-three-new-additions-to-formula-es-next-calendar/ |access-date=2026-06-23 |website=The Race |language=en}}</ref>
+* The [[Madrid ePrix]], which ran a single race in the 2025–26 season, will become a double-header event.<ref name=":6" />
+
+== Regulation changes ==
+
+=== Technical regulations ===
+Formula E's fourth generation of technical ruleset will debut in the 2026–27 season. The new [[Formula E Gen4]] car will be the largest, heaviest and most powerful car in series history. It will deliver a maximum of 600kW (804bhp) of power, compared to Gen3's maximum of 350kW (470bhp). Its battery capacity will also be increased by 43%, with drivers now allowed to deploy a maximum of 55kWh throughout a race.<ref>{{Cite web |date=2026-04-21 |title=FACT SHEET: All you need to know about the GEN4 car |url=https://www.fiaformulae.com/en/news/762855/fact-sheet-all-you-need-to-know-about-the-gen4-car |access-date=2026-05-02 |website=The Official Home of Formula E |language=en}}</ref>
+
+The all-wheel drive that was previously only active during the race start and the attack mode phases will now be active at all times, a first in FIA-sanctioned [[Open-wheel car|single-seater]] motorsport. The cars will also be fitted with an [[active differential]], traction control and [[Anti-lock braking system|anti-lock braking systems]].<ref>{{Cite web |last=Smith |first=Sam |date=2025-12-16 |title=What 'organ crushing' Gen4 Formula E car feels like to drive |url=https://www.the-race.com/formula-e/what-organ-crushing-gen4-formula-e-car-feels-like-to-drive/ |access-date=2026-05-02 |website=www.the-race.com}}</ref>
+
+The new car will also have two different aerodynamic configurations, a high-downforce package and a low-downforce package.<ref>{{Cite web |date=2026-04-23 |title=CITROËN UNVEILS ITS NEW GEN4 FORMULA E CAR |url=https://www.media.stellantis.com/em-en/stellantis-motorsport/press/citroen-unveils-its-new-gen4-formula-e-car |access-date=2026-05-02 |website=[[Citroën Racing]]}}</ref>
+
+=== Sporting regulations ===
+Together with the introduction of the new Gen4 technical framework, the race format for double-header events was changed. The first race of a double-header weekend, now called 'E-Prix Unleashed', will be a 30-minute sprint race without pit stops and with six minutes of attack mode, where the cars will be using the high downforce aero setting they also use in qualifying. The second race of the weekend, just called 'E-Prix', will be a 45-minute race with a mandatory pit stop and eight minutes of attack mode, where the cars will be using the low downforce aero setting.<ref>{{Cite web |date=2026-06-23 |title=EXPLAINED: Formula E's new sporting format for the 2026/27 season |url=https://www.fiaformulae.com/en/news/1074659/explained-formula-e-s-new-sporting-format-for-the-2026-27-season |access-date=2026-06-23 |website=The Official Home of Formula E |language=en}}</ref>
+
+The ''Attack Mode'' can now be paused during a race suspension ([[Safety car]], [[Racing flags#Full-course yellow|Full Course Yellow]], or [[Racing flags#Red flag|red flag]]) at the driver's instruction. The remaining ''Attack Mode'' time resumes once the driver passes through an activation zone, now simply called the 'Attack Zone', again under [[Racing flags#Green flag|green-flag]] conditions.<ref>{{Cite web |title=Attack Mode freezing mandated for GEN4 |url=https://fenotebook.com/2026/10/05/attack-mode-freezing-mandated-for-gen4/ |last=Smith |first=Sam |date=2026-10-05 |access-date=2026-10-06 |website=FE Notebook}}</ref>
+
+The points system was also amended, with qualifying now awarding points for every driver that reaches the duel stages, with additional points awarded for winning duels.<ref>{{Cite web |date=2026-06-23 |title=Formula E gets its biggest race format shake-up for Gen4 era |url=https://www.the-race.com/formula-e/formula-e-gets-its-biggest-race-format-shake-up-for-gen4-era/ |access-date=2026-06-23 |website=The Race |language=en}}</ref>
+
+== Season report ==
+
+=== Pre-season ===
+Ahead of the pre-season test at [[Circuito del Jarama]] held from 16 to 20 November 2026, reports emerged that [[Fortescue Zero Racing]]'s [[Taylor Barnard]] was in a contract dispute to invalidate his contract with the team. As a result, Barnard tested for [[Fusion Formula E Team]] whereas Fortescue Zero recruited [[Alpine F1 Team]] reserve driver [[Paul Aron]] to replace Barnard for the pre-season test.<ref>{{Cite web |last=Golding |first=Nick |date=6 November 2026 |title=Dan Ticktum fronts Fortescue Formula E launch amid Taylor Barnard legal battle |url=https://racingnews365.com/dan-ticktum-fronts-fortescue-formula-e-launch-amid-taylor-barnard-legal-battle |access-date=12 November 2026 |website=RacingNews365 |language=}}</ref><ref>{{Cite web |last=Smith |first=Sam |date=16 November 2026 |title=Barnard controversy escalates as Fusion test confirmed |url=https://fenotebook.com/2026/11/16/barnard-sensation-contract-controversy-takes-twist/ |access-date=16 November 2026 |website=FE Notebook |language=}}</ref><ref>{{Cite web |date=16 November 2026|title=Formula E Pre-Season Testing: Everything You Need to Know About GEN4 in Madrid - ABB FIA Formula E World Championship|url=https://www.fiaformulae.com/en/news/explainers/formula-e-pre-season-testing-everything-you-need-to-know-about-gen4-in-madrid|access-date=16 November 2026|website=[[Formula E]]|language=}}</ref> In the final hour of the third and final day of testing, Barnard's car began smoking and caught fire before it exploded. Barnard managed to exit the car before it caught fire. The session was immediately red flagged and prematurely ended as Formula E and FIA investigated the incident.<ref>{{Cite web |last=Wilde |first=Dominik |date=20 November 2026 |title=Maloney leads third day of Formula E testing after car fire interruption |url=https://racer.com/2026/11/20/maloney-leads-third-day-of-formula-e-testing-after-car-fire-interruption |access-date=21 November 2026 |website=[[Racer (magazine)|RACER]]}}</ref>
+
+== Results and standings ==
+
+=== Drivers' Championship ===
+Points will be awarded using the following structure:
+{| class="wikitable" style="font-size:85%; text-align:center"
+! scope="row" |Position
+!&nbsp;1st&nbsp;
+!&nbsp;2nd&nbsp;
+!&nbsp;3rd&nbsp;
+!&nbsp;4th&nbsp;
+!&nbsp;5th&nbsp;
+!&nbsp;6th&nbsp;
+!&nbsp;7th&nbsp;
+!&nbsp;8th&nbsp;
+!&nbsp;9th&nbsp;
+!&nbsp;10th&nbsp;
+!&nbsp;{{tooltip|FL|Fastest lap between TOP-10 drivers}}&nbsp;
+|-
+! scope="row" |Qualifying points
+|5{{efn|name=pole|The winner of the Final Duel receives 4 points for finishing first in the qualifying classification plus 1 additional point for pole position, for a total of 5. The pole position point is not awarded if the driver fails to complete a timed lap in every duel (quarter-final, semi-final, and final), unless the Stewards grant it in exceptional circumstances outside the driver's control.<ref>{{cite web |title=2026-2027 FIA Formula E World Championship Sporting Regulations |url=https://www.fia.com/system/files/documents/2026-2027_fia_formula_e_world_championship_-_sporting_regulations_23.06.2026_-_clean.pdf |publisher=[[Fédération Internationale de l'Automobile]] |date=23 June 2026 |at=Article 3.4 |access-date=9 September 2026}}</ref>}}
+|3
+|2
+|2
+|1
+|1
+|1
+|1
+|
+|
+|
+|-
+!Race points
+| style="background:#ffffbf;" |25
+| style="background:#dfdfdf;" |18
+| style="background:#ffdf9f;" |15
+| style="background:#dfffdf;" |12
+| style="background:#dfffdf;" |10
+| style="background:#dfffdf;" |8
+| style="background:#dfffdf;" |6
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |2
+| style="background:#dfffdf;" |1
+|1
+|}
+
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.fiaformulae.com/en}}
+
+{{Formula E}}
+{{FE ePrix Season 11-20}}
+{{World championships in 2027}}
+
+{{DEFAULTSORT:2026-27 Formula E World Championship}}
+[[Category:Formula E seasons]]
+[[Category:2027 in formula racing|Formula E]]
+[[Category:Scheduled motorsport seasons|Formula E World Championship]]

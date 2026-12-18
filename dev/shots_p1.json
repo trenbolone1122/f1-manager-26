@@ -1,0 +1,16 @@
+[
+  { "name": "01_conifer_pine_trio",        "js": "window.__sheet.show('conifer_pine', 'trio')",        "wait": 250 },
+  { "name": "02_conifer_pine_low",         "js": "window.__sheet.show('conifer_pine', 'close_low')",   "wait": 250 },
+  { "name": "03_conifer_stone_pine_trio",  "js": "window.__sheet.show('conifer_stone_pine', 'trio')",  "wait": 250 },
+  { "name": "04_conifer_stone_pine_low",   "js": "window.__sheet.show('conifer_stone_pine', 'close_low')", "wait": 250 },
+  { "name": "05_conifer_cypress_trio",     "js": "window.__sheet.show('conifer_cypress', 'trio')",     "wait": 250 },
+  { "name": "06_conifer_cypress_low",      "js": "window.__sheet.show('conifer_cypress', 'close_low')","wait": 250 },
+  { "name": "07_broadleaf_oak_a_trio",     "js": "window.__sheet.show('broadleaf_oak_a', 'trio')",     "wait": 250 },
+  { "name": "08_broadleaf_oak_a_low",      "js": "window.__sheet.show('broadleaf_oak_a', 'close_low')","wait": 250 },
+  { "name": "09_broadleaf_beech_trio",     "js": "window.__sheet.show('broadleaf_beech', 'trio')",     "wait": 250 },
+  { "name": "10_broadleaf_beech_low",      "js": "window.__sheet.show('broadleaf_beech', 'close_low')","wait": 250 },
+  { "name": "11_broadleaf_holm_oak_trio",  "js": "window.__sheet.show('broadleaf_holm_oak', 'trio')",  "wait": 250 },
+  { "name": "12_broadleaf_holm_oak_low",   "js": "window.__sheet.show('broadleaf_holm_oak', 'close_low')", "wait": 250 },
+  { "name": "13_broadleaf_plane_trio",     "js": "window.__sheet.show('broadleaf_plane', 'trio')",     "wait": 250 },
+  { "name": "14_broadleaf_plane_low",      "js": "window.__sheet.show('broadleaf_plane', 'close_low')","wait": 250 }
+]

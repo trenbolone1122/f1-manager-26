@@ -1,0 +1,5606 @@
+{{Short description|Formula 4 motor racing championship}}
+{{Motorsport season
+| series = Italian F4 Championship
+| title = [[Italian F4 Championship]]
+| year = 2026 
+| subheader = {{small|Drivers' Champion:}}<br> [[Luka Sammalisto]]<br> {{small|Teams' Champion:}}<br> [[US Racing]]<br>{{small|Rookies' Champion:}}<br> [[Kenzo Craigie]]<br> {{small|Women's Champion:}}<br> [[Emma Felbermayr]]}}
+
+The '''2026 F4 Italian Championship powered by Abarth''' was the thirteenth season of the [[Italian F4 Championship]].
+
+== Teams and drivers ==
+{|
+|
+{| class="wikitable" style="font-size: 85%"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Class
+! Rounds
+|-
+| rowspan=11 | {{flagicon|ITA}} [[Prema Racing]]
+| 1
+| {{flagicon|ESP}} Christian Costoya<ref>{{Cite web |title=Costoya to make full-time F4 debut with PREMA Racing|url=https://premaracing.com/en/news/19682-promising-spaniard-set-for-full-2026-formula-4-programme|website=[[Prema Racing]]|date=12 February 2026|access-date=12 February 2026|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 4
+| {{flagicon|GBR}} Roman Kamyab 
+| align="center" | {{motorsport class|Rookie}}
+| 2–6
+|-
+| 5
+| {{flagicon|ITA}} Filippo Sala 
+| align="center" | {{motorsport class|Rookie}}
+| 7
+|-
+| 10
+| {{flagicon|TUR}} [[Alp Aksoy]]<ref>{{Cite web |date=15 December 2025|title=Former PREMA karting driver set for car racing debut |url=https://premaracing.com/en/news/19653-former-prema-karting-driver-set-for-car-racing-debut |access-date=17 December 2025|website=[[Prema Racing]]|language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 19
+| {{flagicon|ITA}} [[Niccolò Maccagnani]]<ref>{{Cite web |date=2025-12-15 |title=15-year-old Italian set for Italian F4, E4 efforts |url=https://premaracing.com/en/news/19676-15-year-old-italian-set-for-2026-italian-f4-e4-efforts |access-date=2025-12-17 |website=[[Prema Racing]]|language=en}}</ref>
+|
+| 1–5
+|-
+| 25
+| {{flagicon|CHE}} Georgiy Zasov
+| align="center" | {{motorsport class|Rookie}}
+| 6
+|-
+| 27
+| {{flagicon|UKR}} [[Oleksandr Bondarev]]<ref>{{Cite web |date=17 December 2025|title=Ukrainian racer returns to F4 after learning year |url=https://premaracing.com/en/news/19662-ukrainian-racer-returns-to-f4-after-learning-year |access-date=17 December 2025|website=[[Prema Racing]]|language=en}}</ref>
+|
+| 1–4
+|-
+| 64
+| {{flagicon|ITA}} [[Ginevra Panzeri]]<ref>{{cite web|url=https://www.motorsport-xl.de/news/2026/F4-Italia-Championship/Italienische-Formel-4-PREMA-mit-sieben-Fahrern-beim-Saisonfinale-in-Mugello-61566.html|title=Italienische Formel 4: PREMA mit sieben Fahrern beim Saisonfinale in Mugello|website=Motorsport XL|language=de|date=30 October 2026|access-date=31 October 2026}}</ref><ref>{{cite web|url=https://www.acisport.it/public/2026/pdf/F4/2026_8298System.String[]//Gara_1_05_10_04_99_001_all_0_join.pdf|title=IF4C Gara 1 Mugello 2026|website=[[ACI Sport]]|date=31 October 2026|access-date=31 October 2026}}</ref>
+| align="center" | {{motorsport class|woman trophy}}
+| 7
+|-
+| 69
+| {{flagicon|ITA}} {{Tooltip|Kingsley Zheng|Mandarin name: Zheng Kwan Ho}}<ref>{{Cite web |date=19 December 2025|title=PREMA, Zheng join forces for 2026 F4 season |url=https://premaracing.com/en/news/19678-prema-zheng-join-forces-for-2026-f4-season |access-date=19 December 2025|website=[[Prema Racing]]|language=en}}</ref>{{efn|Zheng is a Chinese driver competing under an Italian licence.<ref name="MisanoList">{{cite web|url=https://www.acisport.it/public/2026/pdf/F4/2026_8289System.String[]//Elenco_verificati_misano_10052026_verificati_if4c.pdf|title=IF4C Elenco Verificati Misano 2026|website=[[ACI Sport]]|date=10 May 2026|access-date=21 May 2026}}</ref>}}
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 73
+| {{flagicon|BGR}} Lyuboslav Ruykov
+| align="center" | {{motorsport class|Rookie}}
+| 5–7
+|-
+| 98
+| nowrap| {{flagicon|ROU}} [[David Cosma Cristofor]]<ref>{{Cite web |date=2026-04-02 |title=Romanian racer stays with the team after positive UAE campaign |url=https://premaracing.com/en/news/19697-romanian-racer-stays-with-the-team-after-positive-uae-campaign |website=Prema Racing}}</ref>
+|
+| All
+|-
+| rowspan=3 nowrap| {{flagicon|NLD}} [[Van Amersfoort Racing]]
+| 3
+| {{flagicon|POL}} [[Aleksander Ruta]]<ref>{{Cite web |title=Van Amersfoort Racing continues with Alex Ruta for 2026 Formula 4 programme|url=https://www.vanamersfoortracing.nl/news/2026/van-amersfoort-racing-continues-with-alex-ruta-for-2026-formula-4-programme/|access-date=2026-01-20 |website=[[Van Amersfoort Racing]]|language=en}}</ref>
+|
+| All
+|-
+| 53
+| {{flagicon|BRA}} Pedro Lima<ref>{{Cite web |title=Pedro Lima joins Van Amersfoort Racing for full Formula 4 Campaign |url=https://www.vanamersfoortracing.nl/news/2025/pedro-lima-joins-van-amersfoort-racing-for-full-formula-4-campaign/ |access-date=2025-12-19 |website=[[Van Amersfoort Racing]]|language=en}}</ref>
+|
+| All
+|-
+| 87
+| {{flagicon|GBR}} [[Thomas Bearman]]<ref>{{Cite web |title=Van Amersfoort Racing welcomes Thomas Bearman to its Formula 4 programme |url=https://www.vanamersfoortracing.nl/news/2026/van-amersfoort-racing-welcomes-thomas-bearman-to-its-formula-4-programme/ |access-date=2026-01-19 |website=[[Van Amersfoort Racing]]|language=en}}</ref>
+|
+| All
+|-
+| rowspan=5 | {{flagicon|DEU}} [[PHM Racing]]
+| 6
+| {{flagicon|MCO}} Oscar Repetto{{efn|Repetto is a New Zealand and Monégasque driver competing under a Monégasque licence.<ref name="MisanoList"/>}}
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 28
+| {{flagicon|ITA}} Iacopo Martinese
+| align="center" | {{motorsport class|Rookie}}
+| 1–6
+|-
+| 47
+| {{flagicon|EST}} Roland Kuklane
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 60
+| {{flagicon|AUT}} [[Emma Felbermayr]]
+| align="center" | {{motorsport class|woman trophy}}
+| 1, 3–7
+|-
+| 81
+| {{flagicon|ITA}} Alexander Chartier{{efn|Chartier is a Canadian driver competing under an Italian licence.<ref name="MisanoList"/>}}
+| align="center" | {{motorsport class|Rookie}}
+| 1, 3–7
+|-
+| rowspan=8 | {{flagicon|DEU}} [[US Racing]]
+| 7
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+|
+| All
+|-
+| 9
+| {{flagicon|ESP}} [[Edu Robinson]]
+|
+| All
+|-
+| 13
+| {{flagicon|AUS}} Noah Killion<ref name="BansalKillionSavinkov"/>
+|
+| All
+|-
+| 17
+| {{flagicon|ITA}} Oleksandr Savinkov<ref name="BansalKillionSavinkov"/>{{efn|Savinkov is a Russo-Ukrainian driver competing under an Italian licence.<ref name="MisanoList"/>}}
+|
+| All
+|-
+| 28
+| {{flagicon|ITA}} Iacopo Martinese
+| align="center" | {{motorsport class|Rookie}}
+| 7
+|-
+| 29
+| {{flagicon|ITA}} Ludovico Busso
+|
+| All
+|-
+| 46
+| {{flagicon|IND}} [[Ary Bansal]]<ref name="BansalKillionSavinkov">{{Cite web |date=22 December 2025|title=US Racing signs GB4 and AU4 champions Bansal and Killion for 2026|url=https://formulascout.com/us-racing-signs-gb4-and-au4-champions-bansal-and-killion-for-2026/137087|access-date=22 December 2025|website=Formula Scout|last=Wood|first=Wood}}</ref>
+|
+| All
+|-
+| 62
+| {{flagicon|DEU}} [[Arjen Kräling]]
+|
+| 1–6
+|-
+| rowspan=7 | {{flagicon|ITA}} Alpha 54 Racing<ref>{{Cite web|title=El ACA se suma a la temporada 2026 de la Fórmula 4 Italiana como sponsor del equipo Alpha 54|url=https://parabrisas.perfil.com/noticias/novedades/a31-el-aca-se-suma-a-la-temporada-2026-de-la-formula-4-italiana-como-sponsor-principal-del-equipo-alpha-54.phtml|work=Parabrisas|date=17 April 2026|access-date=17 April 2026|language=es}}</ref>
+| 11
+| {{flagicon|ARG}} Thiago Palotini<ref name="Alpha54" />
+| align="center" | {{motorsport class|Rookie}}
+| 1–2
+|-
+| 54
+| {{flagicon|ARG}} Federico Díaz<ref name="Alpha54">{{Cite web|title=El ACA será sponsor principal en la Fórmula 4 Italiana 2026 junto al equipo Alpha 54|url=https://www.mdzol.com/sociedad/el-aca-sera-sponsor-principal-la-formula-4-italiana-2026-junto-al-equipo-alpha-54-n1499596|work=MDZ Online|date=17 April 2026|access-date=17 April 2026|language=es}}</ref>
+|
+| 1–4
+|-
+| 55
+| {{flagicon|ARG}} Ignacio Díaz
+|
+| 3
+|-
+| 56
+| {{flagicon|KGZ}} [[Kirill Kutskov]]{{efn|Kutskov and Severiukhin are Russian, but they compete under a Kyrgyz licence as Russian national emblems were banned by the [[Fédération Internationale de l'Automobile|FIA]] following the [[Russian invasion of Ukraine]].|name=Russians}}
+|
+| 4
+|-
+| 71
+| {{flagicon|ARG}} Joaquin Rubino
+|
+| 5–7
+|-
+| 72
+| {{flagicon|ARG}} Bautista Acosta
+|
+| 5
+|-
+| 75
+| {{flagicon|ARG}} Joaquin Pagola
+| align="center" | {{motorsport class|Rookie}}
+| 6–7
+|-
+| rowspan=7 | {{flagicon|ITA}} [[Trident Motorsport]]
+| 16
+| {{flagicon|BRA}} Bernardo Bernoldi{{efn|Bernoldi is a Brazilian driver competing under an Italian licence.<ref name="MisanoList"/>}}
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 48
+| {{flagicon|CHN}} Yibei Sun
+| align="center" | {{motorsport class|Rookie}}
+| 7
+|-
+| 50
+| {{flagicon|CHE}} Florentin Hattemer<ref>{{Cite web |last=MotorSport |first=Trident |title=Hattemer named Trident driver in Formula 4 |url=https://www.tridentmotorsport.com/en/news/hattemer-named-trident-driver-in-formula-4.html |access-date=2025-12-17 |website=[[Trident Motorsport|Trident]] |language=it}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 51
+| {{flagicon|BRA}} Augustus Toniolo<ref>{{Cite web |date=2025-06-09 |title=Trident announces brazilian Toniolo as the first driver for the F4 entry |url=https://www.tridentmotorsport.com/en/news/trident-announces-brazilian-toniolo-as-the-first-driver-for-the-f4-entry.html |website=[[Trident Motorsport]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 67
+| {{flagicon|CZE}} Dominik Šimek<ref>{{Cite web |last=MotorSport |first=Trident |title=Triple commitment for Dominik Simek in F4 with Trident |url=https://www.tridentmotorsport.com/en/news/triple-commitment-for-dominik-simek-in-f4-with-trident.html |access-date=2025-12-19 |website=[[Trident Motorsport|Trident]] |language=it}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 73
+| {{flagicon|BGR}} Lyuboslav Ruykov<ref>{{Cite web |last=MotorSport |first=Trident |title=Ruykov and Trident together in the 2026 Italian F4 Championship |url=https://www.tridentmotorsport.com/en/news/ruykov-and-trident-together-in-the-2026-italian-f4-championship.html |access-date=2025-12-17 |website=[[Trident Motorsport|Trident]]|language=it}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1–4
+|-
+| 77
+| {{flagicon|ARE}} Lucas Pasquinetti
+|
+| 6–7
+|-
+| {{flagicon|DEU}} Mathilda Racing
+| 18
+| {{flagicon|DEU}} [[Mathilda Paatz]]
+| style="text-align:center"| {{motorsport class|Woman trophy}}
+| 7
+|-
+| rowspan=7 | {{flagicon|CHE}} [[Jenzer Motorsport]]
+| 20
+| {{flagicon|CZE}} Teo Borenstein
+|
+| 4–6
+|-
+| 21
+| {{flagicon|CHE}} Levi Arn
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 22
+| {{flagicon|DEU}} [[Elia Weiss]]
+|
+| All
+|-
+| 23
+| {{flagicon|KGZ}} [[Artem Severiukhin]]{{efn|name=Russians}}
+|
+| 2
+|-
+| 24
+| {{flagicon|MEX}} Nicolás Cortés
+|
+| All
+|-
+| 25
+| {{flagicon|CHE}} Georgiy Zasov
+| align="center" | {{motorsport class|Rookie}}
+| 1
+|-
+| 26
+| {{flagicon|QAT}} [[Bader Al Sulaiti]]
+|
+| All
+|-
+| rowspan=8 | {{flagicon|FRA}} [[R-ace GP]]
+| 30
+| {{flagicon|FRA}} [[Andy Consani]]<ref name="MercJunior">{{cite news |title=Introducing our 2026 Junior Driver Line-Up! |url=https://www.mercedesamgf1.com/news/introducing-our-2026-junior-driver-line-up |access-date=23 February 2026 |work=Mercedes AMG F1 Team |date=23 February 2026}}</ref>
+|
+| All
+|-
+| 31
+| {{flagicon|CAN}} Jensen Burnett
+| align="center" | {{motorsport class|Rookie}}
+| 5–7
+|-
+| rowspan=2 | 32
+| {{flagicon|AUS}} James Anagnostiadis
+| align="center" | {{motorsport class|Rookie}}
+| 5–6
+|-
+| {{flagicon|GBR}} Jesse Phillips
+| align="center" | {{motorsport class|Rookie}}
+| 7
+|-
+| 33
+| {{flagicon|HUN}} Tamás Gender
+| align="center" | {{motorsport class|Rookie}}
+| 1–6
+|-
+| 34
+| {{flagicon|GBR}} [[Kenzo Craigie]]<ref name="MercJunior" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 35
+| {{flagicon|USA}} [[Payton Westcott]]
+| align="center" | {{motorsport class|Woman trophy}}
+| 1, 3–7
+|-
+| 42
+| {{flagicon|GBR}} [[Emily Cotty]]<ref>{{Cite web |date=9 January 2026 |title=Emily Cotty returns to R-Ace GP for Italian F4, UAE4 2026 campaigns|url=https://www.racers-behindthehelmet.com/post/emily-cotty-returns-to-r-ace-gp-for-italian-f4-uae4-2026-campaigns|access-date=9 January 2026 |website=Racers Behind The Helmet|last=Albertini|first=Marco}}</ref>
+| align="center" | {{motorsport class|Woman trophy}}
+| 1–4
+|-
+| rowspan=4 | {{flagicon|ITA}} [[Cram Motorsport]]
+| 36
+| {{flagicon|DEU}} Simon Rechenmacher
+| align="center" | {{motorsport class|Rookie}}
+| 3–4
+|-
+| 38
+| {{flagicon|BRA}} [[Rafaela Ferreira]]
+| align="center" | {{motorsport class|Woman trophy}}
+| 1, 3–6
+|-
+| 40
+| {{flagicon|USA}} Andre Rodriguez
+|
+| 1–3, 5–7
+|-
+| 70
+| {{flagicon|USA}} Dean Pedersen
+| align="center" | {{motorsport class|Rookie}}
+| 5–7
+|-
+| rowspan="2" | {{flagicon|ROU}} Real Racing
+| 41
+| {{flagicon|DNK}} Knud Nielsen
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 43
+| {{flagicon|ROU}} [[Zoe Florescu Potolea|Zoe Florescu]]
+| align="center" nowrap| {{motorsport class|Rookie}} {{motorsport class|woman trophy}}
+| 4
+|-
+| rowspan=5 | {{flagicon|SMR}} AKM Motorsport
+| 44
+| {{flagicon|CRI}} Evan Michelini
+| align="center" | {{motorsport class|Rookie}}
+| 1–3
+|-
+| 63
+| {{flagicon|NLD}} [[Rocco Coronel]]
+| align="center" | {{motorsport class|Rookie}}
+| 5
+|-
+| 66
+| nowrap| {{flagicon|AUS}} George Proudford-Nalder
+| align="center" | {{motorsport class|Rookie}}
+| 3
+|-
+| 88
+| {{flagicon|ITA}} Vittorio Orsini
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 99
+| {{flagicon|BRA}} Fabricio Fogaça
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| {{flagicon|ARG}} Scuderia Buell
+| 52
+| {{flagicon|ARG}} Joaquín Rubino
+|
+| 4
+|-
+| {{flagicon|ITA}} PA Racing{{efn|The No. 64 PA Racing entry was run by AS Motorsport at rounds 1–2}}<ref>{{cite web|url=https://www.acisport.it/public/2026/pdf/F4/2026_8290System.String[]//Elenco_verificati_if4_verificati.pdf|title=IF4C Elenco Verificati Vallelunga 2026|website=[[ACI Sport]]|date=22 May 2026|access-date=30 October 2026}}</ref>
+| 64
+| {{flagicon|ITA}} [[Ginevra Panzeri]]
+| align="center" | {{motorsport class|woman trophy}}
+|nowrap| 1–2, 4–5
+|-
+| rowspan=2 | {{flagicon|ITA}} Technorace
+| 78
+| {{flagicon|ITA}} Antonio Errigo
+|
+| 7
+|-
+| 79
+| {{flagicon|SAU}} Albassam Musaad
+| align="center" | {{motorsport class|Rookie}}
+| 7
+|-
+| rowspan=5 | {{flagicon|CHE}} Maffi Racing
+| 80
+| {{flagicon|NLD}} Rosanne den Drijver
+| align="center" | {{motorsport class|Rookie}} {{motorsport class|woman trophy}}
+| 3
+|-
+| 82
+| {{flagicon|DNK}} Nikolaj Dyrved
+|
+| 7
+|-
+| 83
+| {{flagicon|DNK}} [[David Walther]]
+|
+| All
+|-
+| 84
+| {{flagicon|CHE}} Andreas Lo Bue
+|
+| 4
+|-
+| 86
+| {{flagicon|POL}} Igor Polak
+| align="center" | {{motorsport class|Rookie}}
+| 1–2, 4–7
+|-
+| {{flagicon|HUN}} [[Zengő Motorsport]]
+| 85
+| {{flagicon|HUN}} Benett Gáspár
+|
+| 3
+|-
+! colspan=5 | Source:<ref>{{Cite web |title=Final Entry List - Round 1 |url=https://app-cdn.sportity.com/3cdd69d7-f9ae-4125-9353-4594316a49e5/bb99cb64-da85-4d7a-8972-49c381b0063d_CIF4-ELENCO%20ISCRITTI.pdf |access-date=9 May 2026 |website=app-cdn.sportity.com|language=en|publisher=Race Control|date=2026-05-09}}</ref>
+|}
+| style="vertical-align:top"|
+{| class="wikitable" style="font-size: 85%"
+! Icon
+! Legend
+|-
+| align="center" | {{motorsport class|Rookie}}
+| Rookie
+|-
+| align="center" | '''<span style="padding:1px 4px; color:black; background-color:#FFCBDB;">W</span>'''
+| Woman Trophy
+|}
+|}
+* Bernardo Bernoldi was scheduled to compete for [[Prema Racing]], but later moved to [[Trident Motorsport|Trident]].<ref>{{Cite web |date=13 December 2025|title=Young Brazilian racer moves up from PREMA karting team |url=https://premaracing.com/en/news/19652-young-brazilian-racer-moves-up-from-prema-karting-team |access-date=13 December 2025|website=[[Prema Racing]]|language=en}}</ref><ref>{{Cite web |last=MotorSport |first=Trident |title=Beco Bernoldi |url=https://www.tridentmotorsport.com/en/team-trident/beco-bernoldi.html |access-date=2026-05-09 |website=Trident Motorsport |language=it}}</ref>
+
+== Race calendar and results ==
+The calendar was initially revealed in early October 2025. For the first time since the [[2017 Italian F4 Championship|2017 season]], all rounds will be held in Italy as part of ACI Racing Weekend events. On 9 January 2026, the final round at Mugello was moved back a week.<ref>{{Cite web |last=Wood |first=Ida |title=Italian F4 to race exclusively in Italy for first time since 2017 next year |url=https://formulascout.com/italian-f4-to-race-exclusively-in-italy-for-first-time-since-2017-next-year/135285 |website=Formula Scout |language=en |date=14 October 2025}}</ref><ref>{{Cite web |title=Ecco il calendario degli ACI Racing Weekend 2026 |url=https://www.acisport.it/it/acisport/news/notizie/93675/ecco-il-calendario-degli-aci-racing--weekend-2026 |website=ACI Sport |language=it |date=4 December 2025}}</ref><ref>{{Cite web |title=ACI Racing Weekend: season finale date at Mugello rescheduled|url=https://www.acisport.it/en/F4/news/2026/125963/aci-racing-weekend:-season-finale-date-at-mugello-rescheduled/mixed|website=ACI Sport|date=16 January 2026}}</ref>
+
+<div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="font-size: 85%"
+! colspan=2 | Round
+! Circuit
+! Date
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+! Secondary class winner
+! Supporting
+|-
+! rowspan=4 | 1
+! R1
+| rowspan=4 nowrap| [[Misano World Circuit]]
+| rowspan=2 | 9 May
+| {{flagicon|TUR}} [[Alp Aksoy]]
+| {{flagicon|TUR}} [[Alp Aksoy]]
+| {{flagicon|TUR}} [[Alp Aksoy]]{{efn|[[Niccolò Maccagnani]] originally won the race, but later received a 10-second time penalty for starting his engine before the permitted 1-minute signal on the grid. [[Alp Aksoy]], initially classified second, thus inherited the win.}}
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]]<br>W: {{flagicon|GBR}} [[Emily Cotty]]
+|rowspan=4 nowrap| ''[[2026 TCR World Tour|TCR World Tour]]<br>[[2026 Italian GT Championship Endurance Cup|Italian GT Championship Endurance Cup]]<br>[[2026 Porsche Carrera Cup Italia|Porsche Carrera Cup Italia]]<br>[[2026 GT4 Italian Series|GT4 Italian Series]]''
+|-
+! R2
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]]<br>W: {{flagicon|USA}} [[Payton Westcott]]
+|-
+! R3
+| rowspan=2 | 10 May
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| nowrap| {{flagicon|ITA}} [[Niccolò Maccagnani]]
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|MCO}} Oscar Repetto<br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R4
+| {{flagicon|TUR}} [[Alp Aksoy]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|TUR}} [[Alp Aksoy]]
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]]<br>W: {{flagicon|USA}} [[Payton Westcott]]
+|-
+! rowspan=4 | 2
+! R1
+| rowspan=4 | [[Vallelunga Circuit]]
+| rowspan=2 | 23 May
+| nowrap| {{flagicon|ROU}} [[David Cosma Cristofor]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]]<br>W: {{flagicon|GBR}} [[Emily Cotty]]
+| rowspan=4 | ''[[2026 Italian GT Championship Sprint Cup|Italian GT Championship Sprint Cup]]<br>[[2026 TCR Italy Touring Car Championship|TCR Italy Touring Car Championship]]''
+|-
+! R2
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|DEU}} [[Arjen Kräling]]
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]]<br>W: {{flagicon|GBR}} [[Emily Cotty]]
+|-
+! R3
+| rowspan=2 | 24 May
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]<br>W: {{flagicon|ITA}} [[Ginevra Panzeri]]
+|-
+! R4
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]] <br>W: {{flagicon|ITA}} [[Ginevra Panzeri]]
+|-
+! rowspan=4 | 3
+! R1
+| rowspan=4 | [[Monza Circuit]]
+| rowspan=2 | 20 June
+| {{flagicon|AUS}} Noah Killion
+| {{flagicon|CHE}} Levi Arn
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| nowrap| R: {{flagicon|CHE}} Levi Arn <br>W: {{flagicon|NLD}} Rosanne den Drijver
+| rowspan=4 nowrap| ''[[2026 Formula Regional European Championship|Formula Regional European Championship]]<br>[[2026 Italian GT Championship Endurance Cup|Italian GT Championship Endurance Cup]]<br>[[2026 TCR Italy Touring Car Championship|TCR Italy Touring Car Championship]]<br>[[2026 Porsche Carrera Cup Italia|Porsche Carrera Cup Italia]]''
+|-
+! R2
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|FRA}} [[Andy Consani]]
+| {{flagicon|AUS}} Noah Killion
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]] <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R3
+| rowspan=2 | 21 June
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|ITA}} Alexander Chartier <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R4
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| nowrap| {{flagicon|ITA}} Oleksandr Savinkov
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|ESP}} Christian Costoya <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! rowspan=4 | 4
+! R1
+| rowspan=4 | [[Mugello Circuit]]
+| rowspan=2 | 25 July
+| {{flagicon|ROU}} [[David Cosma Cristofor]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|ITA}} [[Niccolò Maccagnani]]
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]] <br>W: {{flagicon|USA}} [[Payton Westcott]]
+| rowspan=4 | ''[[2026 Italian GT Championship Sprint Cup|Italian GT Championship Sprint Cup]]<br>[[2026 TCR Italy Touring Car Championship|TCR Italy Touring Car Championship]]<br>[[2026 GT4 Italian Series|GT4 Italian Series]]''
+|-
+! R2
+| {{flagicon|DEU}} [[Elia Weiss]]
+| {{flagicon|FRA}} [[Andy Consani]]
+| {{flagicon|IND}} [[Ary Bansal]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|ESP}} Christian Costoya <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R3
+| rowspan=2 | 26 July
+| {{flagicon|DEU}} [[Elia Weiss]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FRA}} [[Andy Consani]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]] <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R4
+| {{flagicon|ITA}} [[Niccolò Maccagnani]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]] <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! rowspan=4 | 5
+! R1
+| rowspan=4 | [[Imola Circuit]]
+| rowspan=2 | 5 September
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]] <br>W: {{flagicon|ITA}} [[Ginevra Panzeri]]
+| rowspan=4 | ''[[2026 Formula Regional European Championship|Formula Regional European Championship]]<br>[[2026 Italian GT Championship Endurance Cup|Italian GT Championship Endurance Cup]]<br>[[2026 GT4 Italian Series|GT4 Italian Series]]''
+|-
+! R2
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|POL}} [[Aleksander Ruta]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|BRA}} Augustus Toniolo <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R3
+| rowspan=2 | 6 September
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|CAN}} Jensen Burnett
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FRA}} [[R-ace GP]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]] <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R4
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]] <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! rowspan=4 | 6
+! R1
+| rowspan=4 | [[Misano World Circuit]]
+| rowspan=2 nowrap| 19 September
+| {{flagicon|IND}} [[Ary Bansal]]
+| {{flagicon|ITA}} Oleksandr Savinkov
+| {{flagicon|IND}} [[Ary Bansal]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|TUR}} [[Alp Aksoy]] <br>W: ''no participants''
+| rowspan=4 | ''[[2026 TCR Italy Touring Car Championship|TCR Italy Touring Car Championship]]<br>[[2026 Porsche Carrera Cup Italia|Porsche Carrera Cup Italia]]''
+|-
+! R2
+| {{flagicon|CZE}} Teo Borenstein
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|ESP}} Christian Costoya
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|ESP}} Christian Costoya <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R3
+| rowspan=2 nowrap| 20 September
+| {{flagicon|ESP}} Christian Costoya{{efn|Teo Borenstein and Florentin Hattemer set the fastest and second fastest times in qualifying respectively, but had to serve grid penalties for incidents in a previous race. Christian Costoya, who set the third fastest time, was promoted to pole position.}}
+| {{flagicon|DEU}} [[Elia Weiss]]
+| {{flagicon|ESP}} Christian Costoya
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|ESP}} Christian Costoya <br>W: {{flagicon|USA}} [[Payton Westcott]]
+|-
+! R4
+| {{flagicon|ESP}} Christian Costoya
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|ESP}} Christian Costoya
+| {{flagicon|ITA}} [[Prema Racing]]
+| R: {{flagicon|ESP}} Christian Costoya <br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! rowspan=4 | 7
+! R1
+| rowspan=4 | [[Mugello Circuit]]
+| rowspan=2 | 31 October
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|FRA}} [[Andy Consani]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|ESP}} Christian Costoya <br>W: {{flagicon|USA}} [[Payton Westcott]]
+| rowspan=4 | ''[[2026 Italian GT Championship Endurance Cup|Italian GT Championship Endurance Cup]]<br>[[2026 TCR Italy Touring Car Championship|TCR Italy Touring Car Championship]]<br>[[2026 Porsche Carrera Cup Italia|Porsche Carrera Cup Italia]]''
+|-
+! R2
+| {{flagicon|ROU}} [[David Cosma Cristofor]]
+| {{flagicon|GBR}} [[Kenzo Craigie]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]<br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|-
+! R3
+| rowspan=2 | 1 November
+| {{flagicon|ROU}} [[David Cosma Cristofor]]
+| {{flagicon|ESP}} [[Edu Robinson]]
+| {{flagicon|DEU}} [[Elia Weiss]]
+| nowrap| {{flagicon|CHE}} [[Jenzer Motorsport]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]<br>W: {{flagicon|USA}} [[Payton Westcott]]
+|-
+! R4
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[Elia Weiss]]
+| {{flagicon|FIN}} [[Luka Sammalisto]]
+| {{flagicon|DEU}} [[US Racing]]
+| R: {{flagicon|GBR}} [[Kenzo Craigie]]<br>W: {{flagicon|AUT}} [[Emma Felbermayr]]
+|}
+</div>
+
+== Championship standings ==
+The final classification for individual standings were obtained by summing up the scores of the 16 best results obtained by a driver during the season. Points were awarded to the top 15 classified finishers in each race as follows:
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | '''1st'''
+| style="background:#DFDFDF" | '''2nd'''
+| style="background:#FFDF9F" | '''3rd'''
+| style="background:#DFFFDF" | '''4th'''
+| style="background:#DFFFDF" | '''5th'''
+| style="background:#DFFFDF" | '''6th'''
+| style="background:#DFFFDF" | '''7th'''
+| style="background:#DFFFDF" | '''8th'''
+| style="background:#DFFFDF" | '''9th'''
+| style="background:#DFFFDF" | '''10th'''
+| style="background:#DFFFDF" | '''11th'''
+| style="background:#DFFFDF" | '''12th'''
+| style="background:#DFFFDF" | '''13th'''
+| style="background:#DFFFDF" | '''14th'''
+| style="background:#DFFFDF" | '''15th''' 
+|-
+! Points
+| style="background:#FFFFBF" | 30
+| style="background:#DFDFDF" | 26
+| style="background:#FFDF9F" | 22
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+|}
+
+=== Drivers' Championship ===
+
+{|
+|
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+|-
+! 1
+| align="left" | {{flagicon|FIN}} [[Luka Sammalisto]]
+|
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#CFCFFF" | '''''29'''''†
+| style="background:#DFFFDF" | ''5''
+| style="background:#FFFFBF" | ''1''
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFDF9F" | ''3''
+|
+| style="background:#DFFFDF" | ''8''
+| style="background:#DFDFDF" | ''2''
+|
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | '''2'''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | '''1'''
+! {{Tooltip|452|476, including dropped points.}}
+|-
+! 2
+| align="left" | {{flagicon|TUR}} [[Alp Aksoy]]
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFDF9F" | 3
+|
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 20
+| style="background:#FFDF9F" | 3
+|
+| style="background:#CFCFFF" | 33†
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 31
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 8
+! {{Tooltip|330|352, including dropped points.}}
+|-
+! 3
+| align="left" | {{flagicon|GBR}} [[Kenzo Craigie]]
+| style="background:#CFCFFF" | 24†
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 20
+|
+| style="background:#DFFFDF" | ''5''
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | ''2''
+|
+| style="background:#DFFFDF" | ''7''
+|
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+! {{Tooltip|326|330, including dropped points.}}
+|-
+! 4
+| align="left" | {{flagicon|ROU}} [[David Cosma Cristofor]]
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | '''8'''
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | '''4'''
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | '''4'''
+| style="background:#DFDFDF" | '''2'''
+| style="background:#FFDF9F" | 3
+! {{Tooltip|324|357, including dropped points.}}
+|-
+! 5
+| align="left" | {{flagicon|ESP}} [[Edu Robinson]]
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 14
+|
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | '''2'''
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | '''5'''
+| style="background:#CFCFFF" | '''''21'''''
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 28
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFDF9F" | 3
+|
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | ''4''
+| style="background:#CFCFFF" | 24
+! {{Tooltip|306|308, including dropped points.}}
+|-
+! 6
+| align="left" | {{flagicon|IND}} [[Ary Bansal]]
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 5
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | '''1'''
+| style="background:#CFCFFF" | 28†
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 13
+|
+| style="background:#EFCFFF" | Ret
+! {{Tooltip|292|309, including dropped points.}}
+|-
+! 7
+| align="left" | {{flagicon|ESP}} Christian Costoya
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 15
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 29
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+! 232
+|-
+! 8
+| align="left" | {{flagicon|ITA}} Oleksandr Savinkov
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+|
+| style="background:#CFCFFF" | 18
+| style="background:#DFDFDF" | ''2''
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+|
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 10
+|
+| style="background:#CFCFFF" | 26
+| style="background:#DFFFDF" | ''6''
+|
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 32†
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 11
+! 227
+|-
+! 9
+| align="left" | {{flagicon|GBR}} [[Thomas Bearman]]
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 25
+|
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 29
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | 31†
+! 216
+|-
+! 10
+| align="left" | {{flagicon|ITA}} Ludovico Busso
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 25
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 30†
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 4
+| style="background:#000000; color:#ffffff"| DSQ
+|
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+|
+| style="background:#EFCFFF" | Ret
+! 207
+|-
+! 11
+| align="left" | {{flagicon|POL}} [[Aleksander Ruta]]
+|
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 16
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 30†
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 11
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 7
+! 193
+|-
+! 12
+| align="left" | {{flagicon|FRA}} [[Andy Consani]]
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 27†
+| style="background:#CFCFFF" | ''22''
+|
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | ''22''
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+|
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | ''5''
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+! 179
+|-
+! 13
+| align="left" | {{flagicon|ITA}} [[Niccolò Maccagnani]]
+| style="background:#DFFFDF" | 4
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+|
+| style="background:#CFCFFF" | 24†
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 24
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 12
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFDF9F" | '''3'''
+| style="background:#CFCFFF" | 28
+| style="background:#DFFFDF" | 8
+|
+| style="background:#CFCFFF" | 25
+|
+|
+|
+|
+|
+|
+|
+|
+! 178
+|-
+! 14
+| align="left" | {{flagicon|DEU}} [[Elia Weiss]]
+|
+| WD
+| WD
+| WD
+|
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+|
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | ''4''
+| style="background:#DFFFDF" | 11
+| style="background:#FFDF9F" | 3
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | ''2''
+! 174
+|-
+! 15
+| align="left" | {{flagicon|AUS}} Noah Killion
+|
+| style="background:#CFCFFF" | 26
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 29
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | '''25'''
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 30
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 14
+| style="background:#EFCFFF" | Ret
+! 162
+|-
+! 16
+| align="left" | {{flagicon|BRA}} Augustus Toniolo
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25†
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 12
+|
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 25
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 6
+! 158
+|-
+! 17
+| align="left" | {{flagicon|DNK}} [[David Walther]]
+|
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 18
+|
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 30†
+|
+| style="background:#DFFFDF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 20
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 19
+|
+| style="background:#DFFFDF" | 9
+| style="background:#000000; color:#ffffff"| DSQ
+| style="background:#CFCFFF" | 27
+! 142
+|-
+! 18
+| align="left" | {{flagicon|UKR}} [[Oleksandr Bondarev]]
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 28†
+| style="background:#DFFFDF" | 15
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 135
+|-
+! 19
+| align="left" | {{flagicon|QAT}} [[Bader Al Sulaiti]]
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 22
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 26
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 29†
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 26
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 31†
+| style="background:#DFFFDF" | 11
+|
+| style="background:#CFCFFF" | 23
+! 117
+|-
+! 20
+| align="left" | {{flagicon|DEU}} [[Arjen Kräling]]
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 8
+|
+| style="background:#FFDF9F" | ''3''
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 32†
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 31†
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | 16
+|
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 15
+|
+|
+|
+|
+! 117
+|-
+! 21
+| align="left" | {{flagicon|CHE}} Florentin Hattemer
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 31
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 14
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 30
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+|
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 12
+! 116
+|-
+! 22
+| align="left" | {{flagicon|MCO}} Oscar Repetto
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 20
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 19
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 26
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 19
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 27
+|
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+! 98
+|-
+! 23
+| align="left" | {{flagicon|CHE}} Levi Arn
+| style="background:#CFCFFF" | 18
+|
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 12
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | ''4''
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 31
+| style="background:#CFCFFF" | 22
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 19
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 8
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 31†
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 16
+! 78
+|-
+! 24
+| align="left" | {{flagicon|CZE}} Dominik Šimek
+|
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 23
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 20
+|
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 9
+|
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 22
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 21
+|
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 30†
+| style="background:#CFCFFF" | 30†
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+! 73
+|-
+! 25
+| align="left" | {{flagicon|ITA}} Iacopo Martinese
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 14
+|
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 28
+|
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 20
+|
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 22
+|
+| style="background:#DFFFDF" | 9
+! 63
+|-
+! 26
+| align="left" | {{flagicon|DNK}} Knud Nielsen
+| style="background:#DFFFDF" | 10
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | 26
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 29
+! 57
+|-
+! 27
+| align="left" | {{flagicon|ITA}} {{Tooltip|Kingsley Zheng|Mandarin name: Zheng Kwan Ho}}
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 7
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+|
+|style="background:#FFCFCF"| DNQ
+| style="background:#DFFFDF" | 13
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+|
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 30
+| style="background:#DFFFDF" | 15
+! 56
+|-
+! 28
+| align="left" | {{flagicon|GBR}} Roman Kamyab
+|
+|
+|
+|
+| style="background:#DFFFDF" | 5
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+|
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 30
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 22
+|
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 21
+|
+|
+|
+|
+! 50
+|-
+! 29
+| align="left" | {{flagicon|MEX}} Nicolás Cortés
+|
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+|
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 28†
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 17
+|
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 29
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 10
+! 49
+|-
+! 30
+| align="left" | {{flagicon|CAN}} Jensen Burnett
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 31
+| style="background:#DFFFDF" | ''12''
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 28
+! 47
+|-
+! 31
+| align="left" | {{flagicon|BRA}} Pedro Lima
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 30
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 15
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 30†
+| style="background:#CFCFFF" | 26
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 30†
+! 41
+|-
+! 32
+| align="left" | {{flagicon|BGR}} Lyuboslav Ruykov
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+|
+| style="background:#CFCFFF" | 17
+|
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#EFCFFF" | Ret
+|style="background:#FFCFCF"| DNQ
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 17
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 27
+|style="background:#FFCFCF"| DNQ
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 17
+! 39
+|-
+! 33
+| align="left" | {{flagicon|DEU}} Simon Rechenmacher
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 26
+|
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 16
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 33
+|-
+! 34
+| align="left" | {{flagicon|ITA}} Alexander Chartier
+| style="background:#EFCFFF" | Ret
+|
+| WD
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+|
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 31
+|
+| style="background:#DFFFDF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 30
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 27
+|
+| style="background:#DFFFDF" | 13
+! 29
+|-
+! 35
+| align="left" | {{flagicon|USA}} Dean Pedersen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9
+|
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 8
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+! 28
+|-
+! 36
+| align="left" | {{flagicon|CZE}} Teo Borenstein
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+|
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | '''22'''
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 24
+|
+|
+|
+|
+! 21
+|-
+! 37
+| align="left" | {{flagicon|KGZ}} [[Artem Severiukhin]]
+|
+|
+|
+|
+| style="background:#CFCFFF" | 18
+|
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 20 
+|-
+! 38
+| align="left" | {{flagicon|BRA}} Bernardo Bernoldi
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 20
+|
+| style="background:#CFCFFF" | 24
+|
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 9
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 29
+|
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26†
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 25
+! 19
+|-
+! 39
+| align="left" | {{flagicon|USA}} [[Payton Westcott]]
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+|
+| style="background:#CFCFFF" | 21
+|
+|
+|
+|
+| style="background:#CFCFFF" | 26
+|
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 23
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 22
+! 11
+|-
+! 40
+| align="left" | {{flagicon|USA}} Andre Rodriguez
+|
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 10
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 21
+|
+|
+|
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 24
+|
+| style="background:#CFCFFF" | 21
+| style="background:#FFCFCF" | DNQ
+! 9
+|-
+! 41
+| align="left" | {{flagicon|EST}} Roland Kuklane
+| style="background:#DFFFDF" | 11
+|
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 28
+|
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 29
+|
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 20
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 24
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 22
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+! 9
+|-
+! 42
+| align="left" | {{flagicon|CHE}} Georgiy Zasov
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 21
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 17
+|
+| style="background:#CFCFFF" | 29
+|
+|
+|
+|
+! 8
+|-
+! 43
+| align="left" | {{flagicon|AUT}} [[Emma Felbermayr]]
+| style="background:#CFCFFF" | 22
+|
+| style="background:#DFFFDF" | 15
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 24
+|
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 27
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+|
+| style="background:#CFCFFF" | 19
+! 5
+|-
+! 44
+| align="left" | {{flagicon|POL}} Igor Polak
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 27
+|
+|
+|
+|
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 28
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 27
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 28
+| style="background:#FFCFCF" | DNQ
+! 4
+|-
+! 45
+| align="left" | {{flagicon|ARG}} Federico Díaz
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 22
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 13
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 4
+|-
+! 46
+| align="left" | {{flagicon|ITA}} Vittorio Orsini
+|
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 28
+|
+| style="background:#CFCFFF" | 26
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 24
+|
+| style="background:#CFCFFF" | 21
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 32†
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24
+|
+| style="background:#FFCFCF" | DNQ
+! 3
+|-
+! 47
+| align="left" | {{flagicon|HUN}} Tamás Gender
+|
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 31
+|
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 28
+|
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 31†
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+! 2
+|-
+! 48
+| align="left" | {{flagicon|GBR}} [[Emily Cotty]]
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 22
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 16
+|
+| style="background:#CFCFFF" | 30
+|
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 27
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 1
+|-
+! 49
+| align="left" | {{flagicon|GBR}} Jesse Phillips
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 16
+|
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 20
+! 1
+|-
+! 50
+| align="left" | {{flagicon|CRI}} Evan Michelini
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 28
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 17
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 23
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 1
+|-
+! 51
+| align="left" | {{flagicon|NLD}} [[Rocco Coronel]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 52
+| align="left" | {{flagicon|KGZ}} [[Kirill Kutskov]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 24
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 53
+| align="left" | {{flagicon|BRA}} Fabricio Fogaça
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 30
+|
+| style="background:#CFCFFF" | 27
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 30
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 28
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 28
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 54
+| align="left" | {{flagicon|ITA}} [[Ginevra Panzeri]]
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 29
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 24
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 28
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 28
+|
+| style="background:#CFCFFF" | 28
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 27
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 55
+| align="left" | {{flagicon|NLD}} Rosanne den Drijver
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 17
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 25
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 56
+| align="left" | {{flagicon|ARE}} Lucas Pasquinetti
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 25
+|
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 26
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 57
+| align="left" | {{flagicon|HUN}} Benett Gáspár
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 18
+|
+| style="background:#CFCFFF" | 22
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 58
+| align="left" | {{flagicon|DEU}} [[Mathilda Paatz]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 26
+! 0
+|-
+! 59
+| align="left" | {{flagicon|AUS}} James Anagnostiadis
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 32†
+| style="background:#CFCFFF" | 20
+|
+| style="background:#CFCFFF" | 24
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+! 0
+|-
+! 60
+| align="left" | {{flagicon|ITA}} Filippo Sala
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 20
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+! 0
+|-
+! 61
+| align="left" | {{flagicon|ITA}} Antonio Errigo
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 20
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 62
+| align="left" | {{flagicon|CHN}} Yibei Sun
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 26
+|
+| style="background:#CFCFFF" | 22
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 63
+| align="left" | {{flagicon|BRA}} [[Rafaela Ferreira]]
+| style="background:#CFCFFF" | 23†
+| style="background:#CFCFFF" | 23
+|
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 26
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 25
+|
+| style="background:#CFCFFF" | 26
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 28†
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+! 0
+|-
+! 64
+| align="left" | {{flagicon|ARG}} Joaquín Rubino
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| WD
+| WD
+| WD
+| WD
+|
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 27
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 31†
+| style="background:#CFCFFF" | 23
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 29
+|
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 65
+| align="left" | {{flagicon|CHE}} Andreas Lo Bue
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 25
+|
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 66
+| align="left" nowrap| {{flagicon|AUS}} George Proudford-Nalder
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+|
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 67
+| align="left" | {{flagicon|ARG}} Joaquin Pagola
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+|
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 68
+| align="left" | {{flagicon|ARG}} Thiago Palotini
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 24
+| style="background:#FFCFCF" | DNQ
+| WD
+| WD
+| WD
+| WD
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 69
+| align="left" | {{flagicon|ROU}} [[Zoe Florescu Potolea|Zoe Florescu]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 29†
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 70
+| align="left" | {{flagicon|SAU}} Albassam Musaad
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! 71
+| align="left" | {{flagicon|ARG}} Ignacio Díaz
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 27
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 72
+| align="left" | {{flagicon|DNK}} Nikolaj Dyrved
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 31
+| style="background:#CFCFFF" | 29
+| style="background:#FFCFCF" | DNQ
+! 0
+|-
+! —
+| align="left" | {{flagicon|ARG}} Bautista Acosta
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#ffffff" | DNS
+| style="background:#ffffff" | DNS
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! {{Tooltip|Pts|Points}}
+|}
+| valign="top" | {{F1 driver results legend}}
+<span style="font-size: 85%">'''Bold''' – Pole<br>''Italics'' – Fastest Lap<br>† — Did not finish, but classified</span>
+|}
+
+=== Rookies' Championship ===
+
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+|-
+! 1
+| align="left" | {{flagicon|GBR}} [[Kenzo Craigie]]
+| style="background:#DFFFDF" | 11†
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 4
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+! {{Tooltip|446|486, including dropped points.}}
+|-
+! 2
+| align="left" | {{flagicon|TUR}} [[Alp Aksoy]]
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 12
+| style="background:#FFFFBF" | 1
+|
+| style="background:#DFFFDF" | 15†
+| style="background:#DFFFDF" | 4
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 14
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+|
+| style="background:#FFDF9F" | 3
+! {{Tooltip|428|477, including dropped points.}}
+|-
+! 3
+| align="left" | {{flagicon|ESP}} Christian Costoya
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+|
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 12
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+! {{Tooltip|376|396, including dropped points.}}
+|-
+! 4
+| align="left" | {{flagicon|BRA}} Augustus Toniolo
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 11
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFDFDF" | 2
+! {{Tooltip|324|330, including dropped points.}}
+|-
+! 5
+| align="left" | {{flagicon|CHE}} Florentin Hattemer
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 14
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 13
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+! {{Tooltip|300|310, including dropped points.}}
+|-
+! 6
+| align="left" | {{flagicon|MCO}} Oscar Repetto
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 6
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 10
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+! 279
+|-
+! 7
+| align="left" | {{flagicon|CHE}} Levi Arn
+| style="background:#DFFFDF" | 8
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 15†
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+! {{Tooltip|275|284, including dropped points.}}
+|-
+! 8
+| align="left" | {{flagicon|DNK}} Knud Nielsen
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 16
+! {{Tooltip|260|293, including dropped points.}}
+|-
+! 9
+| align="left" | {{flagicon|CZE}} Dominik Šimek
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 14†
+| style="background:#DFFFDF" | 14†
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+! {{Tooltip|239|243, including dropped points.}}
+|-
+! 10
+| align="left" | {{flagicon|ITA}} Iacopo Martinese
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 15
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 4
+! {{Tooltip|239|262, including dropped points.}}
+|-
+! 11
+| align="left" | {{flagicon|BGR}} Lyuboslav Ruykov
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+! 206
+|-
+! 12
+| align="left" | {{flagicon|ITA}} {{Tooltip|Kingsley Zheng|Mandarin name: Zheng Kwan Ho}}
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 11
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 12
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 7
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 8
+! 202
+|-
+! 13
+| align="left" | {{flagicon|ITA}} Bernardo Bernoldi
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 15†
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 14
+! {{Tooltip|197|202, including dropped points.}}
+|-
+! 14
+| align="left" | {{flagicon|ITA}} Alexander Chartier
+| style="background:#EFCFFF" | Ret
+|
+| WD
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 6
+! 164
+|-
+!15
+| align="left" | {{flagicon|GBR}} Roman Kamyab
+|
+|
+|
+|
+| style="background:#DFDFDF" | 2
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+|
+|
+|
+|
+! 164
+|-
+! 16
+| align="left" | {{flagicon|EST}} Roland Kuklane
+| style="background:#DFFFDF" | 4
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 14
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 9
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+! 134
+|-
+! 17
+| align="left" | {{flagicon|ITA}} Vittorio Orsini
+|
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 12
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 12
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 14†
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+|
+| style="background:#FFCFCF" | DNQ
+! 132
+|-
+! 18
+| align="left" | {{flagicon|POL}} Igor Polak
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 14
+|
+|
+|
+|
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 13
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 13
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+|
+| style="background:#DFFFDF" | 15
+| style="background:#FFCFCF" | DNQ
+! 121
+|-
+! 19
+| align="left" | {{flagicon|CAN}} Jensen Burnett 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 15
+! 98
+|-
+! 20
+| align="left" | {{flagicon|DEU}} Simon Rechenmacher
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 97
+|-
+! 21
+| align="left" | {{flagicon|USA}} Dean Pedersen 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 5
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+! 92
+|-
+! 22
+| align="left" | {{flagicon|HUN}} Tamás Gender
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 12
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 17
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12
+|
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 17†
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+! 77
+|-
+! 23
+| align="left" | {{flagicon|CRI}} Evan Michelini
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 14
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 70
+|-
+! 24
+| align="left" | {{flagicon|BRA}} Fabricio Fogaça
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+|
+| style="background:#DFFFDF" | 12
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 16
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFFFDF" | 13
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+! 59
+|-
+! 25
+| align="left" | {{flagicon|CHE}} Georgiy Zasov
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+|style="background:#FFCFCF"| DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+|
+| style="background:#DFFFDF" | 13
+|
+|
+|
+|
+! 44
+|-
+! 26
+| align="left" | {{flagicon|NLD}} [[Rocco Coronel]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+|
+|
+|
+|
+|
+|
+|
+|
+! 38
+|-
+! 27
+| align="left" | {{flagicon|GBR}} Jesse Phillips 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+! 36
+|-
+! 28
+| align="left" | {{flagicon|NLD}} Rosanne den Drijver
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 32
+|-
+! 29
+| align="left" | {{flagicon|AUS}} James Anagnostiadis 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 10
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+! 28
+|-
+! 30
+| align="left" | {{flagicon|ITA}} Filippo Sala 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 8
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 13
+! 20
+|-
+! 31
+| align="left" | {{flagicon|ARG}} Thiago Palotini
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 11
+| style="background:#FFCFCF" | DNQ
+| WD
+| WD
+| WD
+| WD
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 18
+|-
+! 32
+| align="left" | {{flagicon|CHN}} Yibei Sun 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 11
+|
+| style="background:#DFFFDF" | 12
+| style="background:#FFCFCF" | DNQ
+! 14
+|-
+! 33
+| align="left" | {{flagicon|ARG}} Joaquin Pagola 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+|
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 14
+| style="background:#FFCFCF" | DNQ
+! 14
+|-
+! 34
+| align="left" | {{flagicon|ROU}} [[Zoe Florescu Potolea|Zoe Florescu]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 14
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 10
+|-
+! 35
+| align="left" nowrap| {{flagicon|AUS}} George Proudford-Nalder
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+|
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 4
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! {{Tooltip|Pts|Points}}
+|}
+
+=== Women's Championship ===
+
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+|-
+! 1
+| align="left" | {{flagicon|AUT}} [[Emma Felbermayr]]
+| style="background:#DFFFDF" | 4
+|
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+! {{Tooltip|472|492, including dropped points.}}
+|-
+! 2
+| align="left" | {{flagicon|USA}} [[Payton Westcott]]
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+|
+|
+|
+|
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! 436
+|-
+! 3
+| align="left" | {{flagicon|ITA}} [[Ginevra Panzeri]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+|
+| style="background:#FFDF9F" | 3
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFCFCF" | DNQ
+! 246
+|-
+! 4
+| align="left" | {{flagicon|GBR}} [[Emily Cotty]]
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+|
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 216
+|-
+! 5
+| align="left" | {{flagicon|BRA}} [[Rafaela Ferreira]]
+| style="background:#DFFFDF" | 5†
+| style="background:#FFDF9F" | 3
+|
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#FFDF9F" | 3
+|
+| style="background:#DFDFDF" | 2
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3†
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+! 204
+|-
+! 6
+| align="left" nowrap| {{flagicon|NLD}} Rosanne den Drijver
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFFFBF" | 1
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 78
+|-
+! 7
+| align="left" | {{flagicon|DEU}} [[Mathilda Paatz]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+|
+| style="background:#FFDF9F" | 3
+! 70
+|-
+! 8
+| align="left" | {{flagicon|ROU}} [[Zoe Florescu Potolea|Zoe Florescu]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3†
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 44
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! {{Tooltip|Pts|Points}}
+|}
+
+=== Teams' Championship ===
+Each team acquired the points earned by their two highest finishing drivers in each race.
+
+{|
+|
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+! R1
+! R2
+! R3
+! R4
+|-
+! rowspan=2 | 1
+| rowspan=2 align="left" | {{flagicon|DEU}} [[US Racing]]
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+! rowspan=2 | 1284
+|-
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+|-
+! rowspan=2 | 2
+| rowspan=2 align="left" | {{flagicon|ITA}} [[Prema Racing]]
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+! rowspan=2 | 1084
+|-
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 20
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 11
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+|-
+! rowspan=2 | 3
+| rowspan=2 align="left" | {{flagicon|FRA}} [[R-ace GP]]
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 26
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 22
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 21
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 13
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+! rowspan=2 | 543
+|-
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 16
+|
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+|-
+! rowspan=2 | 4
+| rowspan=2 align="left" nowrap| {{flagicon|NLD}} [[Van Amersfoort Racing]]
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 6
+|
+| style="background:#DFFFDF" | 7
+! rowspan=2 | 443
+|-
+|
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 30†
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 30†
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 30†
+|-
+! rowspan=2 | 5
+| rowspan=2 align="left" | {{flagicon|CHE}} [[Jenzer Motorsport]]
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 11
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 11
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! rowspan=2 | 441
+|-
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 22
+|
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+|-
+! rowspan=2 | 6
+| rowspan=2 align="left" | {{flagicon|ITA}} [[Trident Motorsport]]
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 6
+! rowspan=2 | 354
+|-
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 12
+|-
+! rowspan=2 | 7
+| rowspan=2 align="left" | {{flagicon|DEU}} [[PHM Racing]]
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 13
+! rowspan=2 | 179
+|-
+| style="background:#CFCFFF" | 21
+|
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 22
+|
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 30
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+|-
+! rowspan=2 | 8
+| rowspan=2 align="left" | {{flagicon|CHE}} Maffi Racing
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 20
+|
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 27
+! rowspan=2 | 146
+|-
+|
+|
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 26
+|
+|
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 29†
+|
+|
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 28
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 27
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 27
+|
+| style="background:#CFCFFF" | 31
+| style="background:#CFCFFF" | 29
+| style="background:#FFCFCF" | DNQ
+|-
+! rowspan=2 | 9
+| rowspan=2 align="left" | {{flagicon|ITA}} [[Cram Motorsport]]
+| style="background:#CFCFFF" | 23†
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 29
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+! rowspan=2 | 70
+|-
+|
+| style="background:#CFCFFF" | 23
+|
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 26
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 28†
+| style="background:#FFCFCF" | DNQ
+|
+|
+| style="background:#CFCFFF" | 21
+| style="background:#FFCFCF" | DNQ
+|-
+! rowspan=2 | 10
+| rowspan=2 align="left" | {{flagicon|ROU}} Real Racing
+| style="background:#DFFFDF" | 10
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+|
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 15
+|
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+|
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 15
+|
+| style="background:#CFCFFF" | 26
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 29
+! rowspan=2 | 57
+|-
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 29†
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! rowspan=2 | 11
+| rowspan=2 align="left" | {{flagicon|ITA}} Alpha 54 Racing
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 22
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 13
+|
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 24
+|
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 27
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 23
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24
+| style="background:#FFCFCF" | DNQ
+! rowspan=2 | 4
+|-
+|
+|
+| style="background:#CFCFFF" | 24
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 27
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#ffffff" | DNS
+| style="background:#ffffff" | DNS
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 31†
+|
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 29
+|
+| style="background:#FFCFCF" | DNQ
+|-
+! rowspan=2 | 12
+| rowspan=2 align="left" | {{flagicon|SMR}} AKM Motorsport
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 26
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 14
+| style="background:#CFCFFF" | 19
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+! rowspan=2 | 4
+|-
+|
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+|
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 28
+|
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+|
+| style="background:#CFCFFF" | 21
+| style="background:#FFCFCF" | DNQ
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 32†
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 28
+|
+|
+| style="background:#FFCFCF" | DNQ
+|-
+! 13
+| align="left" | {{flagicon|ITA}} PA Racing
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 29
+|
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 24
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 28
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 27
+| style="background:#EFCFFF" | Ret
+| style="background:#FFCFCF" | DNQ
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 28
+|
+| style="background:#CFCFFF" | 28
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 14
+| align="left" | {{flagicon|HUN}} [[Zengő Motorsport]]
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 18
+|
+| style="background:#CFCFFF" | 22
+| style="background:#FFCFCF" | DNQ
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 15
+| align="left" | {{flagicon|DEU}} Mathilda Racing
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+|
+| style="background:#CFCFFF" | 26
+! 0
+|-
+! rowspan=2 | 16
+| rowspan=2 align="left" | {{flagicon|ITA}} Technorace
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 20
+| style="background:#FFCFCF" | DNQ
+! rowspan=2 | 0
+|-
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 25
+| style="background:#FFCFCF" | DNQ
+|-
+! —
+| align="left" | {{flagicon|ARG}} Scuderia Buell
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| WD
+| WD
+| WD
+| WD
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=4 | [[Misano World Circuit|MIS1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Vallelunga Circuit|VLL]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG1]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Misano World Circuit|MIS2]]<br>{{flagicon|ITA}}
+! colspan=4 | [[Mugello Circuit|MUG2]]<br>{{flagicon|ITA}}
+! {{Tooltip|Pts|Points}}
+|}
+|}
+
+== See also ==
+* [[2026 E4 Championship]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* {{Official website|http://www.f4championship.com/}}
+* [http://www.acisport.it/en/F4/home ACI Sport page]
+
+{{FIA F4 Championships}}
+
+[[Category:Italian F4 Championship seasons]]
+[[Category:2026 in Formula 4|Italian]]
+[[Category:2026 in Italian motorsport|Formula 4]]

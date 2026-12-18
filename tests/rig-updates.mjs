@@ -1,0 +1,42 @@
+import assert from 'node:assert/strict';
+import * as THREE from 'three';
+import { createCarLodController, extractCarRig } from '../js/drive/perf/lod.js';
+
+const group = new THREE.Group(), chassis = new THREE.Group();
+group.add(chassis);
+const model = new THREE.Group();
+const body = new THREE.Mesh(new THREE.BoxGeometry(), new THREE.MeshStandardMaterial());
+body.name = 'Body';
+model.add(body);
+chassis.add(model);
+const lodProtos = { lod1: model.clone(), lod2: model.clone(), mirrorProxy: model.clone() };
+const ctl = createCarLodController({ group, chassis, lod0Rig: extractCarRig(model), lodProtos });
+const mid = group.getObjectByName('model-lod1').getObjectByName('Body');
+const mirror = group.getObjectByName('model-mirror').getObjectByName('Body');
+const x = obj => obj.matrixWorld.elements[12];
+function move(n) {
+  group.position.x = n;
+  group.updateMatrixWorld(true);
+}
+move(10);
+assert.equal(x(body), 10);
+assert.notEqual(x(mid), 10);
+ctl.setLOD(1);
+assert.ok(ctl.isFading);
+move(20);
+assert.equal(x(mid), 20);
+assert.equal(x(body), 20);
+for (let k = 0; k < 40; k++) ctl.stepFade(1 / 60);
+assert.ok(!ctl.isFading);
+move(30);
+assert.equal(x(mid), 30);
+assert.equal(x(body), 20);
+ctl.setMirrorProxy(true);
+assert.equal(x(mirror), 30);
+ctl.setMirrorProxy(false);
+ctl.setLODImmediate(0);
+move(40);
+assert.equal(x(body), 40);
+assert.equal(x(mid), 30);
+assert.equal(x(mirror), 30);
+console.log('Rig transforms: hidden, fading, mirror, instant and restored poses passed.');

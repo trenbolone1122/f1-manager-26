@@ -1,0 +1,952 @@
+{{Short description|73rd running of the Macau Grand Prix}}
+{{Use dmy dates|date=July 2026}}
+{{Infobox Grand Prix race report
+| Type           = CUST
+| Description    = 
+| Country        = Macau
+| Grand Prix     = Macau
+| Details ref    = 
+| Fulldate       = {{Start date|2026|11|22|df=y}}
+| Year           = 2026
+| Image          = Circuito da Guia GP.svg
+| Official name  = 73rd [[Macau Grand Prix]] – FIA FR World Cup
+| Location       = [[Guia Circuit]], [[Macau]]
+| Course         = Temporary street circuit
+| Course_length  = {{convert|6.120|km|mi|abbr=on}}
+| Distance_laps  = 15 
+| Distance_length= 91.800 km (57.042 mi)
+| Weather        =Dry and clear 
+| Attendance     = 
+| Pole_Driver    =[[Rashid Al Dhaheri]]
+| Pole_Country   =ARE
+| Pole_Team      =[[R-ace GP]]
+| Pole_Time      = 
+| Fast_Driver    =[[Mattia Colnaghi]]
+| Fast_Team      =[[MP Motorsport]]
+| Fast_Time      =2:15.143
+| Fast_Lap       =12
+| Fast_Country   =ARG
+| First_Driver   =[[Kean Nakamura-Berta]]
+| First_Country  =GBR 
+| First_Team     =[[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| Second_Driver  =[[Alex Ninovic]]
+| Second_Country =AUS
+| Second_Team    =[[Rodin Motorsport]]
+| Third_Driver   =[[Rashid Al Dhaheri]]
+| Third_Country  =ARE
+| Third_Team     =[[R-ace GP]]
+| Lapchart       = 
+}}
+
+The '''2026 Macau Grand Prix''' (formally the '''73rd Macau Grand Prix – FIA FR World Cup''') was a motor race for [[Formula Regional]] cars held on the [[Guia Circuit|streets of Macau]] on 22 November 2026.<ref>{{Cite web |date=2025-12-19 |title=Provisional Dates Announced for the 73rd Macau Grand Prix in 2026 |url=https://51gt3.com/en/article/101373/provisional-dates-announced-for-the-73rd-macau-grand-prix-in-2026 |access-date=2026-07-15 |website=51gt3.com |language=en}}</ref> The race itself was made up of two races: a qualifying race was first held to decide the starting [[Glossary of motorsport terms#G|grid]] for the fifteen-lap main event. The 2026 race was the 73rd running of the [[Macau Grand Prix]], the third for Formula Regional cars and the third FIA FR World Cup.
+
+==Background and entry list==
+[[File:Guia_Circuit_-_bridge_over_Mandarin_Oriental_Bend.jpg|alt=Curved city street, lined with high-rise buildings|thumb|The [[Guia Circuit]], where the race will be held.]]
+The [[Macau Grand Prix]] is a race considered by drivers as a stepping stone to higher [[Motorsport|motor racing]] categories such as [[Formula One]], and is Macau's most prestigious international sporting event.<ref>{{cite web |last=Carino |first=JP |date=7 December 2007 |title=The Macau Grand Prix – A look back through time |url=https://www.autoindustriya.com/race-reports/the-macau-grand-prix.html |archive-url=https://web.archive.org/web/20171116065247/https://www.autoindustriya.com/race-reports/the-macau-grand-prix.html |archive-date=16 November 2017 |access-date=15 November 2017 |work=[[AutoIndustriya.com]]}}</ref><ref>{{Cite web |title=Macau Grand Prix |url=http://en.macaotourism.gov.mo/events/majorevent_detail.php?id=7 |url-status=live |archive-url=https://web.archive.org/web/20180211155754/http://en.macaotourism.gov.mo/events/majorevent_detail.php?id=7 |archive-date=11 February 2018 |access-date=28 October 2018 |publisher=Macao Government Tourism Office}}</ref> Held as a [[Formula Three]] race ever since [[1983 Macau Grand Prix|1983]] - apart from three editions disrupted by the COVID-19 pandemic between 2020 and 2022, where the Grand Prix was held as a domestic Formula 4 event - the event switched to [[Formula Regional]] machinery from 2024 onwards.<ref>{{Cite web |last=Wood |first=Ida |date=2024-05-22 |title=Macau Grand Prix to run for FRegional cars from 2024 onwards |url=https://formulascout.com/macau-grand-prix-to-run-for-fregional-cars-from-2024-onwards/119270 |access-date=2024-08-09 |website=Formula Scout |language=en-US}}</ref>
+
+The organizing bodies called this change a "natural consequence of the evolution of the junior single-seater landscape over the last couple of years", with Formula Regional now effectively embodying the multi-region multi-spec nature that F3 had previously been synonymous with.<ref>{{Cite web |date=2024-05-24 |title=FIA FR World Cup – The latest chapter in Macau’s unparalleled history |url=https://www.fia.com/news/fia-fr-world-cup-latest-chapter-macaus-unparalleled-history-0 |access-date=2024-08-09 |website=Federation Internationale de l'Automobile |language=en}}</ref>
+
+The 2024 and 2025 editions saw all competitors use identical [[Tatuus F3 T-318|Tatuus T-318]] chassis with a 1.742 L (106 cu in) turbocharged [[inline-4 engine]] developed by Autotecnica and [[Alfa Romeo]]. The introduction of the Formula Regional Gen2 ruleset in 2026 meant that the Macau Grand Prix also employed these regulations in 2026, with drivers competing in [[Tatuus T-326]] cars.<ref>{{Cite web |date=2026-05-07 |title=FIA FR and FIA F4 World Cups confirmed for Macau 2026 |url=https://www.fia.com/news/fia-fr-and-fia-f4-world-cups-confirmed-macau-2026 |access-date=2026-07-15 |website=[[Federation Internationale de l'Automobile]] |language=en}}</ref>
+
+=== Entry list ===
+All competitors used an identical [[Tatuus T-326]] chassis using a Toyota-based [[Autotecnica Motori]] ATM163T turbocharged three-cylinder engine and [[Pirelli]] tyres. The 13 participating teams were announced on 14 July.<ref>{{Cite web |date=2026-07-14 |title=Destination Macau: FIA FR World Cup and FIA F4 World Cup teams confirmed |url=https://www.fia.com/news/destination-macau-fia-fr-world-cup-and-fia-f4-world-cup-teams-confirmed |access-date=2026-07-15 |website=[[Federation Internationale de l'Automobile]] |language=en}}</ref> 
+{| class="wikitable" style="font-size: 85%;"
+|+
+!Team
+!No.
+!Driver
+|-
+| rowspan="2" |{{flagicon|IRE}} [[KCMG (auto racing team)|KCMG]] by [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| align="center" |1
+|{{Flagicon|FRA}} [[Enzo Deligny]]
+|-
+| align="center" |2
+|{{Flagicon|JPN}} [[Hiyu Yamakoshi]]
+|-
+| rowspan="2" | {{flagicon|FRA}} [[R-ace GP]]
+| align="center" |3
+|{{Flagicon|UAE}} [[Rashid Al Dhaheri]]
+|-
+| align="center" |5
+|{{Flagicon|ITA}} [[Emanuele Olivieri]]
+|-
+| rowspan="2" |{{flagicon|FRA}} [[ART Grand Prix]]
+| align="center" |6
+|{{Flagicon|FRA}} [[Evan Giltaire]]
+|-
+| align="center" |7
+|{{Flagicon|JPN}} [[Taito Kato]]
+|-
+| rowspan="2" |{{flagicon|ITA}} [[Trident Motorsport|Trident]]
+| align="center" |8
+|{{Flagicon|POL}} [[Tymek Kucharczyk]]
+|-
+| align="center" |9
+|{{Flagicon|IND}} [[Ary Bansal]]
+|-
+| rowspan="2" |{{flagicon|JPN}} [[TOM'S|TOM'S Racing]]
+| align="center" |10
+|{{Flagicon|JPN}} [[Yuki Sano]]
+|-
+| align="center" |11
+|{{Flagicon|JPN}} [[Kiyoshi Umegaki]]
+|-
+| rowspan="2" |{{flagicon|NED}} [[Van Amersfoort Racing]]
+| align="center" |12
+|{{Flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]
+|-
+| align="center" |15
+|{{Flagicon|FRA}} [[Jules Roussel]]
+|-
+| rowspan="2" |{{flagicon|ITA}} [[Prema Racing]]
+| align="center" |16
+|{{Flagicon|USA}} [[Alex Powell]]
+|-
+| align="center" |18
+|{{Flagicon|COL}} [[Salim Hanna]]
+|-
+| rowspan="2" |{{flagicon|NED}} [[MP Motorsport]]
+| align="center" |19
+|{{Flagicon|ARG}} [[Mattia Colnaghi]]
+|-
+| align="center" |20
+|{{Flagicon|USA}} [[Sebastian Wheldon]]
+|-
+| rowspan="2" |{{flagicon|New Zealand}} [[Rodin Motorsport]]
+| align="center" |21
+|{{Flagicon|AUS}} [[Alex Ninovic]]
+|-
+| align="center" |22
+|{{Flagicon|GBR}} [[Reza Seewooruthun]]
+|-
+| rowspan="2" |{{flagicon|ITA}} [[Race Performance Motorsport|RPM]]
+| align="center" |23
+|{{Flagicon|ITA}} [[Maksimilian Popov]]{{efn|Popov is a Russian-Grenadian driver competing under an Italian license as Russian national emblems were banned by the [[FIA]] following the [[Russian invasion of Ukraine]].}}
+|-
+| align="center" |25
+|{{Flagicon|SGP}} [[Kabir Anurag]]
+|-
+| rowspan="2" |{{flagicon|ITA}} CL Motorsport
+| align="center" |26
+|{{Flagicon|ITA}} [[Zhenrui Chi]]{{efn|Chi is a Chinese driver competing under an Italian licence.}}
+|-
+| align="center" |27
+|{{Flagicon|ITA}} [[Matteo De Palo]]
+|-
+| rowspan="2" |{{flagicon|SUI}} [[G4 Racing]]
+| align="center" |28
+|{{Flagicon|FRA}} [[Andrea Dupé]]
+|-
+| align="center" |29
+|{{Flagicon|GBR}} [[Kai Daryanani]]{{efn|Daryanani is an Indian driver competing under a British licence.}}
+|-
+| rowspan="2" |{{flagicon|MAC}} [[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| align="center" |30
+|{{Flagicon|GBR}} [[Kean Nakamura-Berta]]{{efn|Nakamura-Berta is a Japanese-Slovak driver competing under a British licence.}}
+|-
+| align="center" |31
+|{{Flagicon|USA}} [[James Egozi]]
+|-
+!colspan="3"|Source:<ref>{{Cite web |date=2026-10-15 |title=Single-seater stars to showcase their skills in FIA FR World Cup |url=https://www.fia.com/news/single-seater-stars-showcase-their-skills-fia-fr-world-cup |access-date=2026-10-15 |website=Federation Internationale de l'Automobile |language=en}}</ref>
+|}
+
+== Practice and qualifying ==
+The event featured two 40-minute practice sessions: the first on Thursday morning before the initial qualifying session, and the second on Friday before the second qualifying round. The qualification process itself was divided into two 40-minute sessions, with each driver's best time from either session determining their starting position for the qualification race.<ref>{{Cite web |date=2026-05-26 |title=2026 FIA Formula Regional World Cup Sporting Regulations |url=https://www.fia.com/system/files/documents/2026_fia_frwc_sporting_regulations_v1.pdf |access-date=2026-11-19 |website=[[Fédération Internationale de l'Automobile]]}}</ref>
+
+The first practice session was held on Thursday morning in dry conditions. [[Mattia Colnaghi]] posted the fastest time for [[MP Motorsport]] with a 2:14.880s lap, 0.176 seconds ahead of [[TOM'S|TOM'S Racing]]'s [[Yuki Sano]]. [[Van Amersfoort Racing|VAR]]'s [[Jules Roussel]] came third, and [[ART Grand Prix|ART]]'s [[Taito Kato]] and [[Theodore Racing]]'s [[Kean Nakamura-Berta]] completed the top five. The second ART of [[Evan Giltaire]] went sixth fastest leading [[Race Performance Motorsport|RPM]]'s [[Maksimilian Popov]] and [[Rodin Motorsport|Rodin]]'s [[Reza Seewooruthun]], before the second MP of [[Sebastian Wheldon]] and the [[R-ace GP]] of [[Emanuele Olivieri]] made up the final two top ten spots. The session ran largely without interruptions, bar a few yellow flags for drivers running into escape routes. Theodore Racing's [[James Egozi]] hit the wall at Fisherman's Bend right at the end of the session, while VAR's [[Ernesto Rivera (racing driver)|Ernesto Rivera]] also sustained damage in an incident but was able to continue.<ref>{{Cite web |last=Lim |first=Yi Xing |date=2026-11-19 |title=2026 {{!}} Macau GP {{!}} FIA FR World Cup {{!}} FP1 {{!}} Colnaghi leads first session of the weekend |url=https://www.pitdebrief.com/post/2026-macau-gp-fia-fr-world-cup-fp1-report/ |access-date=2026-11-19 |website=Pit Debrief |language=en-GB}}</ref><ref>{{Cite web |date=2026-11-19 |title=Macau Grand Prix - FIA FR World Cup: Free Practice 1 |url=https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/5f07975adbd56761e6289ead58860aef.pdf |access-date=2026-11-19 |website=[[Macau Grand Prix]]}}</ref>
+
+The first qualifying session, held on Thursday afternoon, took place in dry, overcast conditions. Yamakoshi was the first to put a lap on the board with a 2:22.974s effort, with [[KCMG (auto racing team)|KCMG]]/[[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle]]'s [[Enzo Deligny]] and Oliveri slotting in behind, before times started to fall on the second round of hotlaps. FP1 pacesetter Colnaghi was fastest on his second lap, beating Yamakoshi's effort by over seven seconds, with Rodin's [[Alex Ninovic]] second and Olivieri third. Wheldon closed in to 0.111s behind Colnaghi on his third lap, demoting Ninovic to third. Hotlap four brought provisional pole position for [[Rashid Al Dhaheri]]'s R-ace GP with a 2:14.843s lap, before Colnaghi beat him by one tenth and Ninovic then rose to the top by a further 0.046s. Further laps were then halted by a red flag caused by CL Motorsport's [[Zhenrui Chi]] hitting the wall exiting Lisboa. Two more red flags then followed in quick succession before anyone could improve, the first caused by Kato crashing on the approach to Maternity Bend and the second caused by heavy contact for Wheldon that split his car into two. By the third restart, 14 minutes were left in the session. Al Dhaheri climbed up to second after the restart, before Rivera claimed provisional pole position with a 2:14.480s lap, hit the wall on his next lap and caused another stoppage before anyone could respond. Yamakoshi spun entering Lisboa to cause the fifth red flag of the session, and with less than four minutes left, the session was not resumed.<ref name="Lim2026-1">{{Cite web |last=Lim |first=Yi Xing |date=2026-11-19 |title=2026 {{!}} Macau GP {{!}} FIA FR World Cup {{!}} Qualifying 1 {{!}} Rivera leads the field in disrupted session |url=https://www.pitdebrief.com/post/2026-macau-gp-fia-fr-world-cup-qualifying-1-report/ |access-date=2026-11-19 |website=Pit Debrief |language=en-GB}}</ref> Rivera's incident meant he lost his fastest lap, handing provisional pole position to Ninovic. Al Dhaheri took second, leading Colnaghi, Deligny and Nakamura-Berta. [[Trident Motorsport|Trident]]'s [[Tymek Kucharczyk]] was sixth ahead of Sano, [[Prema Racing|Prema]]'s [[Alex Powell]], Olivieri and Roussel.<ref name="Macau_Grand_Prix2026-1">{{Cite web |date=2026-11-20 |title=Macau Grand Prix - FIA FR World Cup: Qualifying 1 |url=https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/1dfe8656bf8e310c89ab87ac02f7a9a1.pdf |access-date=2026-11-20 |website=[[Macau Grand Prix]]}}</ref><ref>{{Cite web |date=2026-11-19 |title=Alex Ninovic takes provisional pole for Macau Grand Prix – FIA FR World Cup |url=https://www.macau.grandprix.gov.mo/en/news/event/1895 |access-date=2026-11-20 |website=[[Macau Grand Prix]]}}</ref>
+
+The second practice session was held on Friday morning in wet conditions. Only 14 of the 26 drivers posted representative laptimes, and Seewooruthun was fastest with a 02:49.379s lap, over 30 seconds slower than the top time in FP1. Olivieri came second, ahead of Yamakoshi and Egozi, with Al Dhaheri, Deligny, and Kato following behind. Popov, Sano and Giltaire completed the top ten. One red flag interrupted the session after a crash at Fishermen's Bend for Prema's [[Salim Hanna]].<ref>{{Cite web |last=Lim |first=Yi Xing |date=2026-11-20 |title=2026 {{!}} Macau GP {{!}} FIA FR World Cup {{!}} FP2 {{!}} Seewooruthun tops the times with impressive lap in the wet |url=https://www.pitdebrief.com/post/2026-macau-gp-fia-fr-world-cup-fp2-report-and-results/ |access-date=2026-11-20 |website=Pit Debrief |language=en-GB}}</ref><ref>{{Cite web |date=2026-11-20 |title=Macau Grand Prix - FIA FR World Cup |url=https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/02a456e1a854e02b5b425a6347e34487.pdf |access-date=2026-11-20 |website=[[Macau Grand Prix]]}}</ref>
+
+The second qualifying session was delayed by over 45 minutes due to incidents in other sessions and was held in wet conditions. Due to these conditions, times set were much slower than in the first qualifying session: after the first round of hotlaps, the top time stood at 2:43.846s, set by CL Motorsport's [[Matteo De Palo]] ahead of Egozi and Powell. Trident's [[Ary Bansal]] and [[G4 Racing]]'s [[Kai Daryanani]] improved to second and third on their second laps, before Kucharczyk and De Palo set new benchmarks inside the 2:38-minute range. Times continued to improve as the track dried out as Nakamura-Berta set a 2:37.361s lap with 22 minutes to go. Bansal was the first to break the 2:36-minute barrier two minutes later before Deligny posted a 2:35.079s effort with 15 minutes left. De Palo responded with an improvement by six tenths. That proved to be the fastest time of the session, so De Palo led Olivieri and Deligny in the final classification. Yamakoshi and Kato followed, ahead of Giltaire, Al Dhaheri and Popov, before Bansal and Nakamura-Berta completed the top ten. No driver improved on their fastest Q1 time, so the results of that session formed the grid for the qualifying race.<ref name="Gascoigne2026-1">{{Cite web |last=Gascoigne |first=Roger |date=2026-11-20 |title=De Palo fastest in wet Q2 but Ninovic takes FRegional World Cup pole |url=https://formulascout.com/de-palo-fastest-in-wet-fregional-world-cup-q2-but-ninovic-takes-pole/141223 |access-date=2026-11-20 |website=Formula Scout |language=en-US}}</ref><ref name="Macau_Grand_Prix2026-2">{{Cite web |date=2026-11-20 |title=Macau Grand Prix - FIA FR World Cup: Qualifying 2 |url=https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/48249033548c686894514057c44eb57d.pdf |access-date=2026-11-20 |website=[[Macau Grand Prix]]}}</ref>
+
+=== Qualifying classification ===
+Each of the driver's fastest lap times from the two qualifying sessions are denoted in '''bold'''.
+{| class="wikitable" style="font-size: 85%;"
+|+Final qualifying classification
+! scope="col" |{{Tooltip|Pos|Position}}
+! scope="col" |{{Tooltip|No.|Car number}}
+! scope="col" |Driver
+! scope="col" |Team
+! scope="col" |{{Tooltip|Q1 Time|Best lap time recorded during first qualifying}}
+! scope="col" |{{Tooltip|Rank|Ranking of first qualifying times}}
+! scope="col" |{{Tooltip|Q2 Time|Best lap time recorded during second qualifying}}
+! scope="col" |{{Tooltip|Rank|Ranking of second qualifying times}}
+! scope="col" |{{Tooltip|Gap|Gap to first-placed driver}}
+! scope="col" |{{Tooltip|Grid|Final grid position}}
+|-
+! scope="row" |1
+| align="center" |21
+|{{Flagicon|AUS}} [[Alex Ninovic]]
+|[[Rodin Motorsport]]
+| align="center" |'''02:14.665'''
+| align="center" |1
+| align="center" |02:46.176
+| align="center" |24
+| align="center" |—
+| align="center" |1
+|-
+! scope="row" |2
+| align="center" |3
+|{{Flagicon|UAE}} [[Rashid Al Dhaheri]]
+|[[R-ace GP]]
+| align="center" |'''02:14.674'''
+| align="center" |2
+| align="center" |02:35.651
+| align="center" |7
+| align="center" | +0.009
+| align="center" |2
+|-
+! scope="row" |3
+| align="center" |19
+|{{Flagicon|ARG}} [[Mattia Colnaghi]]
+|[[MP Motorsport]]
+| align="center" |'''02:14.711'''
+| align="center" |3
+| align="center" |02:39.012
+| align="center" |18
+| align="center" | +0.046
+| align="center" |3
+|-
+! scope="row" |4
+| align="center" |1
+|{{Flagicon|FRA}} [[Enzo Deligny]]
+|[[KCMG (auto racing team)|KCMG]] by [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| align="center" |'''02:14.859'''
+| align="center" |4
+| align="center" |02:34.660
+| align="center" |3
+| align="center" | +0.194
+| align="center" |4
+|-
+! scope="row" |5
+| align="center" |30
+|{{Flagicon|GBR}} [[Kean Nakamura-Berta]]
+|[[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| align="center" |'''02:14.937'''
+| align="center" |5
+| align="center" |02:37.021
+| align="center" |10
+| align="center" | +0.272
+| align="center" |5
+|-
+! scope="row" |6
+| align="center" |8
+|{{Flagicon|POL}} [[Tymek Kucharczyk]]
+|[[Trident Motorsport|Trident]]
+| align="center" |'''02:14.941'''
+| align="center" |6
+| align="center" |02:38.031
+| align="center" |14
+| align="center" | +0.276
+| align="center" |6
+|-
+! scope="row" |7
+| align="center" |10
+|{{Flagicon|JPN}} [[Yuki Sano]]
+|[[TOM'S|TOM'S Racing]]
+| align="center" |'''02:15.038'''
+| align="center" |7
+| align="center" |02:38.187
+| align="center" |15
+| align="center" | +0.373
+| align="center" |7
+|-
+! scope="row" |8
+| align="center" |16
+|{{Flagicon|USA}} [[Alex Powell]]
+|[[Prema Racing]]
+| align="center" |'''02:15.076'''
+| align="center" |8
+| align="center" |02:37.410
+| align="center" |12
+| align="center" | +0.411
+| align="center" |8
+|-
+! scope="row" |9
+| align="center" |5
+|{{Flagicon|ITA}} [[Emanuele Olivieri]]
+|[[R-ace GP]]
+| align="center" |'''02:15.107'''
+| align="center" |9
+| align="center" |02:34.429
+| align="center" |2
+| align="center" | +0.442
+| align="center" |9
+|-
+! scope="row" |10
+| align="center" |15
+|{{Flagicon|FRA}} [[Jules Roussel]]
+|[[Van Amersfoort Racing]]
+| align="center" |'''02:15.341'''
+| align="center" |10
+| align="center" |02:37.441
+| align="center" |13
+| align="center" | +0.676
+| align="center" |10
+|-
+! scope="row" |11
+| align="center" |22
+|{{Flagicon|GBR}} [[Reza Seewooruthun]]
+|[[Rodin Motorsport]]
+| align="center" |'''02:15.344'''
+| align="center" |11
+| align="center" |02:54.080
+| align="center" |26
+| align="center" | +0.679
+| align="center" |11
+|-
+! scope="row" |12
+| align="center" |31
+|{{Flagicon|USA}} [[James Egozi]]
+|[[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| align="center" |'''02:15.390'''
+| align="center" |12
+| align="center" |02:40.647
+| align="center" |20
+| align="center" | +0.725
+| align="center" |12
+|-
+! scope="row" |13
+| align="center" |27
+|{{Flagicon|ITA}} [[Matteo De Palo]]
+|CL Motorsport
+| align="center" |'''02:15.595'''
+| align="center" |13
+| align="center" |02:34.427
+| align="center" |1
+| align="center" | +0.930
+| align="center" |13
+|-
+! scope="row" |14
+| align="center" |18
+|{{Flagicon|COL}} [[Salim Hanna]]
+|[[Prema Racing]]
+| align="center" |'''02:15.639'''
+| align="center" |14
+| align="center" |02:50.088
+| align="center" |25
+| align="center" | +0.974
+| align="center" |14
+|-
+! scope="row" |15
+| align="center" |11
+|{{Flagicon|JPN}} [[Kiyoshi Umegaki]]
+|[[TOM'S|TOM'S Racing]]
+| align="center" |'''02:15.661'''
+| align="center" |15
+| align="center" |02:38.724
+| align="center" |17
+| align="center" | +0.996
+| align="center" |20{{Ref|1|1}}
+|-
+!16
+| align="center" |12
+|{{Flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]
+|[[Van Amersfoort Racing]]
+| align="center" |'''02:15.687'''
+| align="center" |16
+| align="center" |02:42.297
+| align="center" |21
+| align="center" | +1.022
+| align="center" |15
+|-
+! scope="row" |17
+| align="center" |23
+|{{Flagicon|ITA}} [[Maksimilian Popov]]
+|[[Race Performance Motorsport|RPM]]
+| align="center" |'''02:15.717'''
+| align="center" |17
+| align="center" |02:36.138
+| align="center" |8
+| align="center" | +1.052
+| align="center" |16
+|-
+! scope="row" |18
+| align="center" |6
+|{{Flagicon|FRA}} [[Evan Giltaire]]
+|[[ART Grand Prix]]
+| align="center" |'''02:15.949'''
+| align="center" |18
+| align="center" |02:35.284
+| align="center" |6
+| align="center" | +1.284
+| align="center" |17
+|-
+! scope="row" |19
+| align="center" |9
+|{{Flagicon|IND}} [[Ary Bansal]]
+|[[Trident Motorsport|Trident]]
+| align="center" |'''02:16.042'''
+| align="center" |19
+| align="center" |02:36.301
+| align="center" |9
+| align="center" | +1.377
+| align="center" |18
+|-
+! scope="row" |20
+| align="center" |25
+|{{Flagicon|SGP}} [[Kabir Anurag]]
+|[[Race Performance Motorsport|RPM]]
+| align="center" |'''02:16.127'''
+| align="center" |20
+| align="center" |02:38.546
+| align="center" |16
+| align="center" | +1.462
+| align="center" |19
+|-
+! scope="row" |21
+| align="center" |20
+|{{Flagicon|USA}} [[Sebastian Wheldon]]
+|[[MP Motorsport]]
+| align="center" |'''02:16.707'''
+| align="center" |21
+| align="center" |02:43.023
+| align="center" |22
+| align="center" | +2.041
+| align="center" |21
+|-
+! scope="row" |22
+| align="center" |7
+|{{Flagicon|JPN}} [[Taito Kato]]
+|[[ART Grand Prix]]
+| align="center" |'''02:16.950'''
+| align="center" |22
+| align="center" |02:35.077
+| align="center" |5
+| align="center" | +2.285
+| align="center" |22
+|-
+! scope="row" |23
+| align="center" |28
+|{{Flagicon|FRA}} [[Andrea Dupé]]
+|[[G4 Racing]]
+| align="center" |'''02:17.686'''
+| align="center" |23
+| align="center" |02:39.202
+| align="center" |19
+| align="center" | +3.021
+| align="center" |23
+|-
+! scope="row" |24
+| align="center" |26
+|{{Flagicon|ITA}} [[Zhenrui Chi]]
+|CL Motorsport
+| align="center" |'''02:17.976'''
+| align="center" |24
+| align="center" |02:43.568
+| align="center" |23
+| align="center" | +3.311
+| align="center" |24
+|-
+! scope="row" |25
+| align="center" |2
+|{{Flagicon|JPN}} [[Hiyu Yamakoshi]]
+|[[KCMG (auto racing team)|KCMG]] by [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| align="center" |'''02:18.248'''
+| align="center" |25
+| align="center" |02:34.909
+| align="center" |4
+| align="center" | +3.627
+| align="center" |25
+|-
+! scope="row" |26
+| align="center" |29
+|{{Flagicon|GBR}} [[Kai Daryanani]]
+|[[G4 Racing]]
+| align="center" |'''02:18.842'''
+| align="center" |26
+| align="center" |02:37.170
+| align="center" |11
+| align="center" | +4.177
+| align="center" |26
+|-
+! colspan="10" align="center" |Sources:<ref name="Lim2026-1" /><ref name="Macau_Grand_Prix2026-1" /><ref name="Gascoigne2026-1" /><ref name="Macau_Grand_Prix2026-2" />
+|}
+
+* {{Note|1|1}}&nbsp;– [[Kiyoshi Umegaki]] was handed a five-place grid penalty for failing to slow under yellow flags in the first qualifying session.
+
+== Qualifying race ==
+{{Infobox Grand Prix race report|Type=CUST|Grand Prix=Macau|Description=Qualifying Race|Year=2026|Fulldate={{Start date|2026|11|21|df=y}}|Distance_laps=10|Distance_length={{convert|61.20|km|mi|abbr=on}}|Weather=Dry and cloudy|Pole_Driver=[[Alex Ninovic]]|Pole_Country=AUS|Pole_Team=[[Rodin Motorsport]]|Pole_Time=2:14.665|Fast_Driver=[[Mattia Colnaghi]]|Fast_Team=[[MP Motorsport]]|Fast_Time=2:14.652|Fast_Lap=9|Fast_Country=ARG|First_Driver=[[Rashid Al Dhaheri]]|First_Country=ARE|First_Team=[[R-ace GP]]|Second_Driver=[[Mattia Colnaghi]]|Second_Country=ARG|Second_Team=[[MP Motorsport]]|Third_Driver=[[Alex Ninovic]]|Third_Country=AUS|Third_Team=[[Rodin Motorsport]]}}
+
+The 10-lap qualifying race to set the main race's starting order commenced at 16.15 [[Time in China#Macau|Macau Standard Time]] ([[UTC+08:00]]) on 21 November. Conditions at the start were overcast, but dry, with the air temperature at 19 °C (66 °F). Al Dhaheri had the fastest start of the top three and instantly took over the lead, before Colnaghi also passed Ninovic exiting Lisboa. Al Dhaheri quickly built a gap over second place to lead by 1.1 seconds ending the opening lap. On the start of lap two, Giltaire collided with the RPM of [[Kabir Anurag]], breaking the suspension of the latter car. Anurag stopped, but his car was cleared under yellow flags without the need for a bigger intervention. Bansal retired in the pitlane with a mechanical issue at the end of lap three.
+
+By that point, the gap at the front had stabilized around the one-second mark as Al Dhaheri and Colnaghi traded laptimes, while Ninovic gradually dropped back from the top two. Wheldon was the next to retire, also doing so in the pitlane on lap six to keep the race without interruption. The order across the field remained static in the second half of the race, with no positional changes inside the top 15 spots. 
+
+Setting a new Formula Regional lap record around Guia Circuit on lap nine brought Colnaghi back to within half a second of the lead entering the final lap. Al Dhaheri defended well at Lisboa and had enough of a gap exiting the Melco hairpin to hold on to the lead and win the race by two tenths of a second. Ninovic in third ended the race 3.1 seconds behind the leader, ahead of Deligny as Kucharczyk took fifth place off Nakamura-Berta on the final lap. Sano came seventh, leading Powell and Olivieri, with Seewooruthun completing the top ten.<ref name="Lickorish2026-1">{{Cite web |last=Lickorish |first=Stephen |date=2026-11-21 |title=Macau GP: Rashid Al Dhaheri defeats Mattia Colnaghi to take qualification race win |url=https://www.motorsport.com/openwheel/news/macau-gp-al-dhaheri-defeats-colnaghi-to-take-qualification-race-win/10876411/ |access-date=2026-11-21 |website=[[motorsport.com]] |language=en}}</ref><ref name="Macau_Grand_Prix2026-3">{{Cite web |date=2026-11-21 |title=Macau Grand Prix: FIA FR World Cup - Qualification Race |url=https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/fab641c51c1b7e687ae99630cdb02906.pdf |access-date=2026-11-21 |website=[[Macau Grand Prix]]}}</ref>
+
+{| class="wikitable" style="font-size: 85%;"
+|+Final qualifying race classification
+! scope="col" |{{Tooltip|Pos|Position}}
+! scope="col" |{{Tooltip|No.|Car number}}
+! scope="col" |Driver
+! scope="col" |Team
+! scope="col" |{{Abbr|Laps|Laps completed}}
+! scope="col" |Time/Retired
+! scope="col" |{{Tooltip|Grid|Final grid position}}
+|-
+! align="center" scope="row" |1
+| align="center" |3
+|{{Flagicon|UAE}} [[Rashid Al Dhaheri]]
+|[[R-ace GP]]
+| align="center" |10
+| align="center" | 22:47.669
+| align="center" |2
+|-
+! align="center" scope="row" |2
+| align="center" |19
+|{{Flagicon|ARG}} [[Mattia Colnaghi]]
+|[[MP Motorsport]]
+| align="center" |10
+| align="center" | +0.251
+| align="center" |3
+|-
+! align="center" scope="row" |3
+| align="center" |21
+|{{Flagicon|AUS}} [[Alex Ninovic]]
+|[[Rodin Motorsport]]
+| align="center" |10
+| align="center" | +3.104
+| align="center" |1
+|-
+! align="center" scope="row" |4
+| align="center" |1
+|{{Flagicon|FRA}} [[Enzo Deligny]]
+|[[KCMG (auto racing team)|KCMG]] by [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| align="center" |10
+| align="center" | +5.053
+| align="center" |4
+|-
+! align="center" scope="row" |5
+| align="center" |8
+|{{Flagicon|POL}} [[Tymek Kucharczyk]]
+|[[Trident Motorsport|Trident]]
+| align="center" |10
+| align="center" | +7.869
+| align="center" |6
+|-
+! align="center" scope="row" |6
+| align="center" |30
+|{{Flagicon|GBR}} [[Kean Nakamura-Berta]]
+|[[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| align="center" |10
+| align="center" | +8.508
+| align="center" |5
+|-
+! align="center" scope="row" |7
+| align="center" |10
+|{{Flagicon|JPN}} [[Yuki Sano]]
+|[[TOM'S|TOM'S Racing]]
+| align="center" |10
+| align="center" | +14.714
+| align="center" |7
+|-
+! align="center" scope="row" |8
+| align="center" |16
+|{{Flagicon|USA}} [[Alex Powell]]
+|[[Prema Racing]]
+| align="center" |10
+| align="center" | +15.892
+| align="center" |8
+|-
+! align="center" scope="row" |9
+| align="center" |5
+|{{Flagicon|ITA}} [[Emanuele Olivieri]]
+|[[R-ace GP]]
+| align="center" |10
+| align="center" | +16.693
+| align="center" |9
+|-
+! align="center" scope="row" |10
+| align="center" |22
+|{{Flagicon|GBR}} [[Reza Seewooruthun]]
+|[[Rodin Motorsport]]
+| align="center" |10
+| align="center" | +17.406
+| align="center" |11
+|-
+! align="center" scope="row" |11
+| align="center" |15
+|{{Flagicon|FRA}} [[Jules Roussel]]
+|[[Van Amersfoort Racing]]
+| align="center" |10
+| align="center" | +17.820
+| align="center" |10
+|-
+! align="center" scope="row" |12
+| align="center" |31
+|{{Flagicon|USA}} [[James Egozi]]
+|[[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| align="center" |10
+| align="center" | +18.793
+| align="center" |12
+|-
+! align="center" scope="row" |13
+| align="center" |27
+|{{Flagicon|ITA}} [[Matteo De Palo]]
+|CL Motorsport
+| align="center" |10
+| align="center" | +19.517
+| align="center" |13
+|-
+! align="center" scope="row" |14
+| align="center" |18
+|{{Flagicon|COL}} [[Salim Hanna]]
+|[[Prema Racing]]
+| align="center" |10
+| align="center" | +19.911
+| align="center" |14
+|-
+! align="center" scope="row" |15
+| align="center" |12
+|{{Flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]
+|[[Van Amersfoort Racing]]
+| align="center" |10
+| align="center" | +20.617
+| align="center" |15
+|-
+! align="center" scope="row" |16
+| align="center" |7
+|{{Flagicon|JPN}} [[Taito Kato]]
+|[[ART Grand Prix]]
+| align="center" |10
+| align="center" | +22.092
+| align="center" |22
+|-
+! align="center" scope="row" |17
+| align="center" |23
+|{{Flagicon|ITA}} [[Maksimilian Popov]]
+|[[Race Performance Motorsport|RPM]]
+| align="center" |10
+| align="center" | +22.205
+| align="center" |16
+|-
+! align="center" scope="row" |18
+| align="center" |6
+|{{Flagicon|FRA}} [[Evan Giltaire]]
+|[[ART Grand Prix]]
+| align="center" |10
+| align="center" | +22.323
+| align="center" |17
+|-
+! align="center" scope="row" |19
+| align="center" |11
+|{{Flagicon|JPN}} [[Kiyoshi Umegaki]]
+|[[TOM'S|TOM'S Racing]]
+| align="center" |10
+| align="center" | +26.335
+| align="center" |20
+|-
+! align="center" scope="row" |20
+| align="center" |26
+|{{Flagicon|ITA}} [[Zhenrui Chi]]
+|CL Motorsport
+| align="center" |10
+| align="center" | +31.776
+| align="center" |24
+|-
+! align="center" scope="row" |21
+| align="center" |2
+|{{Flagicon|JPN}} [[Hiyu Yamakoshi]]
+|[[KCMG (auto racing team)|KCMG]] by [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| align="center" |10
+| align="center" | +32.490
+| align="center" |25
+|-
+! align="center" scope="row" |22
+| align="center" |29
+|{{Flagicon|GBR}} [[Kai Daryanani]]
+|[[G4 Racing]]
+| align="center" |10
+| align="center" | +40.587
+| align="center" |26
+|-
+! align="center" scope="row" |23
+| align="center" |28
+|{{Flagicon|FRA}} [[Andrea Dupé]]
+|[[G4 Racing]]
+| align="center" |10
+| align="center" | +41.037
+| align="center" |23
+|-
+! align="center" scope="row" |Ret
+| align="center" |20
+|{{Flagicon|USA}} [[Sebastian Wheldon]]
+|[[MP Motorsport]]
+| align="center" |6
+| align="center" | Mechanical
+| align="center" |21
+|-
+! align="center" scope="row" |Ret
+| align="center" |9
+|{{Flagicon|IND}} [[Ary Bansal]]
+|[[Trident Motorsport|Trident]]
+| align="center" |3
+| align="center" | Mechanical
+| align="center" |18
+|-
+! align="center" scope="row" |Ret
+| align="center" |25
+|{{Flagicon|SGP}} [[Kabir Anurag]]
+|[[Race Performance Motorsport|RPM]]
+| align="center" |2
+| align="center" | Accident
+| align="center" |19
+|-
+! colspan="7" |''Fastest Lap: [[Mattia Colnaghi]], 2:14.652, 101.7 mph (163.6 km/h), on lap 9''
+|-
+! colspan="7" align="center" |Sources:<ref name="Lickorish2026-1" /><ref name="Macau_Grand_Prix2026-3" />
+|}
+
+== Main race ==
+The 15-lap main race began at 15:30 local time (UTC+08:00) on 22 November under cloudy and dry conditions, with an air temperature of 22 °C (71 °F). Colnaghi had a slow getaway from his front-row spot, handing polesitter Al Dhaheri an instant advantage. Still, the cars behind were able to draft up to him, and Deligny took the lead entering Lisboa after starting fourth, with Nakamura-Berta and Sano rising from sixth and seventh to P2 and P3 as Al Dhaheri fell to fourth. A collision at the Melco hairpin on the same lap then saw front-wing damage for G4 Racing's [[Andrea Dupé]], and he took to the pitlane. Lap three began with Roussel tagging Seewooruthun into a spin as the pair fought over ninth place on the main straight, and he hit the wall and caused a safety car interruption. 
+
+Deligny led the restart with ten laps to go, and he was able to send Nakamura-Berta to the outside line entering Lisboa to hold on to his lead. Oliveri then spun at the same corner as the rest of the field came through; he was initially able to continue before entering the pitlane with damage. Wheldon also sustained damage to his rear wing in a separate incident and retired in the pitlane, with Umegaki also taking a pitstop for repairs, but he continued one lap down on the field. One lap later, Hanna hit the wall exiting Lisboa, but his car was recovered without interruption. By that point, Nakamura-Berta had closed back up to leader Deligny. He drew alongside him on lap ten and forced Deligny into a mistake as the Frenchman crashed into the outside wall at Lisboa. 
+
+Deligny's car was recovered without a safety car intervention, handing Nakamura-Berta a 3.4-second gap to the field as Sano and Al Dhaheri fought over second place. Yamakoshi retired with a mechanical issue, before Al Dhaheri was finally able to complete the move past Sano on lap twelve. Ninovic followed through past Sano one lap later, while Nakamura-Berta grew his advantage to 3.9 seconds. On the final lap, Ninovic passed Al Dhaheri for second place, before Sano, who had fallen further down the order, defended heavily from Kato into Lisboa. The pair collided, both hit the barriers and De Palo caught one of the two stationary cars. Nakamura-Berta meanwhile took the chequered flag to win the Macau Grand Prix, with Ninovic and Al Dhaheri completing the podium. Egozi took fourth ahead of Powell, with Rivera, Popov and Roussel following behind. Kucharczyk took ninth, while Giltaire completed the top ten. Colnaghi took the fastest lap amid his recovery drive from the rear of the field to eleventh at the flag.<ref name="Macau_Grand_Prix2026-4">{{Cite web |date=2026-11-22 |title=Macau Grand Prix - FIA FR World Cup: Race |url=https://cdn.macau.grandprix.gov.mo/uploads/attachment/2026-11/d9bd569300537fe31799a80437998dd9.pdf |access-date=2026-11-22 |website=[[Macau Grand Prix]]}}</ref><ref name="Chambenoit2026-1">{{Cite web |last=Chambenoit |first=Mathieu |date=2026-11-22 |title=Macau Grand Prix: Kean Nakamura-Berta wins after an epic duel with Enzo Deligny |url=https://www.autohebdof1.com/news/car/frec/Macau-Grand-Prix%3A-Kean-Nakamura-Berta-emerges-victorious-after-an-epic-duel-with-Enzo-Deligny.html |access-date=2026-11-22 |website=AutoHebdo |language=en}}</ref> 
+{| class="wikitable" style="font-size: 85%;"
+|+Final race classification
+! scope="col" |{{Tooltip|Pos|Position}}
+! scope="col" |{{Tooltip|No.|Car number}}
+! scope="col" |Driver
+! scope="col" |Team
+! scope="col" |{{Abbr|Laps|Laps completed}}
+! scope="col" |Time/Retired
+! scope="col" |{{Tooltip|Grid|Final grid position}}
+|-
+! align="center" scope="row" |1
+| align="center" |30
+|{{Flagicon|GBR}} [[Kean Nakamura-Berta]]
+|[[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| align="center" |15
+| align="center" | 36:57.245
+| align="center" |6
+|-
+! align="center" scope="row" |2
+| align="center" |21
+|{{Flagicon|AUS}} [[Alex Ninovic]]
+|[[Rodin Motorsport]]
+| align="center" |15
+| align="center" | +2.426
+| align="center" |3
+|-
+! align="center" scope="row" |3
+| align="center" |3
+|{{Flagicon|UAE}} [[Rashid Al Dhaheri]]
+|[[R-ace GP]]
+| align="center" |15
+| align="center" | +3.119
+| align="center" |1
+|-
+! align="center" scope="row" |4
+| align="center" |31
+|{{Flagicon|USA}} [[James Egozi]]
+|[[SJM Holdings Limited|SJM]] [[Theodore Racing]]
+| align="center" |15
+| align="center" | +5.596
+| align="center" |12
+|-
+! align="center" scope="row" |5
+| align="center" |16
+|{{Flagicon|USA}} [[Alex Powell]]
+|[[Prema Racing]]
+| align="center" |15
+| align="center" | +7.673
+| align="center" |8
+|-
+! align="center" scope="row" |6
+| align="center" |12
+|{{Flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]
+|[[Van Amersfoort Racing]]
+| align="center" |15
+| align="center" | +8.548
+| align="center" |15
+|-
+! align="center" scope="row" |7
+| align="center" |23
+|{{Flagicon|ITA}} [[Maksimilian Popov]]
+|[[Race Performance Motorsport|RPM]]
+| align="center" |15
+| align="center" | +14.306
+| align="center" |17
+|-
+! align="center" scope="row" |8
+| align="center" |15
+|{{Flagicon|FRA}} [[Jules Roussel]]
+|[[Van Amersfoort Racing]]
+| align="center" |15
+| align="center" | +15.157
+| align="center" |11
+|-
+! align="center" scope="row" |9
+| align="center" |8
+|{{Flagicon|POL}} [[Tymek Kucharczyk]]
+|[[Trident Motorsport|Trident]]
+| align="center" |15
+| align="center" | +15.302
+| align="center" |5
+|-
+! align="center" scope="row" |10
+| align="center" |6
+|{{Flagicon|FRA}} [[Evan Giltaire]]
+|[[ART Grand Prix]]
+| align="center" |15
+| align="center" | +16.188
+| align="center" |18
+|-
+! align="center" scope="row" |11
+| align="center" |19
+|{{Flagicon|ARG}} [[Mattia Colnaghi]]
+|[[MP Motorsport]]
+| align="center" |15
+| align="center" | +16.188
+| align="center" |2
+|-
+! align="center" scope="row" |12
+| align="center" |26
+|{{Flagicon|ITA}} [[Zhenrui Chi]]
+|CL Motorsport
+| align="center" |15
+| align="center" | +30.892
+| align="center" |20
+|-
+! align="center" scope="row" |13
+| align="center" |29
+|{{Flagicon|GBR}} [[Kai Daryanani]]
+|[[G4 Racing]]
+| align="center" |15
+| align="center" | +31.568
+| align="center" |22
+|-
+! align="center" scope="row" |14
+| align="center" |9
+|{{Flagicon|IND}} [[Ary Bansal]]
+|[[Trident Motorsport|Trident]]
+| align="center" |15
+| align="center" | +32.049
+| align="center" |25
+|-
+! align="center" scope="row" |15
+| align="center" |25
+|{{Flagicon|SGP}} [[Kabir Anurag]]
+|[[Race Performance Motorsport|RPM]]
+| align="center" |15
+| align="center" | +32.414
+| align="center" |26
+|-
+! align="center" scope="row" |16
+| align="center" |28
+|{{Flagicon|FRA}} [[Andrea Dupé]]
+|[[G4 Racing]]
+| align="center" |15
+| align="center" | +33.200
+| align="center" |23
+|-
+! align="center" scope="row" |17†
+| align="center" |7
+|{{Flagicon|JPN}} [[Taito Kato]]
+|[[ART Grand Prix]]
+| align="center" |14
+| align="center" | Accident
+| align="center" |16
+|-
+! align="center" scope="row" |18†
+| align="center" |27
+|{{Flagicon|ITA}} [[Matteo De Palo]]
+|CL Motorsport
+| align="center" |14
+| align="center" | Accident
+| align="center" |13
+|-
+! align="center" scope="row" |19†
+| align="center" |10
+|{{Flagicon|JPN}} [[Yuki Sano]]
+|[[TOM'S|TOM'S Racing]]
+| align="center" |14
+| align="center" | Accident
+| align="center" |7
+|-
+! align="center" scope="row" |20
+| align="center" |11
+|{{Flagicon|JPN}} [[Kiyoshi Umegaki]]
+|[[TOM'S|TOM'S Racing]]
+| align="center" |14
+| align="center" | +1 lap
+| align="center" |19
+|-
+! align="center" scope="row" |Ret
+| align="center" |1
+|{{Flagicon|FRA}} [[Enzo Deligny]]
+|[[KCMG (auto racing team)|KCMG]] by [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| align="center" |9
+| align="center" | Accident
+| align="center" |4
+|-
+! align="center" scope="row" |Ret
+| align="center" |2
+|{{Flagicon|JPN}} [[Hiyu Yamakoshi]]
+|[[KCMG (auto racing team)|KCMG]] by [[Pinnacle Motorsport (Filipino auto racing team)|Pinnacle Motorsport]]
+| align="center" |9
+| align="center" | Mechanical
+| align="center" |21
+|-
+! align="center" scope="row" |Ret
+| align="center" |20
+|{{Flagicon|USA}} [[Sebastian Wheldon]]
+|[[MP Motorsport]]
+| align="center" |7
+| align="center" | Accident
+| align="center" |24
+|-
+! align="center" scope="row" |Ret
+| align="center" |18
+|{{Flagicon|COL}} [[Salim Hanna]]
+|[[Prema Racing]]
+| align="center" |6
+| align="center" | Accident
+| align="center" |14
+|-
+! align="center" scope="row" |Ret
+| align="center" |5
+|{{Flagicon|ITA}} [[Emanuele Olivieri]]
+|[[R-ace GP]]
+| align="center" |6
+| align="center" | Accident
+| align="center" |9
+|-
+! align="center" scope="row" |Ret
+| align="center" |22
+|{{Flagicon|GBR}} [[Reza Seewooruthun]]
+|[[Rodin Motorsport]]
+| align="center" |2
+| align="center" | Accident
+| align="center" |10
+|-
+! colspan="7" |''Fastest Lap: [[Mattia Colnaghi]], 2:15.143, 101.3 mph (163.0 km/h), on lap 12''
+|-
+! colspan="7" align="center" |Sources:<ref name="Macau_Grand_Prix2026-4" /><ref name="Chambenoit2026-1" />
+|}
+
+== Notes ==
+{{notelist}}
+
+== See also ==
+* [[2026 FIA GT World Cup]]
+* [[2026 Macau Guia Race]]
+* [[2026 FIA F4 World Cup]]
+
+== References ==
+{{reflist}}
+
+==External links==
+* {{Official website|https://www.macau.grandprix.gov.mo/en/}}
+
+{{Macau F3 Grand Prix years}}
+{{Formula Regional}}
+{{Portal bar|Sports}}
+
+[[Category:Macau Grand Prix]]
+[[Category:2026 in Macau sport|Macau Grand Prix]]
+[[Category:2026 in Chinese motorsport|Macau Grand Prix Formula Regional]]
+[[Category:November 2026 sports events in China|Macau Grand Prix Formula Regional]]

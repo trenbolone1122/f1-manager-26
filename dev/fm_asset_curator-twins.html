@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- PNG twin check: draws texture twins to a canvas the way the car painter does (drawImage, source-in tint). Owner: fm_asset_curator.
+     http://localhost:8801/dev/fm_asset_curator-twins.html?ids=zyn,alfaromeo -->
+<html lang="en"><head><meta charset="utf-8"><title>PNG twins</title>
+<style>body { margin: 0; background: #14141b; color: #ddd; font: 12px system-ui, sans-serif; } canvas { display: block; }</style></head><body>
+<canvas id="c"></canvas>
+<script type="module">
+import { brandLogo, BRAND_LOGO } from '../js/data/brand-assets.js';
+import { pngFor, resolveAsset, loadImage } from '../js/data/assets.js';
+const q = new URLSearchParams(location.search);
+const ids = (q.get('ids') || 'zyn,ibm,alfaromeo,claro,singha,bmw,mercedesbenz,corona,oppo,taittinger,piquadro,peroni,ifs,marriott,ambipar').split(',');
+const paints = ['#dc0000', '#15151e', '#ffffff', '#0b3d2e'];
+const CW = 300, CH = 150, c = document.getElementById('c'); c.width = 110 + paints.length * CW; c.height = ids.length * CH;
+const x = c.getContext('2d'); const report = [];
+for (const [r, id] of ids.entries()) {
+  x.fillStyle = '#ddd'; x.font = '12px system-ui'; x.fillText(id, 8, r * CH + 20);
+  for (const [k, paint] of paints.entries()) {
+    const art = brandLogo(id, paint); const ox = 110 + k * CW, oy = r * CH;
+    x.fillStyle = paint; x.fillRect(ox, oy, CW - 4, CH - 4);
+    if (!art) { report.push({ id, paint, error: 'no art' }); continue; }
+    const url = art.png || pngFor(art.url);
+    try {
+      const img = await loadImage(resolveAsset(url));
+      const s = Math.min((CW - 44) / img.naturalWidth, (CH - 44) / img.naturalHeight); const w = img.naturalWidth * s, h = img.naturalHeight * s;
+      x.drawImage(img, ox + (CW - 4 - w) / 2, oy + (CH - 4 - h) / 2, w, h);
+      if (art.plate) { x.strokeStyle = '#888'; x.strokeRect(ox + 2, oy + 2, 10, 10); }
+      report.push({ id, paint, file: url.split('/').pop(), w: img.naturalWidth, h: img.naturalHeight, variant: art.variant });
+    } catch (e) { report.push({ id, paint, file: url, error: String(e.message || e) }); }
+  }
+}
+window.__twins = { done: true, report, w: c.width, h: c.height };
+</script></body></html>

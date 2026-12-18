@@ -1,0 +1,1531 @@
+{{Short description|Formula 4 motor racing series}}
+{{Motorsport season
+| series = French F4 Championship
+| year = 2026
+| footer = <small>Parent series:</small><br>[[2026 French GT4 Cup|FFSA GT Championship]]<br>[[2026 TC France Series|TC France Series]]
+}}
+
+The '''2026 French F4 Championship''' was the 16th season to run under the guise of the [[French F4 Championship]] and the ninth under the [[FIA Formula 4]] regulations.
+
+== Drivers ==
+All [[Mygale M21-F4]] cars are run by [[FFSA Academy]].
+{|
+|
+{| class="wikitable" style="font-size: 85%"
+! {{Tooltip|No.|Car number}}
+! Driver
+! Class
+! Rounds
+|-
+| 2
+| {{flagicon|USA}} Truly Adams
+| align="center" | {{motorsport class|G}}
+| 4
+|-
+| 4
+| {{flagicon|USA}} Kyler Cheezum
+|
+| All
+|-
+| 5
+| nowrap| {{flagicon|AUT}} Clara Stiebleichinger
+| align="center" | {{motorsport class|Woman trophy}}
+| All
+|-
+| 6
+| {{flagicon|FRA}} Arthur Barbe
+| align="center" | {{motorsport class|G}}
+| 6
+|-
+| 7
+| {{flagicon|FRA}} Arthur Eschalier
+|
+| All
+|-
+| 8
+| {{flagicon|FRA}} Jimmy Hélias
+|
+| 1–3
+|-
+| 9
+| {{flagicon|ISR}} Yuval Rosen
+|
+| All
+|-
+| 10
+| {{flagicon|FRA}} Lilian Soares
+|
+| All
+|-
+| 11
+| {{flagicon|CUB}} Isabella Abreu
+| align="center" | {{motorsport class|Woman trophy}}
+| 1–2
+|-
+| 12
+| {{flagicon|FRA}} Héloïse Goldberg
+| align="center" | {{motorsport class|Woman trophy}}
+| All
+|-
+| 13
+| {{flagicon|AUS}} Lewis Francis
+|
+| All
+|-
+| 14
+| {{flagicon|FRA}} [[Lisa Billard]]
+| align="center" | {{motorsport class|Woman trophy}} {{motorsport class|G}}
+| 1–4
+|-
+| 17
+| {{flagicon|USA}} Maverick McKenna
+|
+| All
+|-
+| 19
+| {{flagicon|FRA}} Guillaume Bouzar
+|
+| All
+|-
+| 21
+| {{flagicon|FRA}} Nicolas Pasquier
+|
+| All
+|-
+| 23
+| {{flagicon|FRA}} Angélina Proenca
+| align="center" | {{motorsport class|Woman trophy}}
+| All
+|-
+| 26
+| {{flagicon|MAR}} Sofia Zanfari
+| align="center" | {{motorsport class|Woman trophy}}
+| All
+|-
+| 27
+| {{flagicon|FRA}} Tom Dussol
+|
+| All
+|-
+| 28
+| {{flagicon|ITA}} [[Ginevra Panzeri]]
+|style="text-align:center" nowrap| {{motorsport class|Woman trophy}} {{motorsport class|G}}{{efn|Ineligible to score points since Round 2 after competing in another championship.|name=DoubleCampaign}}
+| All
+|-
+| 29
+| {{flagicon|FRA}} Matthéo Dauvergne
+|
+| All
+|-
+| 30
+| {{flagicon|FRA}} Paul Gleizes
+|
+| All
+|-
+| 42
+| {{flagicon|FRA}} Oscar Goudchaux
+|
+| All
+|-
+| 44
+| {{flagicon|USA}} Jack Iliffe
+|
+| All
+|-
+| 47
+| {{flagicon|FRA}} Hugo Herrouin
+|
+| All
+|-
+| 50
+| {{flagicon|JPN}} Kota Tsuchihashi
+|
+| All
+|-
+| 53
+| {{flagicon|FRA}} Thomas Senecloze
+|
+| All
+|-
+| 55
+| {{flagicon|FRA}} Walter Schulz
+| align="center" | {{motorsport class|G}}
+| 4–6
+|-
+| 56
+| {{flagicon|KEN}} Shane Chandaria
+|
+| All
+|-
+| 57
+| {{flagicon|CAN}} Autumn Fisher
+| align="center" | {{motorsport class|Woman trophy}} {{motorsport class|G}}{{efn|name=DoubleCampaign}}
+| All
+|-
+| 68
+| {{flagicon|POL}} Wojciech Woda
+|
+| All
+|-
+| 72
+| {{flagicon|FRA}} Gabriel Canal
+| align="center" | {{motorsport class|G}}
+| 6
+|-
+| 79
+| {{flagicon|BEL}} [[Thibaut Ramaekers]]
+| align="center" | {{motorsport class|G}}{{efn|Ineligible to score points in Round 6 after testing at Paul Ricard prior to the event.|name=Ramaekers}}
+| All
+|-
+| 83
+| {{flagicon|NLD}} Annabelle Brian
+| align="center" | {{motorsport class|Woman trophy}}
+| All
+|-
+| 88
+| {{flagicon|FRA}} Jules Avril
+|
+| All
+|-
+| 95
+| {{flagicon|FRA}} [[Jade Jacquet]]
+| align="center" | {{motorsport class|Woman trophy}} {{motorsport class|G}}
+| All
+|-
+| 99
+| {{flagicon|PAR}} Sasha Beisemann
+|
+| All
+|-
+! colspan=4| Source:<ref name="HFDP">{{Cite news|url=https://global.honda/en/newsroom/news/2026/c260109beng.html|title=Honda 2026 Motorsports Program Overview|date=9 January 2026|access-date=9 January 2026|work=Honda}}</ref><ref name="FullGrid">{{cite web|url=https://www.italiaracing.net/Svelati-i-30-nomi-per-il-2026-Rappresentati-cinque-continenti-/254132/1099|title=Svelati i 30 nomi per il 2026 - Rappresentati cinque continenti|website=ItaliaRacing.net|language=it|date=18 March 2026|access-date=18 March 2026}}</ref><ref name="NogaroEntries">{{cite web|url=https://www.ffsaacademy.org/2026/03/31/f4-academy-a-record-breaking-and-promising-2026-season/?lang=en|title=F4 Academy: A record-breaking and promising 2026 season|website=FFSA Academy|date=31 March 2026|access-date=31 March 2026}}</ref>
+|}
+| style="vertical-align:top"|
+{| class="wikitable" style="font-size: 85%"
+! Icon
+! Legend
+|-
+| align="center" | {{motorsport class|Woman trophy}}
+| Women's Championship
+|-
+| align="center" | {{motorsport class|G}}
+| Guest drivers ineligible for Drivers' Championship
+|}
+|}
+* Skye Parker was scheduled to compete, but withdrew prior to the start of the season.<ref name="FullGrid"/>
+
+== Race calendar and results ==
+[[French Federation of Automobile Sport]] published the schedule on 15 December 2025.<ref>{{Cite news|url=https://www.autohebdof1.com/news/car/other-single-seaters/f4/the-2026-calendar-of-the-French-F4.html|title=The 2026 F4 France calendar |date=15 December 2025|access-date=15 December 2025|work=autohebdo|last=Chambenoit|first=Mathieu}}</ref>
+{| class="wikitable" style="font-size:85%"
+!colspan=2| Round
+! Circuit
+! Date
+! Pole position
+! Fastest lap
+! Winning driver
+! {{nowrap|Women's Championship winner}}
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|FRA}} [[Circuit Paul Armagnac]], [[Nogaro]]
+| rowspan=2 | 5 April
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} [[Lisa Billard]]
+|-
+! R2
+|
+| {{flagicon|ISR}} Yuval Rosen
+| {{flagicon|AUS}} Lewis Francis
+| {{flagicon|FRA}} [[Lisa Billard]]
+|-
+! R3
+| 6 April
+| {{flagicon|FRA}} Guillaume Bouzar
+| nowrap| {{flagicon|FRA}} Matthéo Dauvergne
+| nowrap| {{flagicon|FRA}} Matthéo Dauvergne{{efn|Guillaume Bouzar originally won the race, but later received a 5-second time penalty for forcing another driver off the track. Matthéo Dauvergne, initially classified second, thus inherited the win.}}
+| {{flagicon|FRA}} [[Lisa Billard]]
+|-
+! rowspan=3 | 2
+! R1
+| rowspan=3 | {{flagicon|FRA}} [[Dijon-Prenois]], [[Prenois]]
+| rowspan=2 | 16 May
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|ITA}} [[Ginevra Panzeri]]
+|-
+! R2
+|
+| {{flagicon|BEL}} [[Thibaut Ramaekers]]
+| {{flagicon|BEL}} [[Thibaut Ramaekers]]
+| {{flagicon|ITA}} [[Ginevra Panzeri]]
+|-
+! R3
+| 17 May
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} [[Lisa Billard]]
+|-
+! rowspan=3 | 3
+! R1
+| rowspan=3 | {{flagicon|BEL}} [[Circuit de Spa-Francorchamps]], [[Stavelot]]
+| rowspan=2 | 20 June
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|BEL}} [[Thibaut Ramaekers]]
+| nowrap| {{flagicon|AUT}} Clara Stiebleichinger
+|-
+! R2
+|
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|ISR}} Yuval Rosen
+| {{flagicon|NLD}} Annabelle Brian
+|-
+! R3
+| 21 June
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|BEL}} [[Thibaut Ramaekers]]
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} [[Lisa Billard]]
+|-
+! rowspan=3 | 4
+! R1
+| rowspan=3 nowrap| {{flagicon|FRA}} [[Circuit de Nevers Magny-Cours]], [[Magny-Cours]]
+| rowspan=2 | 1 August
+| nowrap| {{flagicon|FRA}} Matthéo Dauvergne
+| {{flagicon|BEL}} [[Thibaut Ramaekers]]
+| {{flagicon|BEL}} [[Thibaut Ramaekers]]
+| {{flagicon|NLD}} Annabelle Brian
+|-
+! R2
+|
+| {{flagicon|FRA}} Matthéo Dauvergne
+| {{flagicon|USA}} Maverick McKenna
+| {{flagicon|FRA}} [[Lisa Billard]]
+|-
+! R3
+| 2 August
+| {{flagicon|FRA}} Matthéo Dauvergne
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|CAN}} Autumn Fisher
+|-
+! rowspan=3 | 5
+! R1
+| rowspan=3 | {{flagicon|FRA}} [[Circuit de Lédenon]], [[Lédenon]]
+| rowspan=2 nowrap| 19 September
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|ITA}} [[Ginevra Panzeri]]
+|-
+! R2
+|
+| {{flagicon|FRA}} [[Jade Jacquet]]{{efn|[[Jade Jacquet]] set the fastest lap in Race 2 at Lédenon, but she was ineligible to score points due to competing as a guest driver, so the fastest lap point was awarded to [[Thibaut Ramaekers]].}}
+| {{flagicon|FRA}} [[Jade Jacquet]]
+| {{flagicon|FRA}} [[Jade Jacquet]]
+|-
+! R3
+| nowrap| 20 September
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|FRA}} [[Jade Jacquet]]
+|-
+! rowspan=3 | 6
+! R1
+| rowspan=3 | {{flagicon|FRA}} [[Circuit Paul Ricard]], [[Le Castellet, Var|Le Castellet]]
+| rowspan=2 | 10 October
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|FRA}} Matthéo Dauvergne
+| {{flagicon|FRA}} Matthéo Dauvergne
+| {{flagicon|AUT}} Clara Stiebleichinger
+|-
+! R2
+|
+| {{flagicon|FRA}} Matthéo Dauvergne
+| {{flagicon|FRA}} Tom Dussol
+| {{flagicon|AUT}} Clara Stiebleichinger
+|-
+! R3
+| 11 October
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|FRA}} Guillaume Bouzar
+| {{flagicon|JPN}} Kota Tsuchihashi
+| {{flagicon|FRA}} [[Jade Jacquet]]
+|}
+
+== Championship standings ==
+Points are awarded to the top ten classified finishers in races 1 and 3. Race 2, which has its grid formed by reversing the top ten from the qualifying order, awards reduced points as a result, and only to the top eight classified finishers.
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! rowspan=2 | Races
+! colspan=10 | Position
+! colspan=2 | Bonus
+|-
+! &nbsp;1st&nbsp;
+! &nbsp;2nd&nbsp;
+! &nbsp;3rd&nbsp;
+! &nbsp;4th&nbsp;
+! &nbsp;5th&nbsp;
+! &nbsp;6th&nbsp;
+! &nbsp;7th&nbsp;
+! &nbsp;8th&nbsp;
+! &nbsp;9th&nbsp;
+! 10th
+! [[Pole position|PP]]
+! [[Fastest lap|FL]]
+|-
+! Races 1 & 3
+| style="background:#FFFFBF" | 25
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| '''1'''
+| ''1''
+|-
+! Race 2
+| style="background:#FFFFBF" | 10
+| style="background:#DFDFDF" | 8
+| style="background:#FFDF9F" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+|
+|
+| –
+| ''1''
+|}
+
+=== Drivers' Championship ===
+{|
+|
+{| class="wikitable" style="font-size:85%; text-align:center"
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=3 | [[Circuit Paul Armagnac|NOG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Dijon-Prenois|DIJ]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Circuit de Nevers Magny-Cours|MAG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Lédenon|LÉD]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+|-
+! 1
+| align="left" | {{flagicon|FRA}} Guillaume Bouzar
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | '''3'''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFDFDF" | '''''2'''''
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | '''1'''
+| style="background:#CFCFFF" | 25†
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 26
+| style="background:#DFDFDF" | ''2''
+| style="background:#CFCFFF" | 28†
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | ''6''
+! 240
+|-
+! 2
+| align="left" | {{flagicon|JPN}} Kota Tsuchihashi
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | '''2'''
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | '''1'''
+! 192
+|-
+! 3
+| align="left" nowrap| {{flagicon|BEL}} [[Thibaut Ramaekers]]{{efn|name=Ramaekers}}
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 25
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 2
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 4
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 5
+! 161
+|-
+! 4
+| align="left" | {{flagicon|FRA}} Lilian Soares
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 29†
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+! 143
+|-
+! 5
+| align="left" | {{flagicon|FRA}} Hugo Herrouin
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 26
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 10
+| style="background:#DFFFDF" | 8
+! 119
+|-
+! 6
+| align="left" | {{flagicon|FRA}} Matthéo Dauvergne
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | '''4'''
+| style="background:#CFCFFF" | ''19''
+| style="background:#DFFFDF" | '''6'''
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | ''4''
+| style="background:#EFCFFF" | Ret
+! 117
+|-
+! 7
+| align="left" | {{flagicon|AUS}} Lewis Francis
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 28†
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 30†
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#ffdf9f" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+! 82
+|-
+! 8
+| align="left" | {{flagicon|FRA}} Tom Dussol
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 28
+| style="background:#FFDF9F" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+! 82
+|-
+! 9
+| align="left" | {{flagicon|USA}} Maverick McKenna
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 26†
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+! 75
+|-
+! 10
+| align="left" | {{flagicon|USA}} Jack Iliffe
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+! 63
+|-
+! 11
+| align="left" | {{flagicon|ISR}} Yuval Rosen
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | ''3''
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+! 56
+|-
+! 12
+| align="left" | {{flagicon|FRA}} Oscar Goudchaux
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background-color:#000000;color:white" | DSQ
+| style="background:#CFCFFF" | 28†
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 12
+! 52
+|-
+! 13
+| align="left" | {{flagicon|FRA}} Jules Avril
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFFF" | DNS
+! 27
+|-
+! 14
+| align="left" | {{flagicon|KEN}} Shane Chandaria
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 27†
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+! 23
+|-
+! 15
+| align="left" | {{flagicon|FRA}} Nicolas Pasquier
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 26†
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+! 15
+|-
+! 16
+| align="left" | {{flagicon|FRA}} Jimmy Hélias
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| WD
+| WD
+| WD
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 9
+|-
+! 17
+| align="left" | {{flagicon|FRA}} Arthur Eschalier
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 27†
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+! 8
+|-
+! 18
+| align="left" | {{flagicon|POL}} Wojciech Woda
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 27†
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+! 5
+|-
+! 19
+| align="left" | {{flagicon|FRA}} Thomas Senecloze
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 26†
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+! 4
+|-
+! 20
+| align="left" nowrap| {{flagicon|AUT}} Clara Stiebleichinger
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 16
+! 1
+|-
+! 21
+| align="left" | {{flagicon|PAR}} Sasha Beisemann
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 11
+! 1
+|-
+! 22
+| align="left" | {{flagicon|NLD}} Annabelle Brian
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 25†
+! 0
+|-
+! 23
+| align="left" | {{flagicon|FRA}} Paul Gleizes
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 28†
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+! 0
+|-
+! 24
+| align="left" | {{flagicon|USA}} Kyler Cheezum
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 19
+! 0
+|-
+! 25
+| align="left" | {{flagicon|FRA}} Angélina Proenca
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+! 0
+|-
+! 26
+| align="left" | {{flagicon|MAR}} Sofia Zanfari
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 29†
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+! 0
+|-
+! 27
+| align="left" | {{flagicon|FRA}} Héloïse Goldberg
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 25†
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 26†
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 22
+! 0
+|-
+! 28
+| align="left" | {{flagicon|CUB}} Isabella Abreu
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 24
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 29
+| align="left" | {{flagicon|CAN}} Autumn Fisher{{efn|name=DoubleCampaign}}
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+! 0
+|-
+! 30
+| align="left" | {{flagicon|ITA}} [[Ginevra Panzeri]]{{efn|name=DoubleCampaign}}
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 6
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| WD
+| WD
+| WD
+! 0
+|-
+| colspan=21 |  ''Guest drivers ineligible to score points''
+|-
+! —
+| align="left" | {{flagicon|FRA}} [[Jade Jacquet]]
+| style="background:#CFCFFF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | ''1''
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 13
+! –
+|-
+! —
+| align="left" | {{flagicon|FRA}} [[Lisa Billard]]
+| style="background:#CFCFFF" | 9
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 15
+|
+|
+|
+|
+|
+|
+! –
+|-
+! —
+| align="left" | {{flagicon|USA}} Truly Adams
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 22
+|
+|
+|
+|
+|
+|
+! –
+|-
+! —
+| align="left" | {{flagicon|FRA}} Gabriel Canal
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 23
+! –
+|-
+! —
+| align="left" | {{flagicon|FRA}} Walter Schulz
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| WD
+| WD
+| WD
+! –
+|-
+! —
+| align="left" | {{flagicon|FRA}} Arthur Barbe
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21
+! –
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=3 | [[Circuit Paul Armagnac|NOG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Dijon-Prenois|DIJ]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Circuit de Nevers Magny-Cours|MAG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Lédenon|LÉD]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! {{Tooltip|Pts|Points}}
+|}
+| valign="top" |
+{{Motorsport driver results legend}}
+<span style="font-size: 85%">'''Bold''' – Pole<br />''Italics'' – Fastest Lap
+† — Did not finish but classified</span>
+|}
+
+=== Women's Championship ===
+{| class="wikitable" style="font-size:85%; text-align:center"
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=3 | [[Circuit Paul Armagnac|NOG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Dijon-Prenois|DIJ]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Circuit de Nevers Magny-Cours|MAG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Lédenon|LÉD]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+! R1
+! R2
+! R3
+|-
+! 1
+| align="left" | {{flagicon|AUT}} Clara Stiebleichinger
+| style="background:#FFFFBF" | 3
+| style="background:#FFFFBF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 3
+| style="background:#FFFFBF" | 2
+| style="background:#DFDFDF" | 4
+| style="background:#FFFFBF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 2
+| style="background:#FFDF9F" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 2
+! 261
+|-
+! 2
+| align="left" | {{flagicon|NLD}} Annabelle Brian
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 5
+| style="background:#DFDFDF" | 3
+| style="background:#DFDFDF" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 5
+| style="background:#FFFFBF" | 4
+| style="background:#FFDF9F" | 5
+| style="background:#FFDF9F" | 5
+| style="background:#DFDFDF" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 3
+| style="background:#DFFFDF" | 7†
+! 250
+|-
+! 3
+| align="left" | {{flagicon|FRA}} Angélina Proenca
+| style="background:#FFDF9F" | 5
+| style="background:#FFDF9F" | 4
+| style="background:#DFDFDF" | 3
+| style="background:#FFFFBF" | 3
+| style="background:#FFDF9F" | 6
+| style="background:#FFFFBF" | 2
+| style="background:#FFDF9F" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 6
+| style="background:#FFFFBF" | 3
+| style="background:#DFDFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 4
+! 212
+|-
+! 4
+| align="left" | {{flagicon|MAR}} Sofia Zanfari
+| style="background:#DFDFDF" | 4
+| style="background:#DFDFDF" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 5
+| style="background:#FFFFBF" | 4
+| style="background:#DFFFDF" | 10†
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 5
+| style="background:#DFDFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 4
+| style="background:#DFDFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 3
+! 196
+|-
+! 5
+| align="left" | {{flagicon|FRA}} Héloïse Goldberg
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8†
+| style="background:#FFDF9F" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8†
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 4
+| style="background:#DFFFDF" | 5
+! 178
+|-
+! 6
+| align="left" | {{flagicon|CUB}} Isabella Abreu
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 43
+|-
+! 7
+| align="left" | {{flagicon|CAN}} Autumn Fisher{{efn|name=DoubleCampaign}}
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7†
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 10
+| style="background:#CFCFFF" | 4
+| style="background:#CFCFFF" | 4
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 3
+| style="background:#CFCFFF" | 5
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 5
+| style="background:#CFCFFF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 6
+! 23
+|-
+! –
+| align="left" | {{flagicon|ITA}} [[Ginevra Panzeri]]{{efn|name=DoubleCampaign}}
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 6
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 6
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 3
+| style="background:#EFCFFF" | Ret
+| WD
+| WD
+| WD
+! –
+|-
+| colspan=21 |  ''Guest drivers ineligible to score points''
+|-
+! –
+| align="left" | {{flagicon|FRA}} [[Lisa Billard]]
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 4
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 2
+|
+|
+|
+|
+|
+|
+! –
+|-
+! –
+| align="left" | {{flagicon|FRA}} [[Jade Jacquet]]
+| style="background:#CFCFFF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 3
+| style="background:#CFCFFF" | 5
+| style="background:#CFCFFF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 3
+| style="background:#CFCFFF" | 3
+| style="background:#CFCFFF" | 8
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 1
+| style="background:#CFCFFF" | 7
+| style="background:#CFCFFF" | 2
+| style="background:#CFCFFF" | 1
+! –
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=3 | [[Circuit Paul Armagnac|NOG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Dijon-Prenois|DIJ]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! colspan=3 | [[Circuit de Nevers Magny-Cours|MAG]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit de Lédenon|LÉD]]<br>{{flagicon|FRA}}
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! {{Tooltip|Pts|Points}}
+|}
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+== External links ==
+* [https://www.ffsaacademy.org/ Official website of the FFSA Academy]
+
+{{FIA F4 Championships}}
+
+[[Category:2026 in French motorsport|F4]]
+[[Category:2026 in Formula 4|French F4]]

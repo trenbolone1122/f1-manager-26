@@ -24,6 +24,8 @@ Careers are stored in the browser for the current site. Use the in-game save dow
 - `tools/`, `dev/` and `tests/`: build utilities, development views, synthetic fixtures and checks. Historical checks that rely on personal saves, external tools or earlier revisions need those inputs separately.
 - `server/`: optional legacy save tooling. The static game does not require or deploy it.
 
+The 24 game-ready GLBs are ordinary files. The original 49 MB pit mechanic source is stored in four lossless parts. It is not needed to play. To open the full-resolution model in a 3D editor, run `node tools/restore-mechanic.mjs`. This recreates `assets-src/pit-service/mechanic.glb` and checks its SHA-256 against the original.
+
 ## Development
 
 For the Node smoke tests, use Node.js 20 or newer and run:

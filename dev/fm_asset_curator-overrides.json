@@ -1,0 +1,307 @@
+{
+ "bell": {
+  "ink": [
+   "#d52f33",
+   "#000000"
+  ],
+  "knock": [
+   "#ffffff"
+  ],
+  "keepColor": true,
+  "solid": true
+ },
+ "cashapp": {
+  "ink": [
+   "#00d632"
+  ],
+  "knock": [
+   "#ffffff"
+  ],
+  "keepColor": true,
+  "solid": true
+ },
+ "estrellagalicia": {
+  "ink": [
+   "#000000",
+   "#ff0000"
+  ],
+  "knock": [
+   "#fdfffc",
+   "#b77e25",
+   "#ffd700"
+  ],
+  "keepColor": true,
+  "solid": true
+ },
+ "dhl": {
+  "ink": [
+   "#d50029",
+   "#df331f"
+  ],
+  "knock": [
+   "#fecc00",
+   "#e96615",
+   "#f3990b"
+  ],
+  "keepColor": true,
+  "solid": true
+ },
+ "pirelli": {
+  "ink": [
+   "#ed1c24"
+  ],
+  "knock": [
+   "#fee102",
+   "#f9af0b",
+   "#f57e13"
+  ]
+ },
+ "mastercard": {
+  "knock": [
+   "#ff5a00"
+  ],
+  "keepColor": true
+ },
+ "mastercard-mark": {
+  "knock": [
+   "#ff5f00"
+  ]
+ },
+ "mastercard-symbol": {
+  "knock": [
+   "#ff5f00"
+  ],
+  "keepColor": true
+ },
+ "hrc": {
+  "mode": "flat"
+ },
+ "jimbeam": {
+  "onDark": "white"
+ },
+ "hexagon": {
+  "onLight": "color"
+ },
+ "bp": {
+  "keepColor": true,
+  "solid": true
+ },
+ "claro": {
+  "keepColor": true,
+  "solid": true
+ },
+ "gulf": {
+  "keepColor": true,
+  "solid": true
+ },
+ "chrome": {
+  "keepColor": true,
+  "solid": true
+ },
+ "jackdaniels": {
+  "keepColor": true,
+  "solid": true
+ },
+ "shell": {
+  "keepColor": true,
+  "solid": true
+ },
+ "__alias": {},
+ "allwyn": {
+  "onLight": "color"
+ },
+ "akkodis": {
+  "onLight": "color"
+ },
+ "whatsapp": {
+  "knock": [
+   "#f6fefa"
+  ]
+ },
+ "britishairways": {
+  "onDark": "white"
+ },
+ "tiktok-mark": {
+  "ink": [
+   "#000000"
+  ],
+  "knock": [
+   "#00f2ea",
+   "#ff004f"
+  ],
+  "onDark": "white",
+  "onLight": "color"
+ },
+ "xbox-mark": {
+  "onDark": "white"
+ },
+ "tiktok": {
+  "ink": [
+   "#000000"
+  ],
+  "knock": [
+   "#00f2ea",
+   "#ff004f"
+  ]
+ },
+ "bmw-mono": {
+  "ink": [
+   "#6f6f6f",
+   "#0166b1"
+  ],
+  "knock": [
+   "#ffffff"
+  ]
+ },
+ "orange": {
+  "keepColor": true,
+  "solid": true
+ },
+ "lego": {
+  "keepColor": true,
+  "solid": true
+ },
+ "fxpro": {
+  "keepColor": true,
+  "solid": true
+ },
+ "axa": {
+  "keepColor": true,
+  "solid": true
+ },
+ "dazn": {
+  "keepColor": true,
+  "solid": true
+ },
+ "americanexpress": {
+  "keepColor": true,
+  "solid": true
+ },
+ "sparco": {
+  "keepColor": true,
+  "solid": true
+ },
+ "jcb": {
+  "keepColor": true,
+  "solid": true
+ },
+ "liquimoly": {
+  "keepColor": true,
+  "solid": true
+ },
+ "nouryon": {
+  "keepColor": true,
+  "solid": true
+ },
+ "notion": {
+  "keepColor": true,
+  "solid": true
+ },
+ "ohlins": {
+  "keepColor": true,
+  "solid": true
+ },
+ "xiaomi": {
+  "keepColor": true,
+  "solid": true
+ },
+ "rayban": {
+  "keepColor": true,
+  "solid": true
+ },
+ "ups": {
+  "keepColor": true,
+  "solid": true
+ },
+ "twitch": {
+  "keepColor": true,
+  "solid": true
+ },
+ "fia": {
+  "keepColor": true,
+  "solid": true
+ },
+ "technogym": {
+  "keepColor": true,
+  "solid": true
+ },
+ "tagheuer": {
+  "keepColor": true,
+  "solid": true
+ },
+ "barilla": {
+  "keepColor": true,
+  "solid": true
+ },
+ "ford": {
+  "keepColor": true,
+  "solid": true
+ },
+ "bmw": {
+  "keepColor": true,
+  "solid": true
+ },
+ "paulaner": {
+  "keepColor": true,
+  "solid": true
+ },
+ "lululemon": {
+  "keepColor": true,
+  "solid": true
+ },
+ "sap": {
+  "keepColor": true,
+  "solid": true
+ },
+ "nestle": {
+  "keepColor": true,
+  "solid": true
+ },
+ "salesforce": {
+  "keepColor": true,
+  "solid": true
+ },
+ "budweiser": {
+  "keepColor": true,
+  "solid": true
+ },
+ "alfaromeo": {
+  "keepColor": true,
+  "solid": true
+ },
+ "toyotagazooracing": {
+  "ink": [
+   "#090909",
+   "#ff0000"
+  ],
+  "knock": [
+   "#ffffff",
+   "#c2c2c2"
+  ],
+  "keepColor": false
+ },
+ "ibm": {
+  "onDark": "white"
+ },
+ "corona": {
+  "onDark": "white"
+ },
+ "oppo": {
+  "onDark": "white"
+ },
+ "aramco": {
+  "onDark": "white"
+ },
+ "patekphilippe": {
+  "onLight": "color"
+ },
+ "juliusbaer": {
+  "onDark": "white"
+ },
+ "hoka": {
+  "onDark": "white"
+ },
+ "porsche-mark": {
+  "keepColor": true
+ }
+}

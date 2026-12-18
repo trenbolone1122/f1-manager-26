@@ -1,0 +1,22 @@
+# Explicit dead-weight exclusions for tools/build_dist.sh -> /home/user/workspace/f1m-deploy.
+# Files remain in the source tree; build_dist.sh fails loudly if any runtime trace under
+# out/perf_engineer/*trace*.json requests a path matched by this list.
+#
+# Assets under assets/logos/** are intentionally NOT excluded (pngOf() resolves .png twins lazily).
+
+# Unused road textures (8 files, 19.04 MiB) - unreferenced by js/drive/look/road.js
+assets/textures/road/asphalt_alt_normal.png
+assets/textures/road/asphalt_alt_roughness.png
+assets/textures/road/asphalt_height.png
+assets/textures/road/grass_normal.png
+assets/textures/road/grass_roughness.png
+assets/textures/road/gravel_normal.png
+assets/textures/road/gravel_roughness.png
+assets/textures/road/kerb_albedo.jpg
+
+# Unrequested car/look textures (1.10 MiB) - Body_shell has no uv1; car_wheels.glb uses baked wheels
+assets/textures/car/body_ao.png
+assets/textures/look/brake_disc.png
+
+# Legacy unreferenced driver textures (10 files, 21.75 MiB) - owned by driver_modeler to delete
+assets/textures/driver/

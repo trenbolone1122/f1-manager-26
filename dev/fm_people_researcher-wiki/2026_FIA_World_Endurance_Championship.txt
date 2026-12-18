@@ -1,0 +1,2828 @@
+{{Short description|Auto racing series}}
+{{Use dmy dates|date=January 2026}}
+{{Infobox motorsport season
+| name = 2026 [[FIA World Endurance Championship]]
+| organizer = [[Automobile Club de l'Ouest]]
+| discipline = [[Endurance racing (motorsport)|Sports car endurance racing]]
+| no_of_races = 8
+| no_of_mfrs = 
+| no_of_teams = 
+| no_of_drivers =
+| award1_title = Hypercar Manufacturer
+| award1_champ = {{flagicon|JPN}} [[Toyota]]
+| award2_title = LMGT3 Team
+| award2_champ = {{flagicon|GBR}} [[TF Sport]]
+| seasons_header = FIA World Endurance Championship
+| previous = [[2025 FIA World Endurance Championship|2025]]
+| next = [[2027 FIA World Endurance Championship|2027]]
+}}
+The '''2026 FIA World Endurance Championship''' was the fourteenth season of the [[FIA World Endurance Championship]], a [[sports car racing]] series organised by the [[Fédération Internationale de l'Automobile]] (FIA) and the [[Automobile Club de l'Ouest]] (ACO). The series was open to Hypercars (built under [[Le Mans Hypercar]] (LMH) or [[Le Mans Daytona h]] (LMDh) regulations) and [[Group GT3|LMGT3]] racing cars.
+
+The [[Fédération Internationale de l'Automobile|FIA]] and [[Automobile Club de l'Ouest|ACO]] decided to stop publishing the [[balance of performance]] (BoP) tables for the WEC starting in 2026. The decision aimed to prevent speculation and misinterpretation of the performance balancing process. The BoP tables, which previously detailed the weight, power, and energy allocation for each car, would now be shared only with the teams involved.<ref>{{cite news |title=WEC to stop publishing BoP figures in 2026: 'We're protecting ourselves from speculation' |url=https://www.motorsport.com/wec/news/wec-will-stop-publishing-bop-data-2026/10813085/ |access-date=13 June 2026 |agency=motorsport.com |publisher=motorsport.com |date=16 April 2026}}</ref><ref>{{cite news |title=Ferrari: 'We respect the rules, but with the BoP hidden, part of the race story will be missing' |url=https://www.motorsport.com/wec/news/wec-coletta-speaks-his-mind-with-the-bop-hidden-part-of-the-race-story-will-be-missing/10813455/ |access-date=13 June 2026 |agency=motorsport.com |publisher=motorsport.com |date=18 April 2026}}</ref>
+
+{{Multiple image
+| perrow            = 2
+| total_width       = 400
+| image1            = 2026 6 Hours of Spa-Francorchamps Toyota Racing Toyota TR010 Hybrid No.8 (DSC6131).jpg
+| image2            = 2026 6 Hours of Spa-Francorchamps TF Sport Chevrolet Corvette Z06 LMGT3.R No.33 (DSC5992).jpg
+| footer            = [[Sébastien Buemi]], [[Brendon Hartley]], and [[Ryo Hirakawa]] of the No. 8 [[Toyota Racing GmbH|Toyota Racing]] won the Hypercar World Endurance Drivers' Championship. [[Toyota]] won the Manufacturers' Championship. [[Jonny Edgar]] won the LMGT3 Drivers' Championship, with his No. 33 [[TF Sport]] Corvette winning the LMGT3 Endurance Trophy.
+}}
+
+== Calendar ==
+The calendar was announced on 13 June 2025, during the [[2025 24 Hours of Le Mans]] weekend. The calendar was unchanged from 2025, with the only notable change that the [[Qatar 1812 km|Qatar race]] was planned to move from February to March.<ref>{{cite web|url=https://www.dailysportscar.com/2025/06/13/2026-fia-wec-calendar-revealed.html|title=2026 FIA WEC Calendar Revealed|last1=Goodwin|first1=Graham|last2=Little|first2=Martin|last3=O'Connell|first3=RJ|last4=Kilbey|first4=Stephen|date=13 June 2025|access-date=15 June 2025|website=Dailysportscar}}</ref> In March 2026, the Qatar 1812&nbsp;km was postponed to October due to the evolving geopolitical situation in the Middle East caused by the [[2026 Iran war]].<ref>{{cite web|url=https://www.fiawec.com/en/news/qatar-1812km-postponed-season-to-start-at-imola/11933|title=Qatar 1812km postponed, season to start at Imola|website=FIA World Endurance Championship|publisher=[[Automobile Club de l'Ouest]]|date=3 March 2026|access-date=3 March 2026}}</ref><ref>{{cite web|url=https://www.fiawec.com/en/news/dates-confirmed-for-rescheduled-qatar-1812km-and-fia-wec-prologue/13118|title=Dates confirmed for rescheduled Qatar 1812km and FIA WEC Prologue|website=FIA World Endurance Championship|publisher=[[Automobile Club de l'Ouest]]|date=13 March 2026|access-date=13 March 2026}}</ref> As a result, the 6 Hours of Imola became the opening round of the season.<ref>{{cite web|url=https://www.dailysportscar.com/2026/03/03/fia-wec-qatar-1812km-postponed-season-to-start-at-imola.html|title=FIA WEC Qatar 1812KM Postponed, Season To Start At Imola|website=Dailysportscar|last1=Goodwin|first1=Graham|last2=Kilbey|first2=Stephen|date=3 March 2026|access-date=3 March 2026}}</ref><ref>{{cite web|url=https://racer.com/2026/03/06/wec-shifts-pre-season-prologue-test-to-imola|title=WEC shifts pre-season Prologue test to Imola|website=[[Racer (magazine)|RACER.com]]|publisher=Racer Media & Marketing|last=Kilbey|first=Stephen|date=6 March 2026|access-date=6 March 2026}}</ref> The Qatar 1812&nbsp;km and [[8 Hours of Bahrain]] were ultimately cancelled in July 2026. They were replaced with a pair of 6-hour races in Europe: a first trip to [[6 Hours of Barcelona|Barcelona]], which previously hosted the Prologue in {{WEC|2019–20}}, for the penultimate round, and a return to [[6 Hours of Monza|Monza]] for the first time since {{WEC|2023}}, as the season finale.<ref>{{cite web|url=https://www.dailysportscar.com/2026/07/28/barcelona-monza-to-complete-2026-fia-wec-season.html|title=Barcelona & Monza To Complete 2026 FIA WEC Season|website=Dailysportscar|last=Wane|first=Ewan|date=28 July 2026|access-date=28 July 2026}}</ref>
+
+{{location map+ |float=right |World |width=400
+|alt=Race locations 2026 FIA WEC
+|caption=Locations of the 2026 races
+|places=
+ {{location map~ |World |lat=44.341111 |long=11.713333 |label='''[[Imola Circuit|Imola]]''' |label_size=80 |position=bottom}}
+ {{location map~ |World |lat=50.437222 |long=5.971389 |label='''[[Circuit de Spa-Francorchamps|Spa]]''' |label_size=80 |position=top}}
+ {{location map~ |World |lat=47.937694 |long=0.225611 |label='''[[Circuit de la Sarthe|Le Mans]]''' |label_size=80 |position=left}}
+ {{location map~ |World |lat=-23.701111 |long=-46.697222 |label='''[[Interlagos Circuit|São Paulo]]''' |label_size=80 |position=right}}
+ {{location map~ |World |lat=30.132778 |long=-97.641111 |label='''[[Circuit of the Americas|Austin]]''' |label_size=80 |position=top}}
+ {{location map~ |World |lat=35.371667 |long=138.926667 |label='''[[Fuji Speedway|Fuji]]''' |label_size=80 |position=right}}
+ {{location map~ |World |lat=41.57 |long=2.261111 |label='''[[Circuit de Barcelona-Catalunya|Barcelona]]''' |label_size=80 |position=left}}
+ {{location map~ |World |lat=45.620556 |long=9.289444 |label='''[[Autodromo Nazionale di Monza|Monza]]''' |label_size=80 |position=right}}
+}}
+
+{| class="wikitable" style="font-size: 90%;"
+! Rnd
+! Race
+! Circuit
+! Location
+! Date
+|-
+!
+| Prologue
+| rowspan="2" | [[Imola Circuit]]
+| rowspan="2" | {{flagicon|ITA}} [[Imola]]
+| 14 April
+|-
+! 1
+| [[6 Hours of Imola]]
+| 19 April
+|-
+! 2 
+| [[6 Hours of Spa-Francorchamps]]
+| [[Circuit de Spa-Francorchamps]]
+| {{flagicon|BEL}} [[Stavelot]]
+| 9 May
+|-
+! 3
+| [[24 Hours of Le Mans]]
+| [[Circuit de la Sarthe]]
+| {{flagicon|FRA}} [[Le Mans]]
+| 13–14 June 
+|-
+! 4
+| [[6 Hours of São Paulo]]
+| [[Interlagos Circuit]]
+| {{flagicon|BRA}} [[São Paulo]]
+| 12 July
+|-
+! 5
+| [[Lone Star Le Mans]]
+| [[Circuit of the Americas]]
+| {{flagicon|USA}} [[Austin, Texas]]
+| 6 September
+|-
+! 6
+| [[6 Hours of Fuji]]
+| [[Fuji Speedway]]
+| {{flagicon|JPN}} [[Oyama, Shizuoka]]
+| 27 September
+|-
+! 7
+| [[6 Hours of Barcelona]]
+| [[Circuit de Barcelona-Catalunya]]
+| {{flagicon|ESP}} [[Montmeló]]
+| 18 October
+|-
+! 8
+| [[6 Hours of Monza]]
+| [[Monza Circuit]]
+| {{flagicon|ITA}} [[Monza]]
+| 8 November
+|-
+! colspan="5" | Cancelled races
+|-
+! colspan="2" | Race
+! Circuit
+! Location
+! Date
+|-
+| colspan="2" | [[Qatar 1812 km]]
+| [[Lusail International Circuit]]
+| {{flagicon|QAT}} [[Lusail]]
+| 24 October{{efn|The [[Qatar 1812 km]] was originally due to take place on 28 March, but was rescheduled due to the [[2026 Iran war]]. It was later replaced by the [[6 Hours of Barcelona]].}}
+|-
+| colspan="2" | [[8 Hours of Bahrain]]
+| [[Bahrain International Circuit]]
+| {{flagicon|BHR}} [[Sakhir]]
+| 7 November
+|}
+
+== Entries ==
+=== Hypercar ===
+
+{|class="wikitable" style="font-size:90%;"
+! Entrant
+! Car
+! Engine
+! Hybrid
+! Tyre
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Rounds
+|-
+| rowspan="6" nowrap| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]<ref name="2026Entries">{{cite web|url=https://sportscar365.com/lemans/wec/35-cars-on-provisional-full-season-entry-list/|title=35 Cars on Provisional Full-Season Entry List|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=8 December 2025|access-date=8 December 2025}}</ref>
+| rowspan="6" | [[Aston Martin Valkyrie AMR-LMH|Aston Martin Valkyrie]]
+| rowspan="6" | [[Aston Martin]] [[Cosworth RA|RA]] 6.5 L V12
+| rowspan="6" align="center" | 
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 007
+| {{flagicon|GBR}} [[Tom Gamble (racing driver)|Tom Gamble]]<ref name="THORLineups">{{cite web|url=https://www.dailysportscar.com/2025/12/08/heart-of-racing-expanding-lmgt3-effort-in-2026.html|title=Heart Of Racing Expanding LMGT3 Effort In 2026|website=Dailysportscar|last=Wane|first=Ewan|date=8 December 2025|access-date=8 December 2025}}</ref>
+| All
+|-
+| {{flagicon|GBR}} [[Harry Tincknell]]<ref name="THORLineups"/>
+| All
+|-
+| {{flagicon|GBR}} [[Ross Gunn (racing driver)|Ross Gunn]]<ref name="THORLineups"/>
+| 3
+|-
+| rowspan="3" align="center" | 009
+| {{flagicon|ESP}} [[Alex Riberas]]<ref name="THORLineups"/>
+| All
+|-
+| {{flagicon|DNK}} [[Marco Sørensen]]<ref name="THORLineups"/>
+| All
+|-
+| {{flagicon|CAN}} [[Roman De Angelis]]<ref name="THORLineups"/>
+| 3
+|-
+| rowspan="6" | {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]<ref name="Toyota2026">{{cite web|url=https://www.racecar-engineering.com/articles/sportscar/toyota-teases-updated-gr010-hybrid-for-wec/|title=Toyota Teases Updated Hypercar for WEC|website=Racecar Engineering|last=Lloyd|first=Daniel|date=1 October 2025|access-date=5 December 2025}}</ref>
+| rowspan="6" nowrap| [[Toyota GR010 Hybrid#TR010 Hybrid|Toyota TR010 Hybrid]]<ref name="TR010">{{cite web|url=https://sportscar365.com/lemans/wec/toyota-reveals-updated-tr010-hybrid-new-team-name/|title=Toyota Reveals Updated TR010 Hybrid, New Team Name|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=7 January 2026|access-date=7 January 2026}}</ref>
+| rowspan="6" | [[Toyota]] [[Toyota H8909 engine|H8909]] 3.5 L Turbo V6
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 7
+| {{flagicon|GBR}} [[Mike Conway]]<ref name="TGRDrivers">{{cite web|url=https://www.autosport.com/wec/news/toyota-retains-all-six-hypercar-drivers-for-wec-2026/10775237/|title=Toyota announces unchanged six-driver line-up for WEC 2026|website=[[Autosport]]|publisher=[[Motorsport Network]]|last=Thukral|first=Rachit|date=9 November 2025|access-date=12 November 2025}}</ref>
+| All
+|-
+| {{flagicon|JPN}} [[Kamui Kobayashi]]<ref name="TGRDrivers"/>
+| All
+|-
+| {{flagicon|NLD}} [[Nyck de Vries]]<ref name="TGRDrivers"/>
+| All
+|-
+| rowspan="3" align="center" | 8
+| {{flagicon|CHE}} [[Sébastien Buemi]]<ref name="TGRDrivers"/>
+| All
+|-
+| {{flagicon|NZL}} [[Brendon Hartley]]<ref name="TGRDrivers"/>
+| All
+|-
+| {{flagicon|JPN}} [[Ryō Hirakawa]]<ref name="TGRDrivers"/>
+| All
+|-
+| rowspan="8" | {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]<ref name="AitkenJotaCadillac">{{cite web|url=https://sportscar365.com/lemans/wec/aitken-confirmed-in-jota-cadillac-lineup/|title=Aitken Confirmed in Cadillac Hertz Team JOTA Lineup|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=12 November 2025|access-date=12 November 2025}}</ref>
+| rowspan="8" | [[Cadillac V-Series.R]]
+| rowspan="8" | [[Cadillac]] [[Cadillac LMC55R engine|LMC55R]] 5.5 L V8
+| rowspan="8" align="center" | Hybrid
+| rowspan="8" align="center" | {{tire|Michelin}}
+| rowspan="5" align="center" | 12
+| {{flagicon|FRA}} [[Norman Nato]]<ref name="AitkenJotaCadillac"/>
+| All
+|-
+| {{flagicon|GBR}} [[Will Stevens]]<ref name="AitkenJotaCadillac"/>
+| All
+|-
+| {{flagicon|CHE}} [[Louis Delétraz]]<ref name="DelétrazJotaCadillac">{{cite web|url=https://www.dailysportscar.com/2026/04/27/deletraz-joins-jota-for-spa.html|title=Deletraz Added To JOTA Line-Up For Spa|website=Dailysportscar|last=Kilbey|first=Stephen|date=27 April 2026|access-date=27 April 2026}}</ref>
+| 2–3
+|-
+| {{flagicon|USA}} [[Ricky Taylor]]<ref name="TaylorJotaCadillac">{{cite web|url=https://www.dailysportscar.com/2026/08/21/lynn-rejoins-jota-barcelona-monza-ricky-taylor-to-race-at-cota.html|title=Lynn Rejoins JOTA For Barcelona & Monza; Ricky Taylor To Race At CoTA|website=Dailysportscar|last=Kilbey|first=Stephen|date=21 August 2026|access-date=21 August 2026}}</ref>
+| 5
+|-
+| {{flagicon|GBR}} [[Alex Lynn]]<ref name="AitkenJotaCadillac"/>
+| 7–8
+|-
+| rowspan="3" align="center" | 38
+| {{flagicon|NZL}} [[Earl Bamber]]<ref name="AitkenJotaCadillac"/>
+| All
+|-
+| {{flagicon|FRA}} [[Sébastien Bourdais]]<ref name="AitkenJotaCadillac"/>
+| All
+|-
+| {{flagicon|GBR}} [[Jack Aitken]]<ref name="AitkenJotaCadillac"/>
+| 2–8
+|-
+| rowspan="6" | {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]<ref name="BMW2026">{{cite web|url=https://www.autohebdo.fr/actualites/endurance/bmw-devoile-les-evolutions-de-son-hypercar-pour-2026.html|title=BMW dévoile les évolutions de son Hypercar pour 2026|website=AutoHebdo|language=fr|last=Chambenoit|first=Mathieu|date=26 August 2025|access-date=12 November 2025}}</ref>
+| rowspan="6" | [[BMW M Hybrid V8]]
+| rowspan="6" | [[BMW]] [[BMW P66|P66/3]] 4.0 L Turbo V8
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 15
+| {{flagicon|DNK}} [[Kevin Magnussen]]<ref name="BMWWRTSextet">{{cite web|url=https://www.pellemotorsport.com/2025/12/01/bmw-e-wrt-presentano-la-squadra-2026/|title=BMW e WRT presentano la squadra 2026|website=Pelle Motorsport|language=it|last=Pellegrini|first=Luca|date=1 December 2025|access-date=1 December 2025}}</ref>
+| All
+|-
+| {{flagicon|CHE}} [[Raffaele Marciello]]<ref name="BMWWRTSextet"/>
+| All
+|-
+| {{flagicon|BEL}} [[Dries Vanthoor]]<ref name="BMWWRTSextet"/>
+| 2–8
+|-
+| rowspan="3" align="center" | 20
+| {{flagicon|NLD}} [[Robin Frijns]]<ref name="BMWWRTSextet"/>
+| All
+|-
+| {{flagicon|DEU}} [[René Rast]]<ref name="BMWWRTSextet"/>
+| All
+|-
+|nowrap| {{flagicon|ZAF}} [[Sheldon van der Linde]]<ref name="BMWWRTSextet"/>
+| 2–8
+|-
+| rowspan="6" | {{flagicon|KOR}} [[Genesis Magma Racing]]<ref name="GenesisDebut">{{cite web|url=https://www.fiawec.com/en/news/genesis-magma-racing-to-join-fia-wec-hypercar-category-in-2026/8167|title=Genesis Magma Racing to join FIA WEC Hypercar category in 2026|website=FIA WEC|publisher=[[Automobile Club de l'Ouest]]|last=Atkins|first=Russell|date=4 December 2024|access-date=12 November 2025}}</ref>
+| rowspan="6" | [[Genesis GMR-001]]
+| rowspan="6" | [[Genesis Motor|Genesis]] [[Genesis G8MR engine|G8MR]] 3.2 L Turbo V8
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 17
+| {{flagicon|BRA}} [[Pipo Derani]]<ref name="GenesisDebut"/>
+| All
+|-
+| {{flagicon|FRA}} [[Mathys Jaubert]]<ref name="JaubertJuncadellaGenesis">{{cite web|url=https://www.autosport.com/wec/news/daniel-juncadella-and-mathys-jaubert-join-genesis-wec-driver-line-up/10760264/|title=Juncadella and Jaubert join 2026 Genesis WEC attack|website=[[Autosport]]|publisher=[[Motorsport Network]]|last=Watkins|first=Gary|date=18 September 2025|access-date=12 November 2025}}</ref>
+| All
+|-
+| {{flagicon|DEU}} [[André Lotterer]]<ref name="GenesisDebut"/>
+| All
+|-
+| rowspan="3" align="center" | 19
+| {{flagicon|FRA}} [[Paul-Loup Chatin]]<ref name="ChatinJaminetGenesis">{{cite web|url=https://motorsport.hyundai.com/media-center/news/2025/articles/endurance/wec/mathieu-jaminet-and-paul-loup-chatin-complete-genesis-magma-racings-2026-wec-driver-line-up|title=Mathieu Jaminet and Paul-Loup Chatin complete Genesis Magma Racing's 2026 WEC driver line-up|website=[[Hyundai Motorsport]]|date=20 November 2025|access-date=20 November 2025}}</ref>
+| All
+|-
+| {{flagicon|FRA}} [[Mathieu Jaminet]]<ref name="ChatinJaminetGenesis"/>
+| All
+|-
+| {{flagicon|ESP}} [[Daniel Juncadella]]<ref name="JaubertJuncadellaGenesis"/>
+| All
+|-
+| rowspan="6" | {{flagicon|FRA}} [[Signatech|Alpine Endurance Team]]<ref name="DaCostaAlpine">{{cite web|url=https://racer.com/2025/10/21/da-costa-joins-alpine-hypercar-roster|title=da Costa joins Alpine Hypercar roster|website=[[Racer (magazine)|RACER.com]]|publisher=Racer Media & Marketing|last=Kilbey|first=Stephen|date=21 October 2025|access-date=12 November 2025|archive-date=22 October 2025|archive-url=https://web.archive.org/web/20251022172315/https://racer.com/2025/10/21/da-costa-joins-alpine-hypercar-roster|url-status=live}}</ref>
+| rowspan="6" | [[Alpine A424]]
+| rowspan="6" | [[Automobiles Alpine|Alpine]] [[Mecachrome V634 engine|V634]] 3.4 L Turbo V6
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 35
+| {{flagicon|AUT}} [[Ferdinand Habsburg (racing driver)|Ferdinand Habsburg]]<ref name="HabsburgAlpine">{{cite web|url=https://www.motorsport-total.com/24-stunden-von-le-mans/news/vorfreude-umso-groesser-ferdinand-habsburg-faehrt-auch-2026-fuer-alpine-26011501|title="Vorfreude umso größer": Ferdinand Habsburg fährt auch 2026 für Alpine|website=Motorsport-Total.com|language=de|last=Fritzsche|first=Mario|date=15 January 2026|access-date=15 January 2026}}</ref>
+| All
+|-
+| {{flagicon|FRA}} [[Charles Milesi]]<ref name="AlpineFinal">{{cite web|url=https://sportscar365.com/lemans/wec/alpine-reveals-line-up-and-livery-for-final-hypercar-campaign/|title=Alpine Reveals Updated A424 for Final Hypercar Campaign|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=18 February 2026|access-date=18 February 2026}}</ref>
+| All
+|-
+|nowrap| {{flagicon|PRT}} [[António Félix da Costa]]<ref name="DaCostaAlpine"/>
+| 1–5
+|-
+| rowspan="3" align="center" | 36
+| {{flagicon|FRA}} [[Jules Gounon]]<ref name="AlpineFinal"/>
+| All
+|-
+| {{flagicon|FRA}} [[Victor Martins]]<ref name="MartinsAlpine">{{cite web|url=https://www.motorsport.com/wec/news/victor-martins-leaves-f2-to-join-alpines-wec-hypercar-programme/10789434/|title=Victor Martins leaves F2 to join Alpine's WEC Hypercar programme|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Thukral|first=Rachit|date=12 January 2026|access-date=12 January 2026}}</ref>
+| All
+|-
+| {{flagicon|FRA}} [[Frédéric Makowiecki]]<ref name="2026Entries"/>
+| 1–5
+|-
+| rowspan="6" | {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]<ref name="FerrariHypercar2029">{{cite web|url=https://www.motorsport.com/wec/news/ferrari-extends-wec-contract-to-move-in-line-with-hypercar-cycle/10775930/|title=Ferrari commits to WEC Hypercar class until end of 2029 season|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Watkins|first=Gary|date=11 November 2025|access-date=11 November 2025}}</ref>
+| rowspan="9" | [[Ferrari 499P]]
+| rowspan="9" nowrap| [[Ferrari]] [[Ferrari F163 engine|F163CG]] 3.0 L Turbo V6
+| rowspan="9" align="center" | Hybrid
+| rowspan="9" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 50
+| {{flagicon|ITA}} [[Antonio Fuoco]]<ref name="FerrariAFCorseCrews">{{cite web|url=https://www.ferrari.com/en-EN/hypercar/articles/fia-wec-499p-2026|title=FIA WEC 2026: Ferrari confirms the crews of cars 50 and 51; Ye to race in the number 83 499P|website=[[Ferrari]]|date=5 December 2025|access-date=5 December 2025}}</ref>
+| All
+|-
+| {{flagicon|ESP}} [[Miguel Molina (racing driver)|Miguel Molina]]<ref name="FerrariAFCorseCrews"/>
+| All
+|-
+| {{flagicon|DNK}} [[Nicklas Nielsen]]<ref name="FerrariAFCorseCrews"/>
+| All
+|-
+| rowspan="3" align="center" | 51
+| {{flagicon|GBR}} [[James Calado]]<ref name="FerrariAFCorseCrews"/>
+| All
+|-
+| {{flagicon|ITA}} [[Antonio Giovinazzi]]<ref name="FerrariAFCorseCrews"/>
+| All
+|-
+| {{flagicon|ITA}} [[Alessandro Pier Guidi]]<ref name="FerrariAFCorseCrews"/>
+| All
+|-
+| rowspan="3" | {{flagicon|ITA}} [[AF Corse]]<ref name="PrivateerFerrari">{{cite web|url=https://www.dailysportscar.com/2025/05/21/privateer-ferrari-499p-set-to-return-to-fia-wec-in-2026.html|title=Privateer Ferrari 499P Set To Return To FIA WEC In 2026|website=Dailysportscar|last=Goodwin|first=Graham|date=21 May 2025|access-date=12 November 2025}}</ref>
+| rowspan="3" align="center" | 83
+| {{flagicon|GBR}} [[Phil Hanson (racing driver)|Phil Hanson]]<ref name="AFCorseLineup">{{cite web|url=https://www.dailysportscar.com/2026/01/27/af-corse-confirms-unchanged-line-up-for-83-ferrari-499p.html|title=AF Corse Confirms Unchanged Line-Up For #83 Ferrari 499P|website=Dailysportscar|last=Goodwin|first=Graham|date=27 January 2026|access-date=27 January 2026}}</ref>
+| All
+|-
+| {{flagicon|POL}} [[Robert Kubica]]<ref name="AFCorseLineup"/>
+| All
+|-
+| {{flagicon|CHN}} [[Yifei Ye]]<ref name="AFCorseLineup"/>
+| All
+|-
+| rowspan="7" | {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]<ref name="CassidyPeugeot">{{cite web|url=https://www.dailysportscar.com/2025/09/01/nick-cassidy-confirmed-at-peugeot-sport-totalenergies-for-2026.html|title=Nick Cassidy Confirmed At Peugeot Sport TotalEnergies For 2026|website=Dailysportscar|last=Goodwin|first=Graham|date=1 September 2025|access-date=12 November 2025}}</ref>
+| rowspan="7" | [[Peugeot 9X8]]
+| rowspan="7" | [[Peugeot]] [[Peugeot X6H engine|X6H]] 2.6 L Turbo V6
+| rowspan="7" align="center" | Hybrid
+| rowspan="7" align="center" | {{tire|Michelin}}
+| rowspan="4" align="center" | 93
+| {{flagicon|NZL}} [[Nick Cassidy]]<ref name="CassidyPeugeot"/>
+| All
+|-
+| {{flagicon|GBR}} [[Paul di Resta]]<ref name="VandoornePeugeot">{{cite web|url=https://www.the-race.com/endurance/vandoorne-in-peugeot-u-turn-as-2026-genesis-wec-deal-falls-through/|title=Why Vandoorne's not leaving Peugeot after all - the full story|website=The Race|last=Villemant|first=Thibaut|date=4 November 2025|access-date=12 November 2025}}</ref>
+| All
+|-
+| {{flagicon|BEL}} [[Stoffel Vandoorne]]<ref name="VandoornePeugeot"/>
+| 1–6
+|-
+| {{flagicon|GBR}} [[Alex Quinn]]<ref name="QuinnDebut">{{cite web|url=https://www.dailysportscar.com/2026/10/13/quinn-to-make-hypercar-debut-at-barcelona.html|title=Quinn To Make Hypercar Debut At Barcelona|website=Dailysportscar|last=Kilbey|first=Stephen|date=13 October 2026|access-date=13 October 2026}}</ref>
+| 7–8
+|-
+| rowspan="3" align="center" | 94
+| {{flagicon|FRA}} [[Loïc Duval]]<ref name="VandoornePeugeot"/>
+| All
+|-
+| {{flagicon|DNK}} [[Malthe Jakobsen]]<ref name="VandoornePeugeot"/>
+| All
+|-
+| {{flagicon|FRA}} [[Théo Pourchaire]]<ref name="PourchairePeugeot">{{Cite web|url=https://peugeot-sport.com/en/2025/09/11/theo-pourchaire-becomes-official-driver-for-team-peugeot-totalenergies-in-2026/|title=Théo Pourchaire becomes official driver for Team Peugeot TotalEnergies in 2026|website=Peugeot Sport|publisher=[[Stellantis]]|date=11 September 2025|access-date=11 September 2025}}</ref>
+| All
+|}
+
+{{Collapsible list
+| expand = 
+| title = Hypercar team changes
+| bullets = on
+| 2024 World Endurance Drivers' Champions [[Team Penske|Porsche Penske Motorsport]] withdrew from Hypercar amid a shift in focus to [[IMSA SportsCar Championship|IMSA]] and [[Formula E]].<ref name="PorscheWithdrawal">{{Cite web|url=https://www.dailysportscar.com/2025/10/07/porsche-to-withdraw-from-hypercar.html|title=Porsche To Withdraw From Hypercar|website=Dailysportscar|last=Kilbey|first=Stephen|date=7 October 2025|access-date=7 October 2025}}</ref> Despite plans from [[Roger Penske]], [[Christian Ried]] and FAT International's Ferdi Porsche to keep the [[Porsche 963|963]] in WEC,<ref name="PorscheSurvival">{{cite web|url=https://www.the-race.com/endurance/the-plan-to-keep-porsche-963-on-wec-grid/|title=Inside the quiet plan to keep Porsche on the WEC grid|website=The Race|last=Villemant|first=Thibaut|date=13 November 2025|access-date=30 January 2026}}</ref> the customer No.&nbsp;99 [[Proton Competition]] car was a casualty of [[Porsche in motorsport|Porsche]]'s exit.<ref name="ProtonPorscheExit">{{Cite web|url=https://www.dailysportscar.com/2025/12/05/proton-confirm-no-hypercar-programme-in-2026.html|title=Proton Confirm No Hypercar Programme In 2026|website=Dailysportscar|last=Goodwin|first=Graham|date=5 December 2025|access-date=5 December 2025}}</ref>
+
+{{Multiple image
+| perrow      = 2
+| total_width = 400
+| image1      = 24H Le Mans 2025 Nr. 6.jpg
+| image2      = 24 Heures du Mans 2026 Hypercar No. 19 Genesis GMR-001-Hypercar (cropped).jpg
+| footer      = [[Porsche in motorsport|Porsche]] (left) pulled the plug on its Hypercar programme, as [[Genesis Motor|Genesis]] (right) entered WEC for the first time.
+}}
+
+| [[Genesis Magma Racing]], the racing division of [[Hyundai Motor Company|Hyundai]] luxury brand [[Genesis Motor|Genesis]], made its debut with an [[Oreca]]-built LMDh.<ref name="WECGenesis">{{Cite web|url=https://www.motorsport.com/wec/news/hyundai-announces-factory-lmdh-programme-under-genesis-brand/10653309/|title=Hyundai announces factory LMDh programme under Genesis brand|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Watkins|first=Gary|date=12 September 2024|access-date=30 January 2026}}</ref><ref name="GMR001">{{cite web|url=https://www.goodwood.com/grr/race/modern/genesis-magma-racings-gmr-001-hypercar-revealed-for-2026-wec-season/|title=Genesis Magma Racing's GMR-001 Hypercar revealed for 2026 WEC season|website=[[Goodwood Circuit|Goodwood Road & Racing]]|last=Campbell|first=Russell|date=4 December 2024|access-date=30 January 2026}}</ref>
+
+| [[Toyota Gazoo Racing Europe|Toyota Gazoo Racing]] reverted to the ''Toyota Racing'' name, last used in [[2015 FIA World Endurance Championship|2015]], and renamed its [[Toyota GR010 Hybrid|GR010 Hybrid]] as ''TR010 Hybrid'' as part of a bodywork update.<ref name="TR010"/><ref name="ToyotaRebrand">{{cite web|url=https://www.fiawec.com/en/news/toyota-reveals-new-name-and-fresh-look-for-2026-title-tilt/8607|title=Toyota reveals new name and fresh look for 2026 title tilt|website=[[FIA World Endurance Championship]]|publisher=[[Automobile Club de l'Ouest]]|last=Atkins|first=Russell|date=7 January 2026|access-date=30 January 2026}}</ref>
+}}
+
+{{Collapsible list
+| expand = 
+| title = Hypercar driver changes
+| bullets = on
+| [[Jenson Button]] retired from motorsport at the age of 45 after two seasons with [[Jota Sport]].<ref name="ButtonRetirement">{{cite web|url=https://www.espn.com/f1/story/_/id/46780745/jenson-button-announces-retirement-racing|title=Jenson Button retires from racing; 8 Hours of Bahrain final race|website=[[ESPN]]|last=Saunders|first=Nate|date=30 October 2025|access-date=30 January 2026}}</ref> After initial talks with [[Mick Schumacher]] collapsed,<ref name="SchumacherCadillac">{{cite web|url=https://www.the-race.com/endurance/mick-schumacher-mclaren-wec-f1-link-cadillac-deal-collapses/|title=Schumacher in McLaren link after Cadillac deal collapses|website=The Race|last=Villemant|first=Thibaut|date=2 September 2025|access-date=30 January 2026}}</ref> [[Cadillac]] drafted in [[Jack Aitken]], an [[IMSA SportsCar Championship|IMSA]] runner-up with [[Action Express Racing]], to replace Button.<ref name="AitkenWEC">{{cite web|url=https://www.onlyendurance.com/jack-aitken-race-cadillac-jota-wec-2026/|title=Cadillac's Jack Aitken to join JOTA for WEC 2026|website=Only Endurance|last=Oakley|first=Phil|date=12 November 2025|access-date=7 January 2026}}</ref>
+
+| [[Genesis Magma Racing|Genesis]] recruited three-time Le Mans winner [[André Lotterer]] and two-time IMSA champion [[Pipo Derani]] as the first two drivers for its Hypercar venture.<ref name="GenesisDebut"/> It later secured the services of Alpine's [[Paul-Loup Chatin]] and Porsche's [[Mathieu Jaminet]],<ref name="ChatinJaminetGenesis"/> and promoted [[Mathys Jaubert]] and former Mercedes-AMG and Corvette works driver [[Daniel Juncadella]] from its ''Trajectory Programme''.<ref name="JaubertJuncadellaGenesis"/> [[Jamie Chadwick]], also a member of the [[IDEC Sport Racing|IDEC Sport]] LMP2 stable, was named reserve driver.<ref name="ChadwickReserve">{{cite web|url=https://www.bbc.com/sport/motorsport/articles/c0ex0enznr1o|title='I'm closer than ever' - Britain's Chadwick takes Le Mans hypercar role|website=[[BBC]]|last=Warwick|first=Matt|date=18 November 2025|access-date=30 January 2026}}</ref>
+
+{{multiple image
+| total_width = 400
+| image1      = Daniel Juncadella SP25.jpg
+| image2      = Victor Martins Austria 2022.jpg
+| image3      = Théo Pourchaire 2023.png
+| footer      = [[Daniel Juncadella]] (left), [[Victor Martins]] (centre) and [[Théo Pourchaire]] (right) are among the Hypercar rookies for 2026.
+}}
+
+| [[Signatech|Alpine]] saw [[Paul-Loup Chatin]] leave for the new Genesis team and [[Mick Schumacher]] head off to [[IndyCar Series|IndyCar]] with [[Rahal Letterman Lanigan Racing]].<ref name="ChatinJaminetGenesis"/><ref name="SchumacherIndyCar">{{cite web|url=https://racer.com/2025/11/24/schumacher-to-race-in-indycar-with-rll|title=Schumacher to race in IndyCar with RLL|website=[[Racer (magazine)|RACER.com]]|publisher=Racer Media & Marketing|last=Pruett|first=Marshall|date=24 November 2025|access-date=30 January 2026|archive-url=https://web.archive.org/web/20251204011630/https://racer.com/2025/11/24/schumacher-to-race-in-indycar-with-rll|archive-date=4 December 2025|url-status=live}}</ref> The Signatech-run outfit then signed [[António Félix da Costa]], a returnee to WEC after two years away in [[Formula E]], and Formula 2 driver [[Victor Martins]].<ref name="DaCostaAlpine"/><ref name="MartinsAlpine"/>
+
+| While [[AF Corse]] brought an unchanged three-car lineup, No.&nbsp;83 privateer [[Phil Hanson (racing driver)|Phil Hanson]] was named a [[Ferrari]] factory driver.<ref>{{cite web|url=https://www.dailysportscar.com/2026/01/21/hanson-signed-as-manufacturer-driver-for-ferrari.html|title=Hanson Signed As Ferrari Factory Driver|website=Dailysportscar|last1=Wane|first1=Ewan|last2=Goodwin|first2=Graham|date=21 January 2026|access-date=29 January 2026}}</ref>
+
+| [[Peugeot Sport|Peugeot]] saw [[Mikkel Jensen (racing driver)|Mikkel Jensen]] depart for [[McLaren]]'s future Hypercar effort and [[Jean-Éric Vergne]] opt for a gap year.<ref name="JensenMcLaren">{{cite web|url=https://www.dailysportscar.com/2026/01/13/mclaren-names-jensen-as-first-hypecar-driver.html|title=Jensen Named As McLaren's First Hypercar Driver|website=Dailysportscar|last=Kilbey|first=Stephen|date=13 January 2026|access-date=30 January 2026}}</ref><ref name="VergneGapYear">{{cite web|url=https://www.autohebdo.fr/actualites/endurance/wec/pourquoi-jean-eric-vergne-se-met-en-retrait-du-wec-en-2026.html|title=Pourquoi Jean-Éric Vergne se met en retrait du WEC en 2026|website=AutoHebdo|language=fr|last=Glo|first=Valentin|date=6 November 2025|access-date=30 January 2026}}</ref> The latter paved the way for [[Stoffel Vandoorne]], who had left ahead of an expected move to Genesis, to eventually stay at the [[Stellantis]] brand.<ref name="VandoornePeugeot"/> Former Ferrari GTE Am racer [[Nick Cassidy]] joined the team in conjunction with his [[Citroën Racing|Citroën]] Formula E commitments, and [[Théo Pourchaire]] graduated to a full race seat after competing at the 2025 Bahrain finale.<ref name="CassidyPeugeot"/><ref name="PourchairePeugeot"/> Vergne shared test and development duties with ELMS regular [[Alex Quinn]] and [[F1 Academy]] champion [[Doriane Pin]].<ref name="QuinnPeugeot">{{cite web|url=https://sportscar365.com/lemans/wec/quinn-confirmed-as-peugeot-development-driver/|title=Quinn Confirmed as Peugeot Development Driver|website=Sportscar365|publisher=John Dagys Media|last=Euwema|first=Davey|date=26 November 2025|access-date=30 January 2026}}</ref><ref name="PinPeugeot">{{cite web|url=https://www.endurance-info.com/auto/article/119459-doriane-pin-rejoint-peugeot-sport|title=Doriane Pin rejoint Peugeot Sport|website=Endurance-Info|language=fr|date=31 March 2026|access-date=31 March 2026}}</ref>
+
+;Mid-season changes
+| [[Alex Lynn]] missed the opening six rounds of the season after undergoing surgery in his neck.<ref name="LynnInjury">{{cite web|url=https://sportscar365.com/lemans/wec/lynn-to-miss-first-two-rounds-amid-neck-treatment/|title=Lynn to Miss First Two Rounds Amid Neck Treatment|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=9 April 2026|access-date=9 April 2026}}</ref> Cadillac did not seek replacement for Imola, but later drafted in [[Louis Delétraz]] for Spa and the 24 Hours of Le Mans.<ref name="DelétrazJotaCadillac"/><ref name="DelétrazLeMans">{{cite web|url=https://sportscar365.com/lemans/wec/deletraz-to-again-replace-lynn-at-jota-for-24h-le-mans/|title=Deletraz to Again Replace Lynn at JOTA for 24H Le Mans|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=18 May 2026|access-date=18 May 2026}}</ref> Delays to Lynn's surgery and rehabilitation meant the No.&nbsp;12 ran as a pair at Interlagos and Fuji, and welcomed [[Ricky Taylor]] at COTA. Lynn returned for the final two rounds.<ref name="TaylorJotaCadillac"/>
+
+| The 6 Hours of Imola also saw the absence of [[Jack Aitken]], [[Dries Vanthoor]] and [[Sheldon van der Linde]], all away at IMSA's clashing [[Long Beach Street Circuit|Long Beach]] race.<ref name="IMSAClash">{{cite web|url=https://endurance24.fr/fia-wec-la-liste-des-engages-des-6-heures-dimola-devoilee/|title=FIA WEC : La liste des engagés des 6 Heures d'Imola dévoilée|website=Endurance24|language=fr|last=Le Mouëllic|first=Pierre-Louis|date=8 April 2026|access-date=9 April 2026}}</ref>
+
+| Before its planned exit from Hypercar, [[Signatech|Alpine]] tried out two-driver lineups, benching [[António Félix da Costa]] and [[Frédéric Makowiecki]] from Fuji onwards.<ref>{{cite web|url=https://www.endurance-info.com/auto/article/121449-alpine-revoit-ses-equipages-pour-la-fin-de-saison|title=Alpine revoit ses équipages pour la fin de saison|website=Endurance-Info|language=fr|date=21 September 2026|access-date=21 September 2026}}</ref><ref>{{cite web|url=https://www.motorsport.com/wec/news/alpine-explains-decision-to-drop-antonio-felix-da-costa-fred-makowiecki-from-fuji-wec-line-up/10858808/|title=Alpine explains decision to drop Antonio Felix da Costa, Fred Makowiecki from Fuji WEC line-up|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Thukral|first=Rachit|date=25 September 2026|access-date=25 September 2026}}</ref>
+
+| [[Stoffel Vandoorne]] stepped down from his [[Peugeot Sport|Peugeot]] duties early,<ref name="VandoorneExit">{{cite web|url=https://www.thestint.com/why-stoffel-vandoorne-will-not-see-out-the-wec-season-with-peugeot/|title=Why Stoffel Vandoorne is leaving Peugeot before the end of the WEC season|website=The Stint|last=Villemant|first=Thibaut|date=26 September 2026|access-date=26 September 2026}}</ref> with test driver [[Alex Quinn]] handed his race debut for the final two rounds and beyond.<ref name="QuinnDebut"/>
+}}
+
+=== LMGT3 ===
+
+{|class="wikitable" style="font-size:90%;"
+! Entrant
+! Car
+! Engine
+! Tyre
+! {{Tooltip|No.|Number}}
+! Drivers
+! Rounds
+|-
+| rowspan="6" | {{flagicon|GBR}} [[Garage 59]]<ref name="McLarenG59">{{cite web|url=https://racer.com/2025/10/20/mclaren-taps-garage-59-as-new-fia-wec-lmgt3-partner|title=McLaren taps Garage 59 as new FIA WEC LMGT3 partner|website=[[Racer (magazine)|RACER.com]]|publisher=Racer Media & Marketing|last=Kilbey|first=Stephen|date=20 October 2025|access-date=12 November 2025|archive-date=21 October 2025|archive-url=https://web.archive.org/web/20251021093117/https://racer.com/2025/10/20/mclaren-taps-garage-59-as-new-fia-wec-lmgt3-partner|url-status=live}}</ref>
+| rowspan="6" | [[McLaren 720S#720S GT3 Evo|McLaren 720S GT3 Evo]]
+| rowspan="6" | [[McLaren Automotive|McLaren]] [[McLaren M840T engine|M840T]] 4.0 L Turbo V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 10
+| {{flagicon|HKG}} [[Antares Au]]<ref name="Garage59Lineups">{{cite web|url=https://www.dailysportscar.com/2025/12/08/garage-59-confirms-full-line-up-for-wec-debut.html|title=Garage 59 Confirms Full Line-Up For WEC Debut|website=Dailysportscar|last=Wane|first=Ewan|date=8 December 2025|access-date=8 December 2025}}</ref>
+| All
+|-
+| {{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]<ref name="Garage59Lineups"/>
+| All
+|-
+| {{flagicon|DEU}} [[Marvin Kirchhöfer]]<ref name="Garage59Lineups"/>
+| All
+|-
+| rowspan="3" align="center" | 58
+| {{flagicon|DEU}} [[Finn Gehrsitz]]<ref name="Garage59Lineups"/>
+| All
+|-
+| {{flagicon|DEU}} [[Benjamin Goethe]]<ref name="Garage59Lineups"/>
+| All
+|-
+| {{flagicon|SWE}} [[Alexander West]]<ref name="Garage59Lineups"/>
+| All
+|-
+| rowspan="6" | {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]<ref name="LMGT3Field">{{cite web|url=https://www.dailysportscar.com/2025/11/06/2026-wec-lmgt3-fieldtaking-shape.html|title=2026 WEC LMGT3 Field Taking Shape|website=Dailysportscar|last=Goodwin|first=Graham|last2=Kilbey|first2=Stephen|date=6 November 2025|access-date=12 November 2025}}</ref>
+| rowspan="6" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="6" | [[Ferrari]] [[Ferrari F163 engine|F163CE]] 3.0 L Turbo V6
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 21
+| {{flagicon|FRA}} [[François Hériau]]<ref name="2026Entries"/>
+| All
+|-
+| {{flagicon|USA}} [[Simon Mann (racing driver)|Simon Mann]]<ref name="2026Entries"/>
+| All
+|-
+| {{flagicon|ITA}} [[Alessio Rovera]]<ref name="2026Entries"/>
+| All
+|-
+| rowspan="3" align="center" | 54
+|nowrap| {{flagicon|MCO}} [[Francesco Castellacci]]<ref name="2026Entries"/>
+| All
+|-
+| {{flagicon|CHE}} [[Thomas Flohr]]<ref name="2026Entries"/>
+| All
+|-
+| {{flagicon|ITA}} [[Davide Rigon]]<ref name="2026Entries"/>
+| All
+|-
+| rowspan="7" | {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]<ref name="LMGT3Field"/>
+| rowspan="7" nowrap| [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="7" nowrap| [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0 L Turbo V8
+| rowspan="7" align="center" | {{tire|Goodyear}}
+| rowspan="4" align="center" | 23
+| {{flagicon|GBR}} [[Jonny Adam]]<ref name="THORGT3">{{cite web|url=https://www.dailysportscar.com/2026/02/23/adam-barrichello-complete-heart-of-racing-lmgt3-roster.html|title=Adam & Barrichello Complete Heart Of Racing LMGT3 Roster|website=Dailysportscar|last=Kilbey|first=Stephen|date=23 February 2026|access-date=23 February 2026}}</ref>
+| All
+|-
+| {{flagicon|USA}} [[Gray Newell]]<ref name="THORGT3"/>
+| All
+|-
+| {{flagicon|BEL}} [[Kobe Pauwels]]<ref name="PauwelsTHOR">{{cite web|url=https://sportscar365.com/lemans/wec/pauwels-to-contest-imola-opener-in-place-of-barrichello/|title=Pauwels to Contest Imola Opener in Place of Barrichello|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=7 April 2026|access-date=7 April 2026}}</ref>
+| 1, 4
+|-
+| {{flagicon|BRA}} [[Eduardo Barrichello]]<ref name="THORGT3"/>
+| 2–3, 5–8
+|-
+| rowspan="3" align="center" | 27
+| {{flagicon|ITA}} [[Mattia Drudi]]<ref name="THORGT3"/>
+| All
+|-
+| {{flagicon|GBR}} [[Ian James (racing driver)|Ian James]]<ref name="THORGT3"/>
+| All
+|-
+| {{flagicon|CAN}} [[Zacharie Robichon]]<ref name="THORGT3"/>
+| All
+|-
+| rowspan="6" | {{flagicon|BEL}} [[W Racing Team|Team WRT]]<ref name="LMGT3Field"/>
+| rowspan="6" | [[BMW M4 GT3 Evo]]
+| rowspan="6" | [[BMW]] [[BMW B58#S58|P58]] 3.0 L Turbo I6
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 32
+| {{flagicon|BRA}} [[Augusto Farfus]]<ref name="WRTLineups">{{cite web|url=https://www.endurance-info.com/auto/article/118784-team-wrt-au-complet-en-lmgt3|title=Team WRT au complet en LMGT3|website=Endurance-Info|language=fr|date=11 December 2025|access-date=11 December 2025}}</ref>
+| All
+|-
+| {{flagicon|IDN}} [[Sean Gelael]]<ref name="WRTLineups"/>
+| All
+|-
+| {{flagicon|GBR}} [[Darren Leung]]<ref name="WRTLineups"/>
+| All
+|-
+| rowspan="3" align="center" | 69
+| {{flagicon|GBR}} [[Dan Harper]]<ref name="WRTLineups"/>
+| All
+|-
+| {{flagicon|USA}} [[Anthony McIntosh]]<ref name="McIntoshBMW">{{cite web|url=https://sportscar365.com/lemans/wec/mcintosh-set-for-switch-to-wrt-thompson-likely-to-join/|title=McIntosh Set for Switch to WRT; Thompson Likely to Join|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=9 November 2025|access-date=12 November 2025}}</ref>
+| All
+|-
+| {{flagicon|CAN}} [[Parker Thompson]]<ref name="McIntoshBMW"/>
+| All
+|-
+| rowspan="5" | {{flagicon|GBR}} [[TF Sport]]<ref name="TFSportExtension">{{cite web|url=https://www.endurance-info.com/auto/article/118363-tf-sport-prolonge-de-deux-annees-supplementaires-avec-corvette-racing|title=TF Sport prolonge de deux années supplémentaires avec Corvette Racing|website=Endurance-Info|language=fr|date=3 November 2025|access-date=12 November 2025}}</ref>
+| rowspan="8" | [[Chevrolet Corvette Z06 GT3.R]]
+| rowspan="8" | [[Chevrolet]] [[Chevrolet Gemini small-block engine#LT6|LT6.R]] 5.5 L V8
+| rowspan="8" align="center" | {{tire|Goodyear}}
+| rowspan="5" align="center" | 33
+| {{flagicon|GBR}} [[Jonny Edgar]]<ref name="TFSportFull">{{cite web|url=https://sportscar365.com/lemans/wec/dempsey-to-make-series-debut-in-corvette-lmgt3-lineup/|title=Dempsey to Make Series Debut in Corvette LMGT3 Lineup|website=Sportscar365|publisher=John Dagys Media|last=Euwema|first=Davey|date=11 December 2025|access-date=11 December 2025}}</ref>
+| All
+|-
+| {{flagicon|NLD}} [[Nicky Catsburg]]<ref name="TFSportPros">{{cite web|url=https://www.dailysportscar.com/2025/12/08/corvettes-eastwood-catsburg-signed-up-with-tf-for-2026-campaign.html|title=Corvette's Eastwood & Catsburg Signed Up With TF For 2026 Campaign|website=Dailysportscar|last=Wane|first=Ewan|date=5 December 2025|access-date=5 December 2025}}</ref>
+| 1–3, 5–8
+|-
+| {{flagicon|USA}} [[Blake McDonald]]<ref name="McDonaldTFSport">{{cite web|url=https://www.endurance-info.com/auto/article/119748-ben-keating-blesse-tf-sport-fait-appel-blake-mcdonald-pour-imola-et-spa|title=Ben Keating blessé, TF Sport fait appel à Blake McDonald pour Imola et Spa|website=Endurance-Info|language=fr|date=3 April 2026|access-date=3 April 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|USA}} [[Ben Keating]]<ref name="TFSportFull"/>
+| 3–8
+|-
+| {{flagicon|ARG}} [[Nicolás Varrone]]<ref name="VarroneSaoPaulo">{{cite web|url=https://www.carburando.com/notas/wec-nico-varrone-correra-las-6-horas-de-sao-paulo-con-corvette|title=WEC: Nico Varrone correrá las 6 Horas de São Paulo con Corvette|website=Carburando|language=es|last=Marun|first=Ramiro|date=29 June 2026|access-date=30 June 2026}}</ref>
+| 4
+|-
+| rowspan="3" | {{flagicon|TUR}} [[Salih Yoluç|Racing Team Turkey]] by [[TF Sport|TF]]<ref name="2026Entries"/>
+| rowspan="3" align="center" | 34
+| {{flagicon|IRL}} [[Peter Dempsey]]<ref name="TFSportFull"/>
+| All
+|-
+| {{flagicon|IRL}} [[Charlie Eastwood]]<ref name="TFSportPros"/>
+| All
+|-
+| {{flagicon|TUR}} [[Salih Yoluç]]<ref name="TFSportFull"/>
+| All
+|-
+| rowspan="6" | {{flagicon|ITA}} [[Iron Lynx]]<ref name="IronLynxMercedes">{{cite web|url=https://sportscar365.com/lemans/wec/iron-lynx-mercedes-amg-set-to-continue-lmgt3-partnership/|title=Iron Lynx, Mercedes-AMG Set to Continue LMGT3 Partnership|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=11 November 2025|access-date=12 November 2025}}</ref>
+| rowspan="6" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="6" | [[Mercedes-AMG]] [[Mercedes-Benz M156 engine#M159|M159]] 6.2 L V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 61
+| {{flagicon|ANG}} [[Rui Andrade (racing driver)|Rui Andrade]]<ref name="IronLynxLineup">{{cite web|url=https://sportscar365.com/lemans/wec/iron-lynx-confirms-drivers-for-second-season-with-mercedes-amg/|title=Iron Lynx Confirms Drivers for Second Mercedes-AMG Season|website=Sportscar365|publisher=John Dagys Media|last=Euwema|first=Davey|date=8 December 2025|access-date=8 December 2025}}</ref>
+| All
+|-
+| {{flagicon|AUS}} [[Martin Berry]]<ref name="IronLynxLineup"/>
+| All
+|-
+| {{flagicon|BEL}} [[Maxime Martin]]<ref name="IronLynxLineup"/>
+| All
+|-
+| rowspan="3" align="center" | 79
+| {{flagicon|ITA}} [[Matteo Cressoni]]<ref name="IronLynxLineup"/>
+| All
+|-
+| {{flagicon|NLD}} [[Lin Hodenius]]<ref name="IronLynxLineup"/>
+| All
+|-
+| {{flagicon|ITA}} Johannes Zelger<ref name="IronLynxLineup"/>
+| All
+|-
+| rowspan="6" | {{flagicon|DEU}} [[Proton Competition]]<ref name="LMGT3Field"/>
+| rowspan="6" | [[Ford Mustang GT3 Evo]]
+| rowspan="6" | [[Ford Motor Company|Ford]] [[Ford Modular engine#5.0 L Coyote|Coyote]] 5.4 L V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 77
+| {{flagicon|USA}} [[Eric Powell (racing driver)|Eric Powell]]<ref name="ProtonFordComplete">{{cite web|url=https://www.dailysportscar.com/2026/01/16/sargeant-priaulx-headline-ford-wec-lmgt3-line-ups.html|title=Sargeant & Priaulx Headline Ford LMGT3 Line-Ups|website=Dailysportscar|last=Kilbey|first=Stephen|date=16 January 2026|access-date=16 January 2026}}</ref>
+| All
+|-
+| {{flagicon|GBR}} [[Sebastian Priaulx]]<ref name="ProtonFordComplete"/>
+| All
+|-
+| {{flagicon|GBR}} [[Ben Tuck]]<ref name="ProtonFordSilvers">{{cite web|url=https://www.dailysportscar.com/2025/12/05/proton-ford-confirms-return-of-levorato-tuck-for-2026.html|title=Proton Ford Confirms Return Of Levorato & Tuck For 2026|website=Dailysportscar|last=Wane|first=Ewan|date=5 December 2025|access-date=5 December 2025}}</ref>
+| All
+|-
+| rowspan="3" align="center" | 88
+| {{flagicon|ITA}} [[Stefano Gattuso]]<ref name="ProtonFordComplete"/>
+| All
+|-
+| {{flagicon|ITA}} [[Giammarco Levorato]]<ref name="ProtonFordSilvers"/>
+| All
+|-
+| {{flagicon|USA}} [[Logan Sargeant]]<ref name="ProtonFordComplete"/>
+| All
+|-
+| rowspan="7" | {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]<ref name="LMGT3Field"/>
+| rowspan="7" | [[Lexus RC#GT3|Lexus RC F GT3]]
+| rowspan="7" | [[Lexus]] [[Toyota UR engine#2UR-GSE|2UR-GSE]] 5.4 L V8
+| rowspan="7" align="center" | {{tire|Goodyear}}
+| rowspan="4" align="center" | 78
+| {{flagicon|FRA}} [[Hadrien David]]<ref name="ASPLexusSilvers">{{cite web|url=https://sportscar365.com/lemans/wec/david-to-make-series-debut-in-lexus-lmgt3-lineup/|title=David to Make Series Debut in Lexus LMGT3 Lineup|website=Sportscar365|publisher=John Dagys Media|last=Euwema|first=Davey|date=22 December 2025|access-date=22 December 2025}}</ref>
+| All
+|-
+| {{flagicon|BEL}} [[Tom Van Rompuy]]<ref name="ASPLexusBronzes">{{cite web|url=https://www.endurance-info.com/auto/article/118844-les-pilotes-bronze-dakkodis-asp-connus|title=Les pilotes Bronze d'Akkodis-ASP connus|website=Endurance-Info|language=fr|date=15 December 2025|access-date=15 December 2025}}</ref>
+| All
+|-
+| {{flagicon|FRA}} [[Esteban Masson]]<ref name="ASPLexusPros">{{cite web|url=https://sportscar365.com/lemans/wec/akkodis-asp-announces-first-drivers-sticks-to-rc-f-gt3/|title=Akkodis ASP Announces First Drivers, Sticks to RC F GT3|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=8 December 2025|access-date=8 December 2025}}</ref>
+|nowrap| 1–2, 4–8
+|-
+| {{flagicon|GBR}} [[Jack Hawksworth]]<ref name="LeMansEntryList">{{cite web|url=https://sportscar365.com/lemans/wec/wtr-among-18-hypercars-on-24h-le-mans-entry-list/|title=WTR Among 18 Hypercars on 24H Le Mans Entry List|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=19 February 2026|access-date=19 February 2026}}</ref>
+| 3
+|-
+| rowspan="3" align="center" | 87
+| {{flagicon|ARG}} [[José María López]]<ref name="ASPLexusPros"/>
+| All
+|-
+| {{flagicon|AUT}} [[Clemens Schmid]]<ref name="ASPLexusSilvers"/>
+| All
+|-
+| {{flagicon|ROU}} [[Petru Umbrărescu]]<ref name="ASPLexusBronzes"/>
+| All
+|-
+| rowspan="3" nowrap| {{flagicon|DEU}} [[Manthey Racing|Manthey DK Engineering]]<ref name="2026Entries"/><ref name="Manthey2026">{{cite web|url=https://www.motorsport.com/wec/news/manthey-certain-of-2026-wec-lmgt3-entry-despite-porsches-hypercar-exit/10775873/|title=Manthey certain of 2026 WEC LMGT3 entry despite Porsche's Hypercar exit|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Thukral|first=Rachit|date=11 November 2025|access-date=12 November 2025}}</ref>
+| rowspan="6" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="6" | [[Porsche]] [[Porsche flat-six engine|M97/80]] 4.2 L Flat-6
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 91
+|nowrap| {{flagicon|RUS}} [[Timur Boguslavskiy]]<ref name="MantheyFull">{{cite web|url=https://www.dailysportscar.com/2025/12/17/manthey-wec-driver-line-ups-set.html|title=Manthey WEC Driver Line-Ups Set|website=Dailysportscar|last=Kilbey|first=Stephen|date=17 December 2025|access-date=17 December 2025}}</ref>{{refn|name=Russians|Boguslavskiy is Russian, but he competed as a neutral competitor at rounds 1–4 as Russian national emblems were banned by the [[Fédération Internationale de l'Automobile|FIA]] following the [[Russian invasion of Ukraine]]. The ban was lifted on 13 August 2026.<ref name="RussianBanLifted">{{cite web|url=https://www.the-race.com/formula-1/fia-lifts-restrictions-russia-belarus-competition/|title=FIA lifts restrictions on Russian drivers and teams|website=The Race|last=Cozens|first=Jack|date=13 August 2026|access-date=15 August 2026}}</ref>|group=N}}
+| All
+|-
+| {{flagicon|GBR}} [[James Cottingham]]<ref name="MantheyFull"/>
+| All
+|-
+| {{flagicon|TUR}} [[Ayhancan Güven]]<ref name="MantheyPros">{{cite web|url=https://www.dailysportscar.com/2025/12/08/manthey-confirms-lietz-guven-for-2026-wec.html|title=Manthey Confirms Lietz, Güven For 2026 WEC|website=Dailysportscar|last=Kilbey|first=Stephen|date=8 December 2025|access-date=8 December 2025}}</ref>
+| All
+|-
+| rowspan="3" | {{flagicon|DEU}} [[Manthey Racing|The Bend Manthey]]<ref name="2026Entries"/><ref name="Manthey2026"/>
+| rowspan="3" align="center" | 92
+| {{flagicon|AUT}} [[Richard Lietz]]<ref name="MantheyPros"/>
+| All
+|-
+| {{flagicon|ITA}} [[Riccardo Pera]]<ref name="MantheyFull"/>
+| All
+|-
+| {{flagicon|AUS}} [[Yasser Shahin]]<ref name="MantheyFull"/>
+| All
+|}
+
+{{Collapsible list
+| expand = 
+| title = LMGT3 team changes
+| bullets = on
+| [[GT World Challenge Europe]] veterans [[Garage 59]] took over as McLaren's LMGT3 partner, as [[United Autosports]] shifted focus to its 2027 top-class project.<ref name="McLarenG59"/>
+
+[[File:2025 24 Hours of Le Mans (54917294826).jpg|thumb|The all-female [[Iron Dames]] crew did not return to WEC in 2026.]]
+
+| [[The Heart of Racing]] expanded within the Aston Martin [[Prodrive]] fold, as [[Racing Spirit of Léman]] abandoned its one-car effort.<ref name="THORLineups"/>
+
+| [[Salih Yoluç]] brought his Racing Team Turkey squad back to the series, rebranding one of [[TF Sport]]'s Corvette entries.<ref name="TFSportFull"/>
+
+| [[Iron Dames]] discontinued its WEC participation after 5 years amid financial woes for parent company [[DC Racing Solutions]].<ref name="IronDamesExit">{{cite web|url=https://sportscar365.com/lemans/wec/iron-dames-confirm-series-exit/|title=Iron Dames Confirm Series Exit|website=Sportscar365|publisher=John Dagys Media|last=Euwema|first=Davey|date=27 November 2025|access-date=27 November 2025}}</ref> [[Manthey Racing]] subsequently took full control of Porsche's LMGT3 operations.<ref name="Manthey2026"/>
+}}
+
+== Results and standings ==
+=== Race results ===
+The highest finishing competitor entered in the World Endurance Championship is listed below. Invitational entries may have finished ahead of WEC competitors in individual races.
+{| class="wikitable" style="font-size:85%;"
+!Rnd.
+!Circuit
+!Hypercar winners
+!LMGT3 winners
+!Report
+|-
+! rowspan="2"| 1
+| rowspan="2"| {{flagicon|ITA}} [[Imola Circuit|Imola]]
+|nowrap| {{flagicon|JPN}} No. 8 [[Toyota Racing GmbH|Toyota Racing]]
+|nowrap| {{flagicon|BEL}} No. 69 [[W Racing Team|Team WRT]]
+| rowspan="2"| [[2026 6 Hours of Imola|Report]]
+|-
+| {{flagicon|CHE}} [[Sébastien Buemi]]<br>{{flagicon|NZL}} [[Brendon Hartley]]<br>{{flagicon|JPN}} [[Ryō Hirakawa]]
+| {{flagicon|GBR}} [[Dan Harper]]<br>{{flagicon|USA}} [[Anthony McIntosh]]<br>{{flagicon|CAN}} [[Parker Thompson]]
+|-
+! rowspan="2"| 2
+| rowspan="2"| {{flagicon|BEL}} [[Circuit de Spa-Francorchamps|Spa]]
+|nowrap| {{flagicon|DEU}} No. 20 [[W Racing Team|BMW M Team WRT]]
+|nowrap| {{flagicon|GBR}} No. 10 [[Garage 59]]
+| rowspan="2"| [[2026 6 Hours of Spa-Francorchamps|Report]]
+|-
+| {{flagicon|GER}} [[René Rast]]<br>{{flagicon|NDL}} [[Robin Frijns]]<br>{{flagicon|RSA}} [[Sheldon van der Linde]]
+| {{flagicon|HKG}} [[Antares Au]]<br>{{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]<br>{{flagicon|DEU}} [[Marvin Kirchhöfer]]
+|-
+! rowspan="2"| 3
+| rowspan="2"| {{flagicon|FRA}} [[Circuit de la Sarthe|Le Mans]]
+|nowrap| {{flagicon|JPN}} No. 7 [[Toyota Racing GmbH|Toyota Racing]]
+|nowrap| {{flagicon|GBR}} No. 33 [[TF Sport]]
+| rowspan="2"| [[2026 24 Hours of Le Mans|Report]]
+|-
+| {{flagicon|GBR}} [[Mike Conway]]<br>{{flagicon|JPN}} [[Kamui Kobayashi]]<br>{{flagicon|NED}} [[Nyck de Vries]]
+| {{flagicon|NED}} [[Nicky Catsburg]]<br>{{flagicon|GBR}} [[Jonny Edgar]]<br>{{flagicon|USA}} [[Ben Keating]]
+|-
+! rowspan="2"| 4
+| rowspan="2"| {{flagicon|BRA}} [[Interlagos Circuit|São Paulo]]
+|nowrap| {{flagicon|DEU}} No. 15 [[W Racing Team|BMW M Team WRT]]
+|nowrap| {{flagicon|TUR}} No. 34 [[Salih Yoluç|Racing Team Turkey]] by [[TF Sport|TF]]
+| rowspan="2"| [[2026 6 Hours of São Paulo|Report]]
+|-
+| {{flagicon|DNK}} [[Kevin Magnussen]]<br>{{flagicon|CHE}} [[Raffaele Marciello]]<br>{{flagicon|BEL}} [[Dries Vanthoor]]
+| {{flagicon|IRL}} [[Peter Dempsey]]<br>{{flagicon|IRL}} [[Charlie Eastwood]]<br>{{flagicon|TUR}} [[Salih Yoluç]]
+|-
+! rowspan="2"| 5
+| rowspan="2"| {{flagicon|USA}} [[Circuit of the Americas|Austin]]
+|nowrap| {{flagicon|ITA}} No. 50 [[AF Corse|Ferrari AF Corse]]
+|nowrap| {{flagicon|USA}} No. 27 [[The Heart of Racing|Heart of Racing Team]]
+| rowspan="2"| [[2026 Lone Star Le Mans|Report]]
+|-
+| {{flagicon|ITA}} [[Antonio Fuoco]]<br>{{flagicon|ESP}} [[Miguel Molina (racing driver)|Miguel Molina]]<br>{{flagicon|DNK}} [[Nicklas Nielsen]]
+| {{flagicon|ITA}} [[Mattia Drudi]]<br>{{flagicon|GBR}} [[Ian James (racing driver)|Ian James]]<br>{{flagicon|CAN}} [[Zacharie Robichon]]
+|-
+! rowspan="2"| 6
+| rowspan="2"| {{flagicon|JPN}} [[Fuji Speedway|Fuji]]
+|nowrap| {{flagicon|JPN}} No. 8 [[Toyota Racing GmbH|Toyota Racing]]
+|nowrap| {{flagicon|BEL}} No. 32 [[W Racing Team|Team WRT]]
+| rowspan="2"| [[2026 6 Hours of Fuji|Report]]
+|-
+| {{flagicon|CHE}} [[Sébastien Buemi]]<br>{{flagicon|NZL}} [[Brendon Hartley]]<br>{{flagicon|JPN}} [[Ryō Hirakawa]]
+| {{flagicon|BRA}} [[Augusto Farfus]]<br>{{flagicon|INA}} [[Sean Gelael]]<br>{{flagicon|GBR}} [[Darren Leung]]
+|-
+! rowspan="2"| 7
+| rowspan="2"| {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya|Barcelona]]
+|nowrap| {{flagicon|JPN}} No. 8 [[Toyota Racing GmbH|Toyota Racing]]
+|nowrap| {{flagicon|GER}} No. 92 [[Manthey Racing|The Bend Manthey]]
+| rowspan="2"| [[2026 6 Hours of Barcelona|Report]]
+|-
+|{{flagicon|CHE}} [[Sébastien Buemi]]<br>{{flagicon|NZL}} [[Brendon Hartley]]<br>{{flagicon|JPN}} [[Ryō Hirakawa]]
+|{{flagicon|AUT}} [[Richard Lietz]]<br>{{flagicon|ITA}} [[Riccardo Pera]]<br>{{flagicon|AUS}} [[Yasser Shahin]]
+|-
+! rowspan="2"| 8
+| rowspan="2"| {{flagicon|ITA}} [[Autodromo Nazionale di Monza|Monza]]
+|nowrap| {{flagicon|USA}} No. 38 [[Jota Sport|Cadillac Hertz Team Jota]]
+|nowrap| {{flagicon|DEU}} No. 92 [[Manthey Racing|The Bend Manthey]]
+| rowspan="2"| [[2026 6 Hours of Monza|Report]]
+|-
+|-
+| {{flagicon|GBR}} [[Jack Aitken]]<br>{{flagicon|NZL}} [[Earl Bamber]]<br>{{flagicon|FRA}} [[Sébastien Bourdais]]
+| {{flagicon|AUT}} [[Richard Lietz]]<br>{{flagicon|ITA}} [[Riccardo Pera]]<br>{{flagicon|AUS}} [[Yasser Shahin]]
+|}
+
+=== Drivers' championships ===
+An FIA World Championship is awarded to the winning drivers in the Hypercar category. An FIA Endurance Trophy is awarded to the winning drivers in the LMGT3 category.
+
+{| class="wikitable" style="font-size:90%; text-align:center;"
+|+Points systems
+!Duration
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+!7th
+!8th
+!9th
+!10th
+!Pole
+|-
+!6 Hours
+| style="background:#ffffbf;" |25
+| style="background:#dfdfdf;" |18
+| style="background:#ffdf9f;" |15
+| style="background:#dfffdf;" |12
+| style="background:#dfffdf;" |10
+| style="background:#dfffdf;" |8
+| style="background:#dfffdf;" |6
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |2
+| style="background:#dfffdf;" |1
+|'''1'''
+|-
+!8–10 Hours
+| style="background:#ffffbf;" |38
+| style="background:#dfdfdf;" |27
+| style="background:#ffdf9f;" |23
+| style="background:#dfffdf;" |18
+| style="background:#dfffdf;" |15
+| style="background:#dfffdf;" |12
+| style="background:#dfffdf;" |9
+| style="background:#dfffdf;" |6
+| style="background:#dfffdf;" |3
+| style="background:#dfffdf;" |2
+|'''1'''
+|-
+!24 Hours
+| style="background:#ffffbf;" |50
+| style="background:#dfdfdf;" |36
+| style="background:#ffdf9f;" |30
+| style="background:#dfffdf;" |24
+| style="background:#dfffdf;" |20
+| style="background:#dfffdf;" |16
+| style="background:#dfffdf;" |12
+| style="background:#dfffdf;" |8
+| style="background:#dfffdf;" |4
+| style="background:#dfffdf;" |2
+|'''1'''
+|-class="sortbottom"
+|colspan="12" style="background-color:#EAECF0;text-align:center"|'''Source:<ref>{{cite web|title=Regulations|url=https://www.fiawec.com/en/regulations/31|publisher=FIA World Endurance Championship|access-date=28 February 2025|archive-date=5 May 2021|archive-url=https://web.archive.org/web/20210505134518/https://www.fiawec.com/en/regulations/31|url-status=dead}}</ref>'''
+|}
+
+====Hypercar World Endurance Drivers' Championship====
+{|
+|
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Driver
+! Team
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+! 1
+|align=left| {{flagicon|CHE}} [[Sébastien Buemi]]
+|align=left| {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+! 115
+|-
+! 1
+|align=left| {{flagicon|NZL}} [[Brendon Hartley]]
+|align=left| {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+! 115
+|-
+! 1
+|align=left| {{flagicon|JPN}} [[Ryō Hirakawa]]
+|align=left| {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+|style="background:#ffdf9f;"| ''3''
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+! 115
+|-
+! 2
+|align=left| {{flagicon|GBR}} [[Mike Conway]]
+|align=left| {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 5
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 11
+! 97
+|-
+! 2
+|align=left| {{flagicon|JPN}} [[Kamui Kobayashi]]
+|align=left| {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 5
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| ''2''
+|style="background:#cfcfff;"| 11
+! 97
+|-
+! 2
+|align=left| {{flagicon|NLD}} [[Nyck de Vries]]
+|align=left| {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 5
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| ''Ret''
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 11
+! 97
+|-
+! 3
+|align=left| {{flagicon|DNK}} [[Kevin Magnussen]]
+|align=left| {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+! 85
+|-
+! 3
+|align=left| {{flagicon|CHE}} [[Raffaele Marciello]]
+|align=left| {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+! 85
+|-
+! 4
+|align=left| {{flagicon|NZL}} [[Earl Bamber]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 4
+|style="background:#ffffbf;"| 1
+! 81
+|-
+! 4
+|align=left| {{flagicon|FRA}} [[Sébastien Bourdais]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 4
+|style="background:#ffffbf;"| 1
+! 81
+|-
+! 5
+|align=left| {{flagicon|NLD}} [[Robin Frijns]]
+|align=left| {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]
+|style="background:#dfffdf;"| 5
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 7
+! 81
+|-
+! 5
+|align=left| {{flagicon|DEU}} [[René Rast]]
+|align=left| {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]
+|style="background:#dfffdf;"| 5
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 7
+! 81
+|-
+! 6
+|align=left| {{flagicon|BEL}} [[Dries Vanthoor]]
+|align=left| {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]
+|
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+! 79
+|-
+! 7
+|align=left| {{flagicon|GBR}} [[Jack Aitken]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 4
+|style="background:#ffffbf;"| 1
+! 77
+|-
+! 8
+|align=left| {{flagicon|GBR}} [[James Calado]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| '''11'''
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 15
+|style="background:#ffdf9f;"| 3
+! 74
+|-
+! 8
+|align=left| {{flagicon|ITA}} [[Antonio Giovinazzi]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| '''11'''
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 15
+|style="background:#ffdf9f;"| 3
+! 74
+|-
+! 8
+|align=left| {{flagicon|ITA}} [[Alessandro Pier Guidi]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| '''11'''
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 15
+|style="background:#ffdf9f;"| 3
+! 74
+|-
+! 9
+|align=left| {{flagicon|ITA}} [[Antonio Fuoco]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#ffdf9f;"| 3
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 7
+|style="background:#ffffbf;"| 1
+|style="background:#efcfff;"| Ret
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| '''9'''
+! 72
+|-
+! 9
+|align=left| {{flagicon|ESP}} [[Miguel Molina (racing driver)|Miguel Molina]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#ffdf9f;"| 3
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 7
+|style="background:#ffffbf;"| 1
+|style="background:#efcfff;"| Ret
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| '''9'''
+! 72
+|-
+! 9
+|align=left| {{flagicon|DNK}} [[Nicklas Nielsen]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]
+|style="background:#dfffdf;"| ''6''
+|style="background:#ffdf9f;"| 3
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 7
+|style="background:#ffffbf;"| 1
+|style="background:#efcfff;"| Ret
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| '''9'''
+! 72
+|-
+! 10
+|align=left| {{flagicon|ZAF}} [[Sheldon van der Linde]]
+|align=left| {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]
+|
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 7
+! 71
+|-
+! 11
+|align=left| {{flagicon|FRA}} [[Norman Nato]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+! 58
+|-
+! 11
+|align=left| {{flagicon|GBR}} [[Will Stevens]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#ffdf9f;"| '''''3'''''
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+! 58
+|-
+! 12
+|align=left| {{flagicon|AUT}} [[Ferdinand Habsburg (racing driver)|Ferdinand Habsburg]]
+|align=left| {{flagicon|FRA}} [[Signatech|Alpine Endurance Team]]
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 10
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+! 57
+|-
+! 12
+|align=left| {{flagicon|FRA}} [[Charles Milesi]]
+|align=left| {{flagicon|FRA}} [[Signatech|Alpine Endurance Team]]
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 10
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| ''Ret''
+! 57
+|-
+! 13
+|align=left| {{flagicon|FRA}} [[Victor Martins]]
+|align=left| {{flagicon|FRA}} [[Signatech|Alpine Endurance Team]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| '''''2'''''
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| 2
+! 54
+|-
+! 13
+|align=left| {{flagicon|FRA}} [[Jules Gounon]]
+|align=left| {{flagicon|FRA}} [[Signatech|Alpine Endurance Team]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| 2
+! 54
+|-
+! 14
+|align=left| {{flagicon|GBR}} [[Phil Hanson (racing driver)|Phil Hanson]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 6
+! 49
+|-
+! 14
+|align=left| {{flagicon|POL}} [[Robert Kubica]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 6
+! 49
+|-
+! 14
+|align=left| {{flagicon|CHN}} [[Yifei Ye]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 6
+! 49
+|-
+! 15
+|align=left nowrap| {{flagicon|PRT}} [[António Félix da Costa]]
+|align=left| {{flagicon|FRA}} [[Signatech|Alpine Endurance Team]]
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 10
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+! 44
+|-
+! 16
+|align=left| {{flagicon|GBR}} [[Tom Gamble (racing driver)|Tom Gamble]]
+|align=left nowrap| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 12
+! 42
+|-
+! 16
+|align=left| {{flagicon|GBR}} [[Harry Tincknell]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 12
+! 42
+|-
+! 17
+|align=left| {{flagicon|CHE}} [[Louis Delétraz]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+|
+! 26
+|-
+! 18
+|align=left| {{flagicon|FRA}} [[Loïc Duval]]
+|align=left| {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 6
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 4
+! 24
+|-
+! 18
+|align=left| {{flagicon|DNK}} [[Malthe Jakobsen]]
+|align=left| {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 6
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 4
+! 24
+|-
+! 18
+|align=left| {{flagicon|FRA}} [[Théo Pourchaire]]
+|align=left| {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 6
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 4
+! 24
+|-
+! 19
+|align=left| {{flagicon|FRA}} [[Frédéric Makowiecki]]
+|align=left| {{flagicon|FRA}} [[Signatech|Alpine Endurance Team]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 5
+|
+|
+|
+! 14
+|-
+! 20
+|align=left| {{flagicon|BRA}} [[Pipo Derani]]
+|align=left| {{flagicon|KOR}} [[Genesis Magma Racing]]
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| '''16'''
+|style="background:#cfcfff;"| 13
+! 11
+|-
+! 20
+|align=left| {{flagicon|FRA}} [[Mathys Jaubert]]
+|align=left| {{flagicon|KOR}} [[Genesis Magma Racing]]
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| '''16'''
+|style="background:#cfcfff;"| 13
+! 11
+|-
+! 20
+|align=left| {{flagicon|DEU}} [[André Lotterer]]
+|align=left| {{flagicon|KOR}} [[Genesis Magma Racing]]
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| '''16'''
+|style="background:#cfcfff;"| 13
+! 11
+|-
+! 21
+|align=left| {{flagicon|NZL}} [[Nick Cassidy]]
+|align=left| {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 8
+! 10
+|-
+! 21
+|align=left| {{flagicon|GBR}} [[Paul di Resta]]
+|align=left| {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 8
+! 10
+|-
+! 22
+|align=left| {{flagicon|GBR}} [[Alex Lynn]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|
+|
+|
+|
+|
+|
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+! 8
+|-
+! 23
+|align=left| {{flagicon|GBR}} [[Ross Gunn (racing driver)|Ross Gunn]]
+|align=left nowrap| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]
+|
+|
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+|
+! 8
+|-
+! 24
+|align=left| {{flagicon|BEL}} [[Stoffel Vandoorne]]
+|align=left| {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| ''7''
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|
+|
+! 6
+|-
+! 25
+|align=left| {{flagicon|ESP}} [[Alex Riberas]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+! 6
+|-
+! 25
+|align=left| {{flagicon|DNK}} [[Marco Sørensen]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+! 6
+|-
+! 26
+|align=left| {{flagicon|GBR}} [[Alex Quinn]]
+|align=left| {{flagicon|FRA}} [[Peugeot Sport|Peugeot TotalEnergies]]
+|
+|
+|
+|
+|
+|
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 8
+! 4
+|-
+! 27
+|align=left| {{flagicon|USA}} [[Ricky Taylor]]
+|align=left| {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]
+|
+|
+|
+|
+|style="background:#dfffdf;"| 9
+|
+|
+|
+! 2
+|-
+! 28
+|align=left| {{flagicon|FRA}} [[Paul-Loup Chatin]]
+|align=left| {{flagicon|KOR}} [[Genesis Magma Racing]]
+|style="background:#cfcfff;"| 17
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+! 0
+|-
+! 28
+|align=left| {{flagicon|FRA}} [[Mathieu Jaminet]]
+|align=left| {{flagicon|KOR}} [[Genesis Magma Racing]]
+|style="background:#cfcfff;"| 17
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+! 0
+|-
+! 28
+|align=left| {{flagicon|ESP}} [[Daniel Juncadella]]
+|align=left| {{flagicon|KOR}} [[Genesis Magma Racing]]
+|style="background:#cfcfff;"| 17
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+! 0
+|-
+! 29
+|align=left| {{flagicon|CAN}} [[Roman De Angelis]]
+|align=left nowrap| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]
+|
+|
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+|
+! 0
+|-
+! {{Tooltip|Pos.|Position number}}
+! Driver
+! Team
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+!colspan=12| Sources: <ref>{{cite web|url=https://files.alkamelcloud.com/wec/results/15_2026/08_AUTODROMO%20NAZIONALE%20DI%20MONZA/689_FIA%20WEC/ZZ_Final%20Championship%20Points/01_2026_Hypercar_World_Endurance_Drivers_Championship_After_Monza.pdf|title=2026 FIA Hypercar World Endurance Drivers' Championship Round 8 Monza After Race|date=8 November 2026|publisher=Al Kamel Systems|access-date=9 November 2026}}</ref>
+|}
+| valign="top" |{{Motorsport driver results legend}}
+<span style="font-size:90%">'''Bold'''&nbsp;- Pole position<br>''Italics''&nbsp;- Fastest lap</span> 
+|}
+
+====FIA Endurance Trophy for LMGT3 Drivers====
+
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Driver
+! Team
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+! 1
+|align=left| {{flagicon|GBR}} [[Jonny Edgar]]
+|align=left| {{flagicon|GBR}} [[TF Sport]]
+|style="background:#dfdfdf;"| ''2''
+|style="background:#dfffdf;"| 8
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 7
+|style="background:#ffdf9f;"| 3
+! 107
+|-
+! 2
+|align=left| {{flagicon|NLD}} [[Nicky Catsburg]]
+|align=left| {{flagicon|GBR}} [[TF Sport]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 8
+|style="background:#ffffbf;"| 1
+|
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 7
+|style="background:#ffdf9f;"| 3
+! 103
+|-
+! 3
+|align=left| {{flagicon|AUT}} [[Richard Lietz]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing|The Bend Manthey]]
+|style="background:#ffdf9f;"| 3
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 9
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 12
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+! 99
+|-
+! 3
+|align=left| {{flagicon|ITA}} [[Riccardo Pera]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing|The Bend Manthey]]
+|style="background:#ffdf9f;"| 3
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 9
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 12
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+! 99
+|-
+! 3
+|align=left| {{flagicon|AUS}} [[Yasser Shahin]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing|The Bend Manthey]]
+|style="background:#ffdf9f;"| 3
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 9
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 12
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+! 99
+|-
+! 4
+|align=left| {{flagicon|USA}} [[Ben Keating]]
+|align=left| {{flagicon|GBR}} [[TF Sport]]
+|
+|
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 7
+|style="background:#ffdf9f;"| 3
+! 85
+|-
+! 5
+|align=left| {{flagicon|GBR}} [[Dan Harper]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 6
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+! 78
+|-
+! 5
+|align=left| {{flagicon|USA}} [[Anthony McIntosh]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 6
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+! 78
+|-
+! 5
+|align=left| {{flagicon|CAN}} [[Parker Thompson]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 6
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+! 78
+|-
+! 6
+|align=left| {{flagicon|IRL}} [[Peter Dempsey]]
+|align=left nowrap| {{flagicon|TUR}} [[Salih Yoluç|Racing Team Turkey]] by [[TF Sport|TF]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 14
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 11
+! 70
+|-
+! 6
+|align=left| {{flagicon|IRL}} [[Charlie Eastwood]]
+|align=left| {{flagicon|TUR}} [[Salih Yoluç|Racing Team Turkey]] by [[TF Sport|TF]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 14
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 11
+! 70
+|-
+! 6
+|align=left| {{flagicon|TUR}} [[Salih Yoluç]]
+|align=left| {{flagicon|TUR}} [[Salih Yoluç|Racing Team Turkey]] by [[TF Sport|TF]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 14
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 11
+! 70
+|-
+! 7
+|align=left| {{flagicon|GBR}} [[Jonny Adam]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 13
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| '''18'''
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfdfdf;"| 2
+! 69
+|-
+! 7
+|align=left| {{flagicon|USA}} [[Gray Newell]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 13
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| '''18'''
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfdfdf;"| 2
+! 69
+|-
+! 8
+|align=left| {{flagicon|FRA}} [[François Hériau]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 8
+! 68
+|-
+! 8
+|align=left| {{flagicon|USA}} [[Simon Mann (racing driver)|Simon Mann]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 8
+! 68
+|-
+! 8
+|align=left| {{flagicon|ITA}} [[Alessio Rovera]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| ''4''
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#efcfff;"| ''Ret''
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 8
+! 68
+|-
+! 9
+|align=left| {{flagicon|BRA}} [[Eduardo Barrichello]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|
+|style="background:#cfcfff;"| 13
+|style="background:#ffdf9f;"| 3
+|
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfdfdf;"| ''2''
+! 66
+|-
+! 10
+|align=left| {{flagicon|ITA}} [[Mattia Drudi]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#cfcfff;"| 13
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 9
+! 64
+|-
+! 10
+|align=left| {{flagicon|GBR}} [[Ian James (racing driver)|Ian James]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#cfcfff;"| 13
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 9
+! 64
+|-
+! 10
+|align=left| {{flagicon|CAN}} [[Zacharie Robichon]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#cfcfff;"| 13
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 9
+! 64
+|-
+! 11
+|align=left| {{flagicon|RUS}} [[Timur Boguslavskiy]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing|Manthey DK Engineering]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 5
+! 64
+|-
+! 11
+|align=left| {{flagicon|GBR}} [[James Cottingham]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing|Manthey DK Engineering]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 5
+! 64
+|-
+! 11
+|align=left| {{flagicon|TUR}} [[Ayhancan Güven]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing|Manthey DK Engineering]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 5
+! 64
+|-
+! 12
+|align=left| {{flagicon|HKG}} [[Antares Au]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| '''13'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#cfcfff;"| 13
+! 57
+|-
+! 12
+|align=left| {{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| '''13'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#cfcfff;"| 13
+! 57
+|-
+! 12
+|align=left| {{flagicon|DEU}} [[Marvin Kirchhöfer]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| '''13'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#cfcfff;"| 13
+! 57
+|-
+! 13
+|align=left| {{flagicon|BRA}} [[Augusto Farfus]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 16
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+! 48
+|-
+! 13
+|align=left| {{flagicon|INA}} [[Sean Gelael]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 16
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+! 48
+|-
+! 13
+|align=left| {{flagicon|GBR}} [[Darren Leung]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 16
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+! 48
+|-
+! 14
+|align=left| {{flagicon|FRA}} [[Hadrien David]]
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#dfdfdf;"| ''2''
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| '''10'''
+! 41
+|-
+! 14
+|align=left| {{flagicon|BEL}} [[Tom Van Rompuy]]
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| '''10'''
+! 41
+|-
+! 15
+|align=left| {{flagicon|ARG}} [[José María López]]
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 13
+|style="background:#efcfff;"| Ret
+! 38
+|-
+! 15
+|align=left| {{flagicon|AUT}} [[Clemens Schmid]]
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 13
+|style="background:#efcfff;"| Ret
+! 38
+|-
+! 15
+|align=left| {{flagicon|ROM}} [[Petru Umbrărescu]]
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 13
+|style="background:#efcfff;"| Ret
+! 38
+|-
+! 16
+|align=left| {{flagicon|GBR}} [[Jack Hawksworth]]
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|
+|
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+|
+! 36
+|-
+! 17
+|align=left| {{flagicon|ANG}} [[Rui Andrade (racing driver)|Rui Andrade]]
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 7
+! 31
+|-
+! 17
+|align=left| {{flagicon|AUS}} [[Martin Berry]]
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 7
+! 31
+|-
+! 17
+|align=left| {{flagicon|BEL}} [[Maxime Martin]]
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| ''6''
+|style="background:#dfffdf;"| ''6''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 7
+! 31
+|-
+! 18
+|align=left| {{flagicon|USA}} [[Blake McDonald]]
+|align=left| {{flagicon|GBR}} [[TF Sport]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+|
+|
+! 22
+|-
+! 19
+|align=left| {{flagicon|DEU}} [[Finn Gehrsitz]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+! 22
+|-
+! 19
+|align=left| {{flagicon|DEU}} [[Benjamin Goethe]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| ''11''
+|style="background:#efcfff;"| Ret
+! 22
+|-
+! 19
+|align=left| {{flagicon|SWE}} [[Alexander West]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+! 22
+|-
+! 20
+|align=left| {{flagicon|ITA}} [[Matteo Cressoni]]
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 6
+! 18
+|-
+! 20
+|align=left| {{flagicon|NLD}} [[Lin Hodenius]]
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 6
+! 18
+|-
+! 20
+|align=left| {{flagicon|ITA}} Johannes Zelger
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 6
+! 18
+|-
+! 21
+|align=left| {{flagicon|ITA}} [[Stefano Gattuso]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#efcfff;"| Ret
+|style="background:#000000; color:white;"| DSQ
+|style="background:#efcfff;"| Ret
+! 16
+|-
+! 21
+|align=left| {{flagicon|ITA}} [[Giammarco Levorato]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#efcfff;"| Ret
+|style="background:#000000; color:white;"| DSQ
+|style="background:#efcfff;"| Ret
+! 16
+|-
+! 21
+|align=left| {{flagicon|USA}} [[Logan Sargeant]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#efcfff;"| Ret
+|style="background:#000000; color:white;"| DSQ
+|style="background:#efcfff;"| Ret
+! 16
+|-
+! 22
+|align=left nowrap| {{flagicon|MCO}} [[Francesco Castellacci]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 15
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+! 13
+|-
+! 22
+|align=left| {{flagicon|CHE}} [[Thomas Flohr]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 15
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+! 13
+|-
+! 22
+|align=left| {{flagicon|ITA}} [[Davide Rigon]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 15
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+! 13
+|-
+! 23
+|align=left| {{flagicon|USA}} [[Eric Powell (racing driver)|Eric Powell]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| '''10'''
+|style="background:#cfcfff;"| NC
+|style="background:#cfcfff;"| 12
+! 13
+|-
+! 23
+|align=left| {{flagicon|GBR}} [[Sebastian Priaulx]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| '''10'''
+|style="background:#cfcfff;"| NC
+|style="background:#cfcfff;"| 12
+! 13
+|-
+! 23
+|align=left| {{flagicon|GBR}} [[Ben Tuck]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| '''10'''
+|style="background:#cfcfff;"| NC
+|style="background:#cfcfff;"| 12
+! 13
+|-
+! 24
+|align=left| {{flagicon|FRA}} [[Esteban Masson]]
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| '''Ret'''
+|
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| '''10'''
+! 5
+|-
+! 25
+|align=left| {{flagicon|ARG}} [[Nicolás Varrone]]
+|align=left| {{flagicon|GBR}} [[TF Sport]]
+|
+|
+|
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+! 4
+|-
+! 26
+|align=left| {{flagicon|BEL}} [[Kobe Pauwels]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#dfffdf;"| 9
+|
+|
+|style="background:#cfcfff;"| '''18'''
+|
+|
+|
+|
+! 3
+|-
+|-
+! {{Tooltip|Pos.|Position number}}
+! Driver
+! Team
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+!colspan=12| Sources:<ref>{{cite web|url=https://files.alkamelcloud.com/wec/results/15_2026/08_AUTODROMO%20NAZIONALE%20DI%20MONZA/689_FIA%20WEC/ZZ_Provisional%20Championship%20Points/04_2026_FIA_Endurance_Trophy_for_LMGT3_Drivers_After_Monza.pdf|title=2026 FIA Endurance Trophy for LMGT3 Drivers Round 8 Monza After Race|date=8 November 2026|publisher=Al Kamel Systems|access-date=9 November 2026}}</ref>
+|}
+
+===Manufacturers' and teams' championships===
+A world championship will be awarded for Hypercar manufacturers. An FIA Endurance Trophy will be awarded to LMGT3 teams.
+
+====Hypercar World Endurance Manufacturers' Championship====
+Points are awarded only to the two highest finishing competitors from each manufacturer. Privateer entries are made invisible.
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Manufacturer
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+!rowspan=2| 1
+|rowspan=2 align=left| {{flagicon|JPN}} [[Toyota]]
+|style="background:#ffffbf;"| 1
+|style="background:#DFFFDF;"| 5
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 11
+|style="background:#DFFFDF;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+|style="background:#DFFFDF;"| 9
+!rowspan=2| 215
+|-
+|style="background:#ffdf9f;"| 3
+|style="background:#DFFFDF;"| 9
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|style="background:#DFFFDF;"| 8
+|style="background:#DFDFDF;"| 2
+|style="background:#DFFFDF;"| 10
+|-
+!rowspan=2| 2
+|rowspan=2 align=left| {{flagicon|DEU}} [[BMW]]
+|style="background:#dfffdf;"| 5
+|style="background:#FFFFBF;"| 1
+|style="background:#DFDFDF;"| 2
+|style="background:#FFFFBF;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#ffdf9f;"| 3
+|style="background:#DFFFDF;"| 6
+|style="background:#DFFFDF;"| 5
+!rowspan=2| 172
+|-
+|style="background:#dfffdf;"| 7
+|style="background:#DFDFDF;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|style="background:#DFFFDF;"| 6
+|-
+!rowspan=2| 3
+|rowspan=2 align=left| {{flagicon|ITA}} [[Ferrari]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#FFDF9F;"| 3
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| 2
+|style="background:#ffffbf;"| 1
+|style="background:#DFFFDF;"| 10
+|style="background:#ffdf9f;"| 3
+|style="background:#ffdf9f;"| 3
+!rowspan=2| 150
+|-
+|style="background:#dfffdf;"| 6
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#cfcfff;"| '''11'''
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| '''8'''
+|-
+!rowspan=2| 4
+|rowspan=2 align=left| {{flagicon|USA}} [[Cadillac]]
+|style="background:#dfffdf;"| 8
+|style="background:#DFFFDF;"| 8
+|style="background:#DFFFDF;"| 4
+|style="background:#FFDF9F;"| '''3'''
+|style="background:#DFDFDF;"| 2
+|style="background:#DFFFDF;"| 5
+|style="background:#DFFFDF;"| 4
+|style="background:#FFFFBF;"| 1
+!rowspan=2| 143
+|-
+|style="background:#cfcfff;"| 12
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 4
+|style="background:#DFFFDF;"| 9
+|style="background:#DFFFDF;"| 7
+|style="background:#DFFFDF;"| 5
+|style="background:#EFCFFF;"| Ret
+|-
+!rowspan=2| 5
+|rowspan=2 align=left| {{flagicon|FRA}} [[Alpine Automobiles|Alpine]]
+|style="background:#dfffdf;"| 4
+|style="background:#DFFFDF;"| 10
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 9
+|style="background:#ffdf9f;"| 3
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#dfffdf;"| 7
+|style="background:#dfdfdf;"| 2
+!rowspan=2| 122
+|-
+|style="background:#dfffdf;"| 10
+|style="background:#CFCFFF;"| 11
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 9
+|style="background:#EFCFFF;"| Ret
+|-
+!rowspan=2| 6
+|rowspan=2 align=left nowrap| {{flagicon|GBR}} [[Aston Martin]]
+|style="background:#dfffdf;"| 9
+|style="background:#DFFFDF;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 4
+|style="background:#DFFFDF;"| 9
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 11
+!rowspan=2| 58
+|-
+|style="background:#cfcfff;"| 13
+|style="background:#EFCFFF;"| Ret
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 13
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 13
+|-
+!rowspan=2| 7
+|rowspan=2 align=left| {{flagicon|FRA}} [[Peugeot]]
+|style="background:#cfcfff;"| 11
+|style="background:#DFFFDF;"| 6
+|style="background:#DFFFDF;"| 9
+|style="background:#cfcfff;"| 13
+|style="background:#DFFFDF;"| 10
+|style="background:#DFFFDF;"| 6
+|style="background:#cfcfff;"| 11
+|style="background:#DFFFDF;"| 4
+!rowspan=2| 42
+|-
+|style="background:#cfcfff;"| 15
+|style="background:#EFCFFF;"| '''Ret'''
+|style="background:#DFFFDF;"| 10
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 15
+|style="background:#EFCFFF;"| Ret
+|style="background:#cfcfff;"| 12
+|style="background:#DFFFDF;"| 7
+|-
+!rowspan=2| 8
+|rowspan=2 align=left| {{flagicon|KOR}} [[Genesis Motor|Genesis]]
+|style="background:#cfcfff;"| 14
+|style="background:#DFFFDF;"| 7
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 12
+|style="background:#DFFFDF;"| 7
+|style="background:#cfcfff;"| 11
+|style="background:#DFFFDF;"| 10
+|style="background:#cfcfff;"| 12
+!rowspan=2| 14
+|-
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 14
+|style="background:#cfcfff;"| 14
+|style="background:#cfcfff;"| 14
+|style="background:#cfcfff;"| '''15'''
+|style="background:#efcfff;"| Ret
+|-
+! {{Tooltip|Pos.|Position number}}
+! Manufacturer
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+! colspan="11" | Sources: <ref>{{cite web|url=https://files.alkamelcloud.com/wec/results/15_2026/08_AUTODROMO%20NAZIONALE%20DI%20MONZA/689_FIA%20WEC/ZZ_Final%20Championship%20Points/02_2026_Hypercar_World_Endurance_Manufacturers_Championship_After_Monza.pdf|title=2026 FIA Hypercar World Endurance Manufacturers' Championship Round 8 Monza After Race|date=8 November 2026|publisher=Al Kamel Systems|access-date=9 November 2026}}</ref>
+|}
+
+====FIA Endurance Trophy for LMGT3 Teams====
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Car
+! Team
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+! 1
+| 33
+|align=left| {{flagicon|GBR}} [[TF Sport]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 8
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 7
+|style="background:#ffdf9f;"| 3
+! 107
+|-
+! 2
+| 92
+|align=left| {{flagicon|DEU}} [[Manthey Racing|The Bend Manthey]]
+|style="background:#ffdf9f;"| 3
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 9
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 12
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+! 99
+|-
+! 3
+| 69
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 6
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+! 78
+|-
+! 4
+| 34
+|align=left nowrap| {{flagicon|TUR}} [[Salih Yoluç|Racing Team Turkey]] by [[TF Sport|TF]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#cfcfff;"| 14
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 11
+! 70
+|-
+! 5
+| 23
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 13
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| '''18'''
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#dfdfdf;"| 2
+! 69
+|-
+! 6
+| 21
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#dfffdf;"| 4
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 8
+! 68
+|-
+! 7
+| 27
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#cfcfff;"| 13
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 9
+! 64
+|-
+! 8
+| 91
+|align=left| {{flagicon|DEU}} [[Manthey Racing|Manthey DK Engineering]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 5
+! 64
+|-
+! 9
+| 10
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| '''13'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 8
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#cfcfff;"| 13
+! 57
+|-
+! 10
+| 32
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 16
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+! 48
+|-
+! 11
+| 78
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|style="background:#dfffdf;"| '''10'''
+! 41
+|-
+! 12
+| 87
+|align=left| {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 13
+|style="background:#efcfff;"| Ret
+! 38
+|-
+! 13
+| 61
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|style="background:#dfffdf;"| 7
+! 31
+|-
+! 14
+| 58
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+! 22
+|-
+! 15
+| 79
+|align=left| {{flagicon|ITA}} [[Iron Lynx]]
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 6
+! 18
+|-
+! 16
+| 88
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 8
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| 9
+|style="background:#efcfff;"| Ret
+|style="background:#000000; color:white;"| DSQ
+|style="background:#efcfff;"| Ret
+! 16
+|-
+! 17
+| 54
+|align=left| {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 15
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 12
+|style="background:#efcfff;"| Ret
+! 13
+|-
+! 18
+| 77
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 16
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 5
+|style="background:#dfffdf;"| '''10'''
+|style="background:#cfcfff;"| NC
+|style="background:#cfcfff;"| 12
+! 13
+|-
+! {{Tooltip|Pos.|Position number}}
+! Car
+! Team
+! [[2026 6 Hours of Imola|IMO]]<br>{{flagicon|ITA}}
+! [[2026 6 Hours of Spa-Francorchamps|SPA]]<br>{{flagicon|BEL}}
+! [[2026 24 Hours of Le Mans|LMS]]<br>{{flagicon|FRA}}
+! [[2026 6 Hours of São Paulo|SÃO]]<br>{{flagicon|BRA}}
+! [[2026 Lone Star Le Mans|COA]]<br>{{flagicon|USA}}
+! [[2026 6 Hours of Fuji|FUJ]]<br>{{flagicon|JPN}}
+! [[2026 6 Hours of Barcelona|CAT]]<br>{{flagicon|ESP}}
+! [[2026 6 Hours of Monza|MNZ]]<br>{{flagicon|ITA}}
+! Points
+|-
+!colspan=12| Sources: <ref>{{cite web|url=https://files.alkamelcloud.com/wec/results/15_2026/08_AUTODROMO%20NAZIONALE%20DI%20MONZA/689_FIA%20WEC/ZZ_Provisional%20Championship%20Points/05_2026_FIA_Endurance_Trophy_for_LMGT3_Teams_After_Monza.pdf|title=2026 FIA Endurance Trophy for LMGT3 Teams Round 8 Monza After Race|date=8 November 2026|publisher=Al Kamel Systems|accessdate=9 November 2026}}</ref>
+|}
+
+== See also ==
+* [[2026 IMSA SportsCar Championship]]
+* [[2026 European Le Mans Series]]
+* [[2026 Legends of Le Mans Series]]
+
+==Notes==
+{{notelist}}
+{{reflist|group=N}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|http://www.fiawec.com}}
+
+{{Automobile Club de l'Ouest}}
+{{FIA World Endurance Championship}}
+{{World championships in 2026}}
+
+[[Category:FIA World Endurance Championship seasons]]
+[[Category:2026 FIA World Endurance Championship season]]
+[[Category:2026 in motorsport|FIA World Endurance Championship]]
+[[Category:2026 in sports]]
+[[Category:2026 in Asian sport]]
+[[Category:2026 in European sport]]
+[[Category:2026 in North American sport]]
+[[Category:Sports events affected by the 2026 Iran war|FIA World Endurance Championship]]

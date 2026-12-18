@@ -1,0 +1,22 @@
+[
+  { "name": "01_broadleaf_eucalyptus_trio",      "js": "window.__sheet.show('broadleaf_eucalyptus', 'trio')",      "wait": 250 },
+  { "name": "02_broadleaf_eucalyptus_low",       "js": "window.__sheet.show('broadleaf_eucalyptus', 'close_low')", "wait": 250 },
+  { "name": "03_broadleaf_jacaranda_trio",       "js": "window.__sheet.show('broadleaf_jacaranda', 'trio')",       "wait": 250 },
+  { "name": "04_broadleaf_live_oak_trio",        "js": "window.__sheet.show('broadleaf_live_oak', 'trio')",        "wait": 250 },
+  { "name": "05_broadleaf_live_oak_low",         "js": "window.__sheet.show('broadleaf_live_oak', 'close_low')",   "wait": 250 },
+  { "name": "06_broadleaf_camphor_trio",         "js": "window.__sheet.show('broadleaf_camphor', 'trio')",         "wait": 250 },
+  { "name": "07_broadleaf_ginkgo_trio",          "js": "window.__sheet.show('broadleaf_ginkgo', 'trio')",          "wait": 250 },
+  { "name": "08_broadleaf_ginkgo_low",           "js": "window.__sheet.show('broadleaf_ginkgo', 'close_low')",     "wait": 250 },
+  { "name": "09_broadleaf_willow_trio",          "js": "window.__sheet.show('broadleaf_willow', 'trio')",          "wait": 250 },
+  { "name": "10_bush_hawthorn_trio",             "js": "window.__sheet.show('bush_hawthorn', 'trio')",             "wait": 250 },
+  { "name": "11_bush_hawthorn_low",              "js": "window.__sheet.show('bush_hawthorn', 'close_low')",        "wait": 250 },
+  { "name": "12_broadleaf_canadian_maple_trio",  "js": "window.__sheet.show('broadleaf_canadian_maple', 'trio')",  "wait": 250 },
+  { "name": "13_conifer_canadian_pine_trio",     "js": "window.__sheet.show('conifer_canadian_pine', 'trio')",     "wait": 250 },
+  { "name": "14_conifer_japanese_cedar_trio",    "js": "window.__sheet.show('conifer_japanese_cedar', 'trio')",    "wait": 250 },
+  { "name": "15_conifer_japanese_cedar_low",     "js": "window.__sheet.show('conifer_japanese_cedar', 'close_low')","wait": 250 },
+  { "name": "16_broadleaf_japanese_maple_trio",  "js": "window.__sheet.show('broadleaf_japanese_maple', 'trio')",  "wait": 250 },
+  { "name": "17_broadleaf_japanese_maple_low",   "js": "window.__sheet.show('broadleaf_japanese_maple', 'close_low')", "wait": 250 },
+  { "name": "18_broadleaf_cherry_trio",          "js": "window.__sheet.show('broadleaf_cherry', 'trio')",          "wait": 250 },
+  { "name": "19_broadleaf_cherry_low",           "js": "window.__sheet.show('broadleaf_cherry', 'close_low')",     "wait": 250 },
+  { "name": "20_bush_bamboo_trio",               "js": "window.__sheet.show('bush_bamboo', 'trio')",               "wait": 250 }
+]

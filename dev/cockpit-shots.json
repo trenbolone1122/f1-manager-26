@@ -1,0 +1,92 @@
+[
+  {
+    "t": 4,
+    "cam": "cockpit",
+    "name": "spa_cockpit_straight",
+    "js": "window.__drive.freeze = true; window.__drive.world.body.steerAngle = 0; window.__drive.world.body.throttle = 0.8; window.__drive.world.body.brake = 0; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('cockpit');"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "spa_cockpit_left90",
+    "js": "window.__drive.world.body.steerAngle = 1.57 / 7.2; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('cockpit');"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "spa_cockpit_right90",
+    "js": "window.__drive.world.body.steerAngle = -1.57 / 7.2; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('cockpit');"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "spa_cockpit_left_full",
+    "js": "window.__drive.world.body.steerAngle = 2.45 / 7.2; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('cockpit');"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "spa_cockpit_right_full",
+    "js": "window.__drive.world.body.steerAngle = -2.45 / 7.2; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('cockpit');"
+  },
+  {
+    "t": 0,
+    "cam": "tcam",
+    "name": "spa_tcam_straight",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('tcam');"
+  },
+  {
+    "t": 0,
+    "cam": "tcam",
+    "name": "spa_tcam_left90",
+    "js": "window.__drive.world.body.steerAngle = 1.57 / 7.2; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('tcam');"
+  },
+  {
+    "t": 0,
+    "cam": "tcam",
+    "name": "spa_tcam_left_full",
+    "js": "window.__drive.world.body.steerAngle = 2.45 / 7.2; window.__drive.view.setFreeCam(null); window.__drive.view.setCamera('tcam');"
+  },
+  {
+    "t": 0,
+    "cam": "tcam",
+    "name": "spa_onboard_side",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam({ pos: [0.68, 0.92, 0.55], look: [0.0, 0.52, 0.56], fov: 46, helmet: true, view: 'tcam' });"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "hand_L_eye",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam({ pos: [0.0, 0.728, 0.215], look: [0.138, 0.598, 0.625], fov: 28, helmet: false, view: 'cockpit' });"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "hand_L_outer",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam({ pos: [0.33, 0.78, 0.50], look: [0.138, 0.598, 0.628], fov: 30, helmet: false, view: 'cockpit' });"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "hand_L_front",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam({ pos: [0.02, 0.72, 0.80], look: [0.138, 0.595, 0.628], fov: 32, helmet: false, view: 'cockpit' });"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "hand_R_eye",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam({ pos: [0.0, 0.728, 0.215], look: [-0.138, 0.598, 0.625], fov: 28, helmet: false, view: 'cockpit' });"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "hand_R_outer",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam({ pos: [-0.33, 0.78, 0.50], look: [-0.138, 0.598, 0.628], fov: 30, helmet: false, view: 'cockpit' });"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "hand_R_front",
+    "js": "window.__drive.world.body.steerAngle = 0; window.__drive.view.setFreeCam({ pos: [-0.02, 0.72, 0.80], look: [-0.138, 0.595, 0.628], fov: 32, helmet: false, view: 'cockpit' });"
+  }
+]

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>F1 Drive Audio Offline Verification Bench</title>
+</head>
+<body>
+  <pre id="log">Ready</pre>
+  <script type="module">
+    import { createDriveAudio } from '../js/drive/audio/index.js';
+    import { buildScenarios, runScenarioTimeline } from '../tools/audio-scenarios.mjs';
+
+    const logEl = document.getElementById('log');
+    const log = (s) => { logEl.textContent += '\n' + s; };
+
+    /** Encode Float32 stereo AudioBuffer as standard 16-bit PCM WAV Uint8Array. */
+    function encodeWav16(buf) {
+      const sr = buf.sampleRate;
+      const frames = buf.length;
+      const chL = buf.getChannelData(0);
+      const chR = buf.numberOfChannels > 1 ? buf.getChannelData(1) : chL;
+      const dataBytes = frames * 4;
+      const out = new ArrayBuffer(44 + dataBytes);
+      const dv = new DataView(out);
+      const wrStr = (o, s) => { for (let i = 0; i < s.length; i++) dv.setUint8(o + i, s.charCodeAt(i)); };
+      wrStr(0, 'RIFF'); dv.setUint32(4, 36 + dataBytes, true);
+      wrStr(8, 'WAVE'); wrStr(12, 'fmt '); dv.setUint32(16, 16, true);
+      dv.setUint16(20, 1, true); dv.setUint16(22, 2, true);
+      dv.setUint32(24, sr, true); dv.setUint32(28, sr * 4, true);
+      dv.setUint16(32, 4, true); dv.setUint16(34, 16, true);
+      wrStr(36, 'data'); dv.setUint32(40, dataBytes, true);
+      let off = 44;
+      for (let i = 0; i < frames; i++) {
+        let l = chL[i]; if (l > 1) l = 1; else if (l < -1) l = -1;
+        let r = chR[i]; if (r > 1) r = 1; else if (r < -1) r = -1;
+        dv.setInt16(off, l < 0 ? (l * 32768) | 0 : (l * 32767) | 0, true);
+        dv.setInt16(off + 2, r < 0 ? (r * 32768) | 0 : (r * 32767) | 0, true);
+        off += 4;
+      }
+      return new Uint8Array(out);
+    }
+
+    function u8ToBase64(u8) {
+      let bin = '';
+      const chunk = 0x8000;
+      for (let i = 0; i < u8.length; i += chunk) {
+        bin += String.fromCharCode.apply(null, u8.subarray(i, i + chunk));
+      }
+      return btoa(bin);
+    }
+
+    /**
+     * Render one scenario through real Chromium OfflineAudioContext + AudioWorkletNode.
+     * Steps OfflineAudioContext via suspend/sync/resume at 60 Hz so every frame exercises
+     * the exact live `updateSession` -> `postMessage` -> `AudioWorkletProcessor` pipeline.
+     */
+    async function renderScenarioOffline(spec, sampleRate = 48000) {
+      const ctrlHz = 60;
+      const totalFrames = Math.ceil(spec.duration * sampleRate);
+      const octx = new OfflineAudioContext(2, totalFrames, sampleRate);
+      const audio = createDriveAudio({ context: octx, seed: 2026 });
+      const ok = await audio.init({ context: octx });
+      if (!ok) throw new Error('AudioWorklet failed to initialize in OfflineAudioContext');
+
+      const totalTicks = Math.round(spec.duration * ctrlHz);
+      const wallStart = performance.now();
+
+      // Schedule suspend checkpoints at every control tick (aligned to 128-sample render quanta).
+      const quantumSec = 128 / sampleRate;
+      let renderDone = null;
+      let telemetry = null;
+      const tickWaiters = [];
+
+      // Start timeline driver coupled to OfflineAudioContext.suspend() boundaries.
+      const timelinePromise = (async () => {
+        // Wait for tick 0 setup before starting rendering.
+        telemetry = await runScenarioTimeline(spec, audio, {
+          ctrlHz,
+          sampleRate,
+          async onTick(t, dt, f) {
+            await audio._host.sync();
+            if (f === 0) {
+              // Kick off OfflineAudioContext rendering right after initial state is synced!
+              const nextT = Math.max(quantumSec, Math.round((t + dt) / quantumSec) * quantumSec);
+              if (nextT < spec.duration - quantumSec) {
+                const p = octx.suspend(nextT);
+                renderDone = octx.startRendering();
+                await p;
+              } else {
+                renderDone = octx.startRendering();
+              }
+            } else if (f < totalTicks - 1) {
+              const nextT = Math.round((t + dt) / quantumSec) * quantumSec;
+              if (nextT > octx.currentTime + quantumSec * 0.5 && nextT < spec.duration - quantumSec) {
+                const p = octx.suspend(nextT);
+                octx.resume();
+                await p;
+              } else {
+                octx.resume();
+              }
+            } else {
+              octx.resume();
+            }
+          },
+        });
+      })();
+
+      await timelinePromise;
+      const rendered = await renderDone;
+      const wallMs = performance.now() - wallStart;
+      const quanta = Math.ceil(totalFrames / 128);
+      const avgQuantumUs = (wallMs * 1000) / quanta;
+
+      telemetry.backend = 'chrome-offline-audioworklet';
+      telemetry.wallMs = +wallMs.toFixed(1);
+      telemetry.quanta = quanta;
+      telemetry.wallUsPerQuantum = +avgQuantumUs.toFixed(2);
+
+      const wav = encodeWav16(rendered);
+      log(`rendered ${spec.name}: ${(wav.length / 1024).toFixed(0)} KB, wall=${wallMs.toFixed(0)} ms (${avgQuantumUs.toFixed(1)} us/quantum)`);
+      return { name: spec.name, wavBase64: u8ToBase64(wav), telemetry };
+    }
+
+    window.__audioBench = {
+      async runSuite(suiteName = 'm2', filter = null) {
+        const scenarios = buildScenarios(suiteName).filter((s) => !filter || s.name.includes(filter));
+        const results = [];
+        for (const spec of scenarios) {
+          results.push(await renderScenarioOffline(spec, 48000));
+        }
+        return results;
+      },
+    };
+    window.__audioBenchReady = true;
+    log('Bench initialized');
+  </script>
+</body>
+</html>

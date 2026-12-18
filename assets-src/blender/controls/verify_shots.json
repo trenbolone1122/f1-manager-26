@@ -1,0 +1,32 @@
+[
+  {
+    "t": 2.0,
+    "cam": "chase",
+    "name": "chase",
+    "js": "(() => { const d = window.__drive; const cg = d.view.cockpit && d.view.cockpit.group; let totalMeshes = 0, totalTris = 0; const byPart = {}; if (cg) { for (const ch of cg.children) { let m = 0, t = 0; ch.traverse(o => { if (!o.isMesh) return; let vis = true, p = o; while (p) { if (!p.visible) { vis = false; break; } p = p.parent; } if (!vis) return; m++; const g = o.geometry; if (g) t += g.index ? g.index.count / 3 : (g.attributes.position ? g.attributes.position.count / 3 : 0); }); byPart[ch.name || 'anon'] = { m, t: Math.round(t) }; totalMeshes += m; totalTris += Math.round(t); } } const texInfo = []; if (cg) { const seen = new Set(); cg.traverse(o => { if (!o.isMesh || !o.material) return; const ms = Array.isArray(o.material) ? o.material : [o.material]; for (const mat of ms) { for (const k of ['map','emissiveMap']) { const tx = mat && mat[k]; if (!tx || seen.has(tx)) continue; seen.add(tx); const img = tx.image; if (img && (img.width >= 256 || (img.src && /print/i.test(img.src)))) { texInfo.push({ src: (img.src || tx.name || 'canvas').split('/').pop(), w: img.width, h: img.height }); } } } }); } console.log('[drive perf-check-chase]', JSON.stringify({ totalMeshes, totalTris, byPart, texInfo })); })()"
+  },
+  {
+    "t": 2.6,
+    "cam": "tcam",
+    "name": "tcam",
+    "js": "(() => { const d = window.__drive; const cg = d.view.cockpit && d.view.cockpit.group; let totalMeshes = 0, totalTris = 0; const byPart = {}; if (cg) { for (const ch of cg.children) { let m = 0, t = 0; ch.traverse(o => { if (!o.isMesh) return; let vis = true, p = o; while (p) { if (!p.visible) { vis = false; break; } p = p.parent; } if (!vis) return; m++; const g = o.geometry; if (g) t += g.index ? g.index.count / 3 : (g.attributes.position ? g.attributes.position.count / 3 : 0); }); byPart[ch.name || 'anon'] = { m, t: Math.round(t) }; totalMeshes += m; totalTris += Math.round(t); } } const mL = d.view.player.car.group.getObjectByName('MirrorGlass_L'); const mR = d.view.player.car.group.getObjectByName('MirrorGlass_R'); console.log('[drive perf-check-tcam]', JSON.stringify({ totalMeshes, totalTris, byPart, mL: mL && mL.material && mL.material.name, mR: mR && mR.material && mR.material.name })); })()"
+  },
+  {
+    "t": 3.4,
+    "cam": "cockpit",
+    "name": "cockpit_straight",
+    "js": "(() => { const d = window.__drive; setTimeout(() => { const cg = d.view.cockpit && d.view.cockpit.group; let totalMeshes = 0, totalTris = 0; const byPart = {}; if (cg) { for (const ch of cg.children) { let m = 0, t = 0; ch.traverse(o => { if (!o.isMesh) return; let vis = true, p = o; while (p) { if (!p.visible) { vis = false; break; } p = p.parent; } if (!vis) return; m++; const g = o.geometry; if (g) t += g.index ? g.index.count / 3 : (g.attributes.position ? g.attributes.position.count / 3 : 0); }); byPart[ch.name || 'anon'] = { m, t: Math.round(t) }; totalMeshes += m; totalTris += Math.round(t); } } const mirrorsFound = []; d.view.player.car.group.traverse(o => { if (/MirrorGlass/.test(o.name)) mirrorsFound.push({ name: o.name, vis: o.visible, layers: o.layers.mask, mat: o.material && o.material.name }); }); const md = d.view.cockpit && d.view.cockpit.tub && d.view.cockpit.tub.mirrorDebug ? d.view.cockpit.tub.mirrorDebug() : null; console.log('[drive perf-check-cockpit]', JSON.stringify({ totalMeshes, totalTris, byPart, mirrorsFound, md })); }, 650); })()"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "cockpit_left",
+    "js": "(() => { const d = window.__drive; d.freeze = true; d.world.body.steerAngle = 0.3403; d.world.body.throttle = 0.7; d.world.body.brake = 0; d.view.update(0.016, d.world, {}); })()"
+  },
+  {
+    "t": 0,
+    "cam": "cockpit",
+    "name": "cockpit_right",
+    "js": "(() => { const d = window.__drive; d.freeze = true; d.world.body.steerAngle = -0.3403; d.world.body.throttle = 0.2; d.world.body.brake = 0.6; d.view.update(0.016, d.world, {}); })()"
+  }
+]

@@ -1,0 +1,70 @@
+<!doctype html>
+<!-- Gucci Racing logo check (update 10). Owner: fm_asset_curator.
+     Row 1: the SVG files from the team logo tables as <img>, on the surfaces they are made for, large and small.
+     Row 2: the PNG twins drawn to a canvas the way the car painter draws them (drawImage), same surfaces.
+     Row 3: the Gucci sponsor wordmark as brandLogo() picks it for black, dark green and white.
+     http://localhost:8801/dev/fm_asset_curator-gucci.html -->
+<html lang="en"><head><meta charset="utf-8"><title>Gucci Racing logo</title>
+<style>
+  body { margin: 0; background: #14141b; color: #cfd0d6; font: 12px system-ui, sans-serif; width: 1440px; }
+  h2 { font: 600 12px system-ui, sans-serif; margin: 10px 12px 6px; letter-spacing: .04em; text-transform: uppercase; color: #9a9ba6; }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 0 12px; }
+  #word { grid-template-columns: repeat(2, 1fr); }
+  .tile { height: 200px; display: flex; align-items: center; justify-content: space-around; position: relative; overflow: hidden; }
+  .tile small { position: absolute; left: 6px; bottom: 4px; font-size: 10px; opacity: .7; }
+  .tile img { display: block; }
+  canvas { display: block; margin: 0 12px; }
+</style></head><body>
+<h2>SVG files from the team logo tables</h2>
+<div class="row" id="svg"></div>
+<h2>PNG twins on a canvas</h2>
+<canvas id="c" width="1416" height="408"></canvas>
+<h2>Gucci sponsor wordmark, as brandLogo() picks it</h2>
+<div class="row" id="word"></div>
+<script type="module">
+import * as A from '../js/data/assets.js';
+import { brandLogo } from '../js/data/brand-assets.js';
+const SURF = [                                            // surface, table to use, label
+  ['#0A0A0C', 'TEAM_LOGO', 'black, TEAM_LOGO'], ['#15151e', 'TEAM_LOGO', 'dark UI, TEAM_LOGO'], ['#1E5E45', 'TEAM_LOGO_LIGHT', 'web green, TEAM_LOGO_LIGHT'],
+  ['#C4202C', 'TEAM_LOGO_WHITE', 'web red, TEAM_LOGO_WHITE'], ['#0A0A0C', 'TEAM_LOGO_WHITE', 'black, TEAM_LOGO_WHITE'], ['#ffffff', 'TEAM_LOGO_LIGHT', 'white, TEAM_LOGO_LIGHT (not advised)'],
+];
+const SIZES = [['alpine-gucci', 150], ['alpine-gucci-mark', 96], ['alpine-gucci', 48], ['alpine-gucci-mark', 28], ['alpine-gucci-mark', 16]];
+const report = { svg: [], png: [], word: [] }; const waits = [];
+const row = document.getElementById('svg');
+for (const [bg, table, label] of SURF) {
+  const t = document.createElement('div'); t.className = 'tile'; t.style.background = bg; t.style.color = bg === '#ffffff' ? '#333' : '#cfd0d6';
+  for (const [key, px] of SIZES) {
+    const img = new Image(); img.width = px; img.height = px; img.alt = key;
+    waits.push(new Promise((res) => { img.onload = () => { report.svg.push({ key, table, px, ok: img.naturalWidth > 0 }); res(); }; img.onerror = () => { report.svg.push({ key, table, px, ok: false }); res(); }; }));
+    img.src = A.resolveAsset(A[table][key]); t.append(img);
+  }
+  const s = document.createElement('small'); s.textContent = label; t.append(s); row.append(t);
+}
+const c = document.getElementById('c'), x = c.getContext('2d'); const TW = c.width / 3, TH = 200;
+for (const [i, [bg, table]] of SURF.entries()) {
+  const tx = (i % 3) * TW, ty = Math.floor(i / 3) * (TH + 8);
+  x.fillStyle = bg; x.fillRect(tx + (i % 3 ? 4 : 0), ty, TW - (i % 3 ? 4 : 0) - (i % 3 < 2 ? 4 : 0), TH);
+  let ox = tx + 40;
+  for (const [key, px] of SIZES) {
+    const url = A[table + '_PNG'][key];
+    try {
+      const img = await A.loadImage(url);
+      x.imageSmoothingQuality = 'high'; x.drawImage(img, ox, ty + (TH - px) / 2, px, px);
+      report.png.push({ key, table: table + '_PNG', px, w: img.naturalWidth, h: img.naturalHeight, ok: true });
+    } catch (e) { report.png.push({ key, table: table + '_PNG', px, ok: false, error: String(e.message || e) }); }
+    ox += px + 22;
+  }
+}
+const wr = document.getElementById('word');
+for (const bg of ['#0A0A0C', '#1E5E45', '#C8A064', '#ffffff']) {
+  const art = brandLogo('gucci', bg); const t = document.createElement('div'); t.className = 'tile'; t.style.background = bg; t.style.height = '110px'; t.style.color = bg === '#ffffff' || bg === '#C8A064' ? '#333' : '#cfd0d6';
+  for (const h of [44, 18, 10]) {
+    const img = new Image(); img.height = h; img.width = Math.round(h * art.aspect);
+    waits.push(new Promise((res) => { img.onload = () => { report.word.push({ bg, h, variant: art.variant, ok: img.naturalWidth > 0 }); res(); }; img.onerror = () => { report.word.push({ bg, h, variant: art.variant, ok: false }); res(); }; }));
+    img.src = A.resolveAsset(art.url); t.append(img);
+  }
+  const s = document.createElement('small'); s.textContent = bg + ', variant ' + art.variant; t.append(s); wr.append(t);
+}
+await Promise.all(waits);
+window.__report = report; window.__ready = true;
+</script></body></html>

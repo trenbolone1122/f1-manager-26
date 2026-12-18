@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Sign atlas (dev, fm_asset_curator)</title>
+<style>body{margin:0;background:#333}canvas{display:block;width:100%;height:auto}</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head><body>
+<script type="module">
+// Dev only: the trackside sign atlas on its own (no WebGL). Hooks: window.__ready, window.__info
+import { buildSignAtlas, BOARDS } from '../js/scenery/signs.js';
+window.__errors = [];
+window.addEventListener('error', e => window.__errors.push(String(e.message)));
+window.addEventListener('unhandledrejection', e => window.__errors.push(String(e.reason && e.reason.stack || e.reason)));
+const a = await buildSignAtlas('high', 1);
+document.body.appendChild(a.canvas);
+window.__info = { boards: BOARDS.map(b => b.key + (a.seq.includes('board:' + b.key) ? '' : ' (no artwork)')), aramcoInSeq: a.seq.filter(s => s === 'board:aramco').length };
+window.__ready = true;
+</script>
+</body></html>

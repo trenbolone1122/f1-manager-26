@@ -1,0 +1,22 @@
+[
+  {
+    "name": "01_monza_s120_pitwall",
+    "js": "(() => { const d = window.__drive; d.freeze = true; d.running = false; document.querySelectorAll('[id*=menu],[class*=menu],[id*=overlay],[class*=overlay],[id*=title]').forEach(el => { if (el.tagName !== 'CANVAS') el.style.display = 'none'; }); const { world, view } = d; view.setFreeCam(null); world.body.place(120, 1.5, 28); view.setCamera('cockpit'); if (view.look?.nature?.snapLods) view.look.nature.snapLods(); for (let i = 0; i < 4; i++) { view.update(1/60, { paused: false, ctl: {} }); view.render(); } const ns = view.look?.nature?.stats ? view.look.nature.stats() : null; return { s: 120, quality: ns?.quality, lodCounts: ns?.lodCounts, visTrees: ns?.visibleTrees, impostorBaked: ns?.impostorBaked }; })()",
+    "wait": 600
+  },
+  {
+    "name": "02_monza_s220_pitwall",
+    "js": "(() => { const d = window.__drive; const { world, view } = d; world.body.place(220, 1.5, 28); view.setCamera('cockpit'); if (view.look?.nature?.snapLods) view.look.nature.snapLods(); for (let i = 0; i < 4; i++) { view.update(1/60, { paused: false, ctl: {} }); view.render(); } const ns = view.look?.nature?.stats ? view.look.nature.stats() : null; return { s: 220, quality: ns?.quality, lodCounts: ns?.lodCounts, visTrees: ns?.visibleTrees }; })()",
+    "wait": 150
+  },
+  {
+    "name": "03_monza_s280_pitwall",
+    "js": "(() => { const d = window.__drive; const { world, view } = d; world.body.place(280, 1.5, 28); view.setCamera('cockpit'); if (view.look?.nature?.snapLods) view.look.nature.snapLods(); for (let i = 0; i < 4; i++) { view.update(1/60, { paused: false, ctl: {} }); view.render(); } const ns = view.look?.nature?.stats ? view.look.nature.stats() : null; return { s: 280, quality: ns?.quality, lodCounts: ns?.lodCounts, visTrees: ns?.visibleTrees }; })()",
+    "wait": 150
+  },
+  {
+    "name": "04_monza_s360_pitwall",
+    "js": "(() => { const d = window.__drive; const { world, view } = d; world.body.place(360, 1.5, 28); view.setCamera('cockpit'); if (view.look?.nature?.snapLods) view.look.nature.snapLods(); for (let i = 0; i < 4; i++) { view.update(1/60, { paused: false, ctl: {} }); view.render(); } const ns = view.look?.nature?.stats ? view.look.nature.stats() : null; return { s: 360, quality: ns?.quality, lodCounts: ns?.lodCounts, visTrees: ns?.visibleTrees }; })()",
+    "wait": 150
+  }
+]

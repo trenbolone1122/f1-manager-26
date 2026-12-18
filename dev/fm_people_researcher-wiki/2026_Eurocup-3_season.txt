@@ -1,0 +1,3460 @@
+{{Short description|Season of motorsport championship}}
+
+{{Motorsport season|series=Eurocup-3|title=[[Eurocup-3]]|year=2026|previous=2025|footer=<small>Feeder series:<br />[[2026 F4 Spanish Championship|F4 Spanish Championship]]</small>|subheader=<small>Drivers' Champion: </small>[[James Egozi]]<br><small>Rookies' Champion: </small>[[Heitor Dall'Agnol]]<br><small>Teams' Champion: </small>[[Palou Motorsport]]|previouslink=2025 Eurocup-3 season|nextlink=2027 Eurocup-3 season}}
+[[File:MonzaJE (cropped).jpg|thumb|[[James Egozi]] won the Drivers' Championship with four races to spare, while his team, [[Palou Motorsport]], won their maiden Teams' Championship.]]
+
+The '''2026 Eurocup-3 season''' was the fourth season of the Eurocup-3 series. Eurocup-3 was a multi-event motor racing championship for single-seater open wheel formula racing cars held across Europe, created in 2023 as an alternative to the FIA-sanctioned [[Formula Regional European Championship]] and the [[Euroformula Open Championship]].<ref name="EC3Launch">{{Cite web |last=Wood |first=Ida |title=New Eurocup-3 series launched to rival Euroformula and FREC |url=https://formulascout.com/new-eurocup-3-series-launched-to-rival-euroformula-and-frec/100901 |website=Formula Scout |language=en-GB |date=17 November 2022 |access-date=30 July 2025}}</ref>
+
+2026 also saw the second edition of the Eurocup-3 Spanish Winter Championship, held across the [[Iberian Peninsula]] in February and March.<ref name=":1">{{Cite web |last=elena |title=Spanish Winter Championship confirms its 2026 calendar |url=https://spanishwinterchampionship.com/newsarticle/spanish-winter-championship-confirms-its-2026-calendar/ |access-date=2025-11-21 |website=spanish winter championship |language=en-US}}</ref>
+
+[[Álex Palou|Palou Motorsport]] driver [[James Egozi]] dominated the championship, winning nine races and clinching the Drivers' Championship title with two race weekends to spare. His teammate [[Heitor Dall'Agnol|Heitor Dall'Agno]]<nowiki/>l came third overall to secure the Rookies' Championship title, while their team won their maiden Teams' Championship title.
+
+== Main series ==
+
+=== Teams and drivers ===
+The 2026 season saw the championship enter its second generation of technical regulations. This saw the championship change both its chassis and engine supplier. After previously using a slightly revised [[Tatuus F3 T-318]] chassis, 2026 saw the debut of the [[Dallara 326]] chassis, an evolution of the Dallara 324 used by the [[Euroformula Open Championship|Euroformula Open]] and [[Super Formula Lights]]. Like in these two series, the new engine was a 1.6&nbsp;L {{cvt|275|hp|abbr=on}} inline-3 turbocharged unit developed by [[TOM'S]] based on the [[Toyota G16E-GTS]], with Eurocup-3 discontinuing its collaboration with [[Alfa Romeo]] and Autotecnica.<ref name=":0">{{Cite web |last1=Tirado |first1=Seb |last2=Muschlien |first2=Finjo |title=Eurocup-3 in 2026: A Dallara car, Madring debut and new teams revealed |url=https://feederseries.net/2025/07/30/eurocup-3-in-2026-a-dallara-car-madring-debut-and-new-teams-revealed/ |website=Feeder Series |language=en |date=30 July 2025 |access-date=30 July 2025}}</ref>
+{|
+|
+{| class="wikitable" style="font-size: 85%;"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Status
+! Rounds
+|-
+| rowspan=6 nowrap| {{flagicon|ESP}} [[Tecnicar Motorsport|Tecnicar by Amtog]]<ref name=":0" />
+| 2
+| {{flagicon|POL}} [[Kacper Sztuka]]<ref>{{Cite web |date=2026-04-21 |title=Eurocup-3 on Instagram: 'BREAKING NEWS 🚨' |url=https://www.instagram.com/eurocup_3/p/DXWJxldADwe/ |access-date=2026-04-21 |website=[[Instagram]]}}</ref>
+|
+| All
+|-
+| 20
+| {{flagicon|CRI}} Benjamín Beckley<ref>{{Cite web |date=2026-04-22 |title=Eurocup-3 on Instagram: '🚨 ANNOUNCEMENT 🚨' |url=https://www.instagram.com/p/DXbTVZCEUeT/ |access-date=2026-04-22 |website=[[Instagram]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | 22
+| {{flagicon|SRB}} [[Andrej Petrović (racing driver)|Andrej Petrović]]<ref>{{Cite web |date=2026-04-27 |title=Tecnicar on Instagram: 'Andrej Petrovic will step-up in the third seat of out Eurocup-3 team for the opening round of the season.' |url=https://www.instagram.com/p/DXoY6jDjH0i/ |access-date=2026-04-27 |website=[[Instagram]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1, 4
+|-
+| {{flagicon|GBR}} [[Casper Stevenson]]<ref>{{Cite web |date=2026-05-28 |title=Tecnicar on Instagram: 'Casper Stevenson joins Tecnicar by AMTOG for Portimão 🇵🇹🔥' |url=https://www.instagram.com/tecnicar_racing/p/DY4YeN6Ck3f/ |access-date=2026-05-28 |website=[[Instagram]]}}</ref>
+|
+| 2
+|-
+| {{flagicon|ESP}} [[Nacho Tuñón]]<ref>{{Cite web |date=2026-06-25 |title=Tecnicar on Instagram: 'Nacho Tuñon will make his debut in Eurocup-3 with Tecnicar by Amtog in Round 3 of the season at Imola!' |url=https://www.instagram.com/tecnicar_racing/p/DaAGTmrCN9M/ |access-date=2026-06-25 |website=[[Instagram]]}}</ref>
+|
+| 3, 5
+|-
+| {{flagicon|ESP}} Dani Maciá<ref>{{Cite Instagram |postid=DdlQwFeCCrK |user=tecnicar_racing |title=Dani Macia is back to Tecnicar by Amtog steering-wheel 💪 |author=Tecnicar by Amtog |date=2026-09-22}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 6–8
+|-
+| rowspan=8 | {{flagicon|ESP}} [[Drivex]]<ref name=":0" />
+| rowspan=5 | 3
+| {{flagicon|FRA}} Édouard Borgna<ref>{{Cite web |date=2026-04-01 |title=Drivex Team on Instagram: 'Our @eurocup_3 lineup is now complete with @borgna_edouard , who joins us for the 2026 season 🇫🇷💪🏻' |url=https://www.instagram.com/drivexteam/p/DWmVyepjpX3/ |access-date=2026-04-02 |website=[[Instagram]]}}</ref>
+|
+| 1–3
+|-
+| {{flagicon|GBR}} Nathan Tye<ref name=":9">{{Cite Instagram |postid=DbYCIaWjmos |user=eurocup_3 |title=Monza grid ready. 🇮🇹🔥 |author=[[Eurocup-3]] |date=2026-07-29}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 4
+|-
+| {{flagicon|MCO}} {{Tooltip|Sam Urus|Actual name: Tomás Pregliasco}}<ref name=":10">{{Cite Instagram |postid=DdD_4jljL5a |user=eurocup_3 |title=The grid is set and ready to go at @silverstonecircuit. 🔥 |author=[[Eurocup-3]] |date=2026-09-09}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 5–6
+|-
+| {{flagicon|AUT}} [[Oscar Wurz]]
+| align="center" | {{motorsport class|Guest}}
+| 7
+|-
+| {{flagicon|BRA}} Bernardo Gentil<ref>{{Cite Instagram |postid=DfMlMzXCN1a |user=drivexteam |title=Bem-vindo, Bernardo! 👋🇧🇷 |author=[[Drivex]] |date=2026-11-01}}</ref>
+| align="center" | {{motorsport class|Rookie}} {{motorsport class|Guest}}
+| 8
+|-
+| 6
+| {{flagicon|GRC}} Stylianos Kolovos<ref name=":6">{{Cite web |title=Eurocup-3 race-winner James Egozi sticks with Palou Motorsport |url=https://formulascout.com/eurocup-3-race-winner-james-egozi-sticks-with-palou-motorsport/138011 |website=Formula Scout |date=12 February 2026 |access-date=12 February 2026 |language=en-US |first=Ida |last=Wood}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 7
+| nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]<ref name=":8">{{Cite web |title=Teams & Drivers |url=https://eurocup3.org/teams/ |access-date=2026-04-27 |website=Eurocup-3 |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 37
+| {{flagicon|BRA}} [[Filippo Fiorentino]]<ref>{{Cite web|title=Filippo Fiorentino to make full-time jump up to Eurocup-3 with Drivex|url=https://formulascout.com/filippo-fiorentino-to-make-full-time-jump-up-to-eurocup-3-with-drivex/136422|website=Formula Scout|date=26 November 2025|access-date=1 December 2025|language=en-US|first=Ida|last=Wood}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|NLD}} [[MP Motorsport]]<ref name=":0" />
+| 4
+| {{flagicon|BEL}} [[Ean Eyckmans]]<ref>{{Cite web |date=2026-01-27 |title=Eyckmans remains with MP Motorsport for Eurocup-3 promotion {{!}} Accelerating News |url=https://www.mpmotorsport.com/news/eyckmans-remains-with-mp-motorsport-for-eurocup-3-promotion |access-date=2026-01-27 |website=[[MP Motorsport]] |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 8
+| {{flagicon|BRA}} [[Alceu Feldmann Neto]]<ref>{{Cite web |date=2026-02-19 |title=Feldmann joins MP Motorsport’s line-up for 2026 Eurocup-3 season |url=https://www.mpmotorsport.com/news/feldmann-joins-mp-motorsports-line-up-for-2026-eurocup-3-season |access-date=2026-02-19 |website=[[MP Motorsport]] |language=en}}</ref>
+|
+| All
+|-
+| 12
+| {{flagicon|AUS}} [[Gianmarco Pradel]]<ref>{{Cite web |date=2026-01-27 |title=Pradel teams up with MP Motorsport for 2026 Eurocup-3 campaign {{!}} Accelerating News |url=https://www.mpmotorsport.com/news/gianmarco-pradel-joins-mp-motorsport-for-2026-eurocup-3-season |access-date=2026-01-27 |website=[[MP Motorsport]] |language=en}}</ref>
+|
+| All
+|-
+| 99
+| {{flagicon|NLD}} [[René Lammers]]<ref>{{Cite web|title=Lammers steps up for maiden Eurocup-3 season with MP Motorsport {{!}} Accelerating News|url=https://www.mpmotorsport.com/news/rene-lammers-steps-up-to-eurocup-3-with-mp-motorsport|website=[[MP Motorsport]]|access-date=2026-01-28|language=en|date=2026-01-28}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=8 | {{flagicon|ESP}} [[Campos Racing|Griffin Core]]<ref name=":0" />
+| rowspan=2 | 5
+| nowrap| {{flagicon|AUS}} [[Patrick Heuzenroeder]]<ref>{{Cite web |date=14 January 2026 |title=Patrick Heuzenroeder signs with GriffinCore Campos Racing to compete in Eurocup-3 |url=https://www.camposracing.com/en/noticias/eurocup3/patrick-heuzenroeder-signs-with-griffincore-campos-racing-to-compete-in-eurocup-3 |access-date=14 January 2026 |website=[[Campos Racing]]}}</ref>
+|
+| 1–5
+|-
+| {{flagicon|ITA}} [[Maximilian Popov]]<ref>{{Cite Instagram |postid=DdmVCltiB01 |user=camposracing |title=Maximilian Popov joins Campos Racing for the final three rounds of the Eurocup-3 season 🏁 |author=[[Campos Racing]] |date=2026-09-22}}</ref>
+|
+| 6–8
+|-
+| 9
+| {{flagicon|BEL}} [[Thomas Strauven]]<ref>{{Cite web |last=Tirado |first=Seb |date=24 March 2025 |title=Strauven: 'We're looking quite good to be fighting for the championship' in Spanish F4 |url=https://feederseries.net/2025/03/24/strauven-were-looking-quite-good-to-be-fighting-for-the-championship-in-spanish-f4/ |access-date=30 July 2025 |website=Feeder Series |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 10
+| {{flagicon|THA}} [[Enzo Tarnvanichkul]]<ref name="Tarnvanichkul">{{Cite web |date=26 January 2026 |title=Enzo Tarnvanichkul completes GriffinCore Campos Racing line-up in Eurocup-3 |url=https://www.camposracing.com/en/noticias/eurocup3/enzo-tarnvanichkul-completes-griffincore-campos-racing-line-up-in-eurocup-3 |access-date=26 January 2026 |website=[[Campos Racing]]}}</ref>
+|
+| All
+|-
+| rowspan=4 | 41
+| {{flagicon|USA}} [[Alex Powell]]<ref>{{Cite web |date=2026-01-19 |title=Alex Powell, fresh blood for GriffinCore Campos Racing in Eurocup-3 |url=https://www.camposracing.com/en/noticias/eurocup3/alex-powell-fresh-blood-for-griffincore-campos-racing-in-eurocup-3 |access-date=2026-01-19 |website=[[Campos Racing]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1–4, 6
+|-
+| {{flagicon|PRT}} [[Francisco Macedo (racing driver)|Francisco Macedo]]<ref name=":10" />
+|
+| 5
+|-
+| {{flagicon|SGP}} [[Kabir Anurag]]<ref>{{Cite news |date=2026-10-15 |title=Feeder Series (@feeder_series) on X: 'DRIVER ANNOUNCEMENT {{!}} 🇸🇬 Kabir Anurag joins Campos for next weekend’s Eurocup-3 round at Budapest!' |url=https://x.com/feeder_series/status/2110721175726772503 |access-date=2026-10-16 |work=X (formerly Twitter) |language=en-US}}</ref>
+| align="center" nowrap| {{motorsport class|Rookie}} {{motorsport class|Guest}}
+| 7
+|-
+| {{flagicon|MCO}} Matteo Giaccardi<ref name="Barcelona"/>
+| align="center" | {{motorsport class|Rookie}} {{motorsport class|Guest}}
+| 8
+|-
+| rowspan=5 | {{flagicon|ESP}} TC Racing<ref name=":0" />
+| rowspan=4 | 11
+| {{flagicon|ROU}} [[Luca Viișoreanu]]<ref>{{Cite web |date=5 February 2026 |title=TC Racing Completes Its 2026 Eurocup 3 Lineup with Luca Viisoreanu |url=https://tcracing.es/ |access-date=5 February 2026 |website=TC Racing}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1–2
+|-
+| {{flagicon|ESP}} [[Juan Cota]]<ref>{{Cite web |date=2026-06-30 |title=TC Racing on Instagram: 'BIG NEWS! 🚨 This weekend at Imola, @juancotaa_ will step into Our Eurocup-3 seat and represent TC Racing on track! 🏁🇮🇹' |url=https://www.instagram.com/p/DaNMNYLRg00/?hl=en |access-date=2026-06-30 |website=[[Instagram]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 3–4, 6
+|-
+| {{flagicon|DEU}} [[Valentin Kluss]]<ref name=":10" />
+|
+| 5
+|-
+| {{flagicon|USA}} Rahim Alibhai<ref>{{Cite news |date=2026-10-19 |title=Feeder Series (@feeder_series) on X: 'DRIVER ANNOUNCEMENT {{!}} 🇺🇸 Rahim Alibhai joins TC Racing for this weekend’s Eurocup-3 round at Budapest!' |url=https://x.com/feeder_series/status/2112238750332039579 |access-date=2026-10-19 |work=X (formerly Twitter) |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}} {{motorsport class|Guest}}
+| 7–8
+|-
+| 31
+| {{flagicon|ARG}} Renzo Barbuy<ref name=":3">{{Cite web |last=Wood |first=Ida |date=2026-01-15 |title=Eurocup-3 grid grows with Campos, Courtois and Palou's signings |url=https://formulascout.com/eurocup-3-grid-grows-with-campos-courtois-and-palous-signings/137591 |access-date=2026-01-16 |website=Formula Scout |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]<ref name=":0" />
+| 14
+| {{flagicon|ARE}} [[Keanu Al Azhari]]<ref>{{Cite web |last=Novak|first=Tracy|date=30 January 2026|title=Hitech confirms Keanu Al Azhari for its Eurocup-3 programme|url=https://www.hitechgp.co.uk/hitech-confirms-keanu-al-azhari-for-its-eurocup-3-programme/|access-date=30 January 2026|website=[[Hitech Grand Prix]]|language=en-US}}</ref>
+|
+| All
+|-
+| 23
+| {{flagicon|BGR}} [[Stefan Bostandjiev]]<ref>{{Cite web |last=Novak |first=Tracy |date=28 January 2026|title=Hitech welcomes Stefan Bostandjiev to its Eurocup-3 roster |url=https://www.hitechgp.co.uk/hitech-welcomes-stefan-bostandjiev-to-its-eurocup-3-roster/ |access-date=28 January 2026|website=[[Hitech Grand Prix]] |language=en-US}}</ref>
+|
+| All
+|-
+| 39
+| {{flagicon|ARG}} [[Santino Panetta]]<ref>{{Cite web |title=Hitech prepares for Eurocup-3 debut, announcing Santino Panetta |url=https://www.hitechgp.co.uk/hitech-prepares-for-eurocup-3-debut-announcing-santino-panetta/ |website=[[Hitech GP]] |date=1 December 2025 |access-date=1 December 2025 |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 84
+| {{flagicon|ARG}} [[Gino Trappa]]<ref>{{Cite web |last=Novak |first=Tracy |date=29 January 2026|title=Hitech continues to expand Eurocup-3 roster with Gino Trappa |url=https://www.hitechgp.co.uk/hitech-continues-to-expand-eurocup-3-roster-with-gino-trappa/ |access-date=29 January 2026|website=[[Hitech Grand Prix]] |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]<ref name=":0" />
+| 16
+| {{flagicon|PHL}} [[Bianca Bustamante]]<ref name=":2">{{Cite web|title=Bianca Bustamante signs with Palou Motorsport for 2026 Season|url=https://www.biancabustamante.com/post/bianca-bustamante-signs-with-palou-motorsport-for-2026-season|website=[[Bianca Bustamante]]|date=1 December 2025|access-date=1 December 2025|first=Xue|last=Leone|language=en-US}}</ref>
+|
+| All
+|-
+| 27
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]<ref>{{Cite web |title=Eyckmans and Lammers graduate to Eurocup-3 with MP Motorsport |url=https://formulascout.com/eyckmans-and-lammers-graduate-to-eurocup-3-with-mp-motorsport/137728 |website=Formula Scout |date=28 January 2026 |access-date=28 January 2026 |language=en-US |first=Allen |last=Peter}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 33
+| {{flagicon|FRA}} [[Rafaël Pérard]]<ref name=":3" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 48
+| {{flagicon|USA}} [[James Egozi]]<ref name=":6" />
+|
+| All
+|-
+| rowspan=7 | {{flagicon|GBR}} [[Double R Racing]]<ref name=":0" />
+| rowspan=4 | 26
+| {{flagicon|SWE}} [[Linus Lundqvist]]<ref name=":8" />
+|
+| 1
+|-
+| {{flagicon|GBR}} [[Tommy Harfield]]<ref>{{Cite web |date=2026-06-03 |title=Eurocup-3 on Instagram: 'The grid is set and ready to go in @autodromodoalgarve 🔥' |url=https://www.instagram.com/eurocup_3/p/DZHp6HsoGTc/ |access-date=2026-06-03 |website=[[Instagram]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 2–4
+|-
+| {{flagicon|GBR}} [[James Hedley]]<ref name=":10" />
+|
+| 5–6
+|-
+| {{flagicon|GBR}} Josh McLean<ref>{{Cite Instagram |postid=DewJQnkF6tC |user=eurocup_3 |title=The Hungaroring grid is ready. 🇭🇺🏁 |author=[[Eurocup-3]] |date=2026-10-21}}</ref>
+| align="center" | {{motorsport class|Rookie}} {{motorsport class|Guest}}
+| 7–8
+|-
+| rowspan=2 | 77
+| {{flagicon|GBR}} [[Bart Harrison]]<ref name=":7" />
+| align="center" | {{motorsport class|Rookie}}
+| 1–7
+|-
+| {{flagicon|GBR}} Dayton Coulthard<ref name="Barcelona">{{Cite Instagram |postid=DfUTOGqF3GD |user=eurocup_3 |title=The grid is set. 🏁🔥 |author=[[Eurocup-3]] |date=2026-11-04}}</ref>
+| align="center" | {{motorsport class|Rookie}} {{motorsport class|Guest}}
+| 8
+|-
+| 91
+| {{flagicon|AGO}} Lorenzo Campos<ref name=":7">{{Cite web |last=Gascoigne |first=Roger |date=2026-02-26 |title=Double R Racing's line-up for racing return in Eurocup-3 revealed |url=https://formulascout.com/double-r-racings-line-up-for-racing-return-in-eurocup-3-revealed/138106 |access-date=2026-02-27 |website=Formula Scout |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=9 | {{flagicon|ESP}} GRS Team<ref name=":0" />
+| rowspan=3 | 44
+| {{flagicon|FRA}} [[Rayan Caretti]]<ref>{{Cite web |date=2026-03-26 |title=Rayan Caretti joins GRS Team to participate in the 2026 EuroCup-3 season |url=https://grs-team.com/en/rayan-caretti-joins-grs-team-to-participate-in-the-2026-eurocup-3-season/ |access-date=2026-03-26 |website=GRS Team |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1–6
+|-
+| {{flagicon|AND}} Frank Porté Ruiz<ref>{{Cite news |date=2026-10-22 |title=Feeder Series (@feeder_series) on X: 'NEWS {{!}} 🇦🇩 Frank Porté Ruiz will race at this weekend’s Eurocup-3 round with GRS! ' |url=https://x.com/feeder_series/status/2113237480199840133 |access-date=2026-10-23 |work=X (formerly Twitter) |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}} {{motorsport class|Guest}}
+| 7
+|-
+| {{flagicon|ESP}} [[Juan Cota]]
+| align="center" | {{motorsport class|Rookie}}
+| 8
+|-
+| rowspan=6 | 70
+| {{flagicon|USA}} Andre Rodriguez<ref name=":4">{{Cite web |date=2026-01-19 |title=Andre Rodriguez to make his EuroCup-3 debut with GRS Team |url=https://grs-team.com/en/andre-rodriguez-to-make-his-eurocup-3-debut-with-grs-team/ |access-date=2026-01-19 |website=GRS Team |language=en-US}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1
+|-
+| {{flagicon|DEU}} Jakob Bergmeister<ref>{{Cite web |date=2026-06-02 |title=GRS Team on Instagram: '📣Driver news📣' |url=https://www.instagram.com/grsteam_/p/DZFZq03Kxl4/ |access-date=2026-06-02 |website=[[Instagram]]}}</ref>
+|
+| 2
+|-
+| {{flagicon|BEL}} [[Yani Stevenheydens]]<ref>{{Cite Instagram |postid=DaPyJlwFuHM |user=eurocup_3 |title=The Imola grid is ready. 🇮🇹🔥 |author=[[Eurocup-3]] |date=2026-07-01}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 3
+|-
+| {{flagicon|UKR}} [[Oleksandr Bondarev]]<ref name=":9" />
+| align="center" | {{motorsport class|Rookie}}
+| 4{{efn|Bondarev was originally entered into Round 4, but withdrew and was replaced by Maciá.}}
+|-
+| {{flagicon|ESP}} Dani Maciá<ref>{{Cite Instagram |postid=DbbhEk0xV2H |user=danimaciam |title=🚨𝗡𝗢 𝗘𝗦𝗧𝗔𝗕𝗔 𝗘𝗡 𝗟𝗢𝗦 𝗣𝗟𝗔𝗡𝗘𝗦… ¡𝗣𝗘𝗥𝗢 𝗡𝗢𝗦 𝗩𝗔𝗠𝗢𝗦 𝗔 𝗠𝗢𝗡𝗭𝗔!🇮🇹 |first=Dani |last=Maciá |date=2026-07-30}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 4–5
+|-
+| {{flagicon|GBR}} [[Kai Daryanani]]<ref>{{Cite web |date=2026-09-18 |title=Kai Daryanani to race with GRS for the remainder of the Eurocup-3 season |url=https://grs-team.com/en/kai-daryanani-to-race-with-grs-team-for-the-remainder-of-the-eurocup-3-season/ |access-date=2026-09-21 |website=GRS Team |language=en-US}}</ref>
+|
+| 6–8
+|}
+| valign="top" |
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! Legend
+|-
+| align="center" | {{motorsport class|Rookie}}
+| Rookie
+|-
+| align="center" | {{motorsport class|Guest}}
+| Guest driver
+|}
+|}
+
+* [[Yuanpu Cui]] was originally announced to be part of [[Double R Racing]]'s lineup, but did not enter any rounds.<ref name=":7" />
+
+=== Calendar ===
+The provisional calendar was announced on 30 July 2025.<ref>{{Cite web |title=Eurocup-3 on Instagram: 'A new era begins.' |url=https://www.instagram.com/eurocup_3/p/DMu1njxNfnA/ |website=[[Instagram]] |date=30 July 2025 |access-date=30 July 2025}}</ref> That first draft included the new [[Spanish Grand Prix]] venue [[Madring]], even though the circuit denied that any agreement regarding the Eurocup-3 round was achieved.<ref>{{Cite web |last=Chambenoit |first=Mathieu |date=31 July 2025 |title=Madring denies the presence of Eurocup-3 on the 2026 calendar |url=https://www.autohebdof1.com/actualites/monoplace/le-madring-dement-la-presence-de-leurocup-3-au-calendrier-2026.html |access-date=31 July 2025 |website=Autohebdo}}</ref> An updated version of the calendar was released on 4 December 2025, where the planned Madring event was not included, with one venue still to be announced.<ref>{{Cite web |date=4 December 2025 |title=Eurocup-3 on Instagram: 'Introducing the 2026 Eurocup-3 calendar. 🗓️' |url=https://www.instagram.com/eurocup_3/p/DR1zPWYjMqs/ |access-date=4 December 2025 |website=[[Instagram]]}}</ref> The sixth round was later confirmed to be held at [[Circuito de Jerez]] two weeks after the round at [[Silverstone Circuit]].<ref>{{Cite web |title=Eurocup-3 updates its 2026 calendar |url=https://eurocup3.org/eurocup-3-updates-its-2026-calendar/ |website=[[Eurocup-3]] |language=en-US |date=20 May 2026 |access-date=20 May 2026}}</ref> For the first time ever, the series visited the United Kingdom and Hungary, with its fifth round taking place at [[Silverstone Circuit]] and its seventh round at the [[Hungaroring]]. The series also debuted at [[Imola Circuit]], while [[TT Circuit Assen]], [[Circuit de Spa-Francorchamps]] and the [[Red Bull Ring]] all left the schedule. Three of the rounds were held using the three-round format that added a sprint race to the weekend.
+{| class="wikitable" style="font-size: 85%;"
+! colspan=2 | Round
+! Circuit
+! Date
+! Support bill
+! Map of circuit locations
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|FRA}} [[Circuit Paul Ricard]], [[Le Castellet, Var|Le Castellet]]
+| rowspan=2 | 2 May
+| rowspan=3 | ''[[2026 European Le Mans Series|European Le Mans Series]]<br />[[2026 Le Mans Cup|Le Mans Cup]]<br />[[2026 Ligier European Series|Ligier European Series]]''
+| rowspan=19 | {{location map+|Europe|float=right|width=450|caption=|places={{location map~ |Europe |lat=43.250556 |long=5.791667 |label='''[[Circuit Paul Ricard|Le Castellet]]''' |position=right}}
+
+{{location map~ |Europe |lat=37.232 |long=-8.632 |label='''[[Algarve International Circuit|Portimão]]''' |position=right}}
+
+{{location map~ |Europe |lat=44.341111 |long=11.713333 |label='''[[Imola Circuit|Imola]]''' |position=right}}
+
+{{location map~ |Europe |lat=36.708333 |long= -6.034167 |label='''[[Circuito de Jerez|Jerez]]''' |position=right}}
+
+{{location map~ |Europe |lat=52.071 |long=-1.016 |label='''[[Silverstone Circuit|Silverstone]]''' |position=right}}
+
+{{location map~ |Europe |lat=41.57 |long=2.261111 |label='''[[Circuit de Barcelona-Catalunya|Barcelona]]''' |position=right}}
+
+{{location map~ |Europe |lat=45.620556 |long=9.289444 |label='''[[Monza Circuit|Monza]]''' |position=right}}
+
+{{location map~ |Europe |lat=47.582222 |long=19.251111 |label='''[[Hungaroring]]''' |position=right}}}}
+|-
+! SR
+|-
+! R2
+| 3 May
+|-
+! rowspan=2 | 2
+! R1
+| rowspan=2 | {{flagicon|PRT}} [[Algarve International Circuit]], [[Portimão]]
+| 6 June
+| rowspan=2 | ''[[2026 F4 Spanish Championship|F4 Spanish Championship]]''
+|-
+! R2
+| 7 June
+|-
+! rowspan=3 | 3
+! R1
+| rowspan=3 | {{flagicon|ITA}} [[Imola Circuit]], [[Imola]]
+| 4 July
+| rowspan=3 |''[[2026 European Le Mans Series|European Le Mans Series]]<br>[[2026 Porsche Carrera Cup Benelux|Porsche Carrera Cup Benelux]]''
+|-
+! SR
+| rowspan=2 | 5 July
+|-
+! R2
+|-
+! rowspan=2 | 4
+! R1
+| rowspan=2 | {{flagicon|ITA}} [[Monza Circuit]], [[Monza]]
+| 1 August
+| rowspan=2 |''[[2026 Prototype Cup Europe|Prototype Cup Europe]]''
+|-
+! R2
+| 2 August
+|-
+! rowspan=2 | 5
+! R1
+| rowspan=2 | {{flagicon|GBR}} [[Silverstone Circuit]], [[Silverstone]]
+| 12 September
+| rowspan=2 |''[[2026 European Le Mans Series|European Le Mans Series]]<br />[[2026 Le Mans Cup|Le Mans Cup]]<br />[[2026 Ligier European Series|Ligier European Series]]''
+|-
+! R2
+| 13 September
+|-
+! rowspan=3 | 6
+! R1
+| rowspan=3 | {{flagicon|ESP}} [[Circuito de Jerez]], [[Jerez de la Frontera]]
+| rowspan=2 nowrap| 26 September
+| rowspan=3 |''[[2026 F4 Spanish Championship|F4 Spanish Championship]]<br>GR Cup Spain''
+|-
+! SR
+|-
+! R2
+| nowrap| 27 September
+|-
+! rowspan=2 | 7
+! R1
+| rowspan=2 | {{flagicon|HUN}} [[Hungaroring]], [[Mogyoród]]
+| 24 October
+| rowspan=2 nowrap| ''[[2026 TCR Eastern Europe Touring Car Series|TCR Eastern Europe Touring Car Series]]<br>[[2026 Formula 4 CEZ Championship|Formula 4 CEZ Championship]]''
+|-
+! R2
+| 25 October
+|-
+! rowspan=2 | 8
+! R1
+| rowspan=2 nowrap| {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]], [[Montmeló]]
+| 7 November
+| rowspan=2 | ''[[2026 GB3 Championship|GB3 Championship]]<br>[[2026 TCR Spain Touring Car Championship|TCR Spain Touring Car Championship]]''
+|-
+! R2
+| 8 November
+|}
+
+=== Season report ===
+
+==== First half ====
+The 2026 Eurocup-3 season began its main season at the [[Circuit Paul Ricard]] with [[Hitech Grand Prix|Hitech]]'s [[Keanu Al Azhari]] and [[MP Motorsport|MP]]'s [[Gianmarco Pradel]] sharing pole positions in qualifying. Al Azhari stalled from pole position in the opening race, handing the lead to MP's [[René Lammers]] as [[Campos Racing|Griffin Core]]'s [[Alex Powell]] overtook [[Palou Motorsport|Palou]]'s [[James Egozi]] for second. Egozi quickly retook second and closed up to Lammers, before he claimed the lead with five minutes to go to take victory. Reversed-grid pole position went to Griffin Core's [[Enzo Tarnvanichkul]], but [[Drivex]] driver [[Christopher El Feghali]] overtook him on the first lap. He maintained his lead to secure his first career single-seater victory, with Tarnvanichkul second as Egozi rose up the order to third. Race three began with Egozi jumping polesitter Pradel and MP's [[Ean Eyckmans]] to take the lead. Pradel then retired with a mechanical issue before Al Azhari and Egozi spent several laps battling for the lead. Al Azhari got in front in the end to claim victory, with Egozi taking second to end the weekend with a 13-point championship lead. Behind the pair, Powell, Lammers and Eyckmans battled over third place, with Powell taking it on the road before a post-race penalty handed the place to Eyckmans.<ref>{{Cite web |last=Awcock |first=Jacob |date=2026-05-05 |title=Egozi the early Eurocup-3 leader as one of three Paul Ricard winners |url=https://formulascout.com/egozi-the-early-eurocup-3-leader-as-one-of-three-paul-ricard-winners/139200 |access-date=2026-05-14 |website=Formula Scout |language=en-US}}</ref><ref>{{Cite web |last=FormulaRapida.net |date=2026-05-05 |title=Egozi Leads Eurocup-3 After Thrilling Opener at Paul Ricard |url=https://formularapida.net/en/egozi-leads-eurocup-3-after-thrilling-opener-at-paul-ricard/ |access-date=2026-05-14 |website=FormulaRapida.net |language=en-US}}</ref>
+
+Round two at [[Algarve International Circuit|Portimão]] began with El Feghali taking pole position for the first race. He and Al Azhari had slow starts, allowing Lammers to take the lead. Egozi slotted into second, but attacked Lammers right away and took the lead at the end of the opening lap. El Feghali dropped to fourth, before hitting Powell while trying to move back into third. Powell was forced to retire, and El Feghali was handed a post-race penalty that handed third to Palou's [[Heitor Dall'Agnol]]. Egozi won the race before continuing his advantage into Sunday by taking pole position for race two. He held the lead at the start ahead of Eyckmans and controlled proceedings from then on. Three safety car phases punctured the race, but Egozi remained faultless to take his second victory of the weekend. Dall'Agnol took second ahead of Al Azhari, who was now 44 points behind leader Egozi in the standings.<ref>{{Cite web |last= |first= |date=2026-06-08 |title=Feeder Series weekend review, results and standings: 04–07 June 2026 |url=https://feederseries.net/2026/06/08/feeder-series-weekend-review-results-and-standings-04-07-june-2026/ |access-date=2026-06-23 |website=Feeder Series |language=en}}</ref><ref>{{Cite web |last=Chambenoit |first=Mathieu |date=2026-06-06 |title=Portimão - Race 1: Egozi wins, Pérard scores points |url=https://www.autohebdof1.com/news/car/eurocup/portimao-race-1-egozi-wins-perard-scores-points.html |access-date=2026-06-23 |website=AutoHebdo |language=en}}</ref>
+
+Eurocup-3's debut at [[Imola Circuit]] began with Egozi claiming pole position in both qualifying sessions. The first race saw Egozi initially hold on to his lead throughout two safety car periods, before a mechanical issue forced him into retirement on lap eleven. That handed the lead to Dall'Agnol, who won on the road, but was handed a post-race penalty for an incident on the opening lap. Eyckmans inherited his maiden victory ahead of Powell, with Dall'Agnol dropping to third. The sprint race began with Tarnvanichkul stalling, before he was rear-ended and a five-car crash ensued, causing a red flag. Heuzenroeder led the restart from reversed-grid pole position and managed the rest of the race to take his maiden win. Mistakes for Tecnicar's [[Kacper Sztuka]] and Al Azhari dropped them out of podium contention, which, coupled with a post-race penalty for TC Racing's [[Juan Cota]], saw Hitech's [[Gino Trappa]] and Pradel take second and third. Egozi was back in front for race three and took an unchallenged lights-to-flag victory. Behind him, teammate [[Rafaël Pérard]] spent the race fending off Sztuka to take his maiden podium. Al Azhari in fourth dropped to third in the standings, behind Eyckmans, who now trailed Egozi by 56 points.<ref>{{Cite web |last= |first= |date=2026-07-06 |title=Feeder Series weekend review, results and standings: 03–05 July 2026 |url=https://feederseries.net/2026/07/06/feeder-series-weekend-review-results-and-standings-03-05-july-2026/ |access-date=2026-07-24 |website=Feeder Series |language=en}}</ref>
+
+The first half of the season ended at [[Monza Circuit]] began with Pérard following up his first podium with a maiden pole position for race one. Slow starts for Powell and Pradel from second and third saw Egozi climb from seventh to fourth as Pérard held the lead. Egozi continued his rise up the order with moves on Heuzenroeder and Al Azhari, before passing Pérard on lap ten. He fought back, but Egozi was able to hold him behind as Lammers claimed the final podium spot from El Feghali. The latter took pole position for race two and defended from Egozi, who locked up and fell to sixth. Dall'Agnol then attacked for the lead before making contact with Pérard and then with El Feghali, taking both out of the race. He then lost out to a recovering Egozi, who took his sixth victory of 2026 to grow his lead to 93 points as a post-race penalty promoted Lammers to second and Sztuka to third.<ref>{{Cite web |last= |first= |date=2026-08-03 |title=Feeder Series weekend review, results and standings: 30 July–2 August 2026 |url=https://feederseries.net/2026/08/03/feeder-series-weekend-review-results-and-standings-30-july-2-august-2026/ |access-date=2026-09-08 |website=Feeder Series |language=en}}</ref>
+
+==== Second half ====
+The series debuted at [[Silverstone Circuit]] for its fifth round of the season, and Al Azhari took pole position in both qualifying sessions. Eyckmans started race one in second, but dropped behind Lammers at the start, who attacked Al Azhari until the safety car was deployed. On the restart, Al Azhari was able to pull away and took victory, while Egozi took the final podium spot off Eyckmans. Wet conditions for the second race meant Al Azhari and second-placed Pradel both had slow starts, allowing Egozi to move from fourth to first in the opening lap. He gapped the field as a spin cost Pradel third place, handing it to Eyckmans. With three laps to go, an issue with Al Azhari's front wing saw him drop down the order. Eyckmans took second and Dall’Agnol third, with Al Azhari finishing seventh, allowing Egozi to again extend his championship lead to 107 points over Eyckmans.<ref>{{Cite web |last= |first= |date=2026-09-14 |title=Feeder Series weekend review, results and standings: 11–13 September 2026 |url=https://feederseries.net/2026/09/14/feeder-series-weekend-review-results-and-standings-11-13-september-2026/ |access-date=2026-09-24 |website=Feeder Series |language=en}}</ref>
+
+Round six at the [[Circuito de Jerez]] began with Egozi on pole position for the first race as he set out to clinch the championship with two weekends to spare. Strauven qualified second, but was unable to threaten Egozi as the American quickly built a gap. Three safety car periods punctured the race, but Egozi handled all three restarts to take his eighth win of the year ahead of Strauven's maiden podium in second and Tarnvanichkul in third. Reverse-grid pole position went to Griffin Core debutant [[Maximilian Popov]], but Al Azhari made the better start and took the lead. A red flag then came out after a crash further down in the field required barrier repairs, and nine minutes of racing after the restart saw no changes at the top, handing Al Azhari his first win of the season ahead of Popov and Pérard. Lammers took pole position for the third race and led Egozi through a first-lap safety car. He gapped the field after the restart to take his maiden victory, while Egozi in second sealed the championship title with a 122-point lead and Dall’Agnol took third place.<ref>{{Cite web |last= |first= |date=2026-09-29 |title=Feeder Series weekend review, results and standings: 24–27 September 2026 (Europe) |url=https://feederseries.net/2026/09/29/feeder-series-weekend-review-results-and-standings-24-27-september-2026/ |access-date=2026-10-23 |website=Feeder Series |language=en}}</ref>
+
+Another new circuit followed for round seven as the series raced at the [[Hungaroring]], where Eyckmans took pole position for the first race. He lost out to Dall’Agnol and Al Azhari at the start and the pair began gapping the field. Egozi rose up from seventh on the grid to take third off Eyckmans. A late safety car brought the field back together, and Egozi attacked Al Azhari for second. He ran wide, allowing Eyckmans back onto the podium as Dall’Agnol secured his maiden victory. Egozi took pole position for race two and held his lead as Lammers moved up from fifth to second. He did that by jumping the start, however, so was handed a ten-second penalty. The top positions remained static for the rest of the race as Egozi took his ninth victory to break the series win record, Lammers dropped to 23rd after his penalty and Dall’Agnol and Al Azhari inherited second and third.<ref>{{Cite web |last= |first= |date=2026-10-26 |title=Feeder Series weekend review, results and standings: 22–25 October 2026 |url=https://feederseries.net/2026/10/26/feeder-series-weekend-review-results-and-standings-22-25-october-2026/ |access-date=2026-11-06 |website=Feeder Series |language=en}}</ref>
+
+Egozi claimed his sixth pole position of the year in qualifying for the penultimate race at the [[Circuit de Barcelona-Catalunya]]. Dall'Agnol and Lammers started behind him, and the Brazilian took the lead past Egozi at the start of the first race as Lammers ran off track and allowed Sztuka and Al Azhari through. The Emirati passed Sztuka on lap seven and began pressuring Egozi. He made his move and took the lead on lap 16, but Dall'Agnol had enough of a gap to ensure victory. Al Azhari then claimed pole position for the second race. He had to fend off a fast-starting Eyckmans, who moved past front-row starter Egozi, but the Belgian found no way past and settled for second. Al Azhari took victory to secure the runner-up spot in the standings, while Egozi kept Lammers behind to take his fifteenth podium of the year. Dall'Agnol came home fifth to secure the rookie title.<ref>{{Cite web |last=Wood |first=Ida |date=2026-11-09 |title=Al Azhari becomes Eurocup-3 runner-up with Barcelona finale win |url=https://formulascout.com/al-azhari-becomes-eurocup-3-runner-up-with-barcelona-finale-win/140948 |access-date=2026-11-27 |website=Formula Scout |language=en-US}}</ref><ref>{{Cite web |last= |first= |date=2026-11-09 |title=Feeder Series weekend review, results and standings: 03–08 November 2026 |url=https://feederseries.net/2026/11/09/feeder-series-weekend-review-results-and-standings-03-08-november-2026/ |access-date=2026-11-27 |website=Feeder Series |language=en}}</ref>
+
+=== Race results ===
+{| class="wikitable" style="font-size: 85%;"
+! colspan=2 | Round
+! Circuit
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+! Rookie winner
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|FRA}} [[Circuit Paul Ricard]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|USA}} [[James Egozi]]
+| nowrap| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! SR
+|
+| {{flagicon|USA}} [[James Egozi]]
+| nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]
+| {{flagicon|ESP}} [[Drivex]]
+| nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]
+|-
+! R2
+| {{flagicon|AUS}} [[Gianmarco Pradel]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|USA}} [[Alex Powell]]
+|-
+! rowspan=2 | 2
+! R1
+| rowspan=2 | {{flagicon|PRT}} [[Algarve International Circuit]]
+| nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! R2
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+|-
+! rowspan=3 | 3
+! R1
+| rowspan=3 | {{flagicon|ITA}} [[Imola Circuit]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]{{efn|[[James Egozi]] set the fastest lap but did not finish in the top ten, so he was ineligible to score the point for it. [[Heitor Dall'Agnol]] scored the point for setting the fastest lap among those finishing in the top ten.}}
+| {{flagicon|BEL}} [[Ean Eyckmans]]{{efn|[[Heitor Dall'Agnol]] originally won the race, but later received a 5-second time penalty for forcing another driver off the track. [[Ean Eyckmans]], initially classified second, thus inherited the win.}}
+| {{flagicon|NLD}} [[MP Motorsport]]
+| {{flagicon|BEL}} [[Ean Eyckmans]]
+|-
+! SR
+|
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|AUS}} [[Patrick Heuzenroeder]]
+| {{flagicon|ESP}} [[Campos Racing|Griffin Core]]
+| {{flagicon|ARG}} [[Gino Trappa]]
+|-
+! R2
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|FRA}} [[Rafaël Pérard]]
+|-
+! rowspan=2 | 4
+! R1
+| rowspan=2 | {{flagicon|ITA}} [[Monza Circuit]]
+| {{flagicon|FRA}} [[Rafaël Pérard]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|FRA}} [[Rafaël Pérard]]
+|-
+! R2
+| {{flagicon|LBN}} [[Christopher El Feghali]]
+| nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! rowspan=2 | 5
+! R1
+| rowspan=2 | {{flagicon|GBR}} [[Silverstone Circuit]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! R2
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| align="left" | {{flagicon|BEL}} [[Ean Eyckmans]]
+|-
+! rowspan=3 | 6
+! R1
+| rowspan=3 | {{flagicon|ESP}} [[Circuito de Jerez]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|BEL}} [[Thomas Strauven]]
+|-
+! SR
+|
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|FRA}} [[Rafaël Pérard]]
+|-
+! R2
+| {{flagicon|NLD}} [[René Lammers]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|NLD}} [[René Lammers]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! rowspan=2 | 7
+! R1
+| rowspan=2 | {{flagicon|HUN}} [[Hungaroring]]
+| {{flagicon|BEL}} [[Ean Eyckmans]]
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+|-
+! R2
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+|-
+! rowspan=2 | 8
+! R1
+| rowspan=2 nowrap| {{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+|-
+! R2
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|BEL}} [[Ean Eyckmans]]
+|}
+
+=== Championship standings ===
+
+==== Scoring system ====
+For races one and two, points were awarded to the top ten classified finishers, along with bonus points for pole position and fastest lap, as follows:<ref>{{Cite web |last=Tirado |first=Seb |date=2025-05-15 |title=Eurocup-3: 2025 season guide |url=https://feederseries.net/2025/05/15/eurocup-3-2025-season-guide/ |access-date=2025-05-16 |website=Feeder Series |language=en}}</ref>
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | '''1st''' 
+| style="background:#DFDFDF" | '''2nd''' 
+| style="background:#FFDF9F" | '''3rd''' 
+| style="background:#DFFFDF" | '''4th''' 
+| style="background:#DFFFDF" | '''5th''' 
+| style="background:#DFFFDF" | '''6th''' 
+| style="background:#DFFFDF" | '''7th''' 
+| style="background:#DFFFDF" | '''8th''' 
+| style="background:#DFFFDF" | '''9th''' 
+| style="background:#DFFFDF" | '''10th''' 
+| '''[[Pole position|Pole]]''' 
+| '''[[Fastest lap|FL]]''' 
+|-
+! Points
+| style="background:#FFFFBF" | 25
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| 2
+| 1
+|}
+
+For weekends holding three races, the shorter and reverse-grid sprint race awarded reduced points along with a bonus point for fastest lap, as follows:<ref>{{Cite web |title=Eurocup-3 2025 Sporting Regulations |url=https://www.rfeda.es/docs/2025/reglamentos/08_Circuitos/00.%20EUROCUP_3%202025%20Reglamento%20Deportivo_13.12.24.pdf |access-date=6 June 2025 |website=RFEDA}}</ref>
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | '''1st''' 
+| style="background:#DFDFDF" | '''2nd''' 
+| style="background:#FFDF9F" | '''3rd''' 
+| style="background:#DFFFDF" | '''4th''' 
+| style="background:#DFFFDF" | '''5th''' 
+| style="background:#DFFFDF" | '''6th''' 
+| style="background:#DFFFDF" | '''7th''' 
+| style="background:#DFFFDF" | '''8th''' 
+| style="background:#DFFFDF" | '''9th''' 
+| style="background:#DFFFDF" | '''10th''' 
+| '''[[Fastest lap|FL]]''' 
+|-
+! Points
+| style="background:#FFFFBF" | 10
+| style="background:#DFDFDF" | 9
+| style="background:#FFDF9F" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| 1
+|}
+
+==== Drivers' Championship ====
+{|
+|
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan=2 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+! colspan=2 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=2 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+|-
+! 1
+| align="left" | {{flagicon|USA}} [[James Egozi]]
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | ''3''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#DFFFDF" | ''6''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | ''3''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 10
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFDF9F" | '''3'''
+| style="background:#FFDF9F" | 3
+! 355
+|-
+! 2
+| align="left" | {{flagicon|ARE}} [[Keanu Al Azhari]]
+| style="background:#DFFFDF" | '''''7'''''
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22†
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFFFDF" | '''7'''
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | '''''1'''''
+! 225
+|-
+! 3
+| align="left" style="background:#CEF0FF" | {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | ''3''
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+! 199
+|-
+! 4
+| align="left" style="background:#CEF0FF" | {{flagicon|BEL}} [[Ean Eyckmans]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | '''3'''
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+! 194
+|-
+! 5
+| align="left" style="background:#CEF0FF" | {{flagicon|NLD}} [[René Lammers]]
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 25
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+! 191
+|-
+! 6
+| align="left" | {{flagicon|POL}} [[Kacper Sztuka]]
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 10
+! 85
+|-
+! 7
+| align="left" style="background:#CEF0FF" | {{flagicon|USA}} [[Alex Powell]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+|
+|
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+|
+|
+|
+|
+! 82
+|-
+! 8
+| align="left" style="background:#CEF0FF" | {{flagicon|FRA}} [[Rafaël Pérard]]
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24†
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | '''2'''
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+! 73
+|-
+! 9
+| align="left" | {{flagicon|AUS}} [[Gianmarco Pradel]]
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 16
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 13
+! 69
+|-
+! 10
+| align="left" style="background:#CEF0FF" nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]
+| style="background:#CFCFFF" | 14
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | '''9'''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | '''''7'''''
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+! 64
+|-
+! 11
+| align="left" style="background:#CEF0FF" | {{flagicon|BEL}} [[Thomas Strauven]]
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+! 61
+|-
+! 12
+| align="left" nowrap| {{flagicon|AUS}} [[Patrick Heuzenroeder]]
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 29†
+| style="background:#DFFFDF" | 5
+|
+|
+|
+|
+|
+|
+|
+! 51
+|-
+! 13
+| align="left" nowrap| {{flagicon|THA}} [[Enzo Tarnvanichkul]]
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+! 50
+|-
+! 14
+| align="left" style="background:#CEF0FF" | {{flagicon|ARG}} [[Gino Trappa]]
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 27†
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 27
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 27†
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 12
+! 36
+|-
+! 15
+| align="left" style="background:#CEF0FF" | {{flagicon|ARG}} [[Santino Panetta]]
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21†
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 26†
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+! 36
+|-
+! 16
+| align="left" style="background:#CEF0FF" | {{flagicon|ESP}} Dani Maciá
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 22
+| WD
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 24
+! 20
+|-
+! 17
+| align="left" | {{flagicon|ITA}} [[Maximilian Popov]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 12
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 8
+! 17
+|-
+! 18
+| align="left" style="background:#CEF0FF" | {{flagicon|GBR}} [[Bart Harrison]]
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 11
+|
+|
+! 16
+|-
+! 19
+| align="left" style="background:#CEF0FF" | {{flagicon|FRA}} [[Rayan Caretti]]
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 24†
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| WD
+| WD
+| WD
+|
+|
+|
+|
+! 4
+|-
+! 20
+| align="left" style="background:#CEF0FF" | {{flagicon|BRA}} [[Filippo Fiorentino]]
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+! 2
+|-
+! 21
+| align="left" style="background:#CEF0FF" | {{flagicon|ESP}} [[Juan Cota]]
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 13
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+|
+|
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 17
+|
+|
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+! 1
+|-
+! 22
+| align="left" | {{flagicon|PRT}} [[Francisco Macedo (racing driver)|Francisco Macedo]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+|
+|
+|
+|
+|
+|
+|
+! 1
+|-
+! 23
+| align="left" style="background:#CEF0FF" | {{flagicon|AGO}} Lorenzo Campos
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+! 0
+|-
+! 24
+| align="left" nowrap| {{flagicon|BGR}} [[Stefan Bostandjiev]]
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 26
+! 0
+|-
+! 25
+| align="left" style="background:#CEF0FF" | {{flagicon|SRB}} [[Andrej Petrović (racing driver)|Andrej Petrović]]
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 11
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 26
+| align="left" | {{flagicon|GBR}} [[James Hedley]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+! 0
+|-
+! 27
+| align="left" style="background:#CEF0FF" | {{flagicon|GBR}} [[Tommy Harfield]]
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 14
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 28
+| align="left" nowrap| {{flagicon|BRA}} [[Alceu Feldmann Neto]]
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 29†
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 19
+! 0
+|-
+! 29
+| align="left" | {{flagicon|GBR}} [[Casper Stevenson]]
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 30
+| align="left" style="background:#CEF0FF" | {{flagicon|CRI}} Benjamín Beckley
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+! 0
+|-
+! 31
+| align="left" nowrap| {{flagicon|PHL}} [[Bianca Bustamante]]
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 25
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+! 0
+|-
+! 32
+| align="left" style="background:#CEF0FF" | {{flagicon|GRC}} Stylianos Kolovos
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 29
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 23
+! 0
+|-
+! 33
+| align="left" style="background:#CEF0FF" | {{flagicon|ARG}} Renzo Barbuy
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 25
+! 0
+|-
+! 34
+| align="left" | {{flagicon|SWE}} [[Linus Lundqvist]]
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 24
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 35
+| align="left" style="background:#CEF0FF" | {{flagicon|ROU}} [[Luca Viișoreanu]]
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 36
+| align="left" style="background:#CEF0FF" | {{flagicon|GBR}} Nathan Tye
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 37
+| align="left" | {{flagicon|GBR}} [[Kai Daryanani]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 28†
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 20
+! 0
+|-
+! 38
+| align="left" style="background:#CEF0FF" | {{flagicon|USA}} Andre Rodriguez
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 39
+| align="left" | {{flagicon|FRA}} Édouard Borgna
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 22
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 40
+| align="left" | {{flagicon|DEU}} [[Valentin Kluss]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 41
+| align="left" nowrap| {{flagicon|DEU}} Jakob Bergmeister
+|
+|
+|
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 42
+| align="left" | {{flagicon|ESP}} [[Nacho Tuñón]]
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 24†
+|
+|
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 43
+| align="left" style="background:#CEF0FF" | {{flagicon|MCO}} {{Tooltip|Sam Urus|Actual name: Tomás Pregliasco}}
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 28
+| style="background:#CFCFFF" | 30
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 23
+|
+|
+|
+|
+! 0
+|-
+! 44
+| align="left" style="background:#CEF0FF" nowrap| {{flagicon|BEL}} [[Yani Stevenheydens]]
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|UKR}} [[Oleksandr Bondarev]]
+|
+|
+|
+|
+|
+|
+|
+|
+| WD
+| WD
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 0
+|-
+| colspan=22 | ''Guest drivers ineligible to score points:''
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|SGP}} [[Kabir Anurag]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 15
+|
+|
+! –
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|USA}} Rahim Alibhai
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 13
+| style="background:#FFFFFF" | DNS
+!  –
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|GBR}} Dayton Coulthard
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+!  –
+|-
+! —
+| align="left" | {{flagicon|AUT}} [[Oscar Wurz]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 27
+|
+|
+! –
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|BRA}} Bernardo Gentil
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+! –
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|MCO}} Matteo Giaccardi
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+! –
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|GBR}} Josh McLean
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+! –
+|-
+! —
+| align="left" style="background:#CEF0FF" | {{flagicon|AND}} Frank Porté Ruiz
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 22
+|
+|
+! –
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+! rowspan=2 |{{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan=2 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+! colspan=2 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=2 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+|}
+| valign="top" | {{Motorsport driver results legend}}'''Bold'''&nbsp;– Pole
+
+''Italics''&nbsp;– Fastest Lap
+
+†&nbsp;— Did not finish, but classified
+
+{{highlight|Rookie|#CEF0FF}}
+|}
+
+==== Teams' Championship ====
+Each team acquired the points earned by their two highest finishing drivers in each race., along with bonus points for fastest laps if applicable.
+
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan=2 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+! colspan=2 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=2 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+|-
+! rowspan=2 | 1
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | ''3''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFDF9F" | ''3''
+| style="background:#DFFFDF" | ''6''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | ''3''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+! rowspan=2 | 579
+|-
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+|-
+! rowspan=2 | 2
+| rowspan=2 align="left" | {{flagicon|NLD}} [[MP Motorsport]]
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+! rowspan=2 | 417
+|-
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+|-
+! rowspan=2 | 3
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| style="background:#DFFFDF" | ''7''
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | ''1''
+! rowspan=2 | 283
+|-
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 22†
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+|-
+! rowspan=2 | 4
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Campos Racing|Griffin Core]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+! rowspan=2 | 226
+|-
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 8
+|-
+! rowspan=2 | 5
+| rowspan=2 align="left" nowrap| {{flagicon|ESP}} [[Tecnicar Motorsport|Tecnicar by Amtog]]
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 21
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+! rowspan=2 | 105
+|-
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 24
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+|-
+! rowspan=2 | 6
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Drivex]]
+| style="background:#CFCFFF" | 14
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | ''7''
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 6
+! rowspan=2 | 62
+|-
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 15
+|-
+! rowspan=2 | 7
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Double R Racing]]
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 7
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+! rowspan=2 | 16
+|-
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+|-
+! rowspan=2 | 8
+| rowspan=2 align="left" | {{flagicon|ESP}} GRS Team
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24†
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 27
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 20
+! rowspan=2 | 4
+|-
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 21
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 26
+| WD
+| style="background:#CFCFFF" | 26
+| style="background:#CFCFFF" | 27
+| WD
+| WD
+| WD
+| style="background:#CFCFFF" | 28†
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan=2 | 9
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Thibaut Courtois|TC Racing]]
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 25
+! rowspan=2 | 1
+|-
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 17
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 26
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#FFFFFF" | DNS
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+! R1
+! SR
+! R2
+! R1
+! R2
+! R1
+! R2
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+! colspan=2 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Imola Circuit|IMO]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Monza Circuit|MNZ]]<br>{{flagicon|ITA}}
+! colspan=2 | [[Silverstone Circuit|SIL]]<br>{{flagicon|GBR}}
+! colspan=3 | [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+! colspan=2 | [[Hungaroring|HUN]]<br>{{flagicon|HUN}}
+! colspan=2 | [[Circuit de Barcelona-Catalunya|CAT]]<br>{{flagicon|ESP}}
+|}
+
+== Winter series ==
+{{Motorsport season|series=Eurocup-3|title=[[Eurocup-3]] Spanish Winter Championship|year=2026|previous=2025|footer=<small>Feeder series:<br>[[2026 F4 Spanish Championship#Winter series|Eurocup-4 Spanish Winter Championship]]</small>|subheader=<small>Drivers' Champion: </small>[[Keanu Al Azhari]]<br><small>Rookie Champion: </small>[[René Lammers]]<br><small>Teams' Champion: </small>[[Campos Racing]]|previouslink=2025 Eurocup-3 season#Winter series|nextlink=2027 Eurocup-3 season#Winter series}}
+
+The second running of the Eurocup-3 Spanish Winter Championship was held over three weekends and comprised nine races. [[Hitech Grand Prix|Hitech]] driver [[Keanu Al Azhari]] won the Drivers' Championship title with a race to spare. [[MP Motorsport]]'s [[René Lammers]] came third overall to claim the Rookie Championship, while [[Campos Racing]] won the Teams' Championship.
+
+=== Teams and drivers ===
+Teams utilized the same [[Dallara 326]] chassis powered by a [[Toyota]] three-cylinder 1.6-litre turbo engine and running [[Hankook]] tires used in the main series.
+
+{|
+|
+{| class="wikitable" style="font-size: 85%;"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Status
+! Rounds
+|-
+| rowspan=2 nowrap| {{flagicon|ESP}} [[Tecnicar Motorsport|Tecnicar by Amtog]]
+| 2
+| {{flagicon|POL}} [[Kacper Sztuka]]<ref name=":6" />
+|
+| All
+|-
+| 20
+| {{flagicon|CRI}} Benjamín Beckley<ref>{{Cite Instagram |author=Tecnicar by Amtog |user=tecnicar_racing |postid=DU5L_P7jEmK |date=February 18, 2026 |title=Tecnicar by Amtog welcomes Benjamim Beckley |access-date=February 18, 2026 |link=https://www.instagram.com/p/DU5L_P7jEmK/ |url-status= |archive-url= |archive-date= |ref=}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|NLD}} [[MP Motorsport]]
+| 4
+| {{flagicon|BEL}} [[Ean Eyckmans]]<ref name=":5">{{Cite web |last=Tirado |first=Seb |date=2026-02-18 |title=Eurocup-3 Spanish Winter Championship: 2026 season guide |url=https://feederseries.net/2026/02/18/eurocup-3-spanish-winter-championship-2026-season-guide/ |access-date=2026-02-19 |website=Feeder Series |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 12
+| {{flagicon|AUS}} [[Gianmarco Pradel]]<ref name=":5" />
+|
+| All
+|-
+| 17
+| {{flagicon|BRA}} [[Alceu Feldmann Neto]]<ref name=":5" />
+|
+| All
+|-
+| 99
+| {{flagicon|NLD}} [[René Lammers]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|ESP}} [[Campos Racing]]
+| 5
+| nowrap| {{flagicon|AUS}} [[Patrick Heuzenroeder]]<ref name=":5" />
+|
+| All
+|-
+| 9
+| {{flagicon|BEL}} [[Thomas Strauven]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 10
+| {{flagicon|THA}} [[Enzo Tarnvanichkul]]<ref name=":5" />
+|
+| All
+|-
+| 41
+| {{flagicon|USA}} [[Alex Powell]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|ESP}} [[Drivex]]
+| 6
+| {{flagicon|GRC}} Stylianos Kolovos<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 7
+| nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]<ref>{{Cite web |date=2026-02-13 |title=Drivex Team on Instagram: '🇱🇧 Chris is Back!' |url=https://www.instagram.com/p/DUtKWoNigBb/ |access-date=2026-02-14 |website=[[Instagram]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 13
+| {{flagicon|ESP}} [[Daniel Nogales]]<ref>{{Cite web |date=2026-02-17 |title=Drivex Team on Instagram: 'We’re pleased to confirm that @danielnogalesofficial will race with us once again in the first round of the @swchofficial with the Eurocup-3. 🤭🔙' |url=https://www.instagram.com/p/DU3fN_cCqCz/ |access-date=2026-02-17 |website=[[Instagram]]}}</ref>
+|
+| 1
+|-
+| 37
+| {{flagicon|BRA}} [[Filippo Fiorentino]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=2 | {{flagicon|ESP}} [[Thibaut Courtois|TC Racing]]
+| 11
+| {{flagicon|ROU}} [[Luca Viișoreanu]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 31
+| {{flagicon|ARG}} Renzo Barbuy<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| 14
+| {{flagicon|ARE}} [[Keanu Al Azhari]]<ref name=":5" />
+|
+| All
+|-
+| 23
+| {{flagicon|BGR}} [[Stefan Bostandjiev]]<ref name=":5" />
+|
+| All
+|-
+| 39
+| {{flagicon|ARG}} [[Santino Panetta]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 84
+| {{flagicon|ARG}} [[Gino Trappa]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| 16
+| {{flagicon|PHL}} [[Bianca Bustamante]]<ref name=":2" />
+|
+| All
+|-
+| 27
+| {{flagicon|BRA}} [[Heitor Dall'Agnol]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 33
+| {{flagicon|FRA}} [[Rafaël Pérard]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 48
+| {{flagicon|USA}} [[James Egozi]]<ref name=":5" />
+|
+| All
+|-
+| rowspan=3 | {{flagicon|GBR}} [[Double R Racing]]
+| 26
+| {{flagicon|CHN}} [[Yuanpu Cui]]<ref name=":5" />
+|
+| All
+|-
+| 77
+| {{flagicon|GBR}} [[Bart Harrison]]<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 91
+| {{flagicon|AGO}} Lorenzo Campos<ref name=":5" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=2 | {{flagicon|ESP}} GRS Team<ref name=":0" />
+| 29
+| {{flagicon|ARG}} Gianni Giovanelli<ref>{{Cite web |date=2026-02-16 |title=GRS Team on Instagram: 'DRIVER ANNOUNCEMENT🚨🇬🇧We are delighted to welcome @giannigiovaa to the team! The Argentinian driver will race in EuroCup-3 @swchofficial' |url=https://www.instagram.com/grsteam_/p/DU1FrRdisaY/ |access-date=2026-02-17 |website=[[Instagram]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 74
+| {{flagicon|BEL}} [[Yani Stevenheydens]]<ref>{{Cite web |date=2026-02-16 |title=GRS Team on Instagram: '📣DRIVER ANNOUNCEMENT 🇬🇧He's back! @yanistevenheydens will race in EuroCup-3 @swchofficial with GRS Team' |url=https://www.instagram.com/grsteam_/p/DU1CjZwCrI3/ |access-date=2026-02-17 |website=[[Instagram]]}}</ref>
+|
+| All
+|}
+| valign="top" |
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! Legend
+|-
+| align="center" | {{motorsport class|Rookie}}
+| Rookie
+|}
+|}
+
+* Andre Rodriguez was originally announced to compete for GRS Team, but did not enter any rounds.<ref name=":4" />
+
+=== Calendar ===
+The schedule was announced on 21 November 2025. The winter series did not return to [[Circuito de Jerez]], instead opting to race at [[Circuito del Jarama]]. All three events were held using the three-round format that adds a sprint race to the weekend.<ref name=":1" />
+{| class="wikitable" style="font-size: 85%;"
+! colspan=2 | Round
+! Circuit
+! Date
+! Support bill
+! Map of circuit locations
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|PRT}} [[Algarve International Circuit]], [[Portimão]]
+| rowspan=2 nowrap| 21 February
+| rowspan=3 | ''[[2026 F4 Spanish Championship#Winter series|Eurocup-4 SWC]]''
+| rowspan=9 | {{location map+|Iberia|float=right|width=280|caption=|places={{location map~ |Iberia |lat=40.617222 |long=-3.585556 |label='''[[Circuito del Jarama|Jarama]]''' |position=bottom}}
+
+{{location map~ |Iberia |lat=37.232 |long=-8.632 |label='''[[Algarve International Circuit|Portimão]]''' |position=right}}
+
+{{location map~ |Iberia |lat=41.078333 |long=-0.2075 |label='''[[MotorLand Aragón|Aragón]]''' |position=bottom}}}}
+|-
+! SR
+|-
+! R2
+| nowrap| 22 February
+|-
+! rowspan=3 | 2
+! R1
+| rowspan=3 nowrap| {{flagicon|ESP}} [[Circuito del Jarama]], [[San Sebastián de los Reyes]]
+| rowspan=2 nowrap| 28 February
+| rowspan=3 | ''[[2026 F4 Spanish Championship#Winter series|Eurocup-4 SWC]]<br />[[2026 TCR Spain Touring Car Championship|TCR Spain]]<br />Toyota GR Cup Spain<br />Copa Clio España''
+|-
+! SR
+|-
+! R2
+| 1 March
+|-
+! rowspan=3 | 3
+! R1
+| rowspan=3 | {{flagicon|ESP}} [[MotorLand Aragón]], [[Alcañiz]]
+| rowspan=2 | 14 March
+| rowspan=3 nowrap| ''[[2026 F4 Spanish Championship#Winter series|Eurocup-4 SWC]]<br />Copa Clio España<br />Campeonato de España de GT'' 
+|-
+! SR
+|-
+! R2
+| 15 March
+|}
+
+=== Season report ===
+The opening weekend of the 2026 winter season took place at the [[Algarve International Circuit]], and [[MP Motorsport]]'s [[Ean Eyckmans]] took pole position in the first qualifying session. The first Eurocup-3 race using the [[Dallara 326]] began with multiple cars stalling off the line, among them polesitter Eyckmans and [[Campos Racing]]'s P3 starter [[Alex Powell]]. That saw Campos's [[Thomas Strauven]] take the lead, before [[Álex Palou|Palou Motorsport]]'s [[James Egozi]] overtook him later in the lap. Multiple safety car phases followed before [[Hitech Grand Prix|Hitech]]'s [[Keanu Al Azhari]] and MP's [[René Lammers]] both moved past Strauven to complete the podium behind Egozi. [[Thibaut Courtois|TC Racing]]'s [[Luca Viișoreanu]] had reversed-grid pole position for race two, but Hitech's [[Gino Trappa]] and Egozi moved past him straight away. Egozi claimed the lead later on, before contact sent Trappa down the order, allowing Al Azhari and Powell to claim podium spots. Qualifying for the third race saw Al Azhari take pole position. He initially lost out to Eyckmans at the start, but shadowed him before retaking the lead on lap two. The top two remained static afterwards while Lammers secured third. Egozi finished outside the points after stalling at the start, so Al Azhari claimed the championship lead.<ref>{{Cite web |last=Scout |first=Formula |date=2026-02-22 |title=New Eurocup-3 era begins with winter series wins by Egozi and Al Azhari |url=https://formulascout.com/new-eurocup-3-era-begins-with-winter-series-wins-by-egozi-and-al-azhari/138154 |access-date=2026-02-26 |website=Formula Scout |language=en-US}}</ref>
+
+Round two was held at [[Circuito del Jarama]], where MP's [[Gianmarco Pradel]] narrowly beat Al Azhari and Eyckmans to pole position for the opening race.<ref>{{Cite web |last=Wood |first=Ida |date=2026-02-28 |title=Pradel pips Al Azhari and Eyckmans to Eurocup-3 pole |url=https://formulascout.com/pradel-pips-al-azhari-and-eyckmans-to-eurocup-3-pole/138262 |access-date=2026-03-04 |website=Formula Scout |language=en-US}}</ref> Eyckmans stalled at the start, allowing Lammers into third place as Pradel locked up and came under attack from Al Azhari. Two safety car phases punctured the race, and the Emirati tried claiming the lead on each restart before finally getting past Pradel on lap 15 and winning the race. The reversed grid for race two saw the [[Drivex]] of [[Christopher El Feghali]] start in first place, but a slow start saw Hitech's [[Stefan Bostandjiev]] take the lead right away before El Feghali hit two cars entering the first turn, causing a red flag. Bostandjiev held the lead at the restart ahead of Palou's [[Heitor Dall'Agnol]] and Powell, and was handed victory when the race finished under safety car conditions. Al Azhari claimed pole position for race three, but an off into turn two saw him drop to the back as Lammers took the lead. Powell overtook him mid-race and finished first, but post-race penalties saw him and Lammers dropped down the order. Egozi inherited the win ahead of teammate [[Rafaël Pérard]] and Campos's [[Enzo Tarnvanichkul]], with Al Azhari recovering to fifth to retain a 33-point standings lead.<ref>{{Cite web |last=Wood |first=Ida |date=2026-03-02 |title=Al Azhari, Bostandjiev and Egozi share Eurocup-3 winter series wins |url=https://formulascout.com/al-azhari-bostandjiev-and-egozi-share-eurocup-3-winter-series-wins/138299 |access-date=2026-03-04 |website=Formula Scout |language=en-US}}</ref>
+
+The winter series’ final weekend at [[MotorLand Aragón]] began with a third pole position for Al Azhari. [[Double R Racing]]’s [[Bart Harrison]] started alongside him, but Egozi passed him on the opening lap before taking the lead on lap two. Al Azhari fought back, with the pair swapping first place throughout multiple safety car interruptions and restarts. Egozi took victory in the end to prolong the championship fight as Lammers beat Powell to third place.<ref>{{Cite web |last=Wood |first=Ida |date=2026-03-14 |title=Egozi beats Al Azhari to Eurocup-3 victory to tighten their title fight |url=https://formulascout.com/egozi-beats-al-azhari-to-eurocup-3-victory-to-tighten-their-title-fight/138773 |access-date=2026-03-25 |website=Formula Scout |language=en-US}}</ref> Pole position for the sprint race went to Pradel ahead of El Feghali, with Lammers quickly climbing to third at the start. He and Campos’s [[Patrick Heuzenroeder]] attacked El Feghali for second before contact between the latter two saw both drop out of contention. Lammers took second, with Al Azhari clinching the title in third after Egozi also retired following contact with Harrison. Tarnvanichkul took pole position for the final race. El Feghali started second and the top two remained static until the latter began falling down the order. Al Azhari started 16th and spent the race rising up the order, finishing third behind Pradel after on-track podium finishers Lammers and Powell incurred penalties. Egozi failed to start the final race and so Al Azhari ended up with a 52-point lead.<ref>{{Cite web |last=Wood |first=Ida |date=2026-03-16 |title=Keanu Al Azhari wins Eurocup-3's winter series with a race to spare |url=https://formulascout.com/keanu-al-azhari-wins-eurocup-3s-winter-series-with-a-race-to-spare/138860 |access-date=2026-03-25 |website=Formula Scout |language=en-US}}</ref>
+
+=== Race results ===
+{| class="wikitable" style="font-size: 85%;"
+! colspan=2 | Round
+! Circuit
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+! Rookie winner
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|PRT}} [[Algarve International Circuit]], [[Portimão]]
+| {{flagicon|BEL}} [[Ean Eyckmans]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|USA}} [[James Egozi]]
+| nowrap| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! SR
+|
+| {{flagicon|USA}} [[Alex Powell]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|USA}} [[Alex Powell]]
+|-
+! R2
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|BEL}} [[Ean Eyckmans]]
+|-
+! rowspan=3 | 2
+! R1
+| rowspan=3 nowrap| {{flagicon|ESP}} [[Circuito del Jarama]], [[San Sebastián de los Reyes]]
+| {{flagicon|AUS}} [[Gianmarco Pradel]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! SR
+|
+| nowrap| {{flagicon|BGR}} [[Stefan Bostandjiev]]
+| {{flagicon|BGR}} [[Stefan Bostandjiev]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| nowrap| {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+|-
+! R2
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|NLD}} [[René Lammers]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|FRA}} [[Rafaël Pérard]]
+|-
+! rowspan=3 | 3
+! R1
+| rowspan=3 | {{flagicon|ESP}} [[MotorLand Aragón]], [[Alcañiz]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|ARE}} [[Keanu Al Azhari]]
+| {{flagicon|USA}} [[James Egozi]]
+| {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! SR
+|
+| {{flagicon|NLD}} [[René Lammers]]
+| {{flagicon|AUS}} [[Gianmarco Pradel]]
+| {{flagicon|NLD}} [[MP Motorsport]]
+| {{flagicon|NLD}} [[René Lammers]]
+|-
+! R2
+| nowrap| {{flagicon|THA}} [[Enzo Tarnvanichkul]]
+| {{flagicon|BEL}} [[Thomas Strauven]]
+| nowrap| {{flagicon|THA}} [[Enzo Tarnvanichkul]]
+| {{flagicon|ESP}} [[Campos Racing]]
+| {{flagicon|NLD}} [[René Lammers]]
+|}
+
+=== Championship standings ===
+
+==== Scoring system ====
+For the first and last races of the weekend, points were awarded to the top ten classified finishers, along with bonus points for pole position and fastest lap, as follows:<ref>{{Cite web |date=2025 |title=Eurocup-3 Spanish Winter Championship 2025 - Sporting regulations |url=https://www.rfeda.es/docs/2025/reglamentos/49_SWC_E3/00.%20E3SWC%202025%20Reglamento%20Deportivo%2013.12.2024%20-%20aprobado.pdf |access-date=4 February 2025 |website=RFEDA}}</ref>
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | '''1st''' 
+| style="background:#DFDFDF" | '''2nd''' 
+| style="background:#FFDF9F" | '''3rd''' 
+| style="background:#DFFFDF" | '''4th''' 
+| style="background:#DFFFDF" | '''5th''' 
+| style="background:#DFFFDF" | '''6th''' 
+| style="background:#DFFFDF" | '''7th''' 
+| style="background:#DFFFDF" | '''8th''' 
+| style="background:#DFFFDF" | '''9th''' 
+| style="background:#DFFFDF" | '''10th''' 
+| '''[[Pole position|Pole]]''' 
+| '''[[Fastest lap|FL]]''' 
+|-
+! Points
+| style="background:#FFFFBF" | 25
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| 2
+| 1
+|}
+
+The reverse-grid second race of the weekend, called the sprint race, is shorter and therefore awarded reduced points along with a bonus point for fastest lap, as follows:
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | '''1st''' 
+| style="background:#DFDFDF" | '''2nd''' 
+| style="background:#FFDF9F" | '''3rd''' 
+| style="background:#DFFFDF" | '''4th''' 
+| style="background:#DFFFDF" | '''5th''' 
+| style="background:#DFFFDF" | '''6th''' 
+| style="background:#DFFFDF" | '''7th''' 
+| style="background:#DFFFDF" | '''8th''' 
+| style="background:#DFFFDF" | '''9th''' 
+| style="background:#DFFFDF" | '''10th'''
+| '''[[Fastest lap|FL]]''' 
+|-
+! Points
+| style="background:#FFFFBF" | 10
+| style="background:#DFDFDF" | 9
+| style="background:#FFDF9F" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| 1
+|}
+
+==== Drivers' Championship ====
+{|
+|
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=3 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Circuito del Jarama|JAR]]<br>{{flagicon|ESP}}
+! colspan=3 | [[MotorLand Aragón|ARA]]<br>{{flagicon|ESP}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+|-
+! 1
+| align="left" | {{flagicon|ARE}} [[Keanu Al Azhari]]
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | '''5'''
+| style="background:#DFDFDF" | '''''2'''''
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+! 144
+|-
+! 2
+| align="left" | {{flagicon|USA}} [[James Egozi]]
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+! 92
+|-
+! 3
+| align="left" style="background:#CEF0FF" | {{flagicon|NLD}} [[René Lammers]]
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | ''17''
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 4
+! 83
+|-
+! 4
+| align="left" | {{flagicon|THA}} [[Enzo Tarnvanichkul]]
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | '''1'''
+! 80
+|-
+! 5
+| align="left" style="background:#CEF0FF" | {{flagicon|USA}} [[Alex Powell]]
+| style="background:#CFCFFF" | 12
+| style="background:#FFDF9F" | ''3''
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+! 74
+|-
+! 6
+| align="left" | {{flagicon|AUS}} [[Gianmarco Pradel]]
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | '''2'''
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! 61
+|-
+! 7
+| align="left" style="background:#CEF0FF" | {{flagicon|BEL}} [[Ean Eyckmans]]
+| style="background:#DFFFDF" | '''10'''
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 23†
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+! 53
+|-
+! 8
+| align="left" style="background:#CEF0FF" | {{flagicon|BEL}} [[Thomas Strauven]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | ''19''
+! 43
+|-
+! 9
+| align="left" nowrap| {{flagicon|AUS}} [[Patrick Heuzenroeder]]
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 25†
+| style="background:#EFCFFF" | Ret
+! 31
+|-
+! 10
+| align="left" style="background:#CEF0FF" | {{flagicon|FRA}} [[Rafaël Pérard]]
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 23
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+! 24
+|-
+! 11
+| align="left" style="background:#CEF0FF" nowrap| {{flagicon|LBN}} [[Christopher El Feghali]]
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25†
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 26†
+| style="background:#CFCFFF" | 22†
+! 17
+|-
+! 12
+| align="left" | {{flagicon|BGR}} [[Stefan Bostandjiev]]
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#FFFFBF" | ''1''
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 12
+! 16
+|-
+! 13
+| align="left" style="background:#CEF0FF" | {{flagicon|ARG}} [[Gino Trappa]]
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25†
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 22
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 8
+! 16
+|-
+! 14
+| align="left" | {{flagicon|BEL}} [[Yani Stevenheydens]]
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+! 15
+|-
+! 15
+| align="left" style="background:#CEF0FF" | {{flagicon|BRA}} [[Heitor Dall'Agnol]]
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24†
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 16
+! 11
+|-
+! 16
+| align="left" style="background:#CEF0FF" | {{flagicon|BRA}} [[Filippo Fiorentino]]
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+! 10
+|-
+! 17
+| align="left" | {{flagicon|CHN}} [[Yuanpu Cui]]
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 7
+! 9
+|-
+! 18
+| align="left" style="background:#CEF0FF" | {{flagicon|ARG}} [[Santino Panetta]]
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+! 8
+|-
+! 19
+| align="left" | {{flagicon|BRA}} [[Alceu Feldmann Neto]]
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 15
+! 3
+|-
+! 20
+| align="left" style="background:#CEF0FF" | {{flagicon|ROU}} [[Luca Viișoreanu]]
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 22†
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+! 1
+|-
+! 21
+| align="left" style="background:#CEF0FF" | {{flagicon|AGO}} Lorenzo Campos
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 16
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 14
+! 1
+|-
+! 22
+| align="left" | {{flagicon|ESP}} [[Daniel Nogales]]
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 11
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+! 0
+|-
+! 23
+| align="left" | {{flagicon|POL}} [[Kacper Sztuka]]
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+! 0
+|-
+! 24
+| align="left" style="background:#CEF0FF" | {{flagicon|ARG}} Renzo Barbuy
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17
+! 0
+|-
+! 25
+| align="left" style="background:#CEF0FF" | {{flagicon|GRC}} Stylianos Kolovos
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+! 0
+|-
+! 26
+| align="left" | {{flagicon|PHL}} [[Bianca Bustamante]]
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 20
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 18
+! 0
+|-
+! 27
+| align="left" style="background:#CEF0FF" | {{flagicon|GBR}} [[Bart Harrison]]
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 15
+| style="background:#EFCFFF" | Ret
+! 0
+|-
+! 28
+| align="left" style="background:#CEF0FF" | {{flagicon|ARG}} Gianni Giovanelli
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 21
+! 0
+|-
+! 29
+| align="left" style="background:#CEF0FF" | {{flagicon|CRI}} Benjamín Beckley
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 20
+! 0
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Circuito del Jarama|JAR]]<br>{{flagicon|ESP}}
+! colspan=3 | [[MotorLand Aragón|ARA]]<br>{{flagicon|ESP}}
+|}
+| valign="top" | {{Motorsport driver results legend}}'''Bold'''&nbsp;– Pole
+
+''Italics''&nbsp;– Fastest Lap
+
+†&nbsp;— Did not finish, but classified 
+
+{{highlight|Rookie|#CEFOFF}}
+|}
+
+==== Teams' Championship ====
+Each team acquired the points earned by their two highest finishing drivers in each race., along with bonus points for fastest laps if applicable.
+
+{| class="wikitable" style="font-size: 85%; text-align:center"
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! colspan=3 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Circuito del Jarama|JAR]]<br>{{flagicon|ESP}}
+! colspan=3 | [[MotorLand Aragón|ARA]]<br>{{flagicon|ESP}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+|-
+! rowspan=2 | 1
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Campos Racing]]
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | ''3''
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+! rowspan=2 | 181
+|-
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+|-
+! rowspan=2 | 2
+| rowspan=2 align="left" | {{flagicon|NLD}} [[MP Motorsport]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 12
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! rowspan=2 | 176
+|-
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#CFCFFF" | ''17''
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 4
+|-
+! rowspan=2 | 3
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+! rowspan=2 | 174
+|-
+| style="background:#CFCFFF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 11
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+|-
+! rowspan=2 | 4
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Álex Palou|Palou Motorsport]]
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 16
+! rowspan=2 | 127
+|-
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 13
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 18
+| style="background:#DFDFDF" | 2
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 18
+|-
+! rowspan=2 | 5
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Drivex]]
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+! rowspan=2 | 27
+|-
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 20
+| style="background:#DFFFDF" | 8
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+|-
+! rowspan=2 | 6
+| rowspan=2 align="left" | {{flagicon|ESP}} GRS Team
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 21
+! rowspan=2 | 15
+|-
+| style="background:#CFCFFF" | 25
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 23
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 24
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan=2 | 7
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Double R Racing]]
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#CFCFFF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 21
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+! rowspan=2 | 10
+|-
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 14
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 24†
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 19
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 15
+| style="background:#CFCFFF" | 14
+|-
+! rowspan=2 | 8
+| rowspan=2 align="left" | {{flagicon|ESP}} [[Thibaut Courtois|TC Racing]]
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 17
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 11
+| style="background:#CFCFFF" | 14
+| style="background:#DFFFDF" | 10
+! rowspan=2 | 1
+|-
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 22†
+| style="background:#CFCFFF" | 21
+| style="background:#CFCFFF" | 16
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 17
+|-
+! rowspan=2 | 9
+| rowspan=2 align="left" nowrap| {{flagicon|ESP}} [[Tecnicar Motorsport|Tecnicar by Amtog]]
+| style="background:#CFCFFF" | 13
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 23
+| style="background:#CFCFFF" | 12
+| style="background:#CFCFFF" | 20
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 24
+| style="background:#CFCFFF" | 18
+| style="background:#CFCFFF" | 20
+! rowspan=2 | 0
+|-
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 22
+| style="background:#CFCFFF" | 24†
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | DNS
+| style="background:#EFCFFF" | Ret
+| style="background:#CFCFFF" | 25
+| style="background:#CFCFFF" | 22
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+! R1
+! SR
+! R2
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=3 | [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! colspan=3 | [[Circuito del Jarama|JAR]]<br>{{flagicon|ESP}}
+! colspan=3 | [[MotorLand Aragón|ARA]]<br>{{flagicon|ESP}}
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Eurocup-3}}
+{{Formula Regional}}
+
+[[Category:2026 in European sport|Eurocup-3]]
+[[Category:2026 in formula racing|Eurocup-3]]

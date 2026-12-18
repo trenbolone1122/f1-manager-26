@@ -1,0 +1,32 @@
+3 seasons, player haas, seed 26
+season       mclar ferra redbu merce aston willi  audi alpin  haas racin cadil  spread  engines (power)
+2026 end      90.6  94.3  92.8 100.0  57.3  63.3  76.1  79.9  72.7  80.1  53.1    46.9  merc 97/93x4 ferr 94/93x3 redb 93/90x2 hond 80/60x1 audi 88/87x1
+2027 start    94.5  98.2  94.6 100.0  66.9  76.4  81.0  81.9  77.2  80.7  63.8    36.3  merc 97/93x4 ferr 95/92x3 redb 95/90x2 hond 85/72x1 audi 91/87x1  regs 2030 full
+2027 end      95.2  98.3  93.2 100.0  67.0  76.9  81.8  83.2  77.5  80.7  65.8    34.2  merc 97/93x4 ferr 95/92x3 redb 95/90x2 hond 87/77x1 audi 92/87x1
+2028 start    94.1  96.5  97.2 100.0  75.8  80.1  84.4  85.1  77.8  79.9  69.5    30.5  merc 97/93x4 ferr 95/93x3 redb 95/90x2 hond 91/85x1 audi 93/90x1  regs 2030 full
+2028 end      93.4  96.0  98.0 100.0  77.2  82.3  84.4  86.0  76.3  79.1  70.8    29.2  merc 97/93x4 ferr 95/93x3 redb 95/90x2 hond 92/87x1 audi 94/90x1
+
+4.3 s, save 656 KB, dismissals 0
+
+constructors order by season:
+  2026  merc ferr redb mcla raci alpi audi haas will asto cadi
+  2027  ferr merc redb mcla alpi will raci audi asto haas cadi
+  2028  merc redb ferr mcla alpi audi will raci haas asto cadi
+
+reliability / tyre wear / aero / power at the end:
+  mclaren      pace   93.4 aero   96.7 power   98.0 tyre   92.3 rel   90.1  engine mercedes  facilities 45543445
+  ferrari      pace   96.0 aero   95.7 power   99.0 tyre   91.6 rel   92.5  engine ferrari (works)  facilities 55345455
+  redbull      pace   98.0 aero  100.0 power   97.0 tyre   93.7 rel   89.7  engine redbullford (works)  facilities 55354545
+  mercedes     pace  100.0 aero   99.7 power   98.5 tyre   92.8 rel   90.8  engine mercedes (works)  facilities 55455555
+  astonmartin  pace   77.2 aero   83.6 power   91.0 tyre   87.1 rel   86.7  engine honda (works)  facilities 55523434
+  williams     pace   82.3 aero   81.2 power   96.1 tyre   86.1 rel   87.8  engine mercedes  facilities 34443543
+  audi         pace   84.4 aero   85.9 power   92.6 tyre   89.9 rel   88.8  engine audi (works)  facilities 33434335
+  alpine       pace   86.0 aero   84.2 power   97.1 tyre   88.8 rel   89.8  engine mercedes  facilities 33343542
+  haas         pace   76.3 aero   78.4 power   95.3 tyre   87.6 rel   89.1  engine ferrari  facilities 22322432
+  racingbulls  pace   79.1 aero   81.8 power   95.0 tyre   91.8 rel   88.3  engine redbullford  facilities 33243543
+  cadillac     pace   70.8 aero   72.4 power   95.8 tyre   83.7 rel   85.7  engine ferrari  facilities 33333213
+
+fastest car at season end: mercedes 3
+longest run as fastest car: 3 seasons; spread min 29.2 max 46.9; reliability range 62..96; pinned stats 0
+makers in F1 at the end: Mercedes, Ferrari, Red Bull Ford, Honda, Audi
+ok

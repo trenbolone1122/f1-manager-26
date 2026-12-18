@@ -1,0 +1,27 @@
+[
+  {
+    "name": "01_s120_normal",
+    "js": "(() => { const d = window.__drive; d.freeze = true; d.running = false; const { world, view } = d; view.setFreeCam(null); world.body.place(120, 1.5, 28); view.setCamera('cockpit'); if (view.look?.nature?.snapLods) view.look.nature.snapLods(); for (let i = 0; i < 4; i++) { view.update(1/60, { paused: false, ctl: {} }); view.render(); } const ns = view.look?.nature?.stats ? view.look.nature.stats() : null; const meshes = []; view.scene?.traverse((o) => { if (o.isMesh && o.visible && /fence|_L[012]/.test(o.name)) meshes.push({ name: o.name, count: o.count ?? 1, transparent: !!o.material?.transparent }); }); return { s: 120, quality: ns?.quality, lodCounts: ns?.lodCounts, impostorBaked: ns?.impostorBaked, visTrees: ns?.visibleTrees, activeMeshes: meshes.filter(m => m.count > 0).slice(0, 35) }; })()",
+    "wait": 150
+  },
+  {
+    "name": "02_s280_normal",
+    "js": "(() => { const d = window.__drive; const { world, view } = d; world.body.place(280, 1.5, 28); view.setCamera('cockpit'); if (view.look?.nature?.snapLods) view.look.nature.snapLods(); for (let i = 0; i < 4; i++) { view.update(1/60, { paused: false, ctl: {} }); view.render(); } const ns = view.look?.nature?.stats ? view.look.nature.stats() : null; return { s: 280, quality: ns?.quality, lodCounts: ns?.lodCounts, visTrees: ns?.visibleTrees, dpr: window.devicePixelRatio, canvasW: view.renderer?.domElement?.width, canvasH: view.renderer?.domElement?.height }; })()",
+    "wait": 150
+  },
+  {
+    "name": "03_s280_no_fence",
+    "js": "(() => { const d = window.__drive; const { view } = d; const hidden = []; view.scene?.traverse((o) => { if (o.isMesh && /fence/i.test(o.name) && o.visible) { o.visible = false; hidden.push(o.name); } }); view.render(); return { s: 280, hiddenFences: hidden }; })()",
+    "wait": 150
+  },
+  {
+    "name": "04_s420_normal",
+    "js": "(() => { const d = window.__drive; const { world, view } = d; view.scene?.traverse((o) => { if (o.isMesh && /fence/i.test(o.name)) o.visible = true; }); world.body.place(420, 1.5, 28); view.setCamera('cockpit'); if (view.look?.nature?.snapLods) view.look.nature.snapLods(); for (let i = 0; i < 4; i++) { view.update(1/60, { paused: false, ctl: {} }); view.render(); } const ns = view.look?.nature?.stats ? view.look.nature.stats() : null; return { s: 420, quality: ns?.quality, lodCounts: ns?.lodCounts, visTrees: ns?.visibleTrees }; })()",
+    "wait": 150
+  },
+  {
+    "name": "05_s420_no_fence",
+    "js": "(() => { const d = window.__drive; const { view } = d; view.scene?.traverse((o) => { if (o.isMesh && /fence/i.test(o.name)) o.visible = false; }); view.render(); return { s: 420, noFence: true }; })()",
+    "wait": 150
+  }
+]

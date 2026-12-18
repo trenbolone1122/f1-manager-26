@@ -1,0 +1,1012 @@
+{{Short description|Motor racing competition}}
+{{Motorsport season
+| series = Formula 4 United States Championship
+| year = 2026
+| previous = 2025
+| next = none
+| footer=<small>Parent series:<br>[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br> Feeder series:<br>[[2026 Ligier Junior Formula Championship|Ligier Junior Formula Championship]]</small>
+| subheader=Drivers' Champion: Gastón Irazú <br> Teams' Champion: Kiwi Motorsport}}
+
+The '''2026 Formula 4 United States Championship season''' was the eleventh and final season of the [[Formula 4 United States Championship]], a motor racing series regulated according to [[Fédération Internationale de l'Automobile|FIA]] [[Formula 4]] regulations and sanctioned by [[SCCA Pro Racing]], the professional racing division of the [[Sports Car Club of America]].
+The 2026 season was held over seven race weekends, starting in April and finishing in October.<ref name=":0">{{Cite web |last=A |first=Ashleigh |date=2025-10-01 |title=FR Americas, F4 U.S. and Ligier Junior Formula Championship Unveil 2026 Schedules |url=https://www.f4uschampionship.com/articles/2019950-fr-americas-f4-u-s-and-ligier-junior-formula-championship-unveil-2026-schedules |access-date=2025-10-02 |website=[[Formula 4 United States Championship]] |language=en}}</ref>
+
+== Teams and drivers ==
+{|
+|
+{| class="wikitable" style="font-size: 85%"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Class
+! Rounds
+|-
+| {{flagicon|USA}} USNG Racing
+| 10
+| {{flagicon|USA}} Zain Khan
+| align="center" | {{motorsport class|Rookie}}
+| 3
+|-
+| rowspan=4 | {{flagicon|USA}} Kiwi Motorsport 
+| 15
+| {{flagicon|ZAF}} Zach Fourie<ref name=":1">{{Cite web |last= |first= |date=2026-04-07 |title=Kiwi Motorsport Set for F4 U.S. Championship Season Opener at NOLA Motorsports Park |url=https://www.f4uschampionship.com/articles/2020400-kiwi-motorsport-set-for-f4-u-s-championship-season-opener-at-nola-motorsports-park |access-date=2026-04-07 |website=F4 U.S. Championships |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1–6
+|-
+| 18
+| {{flagicon|USA}} Ayden Kohut<ref name=":1" />
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 68
+| {{flagicon|CAN}} Caleb Campbell<ref name=":1" />
+|
+| All
+|-
+| rowspan=2 | 17
+| rowspan=2 nowrap| {{flagicon|CHL}} Clemente Huerta<ref name="Nola">{{Cite web |date=April 7, 2026 |title= F4 US Championship Entry List Rounds 1 - 3 at NOLA Motorsports Park |url=https://cdn.connectsites.net/user_files/f4/downloads/000/079/346/NOLA-F4-EntryList%2020260407.pdf?1775574912 |access-date=April 7, 2026|website=[[F4 United States]]}}</ref>
+| rowspan=2 |
+| 4–7
+|-
+| {{flagicon|USA}} Speed Factory
+| 1–3
+|-
+| rowspan=2 | {{flagicon|USA}} Crosslink Motorsports
+| 16
+| nowrap| {{flagicon|MEX}} Fernando Rivera<ref>{{Cite web |date=23 February 2026 |title=Fernando Rivera Joins Crosslink Motorsports for 2026 F4 U.S. Championship Season |url=https://www.f4uschampionship.com/articles/2020273-fernando-rivera-joins-crosslink-motorsports-for-2026-f4-u-s-championship-season |access-date=23 February 2026 |website=Formula 4 United States Championship |language=}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 34
+| {{flagicon|USA}} Austin Kaszuba
+|
+| 3
+|-
+| {{flagicon|USA}} Champagne Racing
+| 27
+| {{flagicon|URY}} Gastón Irazú<ref>{{Cite web |last= |first= |date=2026-03-20 |title=Champagne Racing Announces Gaston Irazú’s Step Up to F4 U.S. Championship for 2026 Season |url=https://www.f4uschampionship.com/articles/2020333-champagne-racing-announces-gaston-irazus-step-up-to-f4-u-s-championship-for-2026-season |access-date=2026-04-07 |website=F4 U.S. Championships |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| {{flagicon|USA}} RASE Motorsports
+| 32
+| {{flagicon|USA}} Ben Ramirez
+| align="center" | {{motorsport class|Rookie}}
+| 2–3, 6
+|-
+| {{flagicon|USA}} Team Roberts
+| 46
+| {{flagicon|USA}} Jeremiah Thomas
+| align="center" | {{motorsport class|Rookie}}
+| 7
+|-
+| nowrap| {{flagicon|USA}} Momentum Motorsports
+| 54
+| {{flagicon|CAN}} Luca Day<ref>{{Cite web |last= |first= |date=2026-01-05 |title=Luca Day Joins Momentum Motorsports for 2026 F4 U.S. Championship Program |url=https://www.f4uschampionship.com/articles/2020145-luca-day-joins-momentum-motorsports-for-2026-f4-u-s-championship-program |access-date=2026-04-07 |website=F4 U.S. Championships |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1–6
+|-
+| {{flagicon|USA}} MLT Motorsports
+| 77
+| {{flagicon|CAN}} Cole Medeiros<ref>{{Cite web |last= |first= |date=2026-04-07 |title=MLT Confirms Driver Lineup, Expands F4 U.S. Program to Include FR Americas and Ligier JFC in 2026 |url=https://www.f4uschampionship.com/articles/2020402-mlt-confirms-driver-lineup-expands-f4-u-s-program-to-include-fr-americas-and-ligier-jfc-in-2026 |access-date=2026-04-07 |website=F4 U.S. Championships |language=en}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| 1, 3–6
+|-
+| {{flagicon|USA}} VMax Motorsport
+| 93
+| {{flagicon|CAN}} Robert Soroka<ref name="Nola"/>
+|
+| 1
+|-
+|}
+| valign="top" |
+{| class="wikitable" style="font-size:85%"
+! Icon
+! Status
+|-
+| align="center" | {{motorsport class|Rookie}}
+| Rookie
+|}
+|}
+
+== Calendar ==
+The 2026 calendar was announced on 2 October 2025.<ref name=":0" /> The championship will visit the same seven locations as it did the year before.<ref>{{Cite web |last= |first= |date=2025-10-01 |title=FR Americas, F4 U.S. & Ligier JFC Unveil Schedules |url=https://speedsport.com/sports-cars/other-sports-cars/fr-americas-f4-u-s-ligier-jfc-unveil-schedules/ |access-date=2025-10-02 |website=SPEED SPORT |language=en-US}}</ref><div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="font-size:85%;"
+! colspan=2 | Round
+! Circuit
+! Date
+! Supporting
+! Map of circuit locations
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|USA}} [[NOLA Motorsports Park]], [[Avondale, Louisiana|Avondale]]
+| April 11
+| rowspan=3 nowrap| ''[[SVRA]]'' ''Sprint Series<br>[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br>[[2026 Ligier Junior Formula Championship|Ligier Junior Formula Championship]]''
+| rowspan=21 | {{Location map+|United States|caption=|width=350|float=right|places=
+{{location map~ |United States |lat=29.883611 |long=-90.197778 |label='''[[NOLA Motorsports Park|NOLA]]''' |position=right}}
+{{location map~ |United States |lat=43.7975 |long=-87.993889 |label='''[[Road America]]''' |position=top}}
+{{location map~ |United States |lat=40.689294 |long=-82.636372 |label='''[[Mid-Ohio Sports Car Course|Mid-Ohio]]''' |position=left}}
+{{location map~ |United States |lat=39.358969 |long=-75.061628 |label='''[[New Jersey Motorsports Park|New<br>Jersey]]''' |position=top}}
+{{location map~ |United States |lat=44.05 |long=-78.677778 |label='''[[Canadian Tire Motorsports Park|Mosport]]''' |position=top}}
+{{location map~ |United States |lat=36.561667 |long=-79.204722 |label='''[[Virginia International Raceway|Virginia]]''' |position=top}}
+{{location map~ |United States |lat=33.5325 |long=-86.618889 |label='''[[Barber Motorsports Park|{{nowrap|Birmingham}}]]''' |position=top}}
+}}
+|-
+! R2
+| rowspan=2 | April 12
+|-
+! R3
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | {{flagicon|USA}} [[Road America]], [[Elkhart Lake, Wisconsin|Elkhart Lake]]
+| May 16
+| rowspan=3 | ''[[SVRA]]'' ''Sprint Series<br>[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br>[[2026 Ligier Junior Formula Championship|Ligier Junior Formula Championship]]''
+|-
+! R5
+| rowspan=2 | May 17
+|-
+! R6
+|-
+! rowspan=2 | 3
+! R7
+| rowspan=2 | {{flagicon|USA}} [[Mid-Ohio Sports Car Course]], [[Lexington, Ohio|Lexington]]
+| June 13
+| rowspan=2 | ''[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br>[[2026 Ligier Junior Formula Championship|Ligier Junior Formula Championship]]<br>Ginetta Challenge Race Series<br>Porsche GT3 Cup Trophy USA''
+|-
+! R8
+| June 14
+|-
+! rowspan=3 | 4
+! R9
+| rowspan=3 | {{flagicon|USA}} [[New Jersey Motorsports Park]], [[Millville, New Jersey|Millville]]
+| August 1
+| rowspan=3 | ''[[SVRA]]'' ''Sprint Series<br>[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br>[[2026 Ligier Junior Formula Championship|Ligier Junior Formula Championship]]''
+|-
+! R10
+| rowspan=2 | August 2
+|-
+! R11
+|-
+! rowspan=3 | 5
+! R12
+| rowspan=3 nowrap| {{flagicon|CAN}} [[Canadian Tire Motorsport Park|Canadian Tire Motorsports Park]], [[Bowmanville]]
+| rowspan=2 | September 5
+| rowspan=3 | ''[[2026 Trans-Am Series|Trans-Am-Series]]<br>[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br>[[2026 NASCAR Canada Series|NASCAR Canada Series]]<br>[[Radical Cup Canada|Radical Cup Canada presented by Michelin]]''
+|-
+! R13
+|-
+! R14
+| September 6
+|-
+! rowspan=2 | 6
+! R15
+| rowspan=2 | {{flagicon|USA}} [[Virginia International Raceway]], [[Alton, Virginia|Alton]]
+| nowrap| September 19
+| rowspan=2 | ''[[SVRA]]'' ''Sprint Series<br>[[2026 Trans-Am Series|Trans-Am-Series]]<br>Porsche GT3 Cup Trophy USA<br>[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br>[[2026 Ligier Junior Formula Championship|Ligier Junior Formula Championship]]''
+|-
+! R16
+| nowrap| September 20
+|-
+! rowspan=2 | 7
+! R17
+| rowspan=2 | {{flagicon|USA}} [[Barber Motorsports Park]], [[Birmingham, Alabama|Birmingham]]
+| October 17
+| rowspan=2 | ''[[SVRA]]'' ''Sprint Series<br>Ginetta Challenge Race Series<br>[[2026 Formula Regional Americas Championship|Formula Regional Americas Championship]]<br>[[2026 Ligier Junior Formula Championship|Ligier Junior Formula Championship]]<br>Formula Race Promotions''
+|-
+! R18
+| October 18
+|}
+</div>
+
+== Race results ==
+{| class="wikitable" style="font-size:85%;"
+! colspan=2 | Round
+! Circuit
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+|-
+! rowspan=3 | 1
+! R1
+| rowspan=3 | {{flagicon|USA}} [[NOLA Motorsports Park]]
+| {{flagicon|CAN}} Cole Medeiros
+| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|USA}} Kiwi Motorsport
+|-
+! R2
+|
+| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|USA}} Kiwi Motorsport
+|-
+! R3
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|USA}} Kiwi Motorsport
+|-
+! rowspan=3 | 2
+! R4
+| rowspan=3 | {{flagicon|USA}} [[Road America]]
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| nowrap| {{flagicon|USA}} Champagne Racing
+|-
+! R5
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! R6
+|
+| colspan=3 align="center" | ''Race cancelled due to inclement weather''
+|-
+! rowspan=2 | 7
+! R7
+| rowspan=2 | {{flagicon|USA}} [[Mid-Ohio Sports Car Course]]
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! R8
+|
+| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|USA}} Kiwi Motorsport
+|-
+! rowspan=3 | 4
+! R9
+| rowspan=3 | {{flagicon|USA}} [[New Jersey Motorsports Park]]
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! R10
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! R11
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! rowspan=3 | 5
+! R12
+| rowspan=3 nowrap| {{flagicon|CAN}} [[Canadian Tire Motorsport Park|Canadian Tire Motorsports Park]]
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|CAN}} Cole Medeiros
+| {{flagicon|ZAF}} Zach Fourie
+| {{flagicon|USA}} Kiwi Motorsport
+|-
+! R13
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|CAN}} Cole Medeiros
+| {{flagicon|USA}} MLT Motorsports
+|-
+! R14
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! rowspan=2 | 6
+! R15
+| rowspan=2 | {{flagicon|USA}} [[Virginia International Raceway]]
+| {{flagicon|URY}} Gastón Irazú
+| nowrap| {{flagicon|CHL}} Clemente Huerta
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! R16
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|USA}} Champagne Racing
+|-
+! rowspan=2 | 7
+! R17
+| rowspan=2 | {{flagicon|USA}} [[Barber Motorsports Park]]
+| nowrap| {{flagicon|CAN}} Caleb Campbell
+| {{flagicon|CHL}} Clemente Huerta
+| nowrap| {{flagicon|CHL}} Clemente Huerta
+| {{flagicon|USA}} Kiwi Motorsport
+|-
+! R18
+|
+| {{flagicon|URY}} Gastón Irazú
+| {{flagicon|CHL}} Clemente Huerta
+| {{flagicon|USA}} Kiwi Motorsport
+|}
+
+== Championship standings ==
+Points were awarded to the top ten classified finishers as follows:
+
+{| class="wikitable" style="font-size:85%; text-align:center"
+! Position
+| style="background:#FFFFBF" | &nbsp;'''1st'''&nbsp;
+| style="background:#DFDFDF" | &nbsp;'''2nd'''&nbsp;
+| style="background:#FFDF9F" | &nbsp;'''3rd'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''4th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''5th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''6th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''7th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''8th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''9th'''&nbsp;
+| style="background:#DFFFDF" | &nbsp;'''10th'''&nbsp;
+|-
+! Points
+| style="background:#FFFFBF" | 25
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+|}
+
+=== Drivers' Championship ===
+{|
+|
+{| class="wikitable" style="font-size:85%; text-align:center"
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! colspan=3 | [[NOLA Motorsports Park|NOL]]<br>{{flagicon|USA}}
+! colspan=3 | [[Road America|ROA]]<br>{{flagicon|USA}}
+! colspan=2 | [[Mid-Ohio Sports Car Course|MOH]]<br>{{flagicon|USA}}
+! colspan=3 | [[New Jersey Motorsports Park|NJM]]<br>{{flagicon|USA}}
+! colspan=3 | [[Canadian Tire Motorsport Park|MOS]]<br>{{flagicon|CAN}}
+! colspan=2 | [[Virginia International Raceway|VIR]]<br>{{flagicon|USA}}
+! colspan=2 | [[Barber Motorsports Park|BAR]]<br>{{flagicon|USA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+|-
+! 1
+| align="left" style="background-color:#CEF0FF" | {{flagicon|URY}} Gastón Irazú
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | ''3''
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | '''2'''
+| style="background:#DFDFDF" | ''2''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | ''4''
+! 339
+|-
+! 2
+| align="left" | {{flagicon|CAN}} Caleb Campbell
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8†
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | '''5'''
+| style="background:#FFDF9F" | 3
+! 232
+|-
+! 3
+| align="left" style="background-color:#CEF0FF" | {{flagicon|ZAF}} Zach Fourie
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+|
+|
+! 223
+|-
+! 4
+| align="left" | {{flagicon|CHL}} Clemente Huerta
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | ''3''
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFBF" | 1
+! 206
+|-
+! 5
+| align="left" style="background-color:#CEF0FF" | {{flagicon|CAN}} Cole Medeiros
+| style="background:#DFFFDF" | '''4'''
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+|
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | ''3''
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+|
+|
+! 166
+|-
+! 6
+| align="left" style="background-color:#CEF0FF" | {{flagicon|MEX}} Fernando Rivera
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8†
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+! 127
+|-
+! 7
+| align="left" style="background-color:#CEF0FF" | {{flagicon|USA}} Ayden Kohut
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+! 119
+|-
+! 8
+| align="left" style="background-color:#CEF0FF" | {{flagicon|CAN}} Luca Day
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+|
+|
+! 100
+|-
+! 9
+| align="left" style="background-color:#CEF0FF" | {{flagicon|USA}} Ben Ramirez
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+|
+|
+! 32
+|-
+! 10
+| align="left" | {{flagicon|CAN}} Robert Soroka
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 28
+|-
+! 11
+| align="left" style="background-color:#CEF0FF" nowrap| {{flagicon|USA}} Jeremiah Thomas
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+! 18
+|-
+! 12
+| align="left" | {{flagicon|USA}} Austin Kaszuba
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 8
+|-
+! 13
+| align="left" style="background-color:#CEF0FF" | {{flagicon|USA}} Zain Khan
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 5
+|-
+! {{Tooltip|Pos|Position}}
+! Driver
+! colspan=3 | [[NOLA Motorsports Park|NOL]]<br>{{flagicon|USA}}
+! colspan=3 | [[Road America|ROA]]<br>{{flagicon|USA}}
+! colspan=2 | [[Mid-Ohio Sports Car Course|MOH]]<br>{{flagicon|USA}}
+! colspan=3 | [[New Jersey Motorsports Park|NJM]]<br>{{flagicon|USA}}
+! colspan=3 | [[Canadian Tire Motorsport Park|MOS]]<br>{{flagicon|CAN}}
+! colspan=2 | [[Virginia International Raceway|VIR]]<br>{{flagicon|USA}}
+! colspan=2 | [[Barber Motorsports Park|BAR]]<br>{{flagicon|USA}}
+! {{Tooltip|Pts|Points}}
+|}
+| valign="top" |
+{{Motorsport driver results legend}} <span style="font-size: 85%">'''Bold'''&nbsp;– Pole<br>''Italics''&nbsp;– Fastest Lap</span>
+|}
+
+=== Teams' Championship ===
+Each team acquired the points earned by their two highest finishing drivers in each race.
+
+{| class="wikitable" style="font-size: 85%;  text-align:center"
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! colspan=3 | [[NOLA Motorsports Park|NOL]]<br>{{flagicon|USA}}
+! colspan=3 | [[Road America|ROA]]<br>{{flagicon|USA}}
+! colspan=2 | [[Mid-Ohio Sports Car Course|MOH]]<br>{{flagicon|USA}}
+! colspan=3 | [[New Jersey Motorsports Park|NJM]]<br>{{flagicon|USA}}
+! colspan=3 | [[Canadian Tire Motorsport Park|MOS]]<br>{{flagicon|CAN}}
+! colspan=2 | [[Virginia International Raceway|VIR]]<br>{{flagicon|USA}}
+! colspan=2 | [[Barber Motorsports Park|BAR]]<br>{{flagicon|USA}}
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R13
+! R14
+! R15
+! R16
+! R17
+! R18
+|-
+! rowspan=2 | 1
+| rowspan=2 align="left" | {{flagicon|USA}} Kiwi Motorsport
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+! rowspan=2 | 578
+|-
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+|-
+! 2
+| align="left" | {{flagicon|USA}} Champagne Racing
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+! 339
+|-
+! 3
+| align="left" | {{flagicon|USA}} MLT Motorsports
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+|
+|
+|
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+|
+|
+! 166
+|-
+! rowspan=2 | 4
+| rowspan=2 align="left" | {{flagicon|USA}} Crosslink Motorsports
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8†
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#EFCFFF" | Ret
+| style="background:#FFDF9F" | 3
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+! rowspan=2 | 135
+|-
+|
+|
+|
+|
+|
+|
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! 5
+| align="left" nowrap| {{flagicon|USA}} Momentum Motorsports
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+|
+|
+! 100
+|-
+! 6
+| align="left" | {{flagicon|USA}} Speed Factory
+| style="background:#DFFFDF" | 5
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 54
+|-
+! 7
+| align="left" | {{flagicon|USA}} RASE Motorsports
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+|
+|
+! 32
+|-
+! 8
+| align="left" | {{flagicon|USA}} VMax Motorsport
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 28
+|-
+! 9
+| align="left" | {{flagicon|USA}} Team Roberts
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+! 18
+|-
+! 10
+| align="left" | {{flagicon|USA}} USNG Racing
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! 5
+|-
+! {{Tooltip|Pos|Position}}
+! Team
+! colspan=3 | [[NOLA Motorsports Park|NOL]]<br>{{flagicon|USA}}
+! colspan=3 | [[Road America|ROA]]<br>{{flagicon|USA}}
+! colspan=2 | [[Mid-Ohio Sports Car Course|MOH]]<br>{{flagicon|USA}}
+! colspan=3 | [[New Jersey Motorsports Park|NJM]]<br>{{flagicon|USA}}
+! colspan=3 | [[Canadian Tire Motorsport Park|MOS]]<br>{{flagicon|CAN}}
+! colspan=2 | [[Virginia International Raceway|VIR]]<br>{{flagicon|USA}}
+! colspan=2 | [[Barber Motorsports Park|BAR]]<br>{{flagicon|USA}}
+! {{Tooltip|Pts|Points}}
+|}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|http://www.f4uschampionship.com/}}
+
+{{FIA F4 Championships}}
+
+[[Category:United States F4 Championship seasons]]
+[[Category:2026 in Formula 4|United States F4]]
+[[Category:2026 in American motorsport|Formula 4 United States]]

@@ -1,0 +1,1371 @@
+{{Short description|Motor racing competition}}
+{{Use dmy dates|date=January 2026}}
+{{Motorsport season
+|title=[[Formula Regional Oceania Championship|Formula Regional Oceania Trophy]]
+|year=2026
+|previous=2025 (FROC)
+|next=2027
+|nextlink=2027 Formula Regional Oceania Trophy
+|previouslink=2025 Formula Regional Oceania Championship
+|subheader=<small>Drivers' Champion:<br></small>[[Ugo Ugochukwu]]<br><small>Rookie Champion: <br></small>[[Ryan Wood (racing driver)|Ryan Wood]]<br><small>[[Tasman Series|Tasman Cup]] Winner:<br></small>[[Louis Sharp]]<br><small>Teams' Champion<br></small>[[M2 Competition]]}}
+
+The '''2026 [[Castrol]] Toyota Formula Regional Oceania Trophy''' was the inaugural [[Formula Regional Oceania Championship|Formula Regional Oceania Trophy]] and the twenty-first running of the premier [[Open-wheeler|open-wheel]] motorsport category formerly known as the Toyota Racing Series. Known since 2023 as the Formula Regional Oceania Championship, the series was rebranded under the Trophy guise after the [[Fédération Internationale de l'Automobile|FIA]] introduced a new concept for single-seater championships held over shorter, constrained timeframes.<ref>{{Cite web |date=10 June 2025 |title=Milestones set at World Motor Sport Council in Macau |url=https://www.fia.com/news/milestones-set-world-motor-sport-council-macau |access-date=26 June 2025 |website=[[Federation Internationale de l'Automobile]] |language=en}}</ref><ref>{{Cite web |date=18 June 2025 |title=FIA backs changes to Castrol Toyota Formula Regional Oceania Trophy |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/june/fia-backs-changes-to-castrol-toyota-formula-regional-oceania-trophy/ |access-date=26 June 2025 |website=Toyota NZ |language=en-nz}}</ref> The championship was held in New Zealand over four consecutive weekends in January and February of 2026.
+
+[[M2 Competition]]'s [[Ugo Ugochukwu]] won the Drivers' Championship title at the final race of the season while his team defended their Teams' Championship title for the fourth year running. Mtec Motorsport's [[Louis Sharp]] ended the season as the highest-placed Australian or Kiwi driver, thereby winning the [[Tasman Series|Tasman Cup]], as his teammate [[Ryan Wood (racing driver)|Ryan Wood]] claimed the Rookie Championship title with three races to spare.
+
+== Teams and drivers ==
+All drivers competed with identical [[Tatuus FT-60]] chassis cars powered by 2.0L turbocharged [[Toyota]] engines running on 100% fossil-free fuel.<ref>{{Cite web |title=The Car |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/about/the-car/ |access-date=26 June 2025 |website=[[Toyota|Toyota New Zealand]]|language=en-nz}}</ref><ref>{{Cite web |date=19 December 2023 |title=NZ leads the way as Oceania series is first FIA Formula Regional championship to use fossil free fuel |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2023/december/nz-leads-the-way-as-oceania-series-is-first-fia-formula-regional-championship--to-use-sustainable-fuel/ |access-date=26 June 2025 |website=[[Toyota|Toyota New Zealand]]|language=en-nz}}</ref> The 2026 season saw the introduction of a push-to-pass feature designed to create more on-track battles and overtakes.<ref name=":0">{{Cite web |date=30 June 2025 |title=Format changes set to rev up Castrol Toyota FR Oceania Trophy |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/june/format-changes-set-to-rev-up-castrol-toyota-fr-oceania-trophy/ |access-date=30 June 2025 |website=[[Toyota|Toyota New Zealand]]|language=en-nz}}</ref>
+
+{|
+|
+{| class="wikitable" style="font-size: 85%"
+! Team
+! {{Tooltip|No.|Car number}}
+! Driver
+! Status
+! Rounds
+|-
+| rowspan=4 | {{flagicon|NZL}} mtec Motorsport
+| 3
+| {{flagicon|NZL}} [[Zack Scoular]]<ref>{{Cite web |date=4 December 2025|title=Scoular hoping to go one better in 2026|url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/scoular-hoping-to-go-one-better-in-2026/|access-date=4 December 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+|
+| All
+|-
+| 5
+| {{flagicon|CHN}} [[Yuanpu Cui]]<ref>{{Cite web |date=18 November 2025|title=mtec Motorsport confirms Yuanpu Cui for NZ Championship |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/november/mtec-motorsport-confirms-yuanpu-cui-for-nz-championship/|access-date=18 November 2025 |website=[[Toyota|Toyota New Zealand]]}}</ref>
+|
+| All
+|-
+| 11
+| {{flagicon|NZL}} [[Louis Sharp]]<ref>{{Cite web |date=16 December 2025|title=Sharp to make Formula Regional debut at home in NZ|url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/sharp-to-make-formula-regional-debut-at-home-in-nz/|access-date=16 December 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+|
+| All
+|-
+| 40
+| {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]<ref>{{Cite web |last=Leeuwen |first=Andrew van |date=1 November 2025|title=Ryan Wood to race Formula Regional Oceania |url=https://speedcafe.com/supercars-news-ryan-wood-castrol-toyota-formula-regional-oceania-deal-2026/ |access-date=1 November 2025|website=[[Speedcafe]]|language=en-AU}}</ref><ref>{{Cite web |date=22 December 2025|title=Wood takes mtec seat for Castrol Toyota FR Oceania Trophy |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/wood-takes-mtec-seat-for-castrol-toyota-fr-oceania-trophy/|access-date=22 December 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|NZL}} [[M2 Competition]]
+| 4
+| {{flagicon|USA}} [[Ugo Ugochukwu]]<ref>{{Cite web |date=17 December 2025|title=Macau GP winner latest big single seater name confirmed for New Zealand |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/macau-gp-winner-latest-big-single-seater-name-confirmed-for-new-zealand/|access-date=17 December 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+| 
+| All
+|-
+| 22
+| nowrap| {{flagicon|NZL}} [[Sebastian Manson]]<ref>{{Cite web |date=21 November 2025|title=Race winner Manson first Kiwi on Castrol Toyota FR grid|url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/november/race-winner-manson-first-kiwi-on-castrol-toyota-fr-grid/|access-date=21 November 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+| 
+| All
+|-
+| 24
+| {{flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]<ref>{{Cite web |title=Red Bull’s Rivera brings Mexican flare to talent filled NZ grid |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/red-bulls-rivera-brings-mexican-flare-to-talent-filled-nz-grid/ |access-date=2025-12-26 |website=Toyota NZ |language=en-nz}}</ref>
+|
+| All
+|-
+| 27
+| {{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]<ref>{{Cite web |date=6 November 2025|title=FRECA champion joins M2 Competition for NZ title challenge |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/november/freca-champion-joins-m2-competition-for-nz-title-challenge/ |access-date=6 November 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+|
+| All
+|-
+| rowspan=4 nowrap| {{flagicon|USA}} [[HMD Motorsports]] with TJ Speed<ref name="HMDTJSpeed">{{cite news|url=https://speedcafe.com/motorsport-news-2025-formula-regional-oceania-hmd-motorsports-tj-speed-entry-details-confirmed-2026/|title=US racing powerhouses joins Formula Regional Oceania|website=[[Speedcafe]]|last=Chapman|first=Simon|date=10 July 2025|access-date=10 July 2025}}</ref>
+| 8
+| nowrap| {{flagicon|USA}} Trevor LaTourrette<ref>{{Cite web |title=Skip Barber star a late addition for TJ Speed in New Zealand |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2026/january/skip-barber-star-a-late-addition-for-tj-speed-in-new-zealand/ |access-date=2026-01-06 |website=Toyota NZ |language=en-nz}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 13
+| {{flagicon|AUS}} [[James Wharton (racing driver)|James Wharton]]<ref>{{Cite web |date=17 December 2025|title=Wharton will follow up F2 debut with championship challenge in NZ|url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/wharton-will-follow-up-f2-debut-with-championship-challenge-in-nz/|access-date=17 December 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+| 
+| 1–2, 4
+|-
+| 23
+| {{flagicon|NZL}} [[Liam Sceats]]<ref>{{Cite web |date=27 January 2026|title=Sceats secures late deal to try for NZ GP victory number two |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2026/january/sceats-secures-late-deal-to-try-for-nz-gp-victory-number-two/|access-date=27 January 2026|website=[[Toyota|Toyota New Zealand]]}}</ref>
+|
+| 4
+|-
+| 41
+| {{flagicon|BRA}} Ricardo Baptista<ref>{{Cite web |title=TJ Speed seat for F4 race winner in New Zealand |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/tj-speed-seat-for-f4-race-winner-in-new-zealand/ |access-date=2025-12-22 |website=Toyota NZ |language=en-nz}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=4 | {{flagicon|GBR}} [[Hitech GP|Hitech]]<ref name="Hitech">{{cite news|url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/july/hitech-confirm-team-for-new-zealand/|title=Hitech confirm team for New Zealand|website=[[Toyota|Toyota New Zealand]]|date=29 July 2025|access-date=29 July 2025}}</ref>
+| 12
+| {{flagicon|JPN}} [[Jin Nakamura]]<ref>{{Cite web |date=20 November 2025|title=Upcoming Japanese talent starting big 2026 season in NZ |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/november/upcoming-japanese-talent-starting-big-2026-season-in-nz/|access-date=20 November 2025 |website=[[Toyota|Toyota New Zealand]]}}</ref>
+| 
+| All
+|-
+| 19
+| {{flagicon|JPN}} [[Kanato Le]]<ref>{{Cite web |date=28 November 2025|title=Le to bring unrivalled Formula Regional experience to NZ campaign|url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/november/le-to-bring-unrivalled-formula-regional-experience-to-nz-campaign/|access-date=28 November 2025 |website=[[Toyota|Toyota New Zealand]]}}</ref>
+| 
+| All
+|-
+| 33
+| {{flagicon|IRL}} [[Fionn McLaughlin]]<ref>{{Cite web |date=5 December 2025|title=McLaughlin set for championship challenge with Hitech |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/mclaughlin-set-for-championship-challenge-with-hitech/|access-date=5 December 2025 |website=[[Toyota|Toyota New Zealand]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 69
+| {{flagicon|FIN}} [[Kalle Rovanperä]]<ref>{{Cite web |date=2 December 2025|title=Rovanperä to begin single seater journey in New Zealand |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/rovanpera-to-begin-single-seater-journey-in-new-zealand/|access-date=2 December 2025 |website=[[Toyota|Toyota New Zealand]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| rowspan=2 | {{flagicon|NZL}} Kiwi Motorsport
+| 14
+| {{flagicon|USA}} [[Cooper Shipman]]<ref>{{Cite web |date=11 December 2025|title=Formula 4 United States champ eager to take on the best in NZ |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/formula-4-united-states-champ-eager-to-take-on-the-best-in-nz/|access-date=11 December 2025 |website=[[Toyota|Toyota New Zealand]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 21
+| {{flagicon|LKA}} [[Yevan David]]<ref>{{Cite web |date=27 November 2025|title=David heads to NZ to make history for Sri Lankan motorsport |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/november/david-heads-to-nz-to-make-history-for-sri-lankan-motorsport//|access-date=27 November 2025 |website=[[Toyota|Toyota New Zealand]]}}</ref>
+|
+| All
+|-
+| rowspan=2 | {{flagicon|NZL}} Giles Motorsport
+| 50
+| {{flagicon|AUS}} Jack Taylor<ref>{{Cite web |date=13 November 2025|title=Aussie Taylor starts 2026 close to home |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/november/aussie-taylor-starts-2026-close-to-home/ |access-date=13 November 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+| align="center" | {{motorsport class|Rookie}}
+| All
+|-
+| 52
+| {{flagicon|USA}} [[Nolan Allaer]]<ref>{{Cite web |date=8 December 2025|title= IndyNXT racer joins exodus of talent to 2026 FR Oceania |url= https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/december/indynxt-racer-joins-exodus-of-talent-to-2026-fr-oceania/ |access-date=8 December 2025|website=[[Toyota|Toyota New Zealand]]}}</ref>
+|
+| All
+|}
+| valign=top|
+{| class="wikitable" style="font-size: 87%;"
+! Icon
+! Status
+|-
+| align="center" | {{motorsport class|Rookie}}
+| Rookie
+|-
+|}
+|}
+
+== Calendar ==
+The 2026 race calendar was announced in July 2025.<ref>{{Cite web |date=25 June 2025 |title=Castrol Toyota Formula Regional Oceania Trophy dates confirmed |url=https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/news/2025/june/castrol-toyota-formula-regional-oceania-trophy-dates-confirmed/ |access-date=26 June 2025 |website=Toyota NZ |language=en-nz}}</ref> The adoption of the Formula Regional Trophy format saw the number of race weekends reduced to four, with the race tally staying at 15 races.<ref>{{Cite web |last=Wood |first=Ida |date=11 June 2025 |title=FIA proposes introducing regional calendar format to FRegional and F4 |url=https://formulascout.com/fia-proposes-introducing-regional-calendar-format-to-fregional-and-f4/131915 |access-date=26 June 2025 |website=Formula Scout |language=en-US}}</ref> To achieve this, the weekend format of the opening three rounds was changed, with each round holding four races.<ref name=":0" /> The reduction in venues saw [[Manfeild: Circuit Chris Amon|Circuit Chris Amon]] leave the calendar for the first time since 2022. The third race of the penultimate round was postponed to the final race weekend.
+{| class="wikitable" style="font-size: 85%"
+! colspan=2 | Round
+! Circuit
+! Date
+! Feature race
+! Support bill
+! Map of circuit locations
+|-
+! rowspan=4 | 1
+! R1
+| rowspan=4 | [[Hampton Downs Motorsport Park]]<br /><small>([[Hampton Downs Motorsport Park|Hampton Downs]], [[Waikato|North Waikato]])</small>
+| rowspan=2 | 10 January
+| rowspan=4 | Dorothy Smith Memorial Cup
+| rowspan=4 |''GT Racing New Zealand<br />Bridgestone [[Toyota 86 Racing Series|GR86 Championship]]<br />New Zealand Porsche Series Championship''
+| rowspan=16 | {{Location map+ |New Zealand |caption= |width=300 |float=right |places=
+
+{{location map~ |New Zealand |lat=-38.665556 |long=176.144167|label='''[[Bruce McLaren Motorsport Park|Taupo]]''' |position=bottom}}
+
+{{location map~ |New Zealand |lat=-37.353889 |long=175.075278|label='''[[Hampton Downs Motorsport Park|Hampton Downs]]''' |position=left}}
+
+{{location map~ |New Zealand |lat=-45.057222 |long=169.164444 |label='''[[Highlands Motorsport Park|Highlands]]''' |position=top}}
+
+{{location map~ |New Zealand |lat=-46.440556 |long=168.260833 |label='''[[Teretonga Park|Teretonga]]''' |position=right}}
+}}
+|-
+! R2
+|-
+! R3
+| rowspan=2 | 11 January
+|-
+! R4
+|-
+! rowspan=4 | 2
+! R5
+| rowspan=4 nowrap| [[Bruce McLaren Motorsport Park|Taupo International Motorsport Park]]<br /><small>([[Taupō]], [[Waikato]])</small>
+| rowspan=2 | 17 January
+| rowspan=4 nowrap| [[Denny Hulme]] Memorial Trophy
+| rowspan=4 nowrap| ''Historic Saloons, Sports, and GTs<br />NZ Historic Sports Sedans<br />Heritage Touring Cars New Zealand<br />Formula Atlantic NZ Historic<br />Historic & Vintage Racing Association NZ''
+|-
+! R6
+|-
+! R7
+| rowspan=2 | 18 January
+|-
+! R8
+|-
+! rowspan=4 | 3
+! R9
+| rowspan=4 | [[Teretonga Park]]<br /><small>([[Invercargill]], [[Southland District]])</small>
+| nowrap| 24 January
+| rowspan=4 | Spirit of a Nation Cup
+| rowspan=4 | ''Bridgestone [[Toyota 86 Racing Series|GR86 Championship]]<br />NZ Mazda Pro7 Racing New Zealand<br />Super GT New Zealand Race Series<br />TA2 NZ Championship<br />[[New Zealand Formula Ford Championship|NZ Formula Ford Championship]]''
+|-
+! R10
+| rowspan=3 nowrap| 25 January
+|-
+! R11
+|-
+! R12
+|-
+! rowspan=4 | 4
+! R11{{efn|The third race of round 3 at [[Teretonga Park]] was postponed due to time constraints caused by adverse weather conditions, and was rescheduled to be the first race of round 4 at [[Highlands Motorsport Park]]. This meant that the third race of the final round awarded the reduced points normally awarded for race two.|name=MovedRace}}
+| rowspan=4 | [[Highlands Motorsport Park]]<br><small>([[Cromwell, New Zealand|Cromwell]], [[Otago]])</small>
+| 30 January
+| rowspan=4 | [[New Zealand Grand Prix]]
+| rowspan=4 | ''Bridgestone [[Toyota 86 Racing Series|GR86 Championship]]<br />TA2 NZ Championship<br />Super GT New Zealand Race Series<br />Formula Atlantic NZ Historic''
+|-
+! R13
+| rowspan=2 | 31 January
+|-
+! R14
+|-
+! R15
+| 1 February
+|}
+
+== Season report ==
+The 2026 season began at [[Hampton Downs Motorsport Park|Hampton Downs]] with [[M2 Competition|M2]]'s [[Ugo Ugochukwu]] on pole position for the season opener.<ref>{{Cite web |last=Wood |first=Ida |date=2026-01-09 |title=Ugochukwu starts FRegional Oceania season with pole by 0.007s |url=https://formulascout.com/ugochukwu-starts-fregional-oceania-season-with-pole-by-0-007s/137479 |access-date=2026-01-13 |website=Formula Scout |language=en-US}}</ref> Mtec Motorsport's [[Louis Sharp]] started alongside him and took the lead right away at the start, while [[Hitech GP|Hitech]] [[TGR Driver Challenge Program|TGR]]'s [[Kanato Le]] slotted into third. Ugochukwu kept within one second of the leader throughout the race, but was unable to mount an attack as Sharp won the opening race of the season.<ref>{{Cite web |last=Scout |first=Formula |date=2026-01-10 |title=Sharp shoots past Ugochuckwu to win FRegional Oceania opener |url=https://formulascout.com/sharp-shoots-past-ugochuckwu-to-win-fregional-oceania-opener/137497 |access-date=2026-01-13 |website=Formula Scout |language=en-US}}</ref> Kiwi Motorsport’s [[Yevan David]] started race two from reversed-grid pole position, but the second grid spot proved to be better once again as mtec's [[Zack Scoular]] moved past him off the line. After a short safety car, David was attacked by Hitech's [[Jin Nakamura]] and locked up, letting Nakamura and M2's [[Freddie Slater (racing driver)|Freddie Slater]] past. By that point, Scoular had built a gap that saw him able to take the win.<ref>{{Cite web |last=Wood |first=Ida |date=2026-01-10 |title=Scoular wins action-packed reversed-grid FRegional Oceania race |url=https://formulascout.com/scoular-wins-action-packed-reversed-grid-fregional-oceania-race/137504 |access-date=2026-01-13 |website=Formula Scout |language=en-US}}</ref> Race three had M2's [[Ernesto Rivera (racing driver)|Ernesto Rivera]] on pole position, but a slow start saw him drop to third behind Le and Ugochukwu. The latter then took the lead on lap eight, holding off Le after a safety car to claim victory.<ref>{{Cite web |last=Scout |first=Formula |date=2026-01-11 |title=Ugochukwu soars to first Formula Regional Oceania win |url=https://formulascout.com/ugochukwu-soars-to-first-fregional-oceania-win/137510 |access-date=2026-01-13 |website=Formula Scout |language=en-US}}</ref> Ugochukwu also claimed pole position for the feature race,<ref>{{Cite web |last=Scout |first=Formula |date=2026-01-10 |title=Ugochukwu claims dominant second FRegional Oceania pole |url=https://formulascout.com/ugochukwu-claims-dominant-second-fregional-oceania-pole/137507 |access-date=2026-01-13 |website=Formula Scout |language=en-US}}</ref> retaining the lead at the start before a four-car crash caused a red flag. He held off Nakamura and Le after the restart to take victory again and end the weekend with an 18-point championship lead.<ref>{{Cite web |last=Scout |first=Formula |date=2026-01-11 |title=Ugochukwu wins Dorothy Smith Memorial Cup after early red flag |url=https://formulascout.com/ugochukwu-wins-dorothy-smith-memorial-cup-after-early-red-flag/137518 |access-date=2026-01-13 |website=Formula Scout |language=en-US}}</ref>
+
+Mtec's [[Ryan Wood (racing driver)|Ryan Wood]] claimed pole position ahead of Ugochukwu for the first race at [[Bruce McLaren Motorsport Park|Taupo]]. The pair went side-by-side at the start, but Wood managed to stay ahead and began building a gap to claim victory by 2.5 seconds. Ugochukwu came under pressure by Scoular before the latter locked up and handed the final podium spot to Slater. Le started the reversed-grid race two on pole position and held off Rivera at the start, allowing Wharton to get past the Mexican into turn two. Wharton then quickly closed up to the leader and pressured him until the Japanese made a mistake on lap seven and Wharton moved into first place. Le tumbled down the order afterwards, finishing in seventh, while Rivera and Ugochukwu completed the podium behind Wharton.<ref>{{Cite web |last= |first= |date=2026-01-17 |title=Wood and Wharton win Taupo's first FRegional Oceania races |url=https://formulascout.com/wood-and-wharton-win-taupos-first-fregional-oceania-races/137606 |access-date=2026-01-19 |website=Formula Scout |language=en-US}}</ref> Scoular started race three from the front, and used his fresher tyres to stay there after defending from Slater and Wood. While battles were fought all throughout the race, the top three remained static until the end.<ref>{{Cite web |last= |first= |date=2026-01-18 |title=Scoular runs away with race three at Taupo |url=https://www.velocitynews.co.nz/scoular-runs-away-with-race-three-at-taupo/ |access-date=2026-01-19 |website=VelocityNews |language=en-US}}</ref> Giles Motorsport's Jack Taylor was fastest in qualifying for the feature race, but Wood took the lead right away and never looked back, taking victory ahead of Le and Sharp. Ugochukwu came fourth, his championship lead now 31 points over Le and Sharp.<ref>{{Cite web |last=Miles |first=Thomas |date=2026-01-19 |title=Wood scores huge open-wheel win |url=https://autoaction.com.au/2026/01/19/wood-scores-huge-open-wheel-win |access-date=2026-01-19 |website=AutoAction}}</ref>
+
+Round three at [[Teretonga Park]] was disrupted by rain throughout, with qualifying red-flagged multiple times before Rivera was able to claim pole position after Nakamura was penalised for causing a red flag.<ref>{{Cite web |last=Chapman |first=Simon |date=2026-01-24 |title=Red flags scramble Teretonga Formula Regional qualifying |url=https://speedcafe.com/motorsport-news-2026-formula-regional-oceania-trophy-teretonga-park-qualifying-results-red-flag-penalty-rovera-pole-position/ |access-date=2026-01-26 |website=Speedcafe.com |language=en-AU}}</ref> He spun off at the first turn of the very wet first race, handing the lead to Slater and causing a safety car. Slater led Nakamura from the restart, throughout a second safety car period caused by Scoular hitting the wall, to claim the first victory of his campaign, while Hitech's [[Kalle Rovanperä]] claimed his maiden single-seater podium in third.<ref>{{Cite web |last= |first= |date=2026-01-24 |title=Slater wins and Rovanperä stars in Teretonga rain |url=https://www.velocitynews.co.nz/slater-wins-and-rovanpera-stars-in-teretonga-rain/ |access-date=2026-01-26 |website=VelocityNews |language=en-US}}</ref> With weather conditions worsening afterwards, race two was postponed to Sunday, with the third race moved to round four. Ugochukwu had pole position for the second race, which was also interrupted by two safety car periods. The American remained faultless throughout to lead Wood to his third victory, with Kiwi's Cooper Shipman claiming third on the final restart.<ref>{{Cite web |last=Chapman |first=Simon |date=2026-01-25 |title=Wood seals second as Formula Regional title contenders falter |url=https://speedcafe.com/motorsport-news-2026-formula-regional-oceania-trophy-teretonga-race-2-results-highlights-video-ugochukwu-win-wood-podium/ |access-date=2026-01-26 |website=Speedcafe.com |language=en-AU}}</ref> Slater had pole position for the feature race, which began in dry conditions. He led Ugochukwu, Sharp and Nakamura until it started to rain and the race was red-flagged. Ugochukwu made a mistake and went off track at the restart, falling to fourteenth, with Slater winning to close up to 22 points behind him in the championship.<ref>{{Cite web |last=Chapman |first=Simon |date=2026-01-25 |title=Ugochukwu flunks dramatic Teretonga Formula Regional finale |url=https://speedcafe.com/motorsport-news-2026-formula-regional-oceania-trophy-teretonga-race-4-slater-wins-ugochukwu-mistake-highlights-video/ |access-date=2026-01-26 |website=Speedcafe.com |language=en-AU}}</ref>
+
+The final weekend of the year at [[Highlands Motorsport Park]] began with the postponed third race of round three. Slater started that encounter from pole position and converted it into a lights-to-flag victory. Ugochukwu took second off Le at the start to minimize the damage to his points lead, while the Japanese dropped to fourth behind Sharp.<ref>{{Cite web |last=Wood |first=Ida |date=2026-01-30 |title=Slater wins rescheduled FRegional Oceania race to tighten title fight |url=https://formulascout.com/slater-wins-rescheduled-fregional-oceania-race-to-tighten-title-fight/137753 |access-date=2026-02-04 |website=Formula Scout |language=en-US}}</ref> Up next was qualifying, where Nakamura took pole position for both the second race of the weekend and the Grand Prix.<ref>{{Cite web |last=Wood |first=Ida |date=2026-01-31 |title=Nakamura pips Wood to New Zealand GP pole by 0.1s |url=https://formulascout.com/nakamura-pips-wood-to-new-zealand-gp-pole-by-0-1s/137769 |access-date=2026-02-04 |website=Formula Scout |language=en-US}}</ref> He failed to hold on to his lead in race two as he lost out to Ugochukwu, who was then able to hold off the Japanese driver and secure his fourth victory of the campaign. Sharp took third after defending from Scoular before the latter spun off and rejoined at the back.<ref>{{Cite web |last=Wood |first=Ida |date=2026-01-31 |title=Ugochukwu wins FRegional Oceania race two at Highlands |url=https://formulascout.com/ugochukwu-wins-fregional-oceania-race-two-at-highlands/137776 |access-date=2026-02-04 |website=Formula Scout |language=en-US}}</ref> Le had pole position for the reversed-grid third race, and he was never attacked on the way to victory as Wharton and his teammate [[Liam Sceats]] spent the race fighting over second, with Wharton coming out on top.<ref>{{Cite web |last=Wood |first=Ida |date=2026-02-01 |title=Kanato Le delivers his and Hitech GP's first FRegional Oceania win |url=https://formulascout.com/kanato-le-delivers-his-and-hitech-gps-first-fregional-oceania-win/137797 |access-date=2026-02-04 |website=Formula Scout |language=en-US}}</ref> Ugochukwu entered the final race 26 points ahead of Slater, but started in 13th after an exclusion from the Q3 session. He was able to climb up to ninth, enough to secure the title by 16 points as Slater only managed to finish fourth, while the Grand Prix was won by Scoular ahead of Nakamura and Le after the polesitter bogged down at the start.<ref>{{Cite web |last=Wood |first=Ida |date=2026-02-01 |title=Scoular wins New Zealand GP, Ugochukwu takes FRegional Oceania title |url=https://formulascout.com/scoular-wins-new-zealand-gp-ugochukwu-takes-fregional-oceania-title/137799 |access-date=2026-02-04 |website=Formula Scout |language=en-US}}</ref>
+
+== Race results ==
+{| class="wikitable" style="font-size: 85%"
+! colspan=2 | Round
+! Circuit
+! Pole position
+! Fastest lap
+! Winning driver
+! Winning team
+|-
+! rowspan=4 | 1
+! R1
+| rowspan=4 | [[Hampton Downs Motorsport Park]]
+| nowrap| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| nowrap| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|NZL}} [[Louis Sharp]]
+| {{flagicon|NZL}} mtec Motorsport
+|-
+! R2
+|
+| {{flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]
+| {{flagicon|NZL}} [[Zack Scoular]]
+| {{flagicon|NZL}} mtec Motorsport
+|-
+! R3
+|
+| {{flagicon|NZL}} [[Zack Scoular]]
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|NZL}} [[M2 Competition]]
+|-
+! R4
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|JPN}} [[Jin Nakamura]]
+| nowrap| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|NZL}} [[M2 Competition]]
+|-
+! rowspan=4 | 2
+! R5
+| rowspan=4 nowrap| [[Bruce McLaren Motorsport Park|Taupo International Motorsport Park]]
+| {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| {{flagicon|NZL}} mtec Motorsport
+|-
+! R6
+|
+| {{flagicon|NZL}} [[Zack Scoular]]
+| {{flagicon|AUS}} [[James Wharton (racing driver)|James Wharton]]
+| nowrap| {{flagicon|USA}} [[HMD Motorsports]] with TJ Speed
+|-
+! R7
+|
+| {{flagicon|NZL}} [[Zack Scoular]]
+| {{flagicon|NZL}} [[Zack Scoular]]
+| {{flagicon|NZL}} mtec Motorsport
+|-
+! R8
+| {{flagicon|AUS}} Jack Taylor
+| {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| {{flagicon|NZL}} mtec Motorsport
+|-
+! rowspan=4 | 3
+! R9
+| rowspan=4 | [[Teretonga Park]]
+| nowrap| {{flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]{{efn|[[Jin Nakamura]] set the fastest time in qualifying but received a 3-place grid penalty for bringing out a red flag during the session. [[Ernesto Rivera (racing driver)|Ernesto Rivera]], who set the second fastest time, was promoted to pole position.}}
+| {{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+| {{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+| {{flagicon|NZL}} [[M2 Competition]]
+|-
+! R10
+|
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|NZL}} [[M2 Competition]]
+|-
+! R11
+|
+| colspan=3 align="center" | ''Race postponed due to adverse weather conditions''
+|-
+! R12
+| {{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+| {{flagicon|NZL}} [[M2 Competition]]
+|-
+! rowspan=4 | 4
+! R11{{efn|name=MovedRace}}
+| rowspan=4 | [[Highlands Motorsport Park]]
+|
+| {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| {{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+| {{flagicon|NZL}} [[M2 Competition]]
+|-
+! R13
+| {{flagicon|JPN}} [[Jin Nakamura]]
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|USA}} [[Ugo Ugochukwu]]
+| {{flagicon|NZL}} [[M2 Competition]]
+|-
+! R14
+|
+| {{flagicon|AUS}} [[James Wharton (racing driver)|James Wharton]]
+| {{flagicon|JPN}} [[Kanato Le]]
+| {{flagicon|GBR}} [[Hitech Grand Prix|Hitech]]
+|-
+! R15
+| {{flagicon|JPN}} [[Jin Nakamura]]
+| {{flagicon|NZL}} [[Zack Scoular]]
+| {{flagicon|NZL}} [[Zack Scoular]]
+| {{flagicon|NZL}} mtec Motorsport
+|}
+
+== Championship standings ==
+
+=== Scoring system ===
+The adoption of the Formula Regional Trophy format that saw a fourth race added to the first three rounds of the season prompted a change in the weekend format of these three rounds. Two qualifying sessions were now held at each weekend, with the first session forming the grid for the first race and the second the grid for the fourth race. The grid for the second race was formed by reversing the top eight finishers of race one, while the grid for the third race was formed by taking the fastest lap of each drivers set during the first two races.
+
+The fourth round of the year retained the format previously used for the [[New Zealand Grand Prix]]: One qualifying session was held, divided into three parts, with the slowest cars eliminated after the end of each segment. The results of this session formed the grid for the Grand Prix, while the results of Q1 formed the grid for the first race and the grid for the second race was formed by reversing the top eight finishers of race one.<ref>{{Cite web |date=2026-01-09 |title=FIA CASTROL TOYOTA FORMULA REGIONAL OCEANIA TROPHY - 2026 SPORTING REGULATIONS |url=https://motorsport.org.nz/wp-content/uploads/2026-CTFROT-Sporting-Regulations-Approved-24-12-2025-Amended-09-01-2025.pdf |access-date=2026-01-09 |website=[[MotorSport New Zealand]]}}</ref>
+
+Points were awarded as follows:
+
+{| class="wikitable" style="font-size:85%; text-align: center"
+! rowspan=2 | Races
+! colspan=20 | Position
+|-
+! style="background:#FFFFBF" | 1st
+! style="background:#DFDFDF" | 2nd
+! style="background:#FFDF9F" | 3rd
+! style="background:#DFFFDF" | 4th
+! style="background:#DFFFDF" | 5th
+! style="background:#DFFFDF" | 6th
+! style="background:#DFFFDF" | 7th
+! style="background:#DFFFDF" | 8th
+! style="background:#DFFFDF" | 9th
+! style="background:#DFFFDF" | 10th
+! style="background:#DFFFDF" | 11th
+! style="background:#DFFFDF" | 12th
+! style="background:#DFFFDF" | 13th
+! style="background:#DFFFDF" | 14th
+! style="background:#DFFFDF" | 15th
+! style="background:#DFFFDF" | 16th
+! style="background:#DFFFDF" | 17th
+! style="background:#DFFFDF" | 18th
+! style="background:#DFFFDF" | 19th
+! style="background:#DFFFDF" | 20th
+|-
+! Races 1, 3 & 4
+| style="background:#FFFFBF" | 35
+| style="background:#DFDFDF" | 31
+| style="background:#FFDF9F" | 27
+| style="background:#DFFFDF" | 24
+| style="background:#DFFFDF" | 22
+| style="background:#DFFFDF" | 20
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+|-
+! Race 2
+| style="background:#FFFFBF" | 20
+| style="background:#DFDFDF" | 18
+| style="background:#FFDF9F" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 3
+| style="background:#DFFFDF" | 2
+| style="background:#DFFFDF" | 1
+| colspan=5 |
+|}
+
+=== Drivers' Championship ===
+
+{|
+|
+{| class="wikitable" style="font-size:85%; text-align: center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Driver
+! colspan=4 | [[Hampton Downs Motorsport Park|HMP]]
+! colspan=4 | [[Taupo International Motorsport Park|TAU]]
+! colspan=4 | [[Teretonga Park|TER]]
+! colspan=4 | [[Highlands Motorsport Park|HIG]]
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R11{{efn|name=MovedRace}}
+! R13
+! R14
+! R15
+|-
+! 1
+| align="left" | {{flagicon|USA}} [[Ugo Ugochukwu]]
+| style="background:#DFDFDF" | '''''2'''''
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | '''1'''
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | ''1''
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | ''14''
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+! 326
+|-
+! 2
+| align="left" | {{flagicon|GBR}} [[Freddie Slater (racing driver)|Freddie Slater]]
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 17
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 15
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | '''1'''
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+! 310
+|-
+! 3
+| align="left" | {{flagicon|NZL}} [[Louis Sharp]]
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+! 295
+|-
+! 4
+| align="left" | {{flagicon|JPN}} [[Jin Nakamura]]
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFDFDF" | 2
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | C
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 10
+| style="background:#DFDFDF" | '''2'''
+| style="background:#DFFFDF" | 8
+| style="background:#DFDFDF" | '''2'''
+! 293
+|-
+! 5
+| align="left" style="background:#CEF0FF" | {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | ''6''
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+! 276
+|-
+! 6
+| align="left" | {{flagicon|JPN}} [[Kanato Le]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 14
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#CFCFFF" | 16
+| style="background:#FFFFFF" | C
+| style="background:#FFFFFF" | DNS
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFBF" | 1
+| style="background:#FFDF9F" | 3
+! 272
+|-
+! 7
+| align="left" | {{flagicon|NZL}} [[Zack Scoular]]
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | ''17''
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | ''15''
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 11
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFBF" | ''1''
+! 203
+|-
+! 8
+| align="left" | {{flagicon|AUS}} [[James Wharton (racing driver)|James Wharton]]
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 16
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 8
+! 167
+|-
+! 9
+| align="left" | {{flagicon|CHN}} [[Yuanpu Cui]]
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 12
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14
+! 157
+|-
+! 10
+| align="left" | {{flagicon|LKA}} [[Yevan David]]
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+! 152
+|-
+! 11
+| align="left" | {{flagicon|MEX}} [[Ernesto Rivera (racing driver)|Ernesto Rivera]]
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | ''Ret''
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 7
+| style="background:#EFCFFF" | '''Ret'''
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 18†
+| WD
+| WD
+! 134
+|-
+! 12
+| align="left" | {{flagicon|USA}} [[Nolan Allaer]]
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15†
+| style="background:#DFFFDF" | 13
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 15
+! 133
+|-
+! 13
+| align="left" style="background:#CEF0FF" | {{flagicon|IRL}} [[Fionn McLaughlin]]
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 17
+| style="background:#CFCFFF" | 19
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+! 124
+|-
+! 14
+| align="left" style="background:#CEF0FF" | {{flagicon|AUS}} Jack Taylor
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | '''11'''
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+! 123
+|-
+! 15
+| align="left" style="background:#CEF0FF" | {{flagicon|USA}} [[Cooper Shipman]]
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 18
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 17†
+! 108
+|-
+! 16
+| align="left" style="background:#CEF0FF" | {{flagicon|FIN}} [[Kalle Rovanperä]]
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | DNS
+| WD
+| WD
+| WD
+! 107
+|-
+! 17
+| align="left" nowrap| {{flagicon|NZL}} [[Sebastian Manson]]
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+! 105
+|-
+! 18
+| align="left" style="background:#CEF0FF" | {{flagicon|BRA}} Ricardo Baptista
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 14
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 15†
+| style="background:#DFFFDF" | 12
+! 86
+|-
+! 19
+| align="left" style="background:#CEF0FF" nowrap| {{flagicon|USA}} Trevor LaTourrette
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 19
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 18
+| style="background:#DFFFDF" | 13
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 19†
+| style="background:#CFCFFF" | NC
+| style="background:#DFFFDF" | 16†
+! 55
+|-
+! 20
+| align="left" | {{flagicon|NZL}} [[Liam Sceats]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+! 52
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R11{{efn|name=MovedRace}}
+! R13
+! R14
+! R15
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=4 | [[Hampton Downs Motorsport Park|HMP]]
+! colspan=4 | [[Taupo International Motorsport Park|TAU]]
+! colspan=4 | [[Teretonga Park|TER]]
+! colspan=4 | [[Highlands Motorsport Park|HIG]]
+|}
+| valign="top" | {{Motorsport driver results legend}}
+'''Bold''' – Pole
+
+''Italics'' – Fastest Lap
+
+† — Did not finish, but classified (completed more than 75% of race distance)
+{| class="wikitable" style="font-size:85%;
+| align="center" style="background:#CEF0FF" | Rookie
+|-
+|}
+|}
+
+=== Teams' Championship ===
+Each team acquired the points earned by their two highest finishing drivers in each race.
+
+{| class="wikitable" style="font-size:85%; text-align: center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Team
+! colspan=4 | [[Hampton Downs Motorsport Park|HMP]]
+! colspan=4 | [[Taupo International Motorsport Park|TAU]]
+! colspan=4 | [[Teretonga Park|TER]]
+! colspan=4 | [[Highlands Motorsport Park|HIG]]
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11{{efn|name=MovedRace}}
+! R12
+! R11
+! R13
+! R14
+! R15
+|-
+! rowspan=2 | 1
+| rowspan=2 align="left" | {{flagicon|NZL}} [[M2 Competition]]
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFFF" | C
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+! rowspan=2 | 682
+|-
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 14
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 9
+|-
+! rowspan=2 | 2
+| rowspan=2 align="left" | {{flagicon|NZL}} mtec Motorsport
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFBF" | 1
+! rowspan=2 | 658
+|-
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+|-
+! rowspan=2 | 3
+| rowspan=2 align="left" | {{flagicon|GBR}} [[Hitech GP|Hitech]]
+| style="background:#FFDF9F" | 3
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 5
+| style="background:#FFFFFF" | C
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFBF" | 1
+| style="background:#DFDFDF" | 2
+! rowspan=2 | 620
+|-
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 8
+| style="background:#FFDF9F" | 3
+|-
+! rowspan=2 | 4
+| rowspan=2 align="left" nowrap| {{flagicon|USA}} [[HMD Motorsports]] with TJ Speed
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 14
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | 2
+| style="background:#DFFFDF" | 7
+! rowspan=2 | 315
+|-
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 8
+|-
+! rowspan=2 | 5
+| rowspan=2 align="left" | {{flagicon|NZL}} Kiwi Motorsport
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 11
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 6
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+! rowspan=2 | 262
+|-
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 18
+| style="background:#CFCFFF" | 18
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 15
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 9
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 17†
+|-
+! rowspan=2 | 6
+| rowspan=2 align="left" | {{flagicon|NZL}} Giles Motorsport
+| style="background:#DFFFDF" | 14
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 7
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 15
+! rowspan=2 | 256
+|-
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 15†
+| style="background:#DFFFDF" | 13
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Team
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R11{{efn|name=MovedRace}}
+! R13
+! R14
+! R15
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=4 | [[Hampton Downs Motorsport Park|HMP]]
+! colspan=4 | [[Taupo International Motorsport Park|TAU]]
+! colspan=4 | [[Teretonga Park|TER]]
+! colspan=4 | [[Highlands Motorsport Park|HIG]]
+|}
+
+=== Tasman Cup ===
+{| class="wikitable" style="font-size:85%; text-align: center"
+! rowspan=2 valign="middle" | {{Tooltip|Pos|Position}}
+! rowspan=2 valign="middle" | Driver
+! colspan=4 | [[Hampton Downs Motorsport Park|HMP]]
+! colspan=4 | [[Taupo International Motorsport Park|TAU]]
+! colspan=4 | [[Teretonga Park|TER]]
+! colspan=4 | [[Highlands Motorsport Park|HIG]]
+! rowspan=2 valign="middle" | {{Tooltip|Pts|Points}}
+|-
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R11{{efn|name=MovedRace}}
+! R13
+! R14
+! R15
+|-
+! 1
+| align="left" | {{flagicon|NZL}} [[Louis Sharp]]
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 8
+| style="background:#FFFFFF" | C
+| style="background:#DFDFDF" | 2
+| style="background:#FFDF9F" | 3
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 6
+! 295
+|-
+! 2
+| align="left" | {{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 4
+| style="background:#DFFFDF" | 18
+| style="background:#EFCFFF" | Ret
+| style="background:#FFFFBF" | '''''1'''''
+| style="background:#DFFFDF" | 5
+| style="background:#FFDF9F" | 3
+| style="background:#FFFFBF" | ''1''
+| style="background:#DFFFDF" | 7
+| style="background:#DFDFDF" | 2
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 8
+| style="background:#DFFFDF" | ''6''
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+! 276
+|-
+! 3
+| align="left" | {{flagicon|NZL}} [[Zack Scoular]]
+| style="background:#DFFFDF" | 7
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | ''17''
+| style="background:#DFFFDF" | 6
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | ''15''
+| style="background:#FFFFBF" | ''1''
+| style="background:#EFCFFF" | Ret
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 11
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 11
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 16
+| style="background:#DFFFDF" | 10
+| style="background:#FFFFBF" | ''1''
+! 203
+|-
+! 4
+| align="left" | {{flagicon|AUS}} [[James Wharton (racing driver)|James Wharton]]
+| style="background:#DFFFDF" | 10
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFBF" | 1
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 16
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 6
+| style="background:#DFDFDF" | ''2''
+| style="background:#DFFFDF" | 8
+! 167
+|-
+! 5
+| align="left" | {{flagicon|AUS}} Jack Taylor
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 14
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 15
+| style="background:#DFFFDF" | 12
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | '''11'''
+| style="background:#DFFFDF" | 5
+| style="background:#DFFFDF" | 4
+| style="background:#FFFFFF" | C
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 9
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 12
+| style="background:#EFCFFF" | Ret
+! 123
+|-
+! 6
+| align="left" nowrap| {{flagicon|NZL}} [[Sebastian Manson]]
+| style="background:#DFFFDF" | 12
+| style="background:#CFCFFF" | 16
+| style="background:#DFFFDF" | 6
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#CFCFFF" | 17
+| style="background:#DFFFDF" | 17
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 10
+| style="background:#DFFFDF" | 6
+| style="background:#FFFFFF" | C
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 13
+| style="background:#DFFFDF" | 11
+| style="background:#EFCFFF" | Ret
+| style="background:#DFFFDF" | 10
+! 105
+|-
+! 7
+| align="left" | {{flagicon|NZL}} [[Liam Sceats]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#DFFFDF" | 7
+| style="background:#FFDF9F" | 3
+| style="background:#DFFFDF" | 7
+! 52
+|-
+! rowspan=2 | {{Tooltip|Pos|Position}}
+! rowspan=2 | Driver
+! R1
+! R2
+! R3
+! R4
+! R5
+! R6
+! R7
+! R8
+! R9
+! R10
+! R11
+! R12
+! R11{{efn|name=MovedRace}}
+! R13
+! R14
+! R15
+! rowspan=2 | {{Tooltip|Pts|Points}}
+|-
+! colspan=4 | [[Hampton Downs Motorsport Park|HMP]]
+! colspan=4 | [[Taupo International Motorsport Park|TAU]]
+! colspan=4 | [[Teretonga Park|TER]]
+! colspan=4 | [[Highlands Motorsport Park|HIG]]
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.toyota.co.nz/toyota-racing/castrol-toyota-fr-oceania/|Official website of Castrol Toyota Formula Regional Oceania Championship certified by FIA}}
+
+{{Formula Regional}}
+{{New Zealand Toyota Racing Series}}
+
+[[Category:Toyota Racing Series]]
+[[Category:2026 in New Zealand motorsport|Formula Regional Oceania]]
+[[Category:2026 in formula racing|Formula Regional Oceania]]
+[[Category:2026 in Formula Three|Formula Regional Oceania]]
